@@ -38,7 +38,7 @@
 .fige, .fige * { animation-play-state: paused !important; }
 .bande { touch-action: pan-y; cursor: grab; user-select: none; }
 .bande img { -webkit-user-drag: none; }
-.onglets { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-inline: var(--marge); }
+.onglets { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-inline: max(var(--marge), calc((100% - 1500px) / 2 + var(--marge))); }
 .onglets::-webkit-scrollbar { display: none; }
 .onglets > * { flex: none; }
 /* passage d'une page à l'autre : le plat touché s'agrandit jusqu'à sa fiche */

@@ -77,7 +77,8 @@ describe('liste de courses', () => {
   it('écrit une liste lisible', () => { expect(texteListe(lignes(e))).toContain('- Farine : ') })
 })
 
-import { chercher, compter } from '../src/lib/chercher'
+import { chercher, chercherDedans, compter } from '../src/lib/chercher'
+import { PROCHES } from '../src/lib/videos'
 import { ecartes } from '../src/lib/etat'
 import { pour } from '../src/lib/portions'
 describe('recettes composées', () => {
@@ -107,4 +108,12 @@ describe('« pas aujourd’hui » et quantités des vidéos', () => {
   it('reste raisonnable pour tous les plats salés en vidéo', () => {
     for (const p of PLATS.filter(x => !x.recette && x.type === 'plat')) for (const n of [1, 2, 4]) { const c = pour(p, n); expect(c.ingredients.length, p.nom).toBeGreaterThan(0); for (const i of c.ingredients) { expect(i.q, p.nom).toBeGreaterThan(0); if (i.u === 'g' && !/^moules/.test(i.id)) expect(i.q / Math.max(n, 2), `${p.nom} ${i.id}`).toBeLessThanOrEqual(400) } }
   })
+})
+describe('recherche cohérente', () => {
+  const noms = (t: string) => chercher(PLATS, t).map(p => p.nom)
+  it('« pate car » ne donne que des pâtes', () => { const l = chercher(PLATS, 'pate car'); expect(l[0].nom).toMatch(/carbonara/i); for (const p of l) expect(p.nom + ' ' + p.principal).toMatch(/pâtes|carbonara|spaghetti|pates/i); expect(noms('pate car').join()).not.toMatch(/quiche|tarte|minestrone/i) })
+  it('carbonara, faute comprise', () => { for (const t of ['pates carbonara', 'spaghetti carbonara', 'carbonnara', 'pate carbo']) { expect(noms(t).length, t).toBeGreaterThan(1); for (const n of noms(t)) expect(n, t).toMatch(/carbonara/i) } })
+  it('la pâte à tarte n’est pas un plat de pâtes', () => { expect(noms('pates').join()).not.toMatch(/quiche|tarte|fruits|tartiner/i) })
+  it('un aliment tapé seul montre aussi les plats qui en contiennent', () => { const l = chercher(PLATS, 'mascarpone'); expect(chercherDedans(PLATS, 'mascarpone', l).some(p => /tiramisu/i.test(p.nom))).toBe(true) })
+  it('chaque vidéo proche existe', () => { for (const [r, n] of PROCHES) { expect(PLATS.some(p => p.nom === n && p.tiktok), n).toBe(true); expect(PLATS.some(p => !p.tiktok && r.test(p.nom)), String(r)).toBe(true) } })
 })

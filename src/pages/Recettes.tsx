@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { FAMILLES, INGREDIENTS, PLATS, RAYONS, court, platParId, sansPorc, sansViande, tempsTotal } from '../lib/donnees'
 import { bascule, disponibles, modifier, useEtat } from '../lib/etat'
 import { autourDe, contient, manquants, parIngredients, plusProches, proposables } from '../lib/filtres'
-import { FACONS, chercher, compter } from '../lib/chercher'
+import { FACONS, chercher, chercherDedans, compter, estFacon } from '../lib/chercher'
 import { normaliser } from '../lib/liste-libre'
 import type { Plat, TypeRecette } from '../lib/types'
 import { Aliment, Bouton, Carte, Chercher, Feuille, Puce, noms } from '../ui/Commun'
@@ -32,11 +32,11 @@ export function Recettes() {
   const tri = (l: Plat[]) => { if (stock) { const m = new Map(l.map(p => [p.id, manquants(p, dispo).length])); return [...l].sort((a, b) => m.get(a.id)! - m.get(b.id)! || rang(a) - rang(b)) } return texte ? l : [...l].sort((a, b) => rang(a) - rang(b)) }
   const { avant, aussi } = useMemo(() => {
     const avecTout = chercher(parIngredients(base, v.avec), texte)
-    return { avant: tri(v.autour ? avecTout.filter(p => autourDe(p, v.autour!)) : avecTout), aussi: v.autour ? tri(avecTout.filter(p => !autourDe(p, v.autour!) && contient(p, v.autour!))) : [] }
+    return { avant: tri(v.autour ? avecTout.filter(p => autourDe(p, v.autour!)) : avecTout), aussi: !v.autour ? tri(chercherDedans(parIngredients(base, v.avec), texte, avecTout)) : tri(avecTout.filter(p => !autourDe(p, v.autour!) && contient(p, v.autour!))) }
   }, [base, v.avec, v.autour, texte, stock, e.stock, e.basiques])
-  const facons = useMemo(() => FACONS.map(([n, r]) => [n, avant.filter(p => r.test(p.nom)).length] as const).filter(x => x[1] > 0), [avant])
+  const facons = useMemo(() => FACONS.map(([n, r]) => [n, avant.filter(p => estFacon(n, r, p)).length] as const).filter(x => x[1] > 0), [avant])
   const facon = facons.some(f => f[0] === v.facon) ? v.facon : undefined, motif = FACONS.find(f => f[0] === facon)?.[1]
-  const coeur = motif ? avant.filter(p => motif.test(p.nom)) : avant
+  const coeur = motif ? avant.filter(p => estFacon(facon!, motif, p)) : avant
   const voulus = [...(v.autour ? [v.autour] : []), ...v.avec]
   const proches = !coeur.length && !aussi.length && voulus.length > 1 ? plusProches(base, voulus, 8) : []
   const n = coeur.length + (facon ? 0 : aussi.length)

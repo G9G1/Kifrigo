@@ -1,8 +1,9 @@
-import { useRef, useState } from 'react'
+import { useMemo, useRef, useState, type ReactNode } from 'react'
 import { motion, useScroll, useTransform } from 'motion/react'
 import { ALLERGENES, CUISSONS, EQUIPEMENTS, INGREDIENTS, PLATS, allergenesDe, court, platParId, sansViande, bellePhoto } from '../lib/donnees'
 import { disponibles, ecarter, ecartes, modifier, reprendrePlat, useEtat } from '../lib/etat'
 import { autorisee, manquants, proposables } from '../lib/filtres'
+import { surTikTok, videoDe } from '../lib/videos'
 import { pour } from '../lib/portions'
 import { calculer, composer, duree, quantite, reste } from '../lib/quantites'
 import type { Plat, Recette } from '../lib/types'
@@ -18,17 +19,11 @@ const titreTaille = (n: number) => n < 18 ? 'text-[clamp(46px,12.5vw,104px)]' : 
 
 export function Fiche({ r }: { r: Recette }) {
   const e = useEtat(), p = platParId(r.id)!, c = calculer(r, e.personnes), m = manquants(r, disponibles(e)), all = allergenesDe(r)
-  const { scrollY } = useScroll(), bouge = mouvementActif(), y = useTransform(scrollY, [0, 700], [0, bouge ? 190 : 0]), avant = useRef(e.personnes)
+  const avant = useRef(e.personnes)
   const sens = e.personnes >= avant.current ? 1 : -1, [tech, setTech] = useState<Technique>(); avant.current = e.personnes
   const temps = [['Préparation', r.temps.preparation], ['Cuisson', r.temps.cuisson], ['Repos', r.temps.repos]].filter(t => t[1]) as [string, number][]
   return <article>
-    <header className="relative h-[68svh] max-h-[820px] min-h-[430px] overflow-hidden text-white" style={{ background: r.teinte }}>
-      <motion.div style={{ y }} className="absolute inset-0"><Visuel p={p} taille={innerWidth > 700 ? 'immense' : 'grande'} charge="eager" className="h-full w-full" style={{ viewTransitionName: 'visuel' }} /></motion.div>
-      <div className="pointer-events-none absolute inset-0" style={{ background: `linear-gradient(to top, ${r.teinte} 4%, color-mix(in srgb, ${r.teinte} 70%, transparent) 32%, transparent 62%), linear-gradient(to bottom, rgb(0 0 0 / .4), transparent 24%)` }} />
-      <Haut p={p} />
-      <h1 className={`absolute inset-x-0 bottom-7 mx-auto max-w-[1300px] px-[var(--marge)] !leading-[.95] ${titreTaille(r.nom.length)}`}><span className="block max-w-[15ch]">{r.nom}</span></h1>
-    </header>
-    <dl className="text-white" style={{ background: r.teinte }}><div className="mx-auto flex max-w-[1300px] flex-wrap gap-x-9 gap-y-3 px-[var(--marge)] pb-7">{temps.map(([n, t]) => <div key={n}><dt className="text-sm opacity-85">{n}</dt><dd className="chiffre text-2xl">{duree(t)}</dd></div>)}<div><dt className="text-sm opacity-85">Difficulté</dt><dd className="chiffre text-2xl">{['Facile', 'Moyen', 'Exigeant'][r.difficulte - 1]}</dd></div></div></dl>
+    <Entete p={p}><dl className="flex flex-wrap gap-x-9 gap-y-3">{temps.map(([n, t]) => <div key={n}><dt className="text-sm opacity-85">{n}</dt><dd className="chiffre text-2xl">{duree(t)}</dd></div>)}<div><dt className="text-sm opacity-85">Difficulté</dt><dd className="chiffre text-2xl">{['Facile', 'Moyen', 'Exigeant'][r.difficulte - 1]}</dd></div></dl></Entete>
     <div className="mx-auto max-w-[1300px] px-[var(--marge)]">
       {!autorisee(p, e) && <p className="mt-6 rounded-[20px] bg-alerte-clair p-4 font-semibold text-alerte">Attention : cette recette ne respecte pas tes réglages (allergie, aliment exclu ou équipement).</p>}
       <div className="grid gap-12 pt-8 min-[900px]:grid-cols-[1fr_1.15fr] min-[900px]:gap-20 min-[900px]:pt-14">
@@ -46,12 +41,11 @@ export function Fiche({ r }: { r: Recette }) {
         <section>
           <h2 className="text-[34px] min-[900px]:text-5xl">Comment faire</h2>
           <ol className="mt-5 space-y-7">{r.etapes.map((s, k) => <li key={k} className="grid grid-cols-[46px_1fr]"><span className="chiffre text-[40px] leading-[.9] text-tomate">{k + 1}</span><div><h3 className="text-[21px]">{s.titre}{s.minuteur && <span className="ml-2 whitespace-nowrap font-sans text-sm font-semibold tracking-normal text-doux">{duree(Math.round(s.minuteur / 60 * 10) / 10)}</span>}</h3><p className="mt-1.5 text-[17px] leading-relaxed"><Phrase morceaux={composer(s.texte, c.ingredients)} ouvrir={setTech} /></p>{s.autrement && <p className="mt-2 text-doux"><strong className="text-encre">Ou {s.autrement.nom.toLowerCase()}.</strong> <Phrase morceaux={composer(s.autrement.texte, c.ingredients)} ouvrir={setTech} /></p>}</div></li>)}</ol>
+          {videoDe(p) && <p className="mt-8 text-doux">Les quantités de la vidéo peuvent être différentes : suis celles de Kifrigo.</p>}
           {r.securite && <p className="mt-8 rounded-[20px] bg-alerte-clair p-5"><strong className="text-alerte">Sécurité.</strong> {r.securite}</p>}
           {r.conseil && <p className="mt-3 rounded-[20px] bg-surface p-5"><strong>Bon à savoir.</strong> {r.conseil}</p>}
         </section>
       </div>
-      {r.tiktok && <section className="mt-16 grid items-center gap-7 min-[900px]:grid-cols-[340px_1fr] min-[900px]:gap-16"><Lecteur p={p} /><div className="min-[900px]:order-last"><h2 className="text-[34px] min-[900px]:text-6xl">Regarde le geste en vidéo</h2><p className="mt-3 max-w-prose text-doux">Une version de @{r.tiktok.auteur} sur TikTok. Ses quantités peuvent être différentes : suis celles de Kifrigo.</p></div></section>}
-      {!r.tiktok && <a className="mt-14 flex items-center gap-4 rounded-[28px] bg-surface p-6" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/search?q=${encodeURIComponent('recette ' + r.nom)}`}><span className="grid size-14 shrink-0 place-items-center rounded-full bg-encre pl-1 text-fond"><Icone nom="lecture" t={26} plein /></span><span><span className="block font-titre text-[22px] font-bold leading-tight [font-stretch:84%]">Voir ce plat en vidéo</span><span className="text-doux">Ouvre TikTok sur « {r.nom} ». Vos allergies n’y sont pas prises en compte.</span></span></a>}
       <MemeEsprit p={p} />
       <footer className="mt-14 text-sm leading-relaxed text-doux">{r.photo && <p>{r.photo.aliment ? 'Photo de l’aliment, pas du plat fini' : r.photo.de ? `Photo de la version simple (${r.photo.de})` : r.sources ? 'Photo' : 'Photo d’illustration'} : <a className="underline" target="_blank" rel="noreferrer" href={r.photo.page}>{r.photo.auteur}</a>, {r.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={r.photo.licenceUrl}>{r.photo.licence}</a>, recadrée.</p>}{r.sources ? <p className="mt-1">Proportions comparées avec : {r.sources.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}.</p> : <p className="mt-1">Recette composée par Kifrigo avec des proportions de cuisine courantes. Goûte et ajuste.</p>}</footer>
     </div>
@@ -63,18 +57,37 @@ function Haut({ p }: { p: Plat }) {
   const avis = useAvis(), refuse = ecartes(useEtat()).includes(p.id)
   const non = () => { ecarter(p.id); avis('D’accord, il reviendra demain', () => reprendrePlat(p.id)); retour('/') }
   return <div className="absolute inset-x-0 top-0 z-10 flex items-center gap-2 px-[var(--marge)] pt-[calc(14px+env(safe-area-inset-top))]"><Rond nom="retour" label="Retour" onClick={() => retour('/recettes')} className="mr-auto bg-black/45 text-white" />
-    {refuse ? <button onClick={() => reprendrePlat(p.id)} className="min-h-12 rounded-full bg-black/45 px-4 font-semibold text-white">Proposer à nouveau</button> : <button onClick={non} className="inline-flex min-h-12 items-center gap-1.5 rounded-full bg-black/45 px-4 font-semibold text-white"><Icone nom="croix" t={18} />Pas aujourd’hui</button>}<CoeurBouton id={p.id} nom={p.nom} className="!size-12" /></div>
+    {refuse ? <button onClick={() => reprendrePlat(p.id)} className="min-h-12 rounded-full bg-black/45 px-4 font-semibold text-white">Proposer à nouveau</button> : <button onClick={non} className="inline-flex min-h-12 items-center gap-1.5 whitespace-nowrap rounded-full bg-black/45 px-4 font-semibold text-white"><Icone nom="croix" t={18} />Pas aujourd’hui</button>}<CoeurBouton id={p.id} nom={p.nom} className="!size-12" /></div>
+}
+/** Le haut de toutes les fiches : la photo du plat, son nom et sa vidéo, toujours au même endroit. */
+function Entete({ p, children }: { p: Plat; children: ReactNode }) {
+  const { scrollY } = useScroll(), bouge = mouvementActif(), y = useTransform(scrollY, [0, 700], [0, bouge ? 190 : 0])
+  const v = videoDe(p), [ouvert, setOuvert] = useState(false), c = p.teinte
+  const bouton = 'inline-flex min-h-14 items-center gap-3 rounded-full bg-white pl-2 pr-6 text-lg font-bold text-[#1d1420] transition-transform active:scale-95 min-[900px]:hidden'
+  const rond = <span className="grid size-10 place-items-center rounded-full bg-tomate pl-0.5 text-white"><Icone nom="lecture" t={20} plein /></span>
+  return <header className="relative flex min-h-[74svh] flex-col justify-end overflow-hidden text-white [--haut:clamp(580px,84svh,820px)] min-[900px]:min-h-[var(--haut)]" style={{ background: c }}>
+    <motion.div style={{ y }} className="absolute inset-0"><Visuel p={p} taille={innerWidth > 700 ? 'immense' : 'grande'} charge="eager" className="h-full w-full" style={{ viewTransitionName: 'visuel' }} /></motion.div>
+    <div className="pointer-events-none absolute inset-0" style={{ background: `linear-gradient(to top, ${c} 12%, color-mix(in srgb, ${c} 72%, transparent) 38%, transparent 68%), linear-gradient(to bottom, rgb(0 0 0 / .4), transparent 24%)` }} />
+    <Haut p={p} />
+    <div className="relative mx-auto flex w-full max-w-[1300px] items-end justify-between gap-14 px-[var(--marge)] pb-7 pt-[88px]">
+      <div className="min-w-0"><h1 className={`max-w-[15ch] !leading-[.95] ${titreTaille(p.nom.length)}`}>{p.nom}</h1><div className="mt-5">{children}</div>
+        <div className="mt-5">{v ? <button className={bouton} onClick={() => setOuvert(true)}>{rond}Voir la vidéo</button> : <a className={bouton} target="_blank" rel="noreferrer" href={surTikTok(p.nom)}>{rond}Voir des vidéos sur TikTok</a>}</div></div>
+      <div className="hidden shrink-0 min-[900px]:block"><Lecteur p={p} v={v} /></div>
+    </div>
+    {v && <Feuille titre="La vidéo" ouvert={ouvert} fermer={() => setOuvert(false)}><Lecteur p={p} v={v} direct /></Feuille>}
+  </header>
 }
 // Une première vidéo lancée vaut accord : les suivantes démarrent seules pendant la visite.
 let accord = false
-function Lecteur({ p }: { p: Plat }) {
-  const [lit, setLit] = useState(accord), t = p.tiktok!
-  return <div className="w-full max-w-[340px] justify-self-center">
-    <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[26px] bg-black">
-      {lit ? <iframe title={`Vidéo TikTok : ${p.nom}`} src={`https://www.tiktok.com/player/v1/${t.id}?rel=0&autoplay=1&description=1`} allow="autoplay; fullscreen; encrypted-media" allowFullScreen className="absolute inset-0 h-full w-full" />
-        : <button onClick={() => { accord = true; setLit(true) }} className="absolute inset-0 text-white"><Visuel p={p} className="h-full w-full brightness-[.72]" /><span className="absolute inset-0 grid place-content-center justify-items-center gap-4 p-6 text-lg font-bold"><motion.span animate={mouvementActif() ? { scale: [1, 1.12, 1] } : {}} transition={{ repeat: Infinity, duration: 1.8 }} className="grid size-20 place-items-center rounded-full bg-white pl-1 text-[#1d1420]"><Icone nom="lecture" t={36} plein /></motion.span>Lire la vidéo</span></button>}
-    </div>
-    <p className="mt-3 text-center text-sm text-doux">{lit ? <a className="font-semibold text-encre underline" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/@${t.auteur}/video/${t.id}`}>Ouvrir dans TikTok</a> : 'La vidéo vient de TikTok. Il faut une connexion.'}</p></div>
+function Lecteur({ p, v, direct }: { p: Plat; v: ReturnType<typeof videoDe>; direct?: boolean }) {
+  const large = useMemo(() => matchMedia('(min-width: 900px)').matches, []), [lit, setLit] = useState(!!v && (direct || (accord && large)))
+  const cadre = `relative aspect-[9/16] overflow-hidden rounded-[26px] bg-black ${direct ? 'mx-auto h-[min(66svh,600px)]' : 'h-[calc(var(--haut)-170px)] shadow-[0_18px_50px_-14px_rgb(0_0_0/.6)]'}`
+  const affiche = (texte: string) => <><Visuel p={p} className="h-full w-full brightness-[.62]" /><span className="absolute inset-0 grid place-content-center justify-items-center gap-4 p-5 text-center text-lg font-bold leading-snug text-white"><motion.span animate={mouvementActif() ? { scale: [1, 1.12, 1] } : {}} transition={{ repeat: Infinity, duration: 1.8 }} className="grid size-20 place-items-center rounded-full bg-white pl-1 text-[#1d1420]"><Icone nom="lecture" t={36} plein /></motion.span>{texte}</span></>
+  const note = `mt-3 text-center text-sm ${direct ? 'text-doux' : 'mx-auto w-0 min-w-full text-white/90'}`
+  if (!v) return <div><a className={`${cadre} block`} target="_blank" rel="noreferrer" href={surTikTok(p.nom)}>{affiche('Voir des vidéos sur TikTok')}</a><p className={note}>S’ouvre dans TikTok.</p></div>
+  return <div>
+    <div className={cadre}>{lit ? <iframe title={`Vidéo TikTok : ${v.proche ?? p.nom}`} src={`https://www.tiktok.com/player/v1/${v.id}?rel=0&autoplay=1&description=1`} allow="autoplay; fullscreen; encrypted-media" allowFullScreen className="absolute inset-0 h-full w-full" /> : <button onClick={() => { accord = true; setLit(true) }} className="absolute inset-0">{affiche('Voir la vidéo')}</button>}</div>
+    <p className={note}>{v.proche && `Une version proche : ${v.proche}. `}<a className="font-semibold underline" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/@${v.auteur}/video/${v.id}`}>@{v.auteur} sur TikTok</a></p></div>
 }
 /** Recette d'un créateur : la vidéo d'abord, les ingrédients à côté. */
 export function PageVideo({ p }: { p: Plat }) {
@@ -82,12 +95,7 @@ export function PageVideo({ p }: { p: Plat }) {
   const sens = e.personnes >= avant.current ? 1 : -1; avant.current = e.personnes
   const libre = p.type === 'plat' ? 'selon ton goût' : 'selon la vidéo'
   return <article>
-    <header className="relative overflow-hidden text-white" style={{ background: p.teinte }}>
-      <Haut p={p} />
-      <div className="mx-auto grid max-w-[1300px] items-center gap-6 px-[var(--marge)] pb-9 pt-[calc(80px+env(safe-area-inset-top))] min-[900px]:grid-cols-[1fr_340px] min-[900px]:gap-16 min-[900px]:pb-16 min-[900px]:pt-28">
-        <div><h1 className={`!leading-[.95] ${titreTaille(p.nom.length)}`}>{p.nom}</h1><p className="mt-4 text-lg">La recette de <a className="font-bold underline" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/@${p.tiktok!.auteur}/video/${p.id}`}>@{p.tiktok!.auteur}</a></p></div>
-        <div className="[&_.text-doux]:text-white/85 [&_.text-encre]:text-white"><Lecteur p={p} /></div>
-      </div></header>
+    <Entete p={p}><p className="text-lg">La recette de <a className="font-bold underline" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/@${p.tiktok!.auteur}/video/${p.id}`}>@{p.tiktok!.auteur}</a></p></Entete>
     <div className="mx-auto max-w-[1300px] px-[var(--marge)]">
       {!autorisee(p, e) && <p className="mt-6 rounded-[20px] bg-alerte-clair p-4 font-semibold text-alerte">Attention : cette recette ne respecte pas tes réglages (allergie, aliment exclu ou équipement).</p>}
       <section className="pt-9"><h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2>{c.ingredients.length > 0 && <div className="mt-4"><Compteur n={e.personnes} changer={n => modifier(() => ({ personnes: n }))} unite="personne" /></div>}

@@ -2,25 +2,52 @@ import { FAMILLES, INGREDIENTS, baseDe, court } from './donnees'
 import { normaliser } from './liste-libre'
 import type { Plat } from './types'
 
-const VIDES = new Set(['de', 'du', 'des', 'd', 'l', 'la', 'le', 'les', 'a', 'au', 'aux', 'et', 'en', 'avec', 'un', 'une', 'recette', 'plat', 'sans'])
+const VIDES = new Set(['de', 'du', 'des', 'd', 'l', 'la', 'le', 'les', 'a', 'au', 'aux', 'et', 'en', 'avec', 'un', 'une', 'recette', 'plat', 'sans', 'facon', 'maison'])
+/** Une pâte (à tarte, à tartiner) n'est pas un plat de pâtes : elle devient « lapate ». */
+const PATE = /\bpate (?=brisee|feuillete|sable|filo|a pizza|a tartiner|d.amande|de curry|de tikka)|\bpates? (?=de fruit)|sans pate\b/g
 /** « gratins » et « gratin » se valent. */
-const mots = (s: string) => normaliser(s).replace(/['’-]/g, ' ').split(/[^a-z0-9]+/).filter(m => m && !VIDES.has(m)).map(m => m.length > 3 ? m.replace(/[sx]$/, '') : m)
-const cache = new Map<string, { nom: string[]; tout: string[] }>()
+const mots = (s: string) => normaliser(s).replace(/['’-]/g, ' ').replace(PATE, 'lapate ').split(/[^a-z0-9]+/).filter(m => m && !VIDES.has(m)).map(m => m.length > 3 ? m.replace(/[sx]$/, '') : m)
+type Index = { nom: string[]; sujet: string[]; dedans: string[] }
+const cache = new Map<string, Index>()
 function index(p: Plat) {
   let x = cache.get(p.id)
   if (!x) {
-    const nom = mots(p.nom)
-    x = { nom, tout: [...nom, ...p.principal.flatMap(i => mots([court(i), INGREDIENTS[i].nom, ...INGREDIENTS[i].synonymes].join(' '))), ...p.ingredients.flatMap(i => mots(court(i.id))), ...(p.tiktok && !p.recette ? [p.tiktok.auteur.toLowerCase()] : [])] }
+    x = { nom: mots(p.nom), sujet: [...p.principal.flatMap(i => mots([court(i), INGREDIENTS[i].nom, ...INGREDIENTS[i].synonymes].join(' , '))), ...(p.principal.some(i => baseDe(i) === 'pates') ? ['pate', 'pasta', 'spaghetti', 'tagliatelle', 'penne'] : []), ...(p.tiktok && !p.recette ? [p.tiktok.auteur.toLowerCase()] : [])], dedans: p.ingredients.flatMap(i => mots(court(i.id))) }
     cache.set(p.id, x)
   }
   return x
 }
-/** Tous les mots tapés doivent être dans le plat. Ceux trouvés dans le nom passent devant. */
+const debut = (l: string[], m: string) => l.some(x => x.startsWith(m))
+/** Une seule faute de frappe : lettre en trop, en moins, changée ou inversée. */
+function presque(a: string, b: string) {
+  if (a.length < 5 || Math.abs(a.length - b.length) > 1) return false
+  let i = 0; while (i < a.length && a[i] === b[i]) i++
+  return a.slice(i + 1) === b.slice(i + 1) || a.slice(i + 1) === b.slice(i) || a.slice(i) === b.slice(i + 1) || (a[i] === b[i + 1] && a[i + 1] === b[i] && a.slice(i + 2) === b.slice(i + 2))
+}
+/**
+ * Cherche ce dont le plat PARLE : son nom et son aliment principal. « pate car » donne les pâtes à la carbonara, pas une quiche
+ * dont la pâte brisée et les oignons caramélisés contiennent ces lettres.
+ */
 export function chercher(liste: Plat[], texte: string): Plat[] {
-  const q = mots(texte)
+  let q = mots(texte)
   if (!q.length) return liste
-  const debut = (l: string[], m: string) => l.some(x => x.startsWith(m))
-  return liste.map(p => { const i = index(p); return { p, ok: q.every(m => debut(i.tout, m)), n: q.filter(m => debut(i.nom, m)).length * 10 - i.nom.length } }).filter(x => x.ok).sort((a, b) => b.n - a.n).map(x => x.p)
+  const tri = (garde: (i: Index) => boolean) => liste.map(p => { const i = index(p); return { p, ok: garde(i), n: q.reduce((s, m) => s + (i.nom.includes(m) ? 14 : debut(i.nom, m) ? 10 : 0), 0) + (debut(i.nom.slice(0, 1), q[0]) ? 4 : 0) - i.nom.length } }).filter(x => x.ok).sort((a, b) => b.n - a.n).map(x => x.p)
+  const sujet = () => tri(i => q.every(m => debut(i.nom, m) || debut(i.sujet, m)) && (q.length === 1 || q.some(m => debut(i.nom, m))))
+  let l = sujet()
+  if (l.length) return l
+  // Rien de ce nom : une faute de frappe ?
+  const connus = new Set(liste.flatMap(p => { const i = index(p); return [...i.nom, ...i.sujet] }))
+  const corrige = q.map(m => debut([...connus], m) ? m : [...connus].find(x => presque(m, x)) ?? m)
+  if (corrige.join() !== q.join()) { q = corrige; l = sujet(); if (l.length) return l }
+  // Sinon, les plats qui contiennent vraiment ces aliments, mot entier.
+  return tri(i => q.every(m => i.nom.includes(m) || i.sujet.includes(m) || i.dedans.includes(m)))
+}
+/** Pour un aliment tapé seul (« mascarpone ») : les plats qui en contiennent sans que ce soit leur sujet. */
+export function chercherDedans(liste: Plat[], texte: string, deja: Plat[]): Plat[] {
+  const q = mots(texte)
+  if (!q.length) return []
+  const vus = new Set(deja.map(p => p.id)), ids = new Set(Object.keys(INGREDIENTS).filter(i => mots(court(i)).join(' ') === q.join(' ')).map(baseDe))
+  return ids.size ? liste.filter(p => !vus.has(p.id) && p.ingredients.some(i => ids.has(baseDe(i.id)))) : []
 }
 /** Nombre de plats par aliment, en un seul passage. */
 export function compter(liste: Plat[], quoi: 'principal' | 'ingredients') {
@@ -33,6 +60,9 @@ export function compter(liste: Plat[], quoi: 'principal' | 'ingredients') {
   return (id: string) => (FAMILLES[id] ? n.get('f:' + id) : n.get(baseDe(id))) ?? 0
 }
 /** Les façons de cuisiner, pour s'y retrouver quand un aliment donne des dizaines de plats. */
+/** Façons réservées au sucré : pas de « Frais et crémeux » pour une carbonara à la crème. */
+export const SUCREES = new Set(['Tartes et crumbles', 'Gâteaux', 'Crêpes et pains perdus', 'Frais et crémeux', 'À boire', 'Fruits cuits'])
+export const estFacon = (nom: string, r: RegExp, p: Plat) => (p.type === 'plat') !== SUCREES.has(nom) && r.test(p.nom)
 export const FACONS: [string, RegExp][] = [
   ['Soupes', /velouté|soupe|minestrone|harira|gaspacho|ramen|pho /i], ['Gratins', /gratin|parmentier|lasagne|tartiflette|cannelloni|moussaka/i], ['Pâtes', /pâtes|spaghetti|lasagne|linguine|penne|tagliatelle|carbonara|coquillettes|gnocchi|cannelloni|mac and/i],
   ['Riz', /\briz\b|risotto|paella|biryani|jambalaya|bibimbap|bowl/i], ['Currys et dahls', /curry|dahl|tikka|masala|colombo|massaman|keema|indienne/i], ['Quiches, tartes, cakes salés', /quiche|tarte fine|cake salé|cake au thon|crumble salé|clafoutis salé|flan de|flammekueche/i], ['Pizzas', /pizza/i],
