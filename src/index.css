@@ -1,49 +1,97 @@
 @import 'tailwindcss';
-@import '@fontsource-variable/bricolage-grotesque';
-@import '@fontsource-variable/figtree';
+@import '@fontsource-variable/anybody/standard.css';
+@import '@fontsource-variable/instrument-sans';
 :root {
-  --porcelaine: #f1f6f7; --carte: #ffffff; --encre: #23213a; --doux: #5a6076; --trait: #d3dfe3;
-  --email: #a9d3df; --email-fonce: #8bbecd; --beurre: #ffd25a; --framboise: #c32449; --feuille: #17694a; --feuille-clair: #d9efe4; --framboise-clair: #fbe1e6;
+  --fond: #ffffff; --surface: #f4f3f7; --encre: #1d1420; --doux: #675f6e; --trait: #e3dfe8;
+  --tomate: #db2b17; --sur: #ffffff; --jaune: #ffc61a; --basilic: #1a7440; --basilic-clair: #dff2e4; --alerte: #b3200f; --alerte-clair: #fde5e1;
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme='clair']) { --porcelaine: #171629; --carte: #232139; --encre: #f2f4f8; --doux: #b0b5c9; --trait: #3a3855; --email: #24485a; --email-fonce: #36657b; --beurre: #ffd25a; --framboise: #ff8ea5; --feuille: #85d8b1; --feuille-clair: #1f4338; --framboise-clair: #4a2338; color-scheme: dark; } }
-:root[data-theme='sombre'] { --porcelaine: #171629; --carte: #232139; --encre: #f2f4f8; --doux: #b0b5c9; --trait: #3a3855; --email: #24485a; --email-fonce: #36657b; --framboise: #ff8ea5; --feuille: #85d8b1; --feuille-clair: #1f4338; --framboise-clair: #4a2338; color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='clair']) { --fond: #161018; --surface: #241b28; --encre: #f7f3f8; --doux: #b9afbf; --trait: #3b2f41; --tomate: #ff5a43; --sur: #1d0b08; --basilic: #7fdca0; --basilic-clair: #1d3c29; --alerte: #ff9a88; --alerte-clair: #47201d; color-scheme: dark; } }
+:root[data-theme='sombre'] { --fond: #161018; --surface: #241b28; --encre: #f7f3f8; --doux: #b9afbf; --trait: #3b2f41; --tomate: #ff5a43; --sur: #1d0b08; --basilic: #7fdca0; --basilic-clair: #1d3c29; --alerte: #ff9a88; --alerte-clair: #47201d; color-scheme: dark; }
 @theme inline {
-  --color-porcelaine: var(--porcelaine); --color-carte: var(--carte); --color-encre: var(--encre); --color-doux: var(--doux); --color-trait: var(--trait);
-  --color-email: var(--email); --color-email-fonce: var(--email-fonce); --color-beurre: var(--beurre); --color-framboise: var(--framboise); --color-framboise-clair: var(--framboise-clair); --color-feuille: var(--feuille); --color-feuille-clair: var(--feuille-clair);
-  --font-sans: 'Figtree Variable', system-ui, sans-serif; --font-titre: 'Bricolage Grotesque Variable', 'Figtree Variable', sans-serif;
+  --color-fond: var(--fond); --color-surface: var(--surface); --color-encre: var(--encre); --color-doux: var(--doux); --color-trait: var(--trait);
+  --color-tomate: var(--tomate); --color-sur: var(--sur); --color-jaune: var(--jaune); --color-basilic: var(--basilic); --color-basilic-clair: var(--basilic-clair); --color-alerte: var(--alerte); --color-alerte-clair: var(--alerte-clair);
+  --font-sans: 'Instrument Sans Variable', system-ui, sans-serif; --font-titre: 'Anybody Variable', 'Instrument Sans Variable', sans-serif;
 }
+:root { --marge: 20px; --nav: calc(82px + env(safe-area-inset-bottom)); }
+@media (min-width: 900px) { :root { --marge: 48px; } }
 @layer base {
-  html { background: var(--porcelaine); -webkit-text-size-adjust: 100%; }
+  html { background: var(--fond); -webkit-text-size-adjust: 100%; }
   body { color: var(--encre); font-family: var(--font-sans); min-height: 100dvh; -webkit-tap-highlight-color: transparent; overflow-x: hidden; }
-  h1, h2, h3 { font-family: var(--font-titre); text-wrap: balance; line-height: 1.08; letter-spacing: -0.015em; }
+  h1, h2, h3 { font-family: var(--font-titre); font-stretch: 88%; font-weight: 800; text-wrap: balance; line-height: 1; letter-spacing: -0.01em; }
   button, a, input, select, textarea { touch-action: manipulation; }
   button:not(:disabled) { cursor: pointer; }
-  :focus-visible { outline: 3px solid var(--framboise); outline-offset: 2px; }
+  :focus-visible { outline: 3px solid var(--tomate); outline-offset: 2px; }
   dialog { color: inherit; }
 }
-.defile { display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x proximity; scrollbar-width: none; padding-inline: var(--marge); scroll-padding-inline: var(--marge); }
-.defile::-webkit-scrollbar { display: none; }
-.defile > * { scroll-snap-align: start; flex: none; }
-:root { --marge: 20px; --nav: calc(68px + env(safe-area-inset-bottom)); }
-@media (min-width: 900px) { :root { --marge: 40px; --nav: 0px; } }
-.aimant { box-shadow: 0 2px 0 var(--email-fonce); transition: transform .18s, background-color .18s; }
-.aimant[aria-pressed='true'] { transform: rotate(-2deg) scale(1.03); }
-.aimant:nth-child(3n)[aria-pressed='true'] { transform: rotate(2.2deg) scale(1.03); }
-/* gestes du mode cuisine */
-.g { transform-box: fill-box; }
-.g-couteau { animation: couteau .8s ease-in-out infinite; transform-origin: 100% 100%; }
-.g-tourne { animation: tourne 2.4s linear infinite; }
-.g-bulle { animation: bulle 1.8s ease-in infinite; }
-.g-secoue { animation: secoue 1.1s ease-in-out infinite; }
-.g-chaleur { animation: chaleur 1.6s ease-in-out infinite; }
-.g-sablier { animation: sablier 4s ease-in-out infinite; transform-origin: center; }
-@keyframes couteau { 0%, 100% { transform: rotate(0) } 50% { transform: rotate(14deg) } }
-@keyframes tourne { 0% { transform: translate(-22px, 0) } 25% { transform: translate(0, 7px) } 50% { transform: translate(22px, 0) } 75% { transform: translate(0, -7px) } 100% { transform: translate(-22px, 0) } }
-@keyframes bulle { 0% { transform: translateY(0); opacity: 0 } 25% { opacity: 1 } 100% { transform: translateY(-34px); opacity: 0 } }
-@keyframes secoue { 0%, 100% { transform: translateY(0) } 40% { transform: translateY(-16px) rotate(8deg) } }
-@keyframes chaleur { 0%, 100% { opacity: .35 } 50% { opacity: 1 } }
-@keyframes sablier { 0%, 70% { transform: rotate(0) } 90%, 100% { transform: rotate(180deg) } }
+.chiffre { font-family: var(--font-titre); font-stretch: 80%; font-weight: 700; font-variant-numeric: tabular-nums; }
+/* lignes du titre qui montent et s'élargissent à l'arrivée d'un plat */
+.mot { display: inline-block; overflow: clip; overflow-clip-margin: .12em; vertical-align: top; padding-block: .06em; margin-block: -.06em; }
+.mot > span { display: inline-block; animation: monte .8s cubic-bezier(.16, 1, .3, 1) backwards; }
+@keyframes monte { from { transform: translateY(110%) rotate(5deg); font-stretch: 55%; } }
+.zoom { animation: zoom 11s linear both; }
+@keyframes zoom { from { transform: scale(1.02) } to { transform: scale(1.16) } }
+.jauge { transform-origin: 0 50%; animation: jauge linear forwards; }
+@keyframes jauge { from { transform: scaleX(0) } }
+.flotte { animation: flotte 5s ease-in-out infinite alternate; }
+@keyframes flotte { from { transform: translateY(4%) rotate(-5deg) } to { transform: translateY(-5%) rotate(6deg) } }
+.fige, .fige * { animation-play-state: paused !important; }
+.bande { touch-action: pan-y; cursor: grab; user-select: none; }
+.bande img { -webkit-user-drag: none; }
+.onglets { display: flex; gap: 6px; overflow-x: auto; scrollbar-width: none; padding-inline: var(--marge); }
+.onglets::-webkit-scrollbar { display: none; }
+.onglets > * { flex: none; }
+/* passage d'une page à l'autre : le plat touché s'agrandit jusqu'à sa fiche */
+::view-transition-group(*) { animation-duration: .42s; animation-timing-function: cubic-bezier(.2, .9, .25, 1); }
+::view-transition-old(root) { animation: .16s ease both sort; }
+::view-transition-new(root) { animation: .3s ease both entre; }
+::view-transition-old(visuel), ::view-transition-new(visuel) { height: 100%; width: 100%; object-fit: cover; }
+@keyframes sort { to { opacity: 0 } }
+@keyframes entre { from { opacity: 0 } }
+/* gestes de cuisine dessinés */
+.s { transform-box: fill-box; transform-origin: 50% 50%; animation: 2.6s ease-in-out infinite; }
+.s-tombe { animation-name: tombe; animation-timing-function: cubic-bezier(.5, 0, .8, .6); animation-fill-mode: backwards; }
+@keyframes tombe { 0% { transform: translateY(-66px) rotate(-20deg); opacity: 0 } 12% { opacity: 1 } 42% { transform: translateY(0) } 50% { transform: translateY(-7px) } 58%, 88% { transform: translateY(0); opacity: 1 } 100% { transform: translateY(20px); opacity: 0 } }
+.s-coque-g { transform-origin: 100% 0; animation-name: ouvreg; } .s-coque-d { transform-origin: 0 0; animation-name: ouvred; }
+@keyframes ouvreg { 0%, 22% { transform: none } 28% { transform: translateY(5px) } 40%, 85% { transform: translateX(-9px) rotate(46deg) } 100% { transform: none } }
+@keyframes ouvred { 0%, 22% { transform: none } 28% { transform: translateY(5px) } 40%, 85% { transform: translateX(9px) rotate(-46deg) } 100% { transform: none } }
+.s-jaune { animation-name: jaune; } @keyframes jaune { 0%, 32% { transform: translateY(0); opacity: 0 } 38% { opacity: 1 } 62%, 90% { transform: translateY(42px); opacity: 1 } 100% { transform: translateY(46px); opacity: 0 } }
+.s-passe { animation-name: passe; } @keyframes passe { 0%, 12% { transform: none } 25% { transform: translate(34px, -20px) } 40%, 62% { transform: translate(68px, 0) } 76% { transform: translate(34px, -20px) } 90%, 100% { transform: none } }
+.s-goutte { animation: goutte 1.3s ease-in infinite backwards; } @keyframes goutte { 0% { transform: translateY(-8px) scale(.4); opacity: 0 } 25% { opacity: 1; transform: scale(1) } 100% { transform: translateY(24px); opacity: 0 } }
+.s-verse { animation-name: verse; } @keyframes verse { 0%, 15% { transform: none } 35%, 80% { transform: translateX(14px) rotate(-70deg) } 100% { transform: none } }
+.s-fouet { animation: fouet .55s linear infinite; } @keyframes fouet { 0% { transform: translate(-16px, 0) rotate(5deg) } 25% { transform: translate(0, 5px) } 50% { transform: translate(16px, 0) rotate(-5deg) } 75% { transform: translate(0, -5px) } 100% { transform: translate(-16px, 0) rotate(5deg) } }
+.s-tourne { animation: tourne 2.2s linear infinite; } @keyframes tourne { 0% { transform: translate(-20px, 0) } 25% { transform: translate(0, 6px) } 50% { transform: translate(20px, 0) } 75% { transform: translate(0, -6px) } 100% { transform: translate(-20px, 0) } }
+.s-gonfle { transform-origin: 50% 100%; animation: gonfle 3.4s ease-in-out infinite; } @keyframes gonfle { 0% { transform: scaleY(.25) } 65%, 92% { transform: scaleY(1.08) } 100% { transform: scaleY(.25) } }
+.s-plie { animation: plie 2.4s ease-in-out infinite; } @keyframes plie { 0%, 100% { transform: translate(-28px, -8px) rotate(24deg) } 35% { transform: translate(0, 12px) rotate(0) } 65% { transform: translate(28px, -6px) rotate(-28deg) } 82% { transform: translate(4px, -26px) rotate(-6deg) } }
+.s-ballotte { animation: ballotte 1.7s ease-in-out infinite; } @keyframes ballotte { 0%, 100% { transform: translateY(3px) rotate(-6deg) } 50% { transform: translateY(-5px) rotate(7deg) } }
+.s-pluie { animation: pluie 1.3s linear infinite backwards; } @keyframes pluie { from { transform: translateY(-6px) } 80% { opacity: 1 } to { transform: translateY(38px); opacity: 0 } }
+.s-secoue { animation: secouer .5s ease-in-out infinite; } @keyframes secouer { 0%, 100% { transform: rotate(-12deg) } 50% { transform: translateY(4px) rotate(12deg) } }
+.s-couteau { animation: couteau .75s ease-in-out infinite; } @keyframes couteau { 0%, 100% { transform: translateY(-16px) rotate(-7deg) } 50% { transform: translateY(30px) rotate(0) } }
+.s-pique { animation: pique 1.1s ease-in-out infinite; } @keyframes pique { 0%, 100% { transform: translate(12px, -16px) } 50% { transform: none } }
+.s-epluche { animation: epluche 1.5s ease-in-out infinite; } @keyframes epluche { 0%, 100% { transform: translate(-6px, 0) } 60% { transform: translate(6px, 64px) } }
+.s-pelure { animation: goutte 1.5s ease-in infinite backwards; }
+.s-ecrase { animation: ecrase 1s ease-in-out infinite; } @keyframes ecrase { 0%, 100% { transform: translateY(-20px) } 50% { transform: translateY(6px) } }
+.s-bulle { animation: bulle 1.6s ease-in infinite backwards; } @keyframes bulle { 0% { transform: translateY(4px) scale(.5); opacity: 0 } 25% { opacity: 1 } 100% { transform: translateY(-40px); opacity: 0 } }
+.s-saute { animation: saute 1.15s cubic-bezier(.3, 0, .6, 1) infinite; } @keyframes saute { 0%, 55%, 100% { transform: none } 26% { transform: translateY(-24px) rotate(40deg) } }
+.s-couvercle { animation: couvercle .9s ease-in-out infinite; } @keyframes couvercle { 0%, 60%, 100% { transform: none } 20% { transform: translateY(-4px) rotate(-2.5deg) } 40% { transform: translateY(-2px) rotate(2.5deg) } }
+.s-vapeur { animation: vapeur 2s ease-in-out infinite backwards; } @keyframes vapeur { 0% { transform: translateY(12px); opacity: 0 } 45% { opacity: 1 } 100% { transform: translateY(-14px); opacity: 0 } }
+.s-feu { animation: feu 1.2s ease-in-out infinite; } @keyframes feu { 0%, 100% { opacity: .45; transform: scaleY(.86) } 50% { opacity: 1; transform: none } }
+.s-filet { transform-origin: 50% 0; animation-name: filet; } @keyframes filet { 0%, 22% { transform: scaleY(0) } 38%, 78% { transform: scaleY(1); opacity: 1 } 88%, 100% { opacity: 0 } }
+.s-penche { animation-name: penche; } @keyframes penche { 0%, 100% { transform: rotate(16deg) } 25%, 80% { transform: none } }
+.s-crepe { animation: crepe 2.2s ease-in-out infinite; } @keyframes crepe { 0%, 25%, 85%, 100% { transform: none } 55% { transform: translateY(-62px) rotate(180deg) } 80% { transform: rotate(360deg) } }
+.s-fond { transform-origin: 50% 100%; animation: fond 3.6s ease-in infinite; } @keyframes fond { 0% { transform: none; opacity: 1 } 75% { transform: translateY(16px) scale(1.1, .3) } 90%, 100% { transform: translateY(22px) scale(1.2, 0); opacity: 0 } }
+.s-bouton { animation-name: bouton; } @keyframes bouton { 0%, 15% { transform: none } 50%, 85% { transform: rotate(210deg) } 100% { transform: none } }
+.s-glisse { animation: glisse 3s cubic-bezier(.3, 0, .2, 1) infinite; } @keyframes glisse { 0% { transform: translateY(44px) scale(1.5) } 45%, 90% { transform: none; opacity: 1 } 100% { transform: none; opacity: 0 } }
+.s-aiguille { transform-origin: 50% 100%; animation: tourner 4s linear infinite; } @keyframes tourner { to { transform: rotate(360deg) } }
+.s-cloche { animation-name: cloche; } @keyframes cloche { 0%, 15% { transform: translateY(-34px); opacity: .5 } 45%, 90% { transform: none; opacity: 1 } 100% { transform: translateY(-34px); opacity: .5 } }
+.s-monte { animation: apparait 3.4s ease-out infinite backwards; } @keyframes apparait { 0% { transform: scale(0) } 12% { transform: scale(1.18) } 18%, 88% { transform: none } 96%, 100% { transform: scale(0) } }
+.s-balaie { animation: balaie 3.4s ease-in-out infinite; } @keyframes balaie { 0%, 100% { transform: none } 40% { transform: translateX(56px) } 75% { transform: translateX(112px) } }
+.s-pose { animation: pose 3.2s ease-in infinite backwards; } @keyframes pose { 0% { transform: translateY(-60px); opacity: 0 } 12% { opacity: 1 } 26%, 90% { transform: none; opacity: 1 } 100% { opacity: 0 } }
+.s-etale { animation: etale 2.8s ease-out infinite; } @keyframes etale { 0% { transform: scale(.2) } 70%, 100% { transform: none } }
+.s-frotte { animation: frotte 1.4s ease-in-out infinite; } @keyframes frotte { 0%, 100% { transform: translateX(-36px) rotate(-20deg) } 50% { transform: translateX(36px) rotate(20deg) } }
+.s-trempe { animation: trempe 2s ease-in-out infinite; } @keyframes trempe { 0%, 100% { transform: translateY(-12px) } 40%, 55% { transform: translateY(20px) } }
+.s-goute { animation: goute 2.2s ease-in-out infinite; } @keyframes goute { 0%, 15%, 100% { transform: none } 50%, 70% { transform: translate(48px, -24px) } }
 .sonne { animation: alerte .7s ease-in-out infinite alternate; }
-@keyframes alerte { to { background-color: var(--beurre); color: #23213a } }
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }
+@keyframes alerte { to { background-color: var(--jaune); color: #1d1420 } }
+[data-calme] *, [data-calme] *::before, [data-calme] *::after, [data-calme]::view-transition-group(*), [data-calme]::view-transition-old(*), [data-calme]::view-transition-new(*) { animation: none !important; transition-duration: .01ms !important; }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

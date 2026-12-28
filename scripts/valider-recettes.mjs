@@ -9,6 +9,7 @@ const ATTENDUS = { gluten: ['pates','farine','pate-brisee','biscuits-cuillere'],
 const EQUIP = ['plaques','four','micro-ondes','airfryer','batteur','robot-patissier','robot-multifonction','mixeur-plongeant','blender','balance']
 const GESTES = ['couper','melanger','bouillir','poele','four','repos']
 for (const [a, ids] of Object.entries(ATTENDUS)) for (const id of ids) if (!ing[id]?.allergenes.includes(a)) err(id, `allergène ${a} manquant`)
+for (const [id, i] of Object.entries(ing)) if (i.vaut && (!ing[i.vaut] || ing[i.vaut].vaut)) err(id, 'équivalence inconnue')
 for (const [id, i] of Object.entries(ing)) for (const a of i.allergenes) if (!ALLERGENES.includes(a)) err(id, `allergène inconnu ${a}`)
 for (const [id, f] of Object.entries(familles)) for (const m of f.membres) if (!ing[m]) err(id, `membre inconnu ${m}`)
 // repères par personne pour un plat principal
@@ -17,6 +18,7 @@ const vus = new Set(), photos = new Set()
 for (const r of recettes) {
   if (vus.has(r.id)) err(r, 'identifiant en double'); vus.add(r.id)
   if (!['plat','dessert','gouter'].includes(r.type)) err(r, 'type inconnu')
+  if (!/^#[0-9a-f]{6}$/.test(r.teinte ?? '')) err(r, 'teinte absente')
   if (!(r.portions > 0)) err(r, 'portions absentes')
   const ids = r.ingredients.map(i => i.id)
   if (new Set(ids).size !== ids.length) err(r, 'ingrédient en double')
@@ -31,8 +33,9 @@ for (const r of recettes) {
   let prechauffe = null
   for (const [n, e] of r.etapes.entries()) {
     for (const m of e.texte.matchAll(/\{([a-z-]+)(:nom)?\}/g)) { if (!ids.includes(m[1])) err(r, `étape ${n + 1} : ${m[1]} n'est pas dans la liste`); if (!m[2]) { if (cites.has(m[1])) err(r, `${m[1]} : quantité annoncée deux fois`); cites.add(m[1]) } }
+    if (e.autrement) { const lus = t => [...t.matchAll(/\{([a-z-]+)\}/g)].map(m => m[1]).sort().join(); if (!e.methode || lus(e.texte) !== lus(e.autrement.texte)) err(r, `étape ${n + 1} : les deux méthodes n'ont pas les mêmes ingrédients`) }
     if (!GESTES.includes(e.geste)) err(r, `étape ${n + 1} : geste inconnu`)
-    if (e.minuteur !== undefined && !(e.minuteur >= 30 && e.minuteur <= 12 * 3600)) err(r, `étape ${n + 1} : durée invraisemblable`)
+    if (e.minuteur !== undefined && !(e.minuteur >= 15 && e.minuteur <= 12 * 3600)) err(r, `étape ${n + 1} : durée invraisemblable`)
     if (e.minuteur && !e.nomMinuteur) err(r, `étape ${n + 1} : minuteur sans nom`)
     if (e.four !== undefined && !(e.four >= 100 && e.four <= 250)) err(r, `étape ${n + 1} : température invraisemblable`)
     if (e.geste === 'four') { if (!e.minuteur) prechauffe = e.four; else if (prechauffe !== e.four) err(r, `étape ${n + 1} : préchauffage absent ou différent`) }
@@ -57,5 +60,15 @@ if (process.argv.includes('--photos')) for (const r of recettes) for (const u of
   if (x.status === 404 || x.status === 410) err(r, `photo introuvable (${x.status})`); else if (!x.ok) console.warn(`${r.id} : photo non vérifiée (${x.status})`)
   await new Promise(f => setTimeout(f, 250))
 }
+const videos = lire('videos.json')
+const dessins = new Set([...fs.readFileSync(new URL('../src/ui/Scene.tsx', import.meta.url), 'utf8').matchAll(/^    ([a-z]+): \(\) =>/gm)].map(m => m[1]))
+for (const r of recettes) for (const [n, e] of r.etapes.entries()) for (const v of [...(e.scenes ?? [{}]), ...(e.autrement?.scenes ?? [])]) if (!dessins.has(v.scene)) err(r, `étape ${n + 1} : dessin inconnu ${v.scene}`)
+const idsVideos = new Set(recettes.map(r => r.tiktok?.id))
+for (const v of videos) {
+  if (!/^\d{15,20}$/.test(v.id) || idsVideos.has(v.id)) err({ id: v.nom }, 'vidéo invalide ou en double'); idsVideos.add(v.id)
+  if (!v.principal.length || v.principal.some(p => !v.ingredients.includes(p))) err({ id: v.nom }, 'aliment principal absent')
+  for (const i of v.ingredients) if (!ing[i]) err({ id: v.nom }, `ingrédient inconnu ${i}`)
+}
+for (const r of recettes) if (!r.principal?.length || r.principal.some(p => !r.ingredients.some(i => i.id === p))) err(r, 'aliment principal absent')
 if (erreurs.length) { console.error(erreurs.join('\n')); console.error(`\n${erreurs.length} erreur(s) dans les recettes.`); process.exit(1) }
-console.log(`${recettes.length} recettes valides.`)
+console.log(`${recettes.length} recettes et ${videos.length} vidéos valides.`)

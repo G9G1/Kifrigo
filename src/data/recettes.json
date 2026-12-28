@@ -61,26 +61,96 @@
     "texte": "Casse la moitié des œufs entiers dans un saladier et ne garde que le jaune des autres. Il te faut {oeuf} en tout. Ajoute {parmesan} et {poivre}, puis fouette.",
     "astuces": {
      "balance": "Pèse le parmesan râpé : c’est lui qui épaissit la sauce."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "separer",
+      "mot": "Garde des jaunes",
+      "aliments": [
+       "oeuf"
+      ]
+     },
+     {
+      "scene": "verser",
+      "mot": "Ajoute le parmesan",
+      "aliments": [
+       "parmesan"
+      ]
+     },
+     {
+      "scene": "fouetter",
+      "mot": "Fouette",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Lance les pâtes",
     "geste": "bouillir",
     "texte": "Porte une grande casserole d’eau à ébullition, ajoute {sel}, puis verse {pates}. Suis le temps du paquet : il va souvent de 8 à 11 min.",
     "minuteur": 540,
-    "nomMinuteur": "Pâtes"
+    "nomMinuteur": "Pâtes",
+    "scenes": [
+     {
+      "scene": "bouillir",
+      "mot": "Eau bouillante",
+      "aliments": [
+       "sel"
+      ]
+     },
+     {
+      "scene": "bouillir",
+      "mot": "Verse les pâtes",
+      "aliments": [
+       "pates"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fais dorer les lardons",
     "geste": "poele",
     "texte": "Pendant ce temps, fais dorer {lardons} à sec dans une grande poêle, à feu moyen, jusqu’à ce qu’ils soient croustillants. Coupe le feu.",
     "minuteur": 360,
-    "nomMinuteur": "Lardons"
+    "nomMinuteur": "Lardons",
+    "scenes": [
+     {
+      "scene": "poele",
+      "mot": "Fais dorer",
+      "aliments": [
+       "lardons"
+      ]
+     }
+    ]
    },
    {
     "titre": "Mélange hors du feu",
     "geste": "melanger",
-    "texte": "Garde un verre d’eau de cuisson et égoutte les pâtes. Verse-les dans la poêle éteinte, attends 30 secondes, puis ajoute la sauce. Remue sans arrêt et détends avec un peu d’eau de cuisson. Sers tout de suite."
+    "texte": "Garde un verre d’eau de cuisson et égoutte les pâtes. Verse-les dans la poêle éteinte, attends 30 secondes, puis ajoute la sauce. Remue sans arrêt et détends avec un peu d’eau de cuisson. Sers tout de suite.",
+    "scenes": [
+     {
+      "scene": "egoutter",
+      "mot": "Égoutte",
+      "aliments": [
+       "pates"
+      ]
+     },
+     {
+      "scene": "poele",
+      "mot": "Réunis hors du feu",
+      "aliments": [
+       "pates",
+       "lardons"
+      ]
+     },
+     {
+      "scene": "melanger",
+      "mot": "Remue avec la sauce",
+      "aliments": [
+       "pates"
+      ]
+     }
+    ]
    }
   ],
   "photo": {
@@ -90,7 +160,8 @@
    "licence": "CC BY-SA 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Espaguetis_carbonara.jpg/1280px-Espaguetis_carbonara.jpg"
   },
   "tiktok": {
    "auteur": "lapetitecuisinedebea",
@@ -107,7 +178,11 @@
    }
   ],
   "securite": "Les œufs restent peu cuits. Prends-les très frais et évite ce plat pour les femmes enceintes, les jeunes enfants et les personnes fragiles.",
-  "conseil": "Pas de crème : c’est l’eau de cuisson qui rend la sauce onctueuse."
+  "conseil": "Pas de crème : c’est l’eau de cuisson qui rend la sauce onctueuse.",
+  "teinte": "#7a4a12",
+  "principal": [
+   "pates"
+  ]
  },
  {
   "id": "pates-bolognaise",
@@ -211,40 +286,112 @@
     "astuces": {
      "robot-multifonction": "Hache tout en quelques impulsions au robot.",
      "blender": "Quelques impulsions suffisent, sans réduire en purée."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Hache",
+      "aliments": [
+       "oignon",
+       "carotte",
+       "celeri",
+       "ail"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fais-les fondre",
     "geste": "poele",
     "texte": "Chauffe {huile-olive} dans une cocotte à feu moyen. Fais suer les légumes en remuant de temps en temps.",
     "minuteur": 480,
-    "nomMinuteur": "Légumes"
+    "nomMinuteur": "Légumes",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Fais suer",
+      "aliments": [
+       "oignon",
+       "carotte",
+       "celeri"
+      ]
+     }
+    ]
    },
    {
     "titre": "Saisis la viande",
     "geste": "poele",
     "texte": "Ajoute {boeuf-hache} à feu vif et émiette-le. Il ne doit plus rester de rose.",
     "minuteur": 360,
-    "nomMinuteur": "Viande"
+    "nomMinuteur": "Viande",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Émiette la viande",
+      "aliments": [
+       "boeuf-hache"
+      ]
+     }
+    ]
    },
    {
     "titre": "Laisse mijoter",
     "geste": "bouillir",
     "texte": "Ajoute {tomates-concassees}, {concentre-tomate}, {bouillon}, {laurier}, {sel} et {poivre}. Laisse mijoter à feu doux, couvercle entrouvert, en remuant de temps en temps.",
     "minuteur": 2700,
-    "nomMinuteur": "Sauce bolognaise"
+    "nomMinuteur": "Sauce bolognaise",
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Ajoute les tomates",
+      "aliments": [
+       "tomates-concassees",
+       "laurier"
+      ]
+     },
+     {
+      "scene": "mijoter",
+      "mot": "Laisse mijoter",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Cuis les pâtes",
     "geste": "bouillir",
     "texte": "Quand il reste environ 15 min de mijotage, fais cuire {pates} dans une grande casserole d’eau bouillante salée. Suis le temps du paquet.",
     "minuteur": 540,
-    "nomMinuteur": "Pâtes"
+    "nomMinuteur": "Pâtes",
+    "scenes": [
+     {
+      "scene": "bouillir",
+      "mot": "Cuis les pâtes",
+      "aliments": [
+       "pates"
+      ]
+     }
+    ]
    },
    {
     "titre": "Sers",
     "geste": "melanger",
-    "texte": "Retire le laurier. Mélange les pâtes égouttées avec la sauce et parsème de {parmesan}."
+    "texte": "Retire le laurier. Mélange les pâtes égouttées avec la sauce et parsème de {parmesan}.",
+    "scenes": [
+     {
+      "scene": "egoutter",
+      "mot": "Égoutte",
+      "aliments": [
+       "pates"
+      ]
+     },
+     {
+      "scene": "parsemer",
+      "mot": "Parsème",
+      "aliments": [
+       "parmesan"
+      ]
+     }
+    ]
    }
   ],
   "photo": {
@@ -254,7 +401,8 @@
    "licence": "CC BY-SA 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_von_Unico_Tauberbischofsheim.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Spaghetti_Bolognese_von_Unico_Tauberbischofsheim.jpg/1280px-Spaghetti_Bolognese_von_Unico_Tauberbischofsheim.jpg"
   },
   "tiktok": {
    "auteur": "cestarpinbon",
@@ -275,7 +423,12 @@
    }
   ],
   "securite": "Cuis la viande hachée à cœur : 70 °C, sans partie rosée.",
-  "conseil": "La sauce se congèle très bien : prépare le double."
+  "conseil": "La sauce se congèle très bien : prépare le double.",
+  "teinte": "#8f2413",
+  "principal": [
+   "pates",
+   "boeuf-hache"
+  ]
  },
  {
   "id": "pasta-e-fagioli",
@@ -370,14 +523,37 @@
    {
     "titre": "Coupe les légumes",
     "geste": "couper",
-    "texte": "Coupe {oignon}, {carotte} et {celeri} en petits dés. Hache {ail}."
+    "texte": "Coupe {oignon}, {carotte} et {celeri} en petits dés. Hache {ail}.",
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Coupe en dés",
+      "aliments": [
+       "oignon",
+       "carotte",
+       "celeri",
+       "ail"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fais-les revenir",
     "geste": "poele",
     "texte": "Chauffe {huile-olive} dans une cocotte et fais revenir les légumes à feu moyen.",
     "minuteur": 480,
-    "nomMinuteur": "Légumes"
+    "nomMinuteur": "Légumes",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Fais revenir",
+      "aliments": [
+       "oignon",
+       "carotte",
+       "celeri"
+      ]
+     }
+    ]
    },
    {
     "titre": "Ajoute haricots et tomates",
@@ -387,19 +563,63 @@
     "nomMinuteur": "Base haricots",
     "astuces": {
      "mixeur-plongeant": "Mixe une louche de haricots au lieu de les écraser."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "egoutter",
+      "mot": "Rince",
+      "aliments": [
+       "haricots-blancs"
+      ]
+     },
+     {
+      "scene": "ecraser",
+      "mot": "Écrase le quart",
+      "aliments": [
+       "haricots-blancs"
+      ]
+     },
+     {
+      "scene": "mijoter",
+      "mot": "Laisse frémir",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Cuis les pâtes dedans",
     "geste": "bouillir",
     "texte": "Ajoute {pates} directement dans la cocotte. Remue souvent et rajoute un peu d’eau chaude si ça accroche.",
     "minuteur": 600,
-    "nomMinuteur": "Pâtes"
+    "nomMinuteur": "Pâtes",
+    "scenes": [
+     {
+      "scene": "bouillir",
+      "mot": "Ajoute les pâtes",
+      "aliments": [
+       "pates"
+      ]
+     }
+    ]
    },
    {
     "titre": "Assaisonne",
     "geste": "melanger",
-    "texte": "Goûte, puis ajoute {sel} et {poivre}. Sers avec {parmesan}."
+    "texte": "Goûte, puis ajoute {sel} et {poivre}. Sers avec {parmesan}.",
+    "scenes": [
+     {
+      "scene": "gouter",
+      "mot": "Goûte",
+      "aliments": []
+     },
+     {
+      "scene": "parsemer",
+      "mot": "Parsème",
+      "aliments": [
+       "parmesan"
+      ]
+     }
+    ]
    }
   ],
   "photo": {
@@ -409,7 +629,8 @@
    "licence": "CC BY-SA 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Pasta_e_fagioli_cannellini.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Pasta_e_fagioli_cannellini.jpg/1280px-Pasta_e_fagioli_cannellini.jpg"
   },
   "tiktok": {
    "auteur": "fattoincasadabenedetta",
@@ -428,7 +649,12 @@
   "ecarts": {
    "pates": "60 g par personne : les haricots complètent le féculent."
   },
-  "conseil": "Le plat épaissit en refroidissant. Allonge-le avec un peu d’eau pour le réchauffer."
+  "conseil": "Le plat épaissit en refroidissant. Allonge-le avec un peu d’eau pour le réchauffer.",
+  "teinte": "#8a4a16",
+  "principal": [
+   "pates",
+   "haricots-blancs"
+  ]
  },
  {
   "id": "minestrone",
@@ -536,33 +762,96 @@
     "texte": "Coupe {carotte}, {courgette}, {celeri} et {pomme-de-terre} en dés de 1 cm. Émince {oignon}, hache {ail} et coupe {haricots-verts} en tronçons.",
     "astuces": {
      "robot-multifonction": "Utilise la lame à cubes ou la grosse râpe."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Coupe tout",
+      "aliments": [
+       "carotte",
+       "courgette",
+       "celeri",
+       "pomme-de-terre"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fais suer",
     "geste": "poele",
     "texte": "Chauffe {huile-olive} dans une grande cocotte. Fais revenir oignon, carottes et céleri, puis ajoute l’ail à la fin.",
     "minuteur": 480,
-    "nomMinuteur": "Légumes"
+    "nomMinuteur": "Légumes",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Fais revenir",
+      "aliments": [
+       "oignon",
+       "carotte",
+       "celeri"
+      ]
+     }
+    ]
    },
    {
     "titre": "Laisse mijoter",
     "geste": "bouillir",
     "texte": "Ajoute les pommes de terre, les haricots verts, la courgette, {tomates-concassees} et {bouillon}. Laisse mijoter à petits bouillons.",
     "minuteur": 1200,
-    "nomMinuteur": "Soupe"
+    "nomMinuteur": "Soupe",
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Ajoute les légumes",
+      "aliments": [
+       "pomme-de-terre",
+       "haricots-verts",
+       "courgette"
+      ]
+     },
+     {
+      "scene": "mijoter",
+      "mot": "Laisse mijoter",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Ajoute pâtes et haricots",
     "geste": "bouillir",
     "texte": "Verse {pates} et {haricots-blancs} rincés et égouttés. Poursuis jusqu’à ce que les pâtes soient tendres.",
     "minuteur": 600,
-    "nomMinuteur": "Pâtes"
+    "nomMinuteur": "Pâtes",
+    "scenes": [
+     {
+      "scene": "bouillir",
+      "mot": "Pâtes et haricots",
+      "aliments": [
+       "pates",
+       "haricots-blancs"
+      ]
+     }
+    ]
    },
    {
     "titre": "Sers",
     "geste": "melanger",
-    "texte": "Goûte, ajoute {sel} et {poivre}, puis parsème de {parmesan}."
+    "texte": "Goûte, ajoute {sel} et {poivre}, puis parsème de {parmesan}.",
+    "scenes": [
+     {
+      "scene": "gouter",
+      "mot": "Goûte",
+      "aliments": []
+     },
+     {
+      "scene": "parsemer",
+      "mot": "Parsème",
+      "aliments": [
+       "parmesan"
+      ]
+     }
+    ]
    }
   ],
   "photo": {
@@ -572,7 +861,8 @@
    "licence": "CC BY-SA 2.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Minestrone_soup.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Minestrone_soup.jpg/1280px-Minestrone_soup.jpg"
   },
   "tiktok": {
    "auteur": "tylerbutt_eats",
@@ -595,7 +885,12 @@
   "ecarts": {
    "pates": "25 g par personne : c’est une soupe, avec pommes de terre et haricots."
   },
-  "conseil": "Les légumes changent selon la saison : poireau et chou en hiver, par exemple."
+  "conseil": "Les légumes changent selon la saison : poireau et chou en hiver, par exemple.",
+  "teinte": "#9a3412",
+  "principal": [
+   "haricots-blancs",
+   "courgette"
+  ]
  },
  {
   "id": "chili-con-carne",
@@ -700,47 +995,138 @@
    {
     "titre": "Coupe les légumes",
     "geste": "couper",
-    "texte": "Émince {oignon}, coupe {poivron} en dés et hache {ail}."
+    "texte": "Émince {oignon}, coupe {poivron} en dés et hache {ail}.",
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Coupe",
+      "aliments": [
+       "oignon",
+       "poivron",
+       "ail"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fais-les revenir",
     "geste": "poele",
     "texte": "Chauffe {huile-olive} dans une cocotte et fais revenir les légumes à feu moyen.",
     "minuteur": 360,
-    "nomMinuteur": "Légumes"
+    "nomMinuteur": "Légumes",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Fais revenir",
+      "aliments": [
+       "oignon",
+       "poivron",
+       "ail"
+      ]
+     }
+    ]
    },
    {
     "titre": "Saisis la viande",
     "geste": "poele",
     "texte": "Ajoute {boeuf-hache} à feu vif, émiette-le, puis ajoute {cumin}, {paprika}, {piment}, {sel} et {poivre}.",
     "minuteur": 360,
-    "nomMinuteur": "Viande"
+    "nomMinuteur": "Viande",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Émiette la viande",
+      "aliments": [
+       "boeuf-hache"
+      ]
+     },
+     {
+      "scene": "parsemerpot",
+      "mot": "Ajoute les épices",
+      "aliments": [
+       "piment"
+      ]
+     }
+    ]
    },
    {
     "titre": "Laisse mijoter",
     "geste": "bouillir",
     "texte": "Verse {tomates-concassees}, {concentre-tomate} et {bouillon}. Couvre et laisse mijoter à feu doux.",
     "minuteur": 1800,
-    "nomMinuteur": "Chili"
+    "nomMinuteur": "Chili",
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Verse les tomates",
+      "aliments": [
+       "tomates-concassees"
+      ]
+     },
+     {
+      "scene": "mijoter",
+      "mot": "Laisse mijoter",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Ajoute les haricots",
     "geste": "bouillir",
     "texte": "Rince et égoutte {haricots-rouges}, puis ajoute-les. Poursuis sans couvercle pour que la sauce épaississe.",
     "minuteur": 900,
-    "nomMinuteur": "Fin du chili"
+    "nomMinuteur": "Fin du chili",
+    "scenes": [
+     {
+      "scene": "egoutter",
+      "mot": "Rince",
+      "aliments": [
+       "haricots-rouges"
+      ]
+     },
+     {
+      "scene": "bouillir",
+      "mot": "Ajoute-les",
+      "aliments": [
+       "haricots-rouges"
+      ]
+     }
+    ]
    },
    {
     "titre": "Cuis le riz",
     "geste": "bouillir",
     "texte": "En parallèle, fais cuire {riz} dans une casserole d’eau bouillante salée. Vérifie le temps du paquet.",
     "minuteur": 660,
-    "nomMinuteur": "Riz"
+    "nomMinuteur": "Riz",
+    "scenes": [
+     {
+      "scene": "bouillir",
+      "mot": "Cuis le riz",
+      "aliments": [
+       "riz"
+      ]
+     }
+    ]
    },
    {
     "titre": "Sers",
     "geste": "melanger",
-    "texte": "Égoutte le riz, goûte le chili et rectifie les épices. Sers bien chaud."
+    "texte": "Égoutte le riz, goûte le chili et rectifie les épices. Sers bien chaud.",
+    "scenes": [
+     {
+      "scene": "egoutter",
+      "mot": "Égoutte le riz",
+      "aliments": [
+       "riz"
+      ]
+     },
+     {
+      "scene": "servir",
+      "mot": "Sers",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -750,7 +1136,8 @@
    "licence": "CC BY-SA 2.5",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
    "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Bowl_of_chili.jpg/1280px-Bowl_of_chili.jpg"
   },
   "tiktok": {
    "auteur": "juliethoumire",
@@ -771,7 +1158,12 @@
    }
   ],
   "securite": "Cuis la viande hachée à cœur : 70 °C, sans partie rosée.",
-  "conseil": "Encore meilleur réchauffé le lendemain."
+  "conseil": "Encore meilleur réchauffé le lendemain.",
+  "teinte": "#7c1d18",
+  "principal": [
+   "boeuf-hache",
+   "haricots-rouges"
+  ]
  },
  {
   "id": "quiche-lorraine",
@@ -847,24 +1239,79 @@
     "titre": "Préchauffe le four",
     "geste": "four",
     "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "prechauffer",
+      "mot": "Allume le four",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Prépare le fond",
     "geste": "couper",
-    "texte": "Déroule {pate-brisee} dans le moule avec son papier. Pique le fond à la fourchette et garde au frais."
+    "texte": "Déroule {pate-brisee} dans le moule avec son papier. Pique le fond à la fourchette et garde au frais.",
+    "scenes": [
+     {
+      "scene": "foncer",
+      "mot": "Pose la pâte",
+      "aliments": []
+     },
+     {
+      "scene": "piquer",
+      "mot": "Pique le fond",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Fais revenir les lardons",
     "geste": "poele",
     "texte": "Fais dorer {lardons} à sec, puis égoutte-les sur du papier absorbant.",
     "minuteur": 300,
-    "nomMinuteur": "Lardons"
+    "nomMinuteur": "Lardons",
+    "scenes": [
+     {
+      "scene": "poele",
+      "mot": "Fais dorer",
+      "aliments": [
+       "lardons"
+      ]
+     },
+     {
+      "scene": "egoutter",
+      "mot": "Égoutte",
+      "aliments": [
+       "lardons"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fouette l’appareil",
     "geste": "melanger",
-    "texte": "Fouette {oeuf} avec {creme} et {lait}. Ajoute {muscade}, {poivre} et {sel}. Sale peu : les lardons le sont déjà."
+    "texte": "Fouette {oeuf} avec {creme} et {lait}. Ajoute {muscade}, {poivre} et {sel}. Sale peu : les lardons le sont déjà.",
+    "scenes": [
+     {
+      "scene": "casser",
+      "mot": "Casse les œufs",
+      "aliments": []
+     },
+     {
+      "scene": "verser",
+      "mot": "Crème et lait",
+      "aliments": [
+       "creme",
+       "lait"
+      ]
+     },
+     {
+      "scene": "fouetter",
+      "mot": "Fouette",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Enfourne",
@@ -872,14 +1319,35 @@
     "texte": "Répartis les lardons sur la pâte et verse l’appareil. Enfourne à 180 °C jusqu’à ce que la quiche soit dorée et prise au centre.",
     "minuteur": 2400,
     "nomMinuteur": "Quiche",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "verserplat",
+      "mot": "Garnis",
+      "aliments": [
+       "lardons"
+      ]
+     },
+     {
+      "scene": "enfourner",
+      "mot": "Enfourne",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Laisse tiédir",
     "geste": "repos",
     "texte": "Attends un peu avant de couper : les parts se tiendront mieux.",
     "minuteur": 300,
-    "nomMinuteur": "Repos quiche"
+    "nomMinuteur": "Repos quiche",
+    "scenes": [
+     {
+      "scene": "refroidir",
+      "mot": "Laisse tiédir",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -889,7 +1357,8 @@
    "licence": "CC0",
    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
    "page": "https://commons.wikimedia.org/wiki/File:Quiche_lorraine_04.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Quiche_lorraine_04.jpg/1280px-Quiche_lorraine_04.jpg"
   },
   "tiktok": {
    "auteur": "krakfood",
@@ -913,7 +1382,12 @@
    "cm": 28,
    "forme": "moule à tarte"
   },
-  "conseil": "La version traditionnelle se fait sans fromage. Ajoute-en si tu aimes."
+  "conseil": "La version traditionnelle se fait sans fromage. Ajoute-en si tu aimes.",
+  "teinte": "#8a5a0c",
+  "principal": [
+   "lardons",
+   "oeuf"
+  ]
  },
  {
   "id": "gratin-dauphinois",
@@ -988,7 +1462,14 @@
     "titre": "Préchauffe le four",
     "geste": "four",
     "texte": "Allume le four à 160 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
-    "four": 160
+    "four": 160,
+    "scenes": [
+     {
+      "scene": "prechauffer",
+      "mot": "Allume le four",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Tranche les pommes de terre",
@@ -996,19 +1477,62 @@
     "texte": "Épluche {pomme-de-terre} et coupe-les en rondelles de 3 mm. Ne les rince pas : l’amidon lie la sauce.",
     "astuces": {
      "robot-multifonction": "Le disque trancheur fait des rondelles bien régulières."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "eplucher",
+      "mot": "Épluche",
+      "aliments": [
+       "pomme-de-terre"
+      ]
+     },
+     {
+      "scene": "couper",
+      "mot": "Fais des rondelles",
+      "aliments": [
+       "pomme-de-terre"
+      ]
+     }
+    ]
    },
    {
     "titre": "Précuis dans le lait",
     "geste": "bouillir",
     "texte": "Mets les rondelles dans une casserole avec {lait}, {creme}, {muscade}, {sel} et {poivre}. Laisse frémir à feu doux en remuant délicatement.",
     "minuteur": 600,
-    "nomMinuteur": "Précuisson"
+    "nomMinuteur": "Précuisson",
+    "scenes": [
+     {
+      "scene": "bouillir",
+      "mot": "Fais frémir",
+      "aliments": [
+       "pomme-de-terre",
+       "lait"
+      ]
+     }
+    ]
    },
    {
     "titre": "Monte le plat",
     "geste": "melanger",
-    "texte": "Frotte le plat avec {ail} coupé en deux et graisse-le avec la moitié du {beurre:nom}. Verse les pommes de terre et leur crème, puis ajoute le reste du beurre en noisettes. Il t’en faut {beurre} en tout."
+    "texte": "Frotte le plat avec {ail} coupé en deux et graisse-le avec la moitié du {beurre:nom}. Verse les pommes de terre et leur crème, puis ajoute le reste du beurre en noisettes. Il t’en faut {beurre} en tout.",
+    "scenes": [
+     {
+      "scene": "frotter",
+      "mot": "Frotte à l’ail",
+      "aliments": [
+       "ail"
+      ]
+     },
+     {
+      "scene": "verserplat",
+      "mot": "Verse dans le plat",
+      "aliments": [
+       "pomme-de-terre",
+       "beurre"
+      ]
+     }
+    ]
    },
    {
     "titre": "Enfourne",
@@ -1016,7 +1540,14 @@
     "texte": "Enfourne à 160 °C. Une lame doit s’enfoncer sans résistance. Couvre si le dessus dore trop vite.",
     "minuteur": 3600,
     "nomMinuteur": "Gratin",
-    "four": 160
+    "four": 160,
+    "scenes": [
+     {
+      "scene": "enfourner",
+      "mot": "Enfourne",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -1026,7 +1557,8 @@
    "licence": "CC BY-SA 3.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Gratin_dauphinois.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Gratin_dauphinois.jpg/1280px-Gratin_dauphinois.jpg"
   },
   "tiktok": {
    "auteur": "marmiton_org",
@@ -1046,7 +1578,11 @@
     "url": "https://www.demotivateur.fr/food/recette-gratin-dauphinois-creme-pommes-de-terre-7877"
    }
   ],
-  "conseil": "Plat riche : avec une salade verte, il fait un repas complet."
+  "conseil": "Plat riche : avec une salade verte, il fait un repas complet.",
+  "teinte": "#7d5312",
+  "principal": [
+   "pomme-de-terre"
+  ]
  },
  {
   "id": "hachis-parmentier",
@@ -1143,20 +1679,68 @@
     "geste": "bouillir",
     "texte": "Épluche {pomme-de-terre}, coupe-les en gros morceaux et mets-les dans l’eau froide salée. Compte le temps à partir de l’ébullition.",
     "minuteur": 1200,
-    "nomMinuteur": "Pommes de terre"
+    "nomMinuteur": "Pommes de terre",
+    "scenes": [
+     {
+      "scene": "eplucher",
+      "mot": "Épluche",
+      "aliments": [
+       "pomme-de-terre"
+      ]
+     },
+     {
+      "scene": "couper",
+      "mot": "Coupe",
+      "aliments": [
+       "pomme-de-terre"
+      ]
+     },
+     {
+      "scene": "bouillir",
+      "mot": "Fais cuire",
+      "aliments": [
+       "pomme-de-terre"
+      ]
+     }
+    ]
    },
    {
     "titre": "Prépare la viande",
     "geste": "poele",
     "texte": "Émince {oignon} et {ail}. Fais-les revenir dans {huile-olive}, puis ajoute {boeuf-hache} et {concentre-tomate}. Cuis jusqu’à ce que la viande ne soit plus rosée.",
     "minuteur": 720,
-    "nomMinuteur": "Viande"
+    "nomMinuteur": "Viande",
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Émince",
+      "aliments": [
+       "oignon",
+       "ail"
+      ]
+     },
+     {
+      "scene": "poele",
+      "mot": "Cuis la viande",
+      "aliments": [
+       "oignon",
+       "boeuf-hache"
+      ]
+     }
+    ]
    },
    {
     "titre": "Préchauffe le four",
     "geste": "four",
     "texte": "Allume le four à 200 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
-    "four": 200
+    "four": 200,
+    "scenes": [
+     {
+      "scene": "prechauffer",
+      "mot": "Allume le four",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Écrase la purée",
@@ -1164,7 +1748,24 @@
     "texte": "Égoutte et écrase les pommes de terre avec {beurre} et {lait} chaud. Ajoute {muscade}, {sel} et {poivre}.",
     "astuces": {
      "robot-patissier": "Utilise la feuille à vitesse lente. Ne mixe jamais à la lame : la purée deviendrait élastique."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "egoutter",
+      "mot": "Égoutte",
+      "aliments": [
+       "pomme-de-terre"
+      ]
+     },
+     {
+      "scene": "ecraser",
+      "mot": "Écrase",
+      "aliments": [
+       "beurre",
+       "lait"
+      ]
+     }
+    ]
    },
    {
     "titre": "Monte et enfourne",
@@ -1172,7 +1773,29 @@
     "texte": "Étale la viande dans un plat, couvre de purée et parsème de {fromage-rape}. Enfourne à 200 °C jusqu’à ce que le dessus soit doré.",
     "minuteur": 1200,
     "nomMinuteur": "Hachis",
-    "four": 200
+    "four": 200,
+    "scenes": [
+     {
+      "scene": "verserplat",
+      "mot": "Viande, puis purée",
+      "aliments": [
+       "boeuf-hache",
+       "pomme-de-terre"
+      ]
+     },
+     {
+      "scene": "parsemer",
+      "mot": "Fromage",
+      "aliments": [
+       "fromage-rape"
+      ]
+     },
+     {
+      "scene": "enfourner",
+      "mot": "Enfourne",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -1182,7 +1805,8 @@
    "licence": "CC BY-SA 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Hachis_parmentier_01.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Hachis_parmentier_01.jpg/1280px-Hachis_parmentier_01.jpg"
   },
   "tiktok": {
    "auteur": "cookwithbash",
@@ -1203,7 +1827,12 @@
    }
   ],
   "securite": "Cuis la viande hachée à cœur avant de monter le plat : 70 °C, sans partie rosée.",
-  "conseil": "Parfait pour utiliser un reste de pot-au-feu à la place du bœuf haché."
+  "conseil": "Parfait pour utiliser un reste de pot-au-feu à la place du bœuf haché.",
+  "teinte": "#8b3f12",
+  "principal": [
+   "boeuf-hache",
+   "pomme-de-terre"
+  ]
  },
  {
   "id": "ratatouille",
@@ -1288,33 +1917,87 @@
    {
     "titre": "Coupe les légumes",
     "geste": "couper",
-    "texte": "Coupe {aubergine}, {courgette}, {poivron} et {tomate} en morceaux de 2 cm. Émince {oignon} et hache {ail}."
+    "texte": "Coupe {aubergine}, {courgette}, {poivron} et {tomate} en morceaux de 2 cm. Émince {oignon} et hache {ail}.",
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Coupe en morceaux",
+      "aliments": [
+       "aubergine",
+       "courgette",
+       "poivron",
+       "tomate"
+      ]
+     }
+    ]
    },
    {
     "titre": "Démarre la cuisson",
     "geste": "poele",
     "texte": "Chauffe {huile-olive} dans une cocotte. Fais revenir les oignons et les poivrons à feu moyen.",
     "minuteur": 480,
-    "nomMinuteur": "Oignons et poivrons"
+    "nomMinuteur": "Oignons et poivrons",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Fais revenir",
+      "aliments": [
+       "oignon",
+       "poivron"
+      ]
+     }
+    ]
    },
    {
     "titre": "Ajoute les aubergines",
     "geste": "poele",
     "texte": "Ajoute les aubergines et laisse-les dorer en remuant.",
     "minuteur": 480,
-    "nomMinuteur": "Aubergines"
+    "nomMinuteur": "Aubergines",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Ajoute l’aubergine",
+      "aliments": [
+       "aubergine"
+      ]
+     }
+    ]
    },
    {
     "titre": "Laisse mijoter",
     "geste": "bouillir",
     "texte": "Ajoute les courgettes, les tomates, l’ail, {thym}, {laurier}, {sel} et {poivre}. Couvre et laisse mijoter à feu doux. Retire le couvercle vers la fin s’il y a trop de jus.",
     "minuteur": 2400,
-    "nomMinuteur": "Ratatouille"
+    "nomMinuteur": "Ratatouille",
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Ajoute le reste",
+      "aliments": [
+       "courgette",
+       "tomate",
+       "ail"
+      ]
+     },
+     {
+      "scene": "mijoter",
+      "mot": "Laisse mijoter",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Sers",
     "geste": "melanger",
-    "texte": "Retire le laurier, goûte et sers chaud ou froid."
+    "texte": "Retire le laurier, goûte et sers chaud ou froid.",
+    "scenes": [
+     {
+      "scene": "servir",
+      "mot": "Sers",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -1324,7 +2007,8 @@
    "licence": "CC BY-SA 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Ratatouille_001.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Ratatouille_001.jpg/1280px-Ratatouille_001.jpg"
   },
   "tiktok": {
    "auteur": "diegoalary",
@@ -1344,7 +2028,13 @@
     "url": "https://www.jardiner-malin.fr/recettes/ratatouille.html"
    }
   ],
-  "conseil": "Encore meilleure le lendemain. Elle accompagne aussi des œufs ou du riz."
+  "conseil": "Encore meilleure le lendemain. Elle accompagne aussi des œufs ou du riz.",
+  "teinte": "#8c1f2e",
+  "principal": [
+   "aubergine",
+   "courgette",
+   "tomate"
+  ]
  },
  {
   "id": "poulet-basquaise",
@@ -1434,40 +2124,116 @@
    {
     "titre": "Coupe les légumes",
     "geste": "couper",
-    "texte": "Coupe {poivron} en lanières, émince {oignon} et hache {ail}."
+    "texte": "Coupe {poivron} en lanières, émince {oignon} et hache {ail}.",
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Coupe",
+      "aliments": [
+       "poivron",
+       "oignon",
+       "ail"
+      ]
+     }
+    ]
    },
    {
     "titre": "Dore le poulet",
     "geste": "poele",
     "texte": "Chauffe {huile-olive} dans une cocotte. Fais dorer {cuisse-poulet} sur toutes les faces, puis réserve.",
     "minuteur": 600,
-    "nomMinuteur": "Poulet doré"
+    "nomMinuteur": "Poulet doré",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Dore le poulet",
+      "aliments": [
+       "cuisse-poulet"
+      ]
+     },
+     {
+      "scene": "reserver",
+      "mot": "Mets de côté",
+      "aliments": [
+       "cuisse-poulet"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fais fondre les légumes",
     "geste": "poele",
     "texte": "Dans la même cocotte, fais revenir les oignons et les poivrons. Ajoute l’ail à la fin.",
     "minuteur": 600,
-    "nomMinuteur": "Légumes"
+    "nomMinuteur": "Légumes",
+    "scenes": [
+     {
+      "scene": "cocotte",
+      "mot": "Fais fondre",
+      "aliments": [
+       "oignon",
+       "poivron",
+       "ail"
+      ]
+     }
+    ]
    },
    {
     "titre": "Laisse mijoter",
     "geste": "bouillir",
     "texte": "Ajoute {tomates-concassees}, {piment}, {thym}, {laurier}, {sel} et {poivre}. Remets le poulet, couvre et laisse mijoter à feu doux.",
     "minuteur": 2700,
-    "nomMinuteur": "Poulet basquaise"
+    "nomMinuteur": "Poulet basquaise",
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Tomates et poulet",
+      "aliments": [
+       "tomates-concassees",
+       "cuisse-poulet"
+      ]
+     },
+     {
+      "scene": "mijoter",
+      "mot": "Laisse mijoter",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Cuis le riz",
     "geste": "bouillir",
     "texte": "Vers la fin, fais cuire {riz} dans une casserole d’eau bouillante salée. Vérifie le temps du paquet.",
     "minuteur": 660,
-    "nomMinuteur": "Riz"
+    "nomMinuteur": "Riz",
+    "scenes": [
+     {
+      "scene": "bouillir",
+      "mot": "Cuis le riz",
+      "aliments": [
+       "riz"
+      ]
+     }
+    ]
    },
    {
     "titre": "Vérifie et sers",
     "geste": "melanger",
-    "texte": "Pique le poulet près de l’os : le jus doit être clair. Retire le laurier et sers avec le riz."
+    "texte": "Pique le poulet près de l’os : le jus doit être clair. Retire le laurier et sers avec le riz.",
+    "scenes": [
+     {
+      "scene": "piquerviande",
+      "mot": "Pique près de l’os",
+      "aliments": [
+       "cuisse-poulet"
+      ]
+     },
+     {
+      "scene": "servir",
+      "mot": "Sers",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -1477,7 +2243,8 @@
    "licence": "CC BY-SA 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Poulet_basquaise_02.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Poulet_basquaise_02.jpg/1280px-Poulet_basquaise_02.jpg"
   },
   "tiktok": {
    "auteur": "demotivateurfood",
@@ -1498,7 +2265,12 @@
    }
   ],
   "securite": "Volaille : 74 °C à cœur, chair blanche et jus clair, sans trace rosée.",
-  "conseil": "Le vin blanc, fréquent dans cette recette, n’est pas nécessaire."
+  "conseil": "Le vin blanc, fréquent dans cette recette, n’est pas nécessaire.",
+  "teinte": "#a32a16",
+  "principal": [
+   "cuisse-poulet",
+   "poivron"
+  ]
  },
  {
   "id": "curry-poulet-coco",
@@ -1584,40 +2356,115 @@
    {
     "titre": "Coupe le tout",
     "geste": "couper",
-    "texte": "Émince {oignon} et hache {ail}. Coupe {blanc-poulet} en morceaux de 3 cm sur une autre planche."
+    "texte": "Émince {oignon} et hache {ail}. Coupe {blanc-poulet} en morceaux de 3 cm sur une autre planche.",
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Coupe",
+      "aliments": [
+       "oignon",
+       "ail",
+       "blanc-poulet"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fais dorer",
     "geste": "poele",
     "texte": "Chauffe {huile-neutre} dans une sauteuse. Fais revenir l’oignon, puis ajoute le poulet et fais-le dorer.",
     "minuteur": 480,
-    "nomMinuteur": "Poulet"
+    "nomMinuteur": "Poulet",
+    "scenes": [
+     {
+      "scene": "poele",
+      "mot": "Fais dorer",
+      "aliments": [
+       "oignon",
+       "blanc-poulet"
+      ]
+     }
+    ]
    },
    {
     "titre": "Ajoute les épices",
     "geste": "poele",
     "texte": "Ajoute l’ail, {gingembre}, {curry} et {concentre-tomate}. Remue jusqu’à ce que ça embaume.",
     "minuteur": 60,
-    "nomMinuteur": "Épices"
+    "nomMinuteur": "Épices",
+    "scenes": [
+     {
+      "scene": "parsemerpot",
+      "mot": "Ajoute les épices",
+      "aliments": [
+       "gingembre",
+       "curry"
+      ]
+     },
+     {
+      "scene": "poele",
+      "mot": "Remue",
+      "aliments": [
+       "blanc-poulet"
+      ]
+     }
+    ]
    },
    {
     "titre": "Laisse mijoter",
     "geste": "bouillir",
     "texte": "Verse {lait-coco}, ajoute {sel} et {poivre}, puis laisse mijoter à feu doux sans couvrir.",
     "minuteur": 900,
-    "nomMinuteur": "Curry"
+    "nomMinuteur": "Curry",
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Lait de coco",
+      "aliments": [
+       "lait-coco"
+      ]
+     },
+     {
+      "scene": "mijoter",
+      "mot": "Laisse mijoter",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Cuis le riz",
     "geste": "bouillir",
     "texte": "En parallèle, fais cuire {riz} dans une casserole d’eau bouillante salée. Vérifie le temps du paquet.",
     "minuteur": 660,
-    "nomMinuteur": "Riz"
+    "nomMinuteur": "Riz",
+    "scenes": [
+     {
+      "scene": "bouillir",
+      "mot": "Cuis le riz",
+      "aliments": [
+       "riz"
+      ]
+     }
+    ]
    },
    {
     "titre": "Vérifie et sers",
     "geste": "melanger",
-    "texte": "Coupe un gros morceau de poulet : il doit être blanc à cœur. Sers avec le riz."
+    "texte": "Coupe un gros morceau de poulet : il doit être blanc à cœur. Sers avec le riz.",
+    "scenes": [
+     {
+      "scene": "couperviande",
+      "mot": "Vérifie à cœur",
+      "aliments": [
+       "blanc-poulet"
+      ]
+     },
+     {
+      "scene": "servir",
+      "mot": "Sers",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -1627,7 +2474,8 @@
    "licence": "CC BY-SA 2.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Asian_Chicken_Curry_%284652719000%29.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Asian_Chicken_Curry_%284652719000%29.jpg/1280px-Asian_Chicken_Curry_%284652719000%29.jpg"
   },
   "tiktok": {
    "auteur": "faiza_cooking",
@@ -1648,7 +2496,11 @@
    }
   ],
   "securite": "Volaille : 74 °C à cœur, sans trace rosée. Lave la planche et le couteau après le poulet cru.",
-  "conseil": "Le curry du commerce est plus ou moins fort : commence par la moitié, puis goûte."
+  "conseil": "Le curry du commerce est plus ou moins fort : commence par la moitié, puis goûte.",
+  "teinte": "#7f6206",
+  "principal": [
+   "blanc-poulet"
+  ]
  },
  {
   "id": "risotto-champignons",
@@ -1729,33 +2581,108 @@
    {
     "titre": "Prépare",
     "geste": "couper",
-    "texte": "Émince {champignon} et {oignon}. Hache {ail}. Garde {bouillon} bien chaud dans une casserole."
+    "texte": "Émince {champignon} et {oignon}. Hache {ail}. Garde {bouillon} bien chaud dans une casserole.",
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Émince",
+      "aliments": [
+       "champignon",
+       "oignon",
+       "ail"
+      ]
+     },
+     {
+      "scene": "bouillir",
+      "mot": "Bouillon chaud",
+      "aliments": [
+       "bouillon"
+      ]
+     }
+    ]
    },
    {
     "titre": "Dore les champignons",
     "geste": "poele",
     "texte": "Fais-les sauter à feu vif avec la moitié de l’huile jusqu’à ce que l’eau soit évaporée. Ajoute l’ail et réserve. Il te faut {huile-olive} en tout.",
     "minuteur": 480,
-    "nomMinuteur": "Champignons"
+    "nomMinuteur": "Champignons",
+    "scenes": [
+     {
+      "scene": "poele",
+      "mot": "Fais sauter",
+      "aliments": [
+       "champignon",
+       "ail"
+      ]
+     },
+     {
+      "scene": "reserver",
+      "mot": "Mets de côté",
+      "aliments": [
+       "champignon"
+      ]
+     }
+    ]
    },
    {
     "titre": "Nacre le riz",
     "geste": "poele",
     "texte": "Fais fondre l’oignon dans le reste d’huile. Verse {riz-risotto} et remue jusqu’à ce que les grains deviennent translucides.",
     "minuteur": 240,
-    "nomMinuteur": "Riz nacré"
+    "nomMinuteur": "Riz nacré",
+    "scenes": [
+     {
+      "scene": "poele",
+      "mot": "Nacre le riz",
+      "aliments": [
+       "oignon",
+       "riz-risotto"
+      ]
+     }
+    ]
    },
    {
     "titre": "Ajoute le bouillon",
     "geste": "bouillir",
     "texte": "Verse une louche de bouillon chaud, remue et attends qu’elle soit absorbée avant la suivante. Continue jusqu’à ce que le riz soit crémeux et encore un peu ferme.",
     "minuteur": 1080,
-    "nomMinuteur": "Risotto"
+    "nomMinuteur": "Risotto",
+    "scenes": [
+     {
+      "scene": "louche",
+      "mot": "Une louche",
+      "aliments": []
+     },
+     {
+      "scene": "melanger",
+      "mot": "Remue",
+      "aliments": [
+       "riz-risotto"
+      ]
+     }
+    ]
    },
    {
     "titre": "Lie hors du feu",
     "geste": "melanger",
-    "texte": "Coupe le feu. Ajoute {beurre}, {parmesan} et les champignons. Goûte, puis ajoute {sel} et {poivre}. Couvre 2 min et sers."
+    "texte": "Coupe le feu. Ajoute {beurre}, {parmesan} et les champignons. Goûte, puis ajoute {sel} et {poivre}. Couvre 2 min et sers.",
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Beurre et fromage",
+      "aliments": [
+       "beurre",
+       "parmesan",
+       "champignon"
+      ]
+     },
+     {
+      "scene": "melanger",
+      "mot": "Mélange",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -1765,7 +2692,8 @@
    "licence": "CC BY 2.0",
    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_%2849535206656%29.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Mushroom_and_Leek_Risotto_%2849535206656%29.jpg/1280px-Mushroom_and_Leek_Risotto_%2849535206656%29.jpg"
   },
   "tiktok": {
    "auteur": "thecheftomy",
@@ -1785,7 +2713,12 @@
     "url": "https://stephanelarue.com/?p=230229"
    }
   ],
-  "conseil": "Tu n’auras peut-être pas besoin de tout le bouillon : c’est la texture du riz qui décide."
+  "conseil": "Tu n’auras peut-être pas besoin de tout le bouillon : c’est la texture du riz qui décide.",
+  "teinte": "#4d5233",
+  "principal": [
+   "riz-risotto",
+   "champignon"
+  ]
  },
  {
   "id": "shakshuka",
@@ -1870,33 +2803,90 @@
    {
     "titre": "Coupe les légumes",
     "geste": "couper",
-    "texte": "Émince {oignon}, coupe {poivron} en lanières et hache {ail}."
+    "texte": "Émince {oignon}, coupe {poivron} en lanières et hache {ail}.",
+    "scenes": [
+     {
+      "scene": "couper",
+      "mot": "Coupe",
+      "aliments": [
+       "oignon",
+       "poivron",
+       "ail"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fais-les fondre",
     "geste": "poele",
     "texte": "Chauffe {huile-olive} dans une grande poêle et fais revenir l’oignon et les poivrons.",
     "minuteur": 480,
-    "nomMinuteur": "Poivrons"
+    "nomMinuteur": "Poivrons",
+    "scenes": [
+     {
+      "scene": "poele",
+      "mot": "Fais revenir",
+      "aliments": [
+       "oignon",
+       "poivron"
+      ]
+     }
+    ]
    },
    {
     "titre": "Prépare la sauce",
     "geste": "bouillir",
     "texte": "Ajoute l’ail, {cumin}, {paprika} et {piment}, puis {tomates-concassees}, {sel} et {poivre}. Laisse épaissir.",
     "minuteur": 900,
-    "nomMinuteur": "Sauce tomate"
+    "nomMinuteur": "Sauce tomate",
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Épices et tomates",
+      "aliments": [
+       "ail",
+       "tomates-concassees"
+      ]
+     },
+     {
+      "scene": "mijoter",
+      "mot": "Laisse épaissir",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Poche les œufs",
     "geste": "poele",
     "texte": "Creuse des puits dans la sauce et casse {oeuf} dedans, un par puits. Couvre à feu doux : le blanc doit être pris.",
     "minuteur": 420,
-    "nomMinuteur": "Œufs"
+    "nomMinuteur": "Œufs",
+    "scenes": [
+     {
+      "scene": "pocher",
+      "mot": "Casse les œufs dedans",
+      "aliments": [
+       "oeuf"
+      ]
+     },
+     {
+      "scene": "mijoterpoele",
+      "mot": "Couvre",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Sers",
     "geste": "melanger",
-    "texte": "Pose la poêle au milieu de la table, avec du pain pour saucer."
+    "texte": "Pose la poêle au milieu de la table, avec du pain pour saucer.",
+    "scenes": [
+     {
+      "scene": "servir",
+      "mot": "À table",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -1906,7 +2896,8 @@
    "licence": "CC BY-SA 3.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shakshuka_by_Calliopejen1.jpg/1280px-Shakshuka_by_Calliopejen1.jpg"
   },
   "tiktok": {
    "auteur": "laurenbouffe",
@@ -1927,7 +2918,12 @@
    }
   ],
   "securite": "Blanc bien pris. Pour les femmes enceintes, les jeunes enfants et les personnes fragiles, cuis aussi le jaune.",
-  "conseil": "Un peu de feta émiettée par-dessus va très bien."
+  "conseil": "Un peu de feta émiettée par-dessus va très bien.",
+  "teinte": "#a02614",
+  "principal": [
+   "oeuf",
+   "tomates-concassees"
+  ]
  },
  {
   "id": "mousse-chocolat",
@@ -1982,14 +2978,67 @@
     "texte": "Fais fondre {chocolat-noir} au bain-marie, à feu doux. Retire du feu et laisse tiédir.",
     "minuteur": 300,
     "nomMinuteur": "Chocolat",
-    "astuces": {
-     "micro-ondes": "Au micro-ondes, procède par tranches de 30 secondes et remue à chaque fois."
-    }
+    "methode": "Au bain-marie",
+    "autrement": {
+     "nom": "Au micro-ondes",
+     "texte": "Casse {chocolat-noir} en morceaux dans un bol qui va au micro-ondes. Chauffe 30 secondes à puissance moyenne, environ 500 W, puis remue. Recommence jusqu’à ce qu’il ne reste que quelques petits morceaux : ils finissent de fondre en remuant. Laisse tiédir.",
+     "minuteur": 30,
+     "nomMinuteur": "Micro-ondes",
+     "scenes": [
+      {
+       "scene": "micro",
+       "mot": "Chauffe un peu",
+       "aliments": [
+        "chocolat-noir"
+       ]
+      },
+      {
+       "scene": "melanger",
+       "mot": "Remue et recommence",
+       "aliments": [
+        "chocolat-noir"
+       ]
+      }
+     ]
+    },
+    "scenes": [
+     {
+      "scene": "bain",
+      "mot": "Fais fondre",
+      "aliments": [
+       "chocolat-noir"
+      ]
+     },
+     {
+      "scene": "refroidir",
+      "mot": "Laisse tiédir",
+      "aliments": [
+       "chocolat-noir"
+      ]
+     }
+    ]
    },
    {
     "titre": "Ajoute les jaunes",
     "geste": "melanger",
-    "texte": "Sépare les blancs des jaunes de {oeuf}. Incorpore les jaunes un par un dans le chocolat tiède, pas chaud."
+    "texte": "Sépare les blancs des jaunes de {oeuf}. Incorpore les jaunes un par un dans le chocolat tiède, pas chaud.",
+    "scenes": [
+     {
+      "scene": "separer",
+      "mot": "Sépare les œufs",
+      "aliments": []
+     },
+     {
+      "scene": "jaune",
+      "mot": "Ajoute les jaunes",
+      "aliments": []
+     },
+     {
+      "scene": "spatule",
+      "mot": "Mélange",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Monte les blancs",
@@ -1998,19 +3047,62 @@
     "astuces": {
      "batteur": "Commence doucement, puis accélère : compte environ 4 min.",
      "robot-patissier": "Au fouet, vitesse moyenne puis rapide, environ 4 min."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "neige",
+      "mot": "Bats les blancs",
+      "aliments": []
+     },
+     {
+      "scene": "parsemerbol",
+      "mot": "Ajoute le sucre",
+      "aliments": [
+       "sucre"
+      ]
+     },
+     {
+      "scene": "pointe",
+      "mot": "La pointe tient",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Mélange en douceur",
     "geste": "melanger",
-    "texte": "Détends le chocolat avec un tiers des blancs, puis incorpore le reste à la spatule, de bas en haut."
+    "texte": "Détends le chocolat avec un tiers des blancs, puis incorpore le reste à la spatule, de bas en haut.",
+    "scenes": [
+     {
+      "scene": "blancs",
+      "mot": "Ajoute les blancs",
+      "aliments": []
+     },
+     {
+      "scene": "spatule",
+      "mot": "Mélange de bas en haut",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Laisse prendre",
     "geste": "repos",
     "texte": "Répartis en ramequins et mets au réfrigérateur au moins 4 heures.",
     "minuteur": 14400,
-    "nomMinuteur": "Mousse au frais"
+    "nomMinuteur": "Mousse au frais",
+    "scenes": [
+     {
+      "scene": "ramequins",
+      "mot": "Remplis",
+      "aliments": []
+     },
+     {
+      "scene": "frigo",
+      "mot": "Au frais 4 h",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -2020,7 +3112,8 @@
    "licence": "CC BY 2.0",
    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chocolate_coffee_mousse.jpg/1280px-Chocolate_coffee_mousse.jpg"
   },
   "tiktok": {
    "auteur": "lesrecettesdeclairette",
@@ -2041,7 +3134,11 @@
    }
   ],
   "securite": "Œufs crus : prends-les très frais, garde au froid et mange la mousse dans les 24 h. À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.",
-  "conseil": "Des œufs à température ambiante montent mieux."
+  "conseil": "Des œufs à température ambiante montent mieux.",
+  "teinte": "#5b2c20",
+  "principal": [
+   "chocolat-noir"
+  ]
  },
  {
   "id": "tarte-pommes",
@@ -2103,12 +3200,36 @@
     "titre": "Préchauffe le four",
     "geste": "four",
     "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "prechauffer",
+      "mot": "Allume le four",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Prépare le fond",
     "geste": "couper",
-    "texte": "Déroule {pate-brisee} dans le moule avec son papier et pique-la à la fourchette. Étale {compote}."
+    "texte": "Déroule {pate-brisee} dans le moule avec son papier et pique-la à la fourchette. Étale {compote}.",
+    "scenes": [
+     {
+      "scene": "foncer",
+      "mot": "Pose la pâte",
+      "aliments": []
+     },
+     {
+      "scene": "piquer",
+      "mot": "Pique",
+      "aliments": []
+     },
+     {
+      "scene": "etaler",
+      "mot": "Étale la compote",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Tranche les pommes",
@@ -2116,12 +3237,43 @@
     "texte": "Épluche {pomme}, retire le cœur et coupe-les en fines lamelles.",
     "astuces": {
      "robot-multifonction": "Le disque trancheur va plus vite pour les lamelles."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "eplucher",
+      "mot": "Épluche",
+      "aliments": [
+       "pomme"
+      ]
+     },
+     {
+      "scene": "couper",
+      "mot": "Fais des lamelles",
+      "aliments": [
+       "pomme"
+      ]
+     }
+    ]
    },
    {
     "titre": "Garnis",
     "geste": "melanger",
-    "texte": "Range les lamelles en rosace en les faisant se chevaucher. Parsème de {sucre}, de {sucre-vanille} et de {beurre} en petits morceaux."
+    "texte": "Range les lamelles en rosace en les faisant se chevaucher. Parsème de {sucre}, de {sucre-vanille} et de {beurre} en petits morceaux.",
+    "scenes": [
+     {
+      "scene": "rosace",
+      "mot": "Range en rosace",
+      "aliments": []
+     },
+     {
+      "scene": "parsemer",
+      "mot": "Sucre et beurre",
+      "aliments": [
+       "sucre",
+       "beurre"
+      ]
+     }
+    ]
    },
    {
     "titre": "Enfourne",
@@ -2129,7 +3281,14 @@
     "texte": "Enfourne à 180 °C jusqu’à ce que les bords et les pommes soient bien dorés.",
     "minuteur": 2100,
     "nomMinuteur": "Tarte",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "enfourner",
+      "mot": "Enfourne",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -2139,7 +3298,8 @@
    "licence": "CC BY-SA 4.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "page": "https://commons.wikimedia.org/wiki/File:Tarte_aux_pommes_de_Colette_01.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Tarte_aux_pommes_de_Colette_01.jpg/1280px-Tarte_aux_pommes_de_Colette_01.jpg"
   },
   "tiktok": {
    "auteur": "on.mange.quoi.ce.soir",
@@ -2163,7 +3323,11 @@
    "cm": 28,
    "forme": "moule à tarte"
   },
-  "conseil": "Golden et reinettes tiennent bien à la cuisson."
+  "conseil": "Golden et reinettes tiennent bien à la cuisson.",
+  "teinte": "#91480f",
+  "principal": [
+   "pomme"
+  ]
  },
  {
   "id": "fondant-chocolat",
@@ -2229,17 +3393,61 @@
     "titre": "Préchauffe le four",
     "geste": "four",
     "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "prechauffer",
+      "mot": "Allume le four",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Fais fondre",
     "geste": "bouillir",
-    "texte": "Fais fondre {chocolat-noir} avec {beurre} à feu très doux, puis laisse tiédir.",
+    "texte": "Fais fondre {chocolat-noir} avec {beurre} au bain-marie, à feu doux, puis laisse tiédir.",
     "minuteur": 240,
     "nomMinuteur": "Chocolat",
-    "astuces": {
-     "micro-ondes": "Au micro-ondes, procède par tranches de 30 secondes et remue à chaque fois."
-    }
+    "methode": "Au bain-marie",
+    "autrement": {
+     "nom": "Au micro-ondes",
+     "texte": "Coupe {chocolat-noir} et {beurre} en morceaux dans un bol qui va au micro-ondes. Chauffe 30 secondes à puissance moyenne, environ 500 W, puis remue. Recommence jusqu’à ce qu’il ne reste que quelques petits morceaux : ils finissent de fondre en remuant. Laisse tiédir.",
+     "minuteur": 30,
+     "nomMinuteur": "Micro-ondes",
+     "scenes": [
+      {
+       "scene": "micro",
+       "mot": "Chauffe un peu",
+       "aliments": [
+        "chocolat-noir"
+       ]
+      },
+      {
+       "scene": "melanger",
+       "mot": "Remue et recommence",
+       "aliments": [
+        "chocolat-noir"
+       ]
+      }
+     ]
+    },
+    "scenes": [
+     {
+      "scene": "bain",
+      "mot": "Fais fondre",
+      "aliments": [
+       "chocolat-noir",
+       "beurre"
+      ]
+     },
+     {
+      "scene": "refroidir",
+      "mot": "Laisse tiédir",
+      "aliments": [
+       "chocolat-noir"
+      ]
+     }
+    ]
    },
    {
     "titre": "Fouette œufs et sucre",
@@ -2248,12 +3456,52 @@
     "astuces": {
      "batteur": "Environ 2 min à vitesse moyenne.",
      "robot-patissier": "Environ 2 min au fouet."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "casser",
+      "mot": "Casse les œufs",
+      "aliments": []
+     },
+     {
+      "scene": "verser",
+      "mot": "Ajoute le sucre",
+      "aliments": [
+       "sucre"
+      ]
+     },
+     {
+      "scene": "fouetter",
+      "mot": "Fais mousser",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Assemble",
     "geste": "melanger",
-    "texte": "Verse le chocolat fondu, puis incorpore {farine} sans trop travailler la pâte. Verse dans le moule beurré."
+    "texte": "Verse le chocolat fondu, puis incorpore {farine} sans trop travailler la pâte. Verse dans le moule beurré.",
+    "scenes": [
+     {
+      "scene": "versechoco",
+      "mot": "Verse le chocolat",
+      "aliments": []
+     },
+     {
+      "scene": "parsemerbol",
+      "mot": "Ajoute la farine",
+      "aliments": [
+       "farine"
+      ]
+     },
+     {
+      "scene": "moule",
+      "mot": "Dans le moule",
+      "aliments": [
+       "chocolat-noir"
+      ]
+     }
+    ]
    },
    {
     "titre": "Enfourne",
@@ -2261,14 +3509,28 @@
     "texte": "Enfourne à 180 °C. Les bords doivent être pris et le centre encore un peu tremblant.",
     "minuteur": 1320,
     "nomMinuteur": "Fondant",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "enfourner",
+      "mot": "Enfourne",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Laisse reposer",
     "geste": "repos",
     "texte": "Attends avant de démouler : le gâteau est fragile à chaud.",
     "minuteur": 600,
-    "nomMinuteur": "Repos fondant"
+    "nomMinuteur": "Repos fondant",
+    "scenes": [
+     {
+      "scene": "refroidir",
+      "mot": "Laisse reposer",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -2278,7 +3540,8 @@
    "licence": "CC0",
    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
    "page": "https://commons.wikimedia.org/wiki/File:Fondant_au_chocolat_fait_maison_-_French_Coffee_Shop%2C_Dieppe_2026-05-11.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Fondant_au_chocolat_fait_maison_-_French_Coffee_Shop%2C_Dieppe_2026-05-11.jpg/1280px-Fondant_au_chocolat_fait_maison_-_French_Coffee_Shop%2C_Dieppe_2026-05-11.jpg"
   },
   "tiktok": {
    "auteur": "750g",
@@ -2303,7 +3566,11 @@
    "forme": "moule rond"
   },
   "securite": "Le cœur reste peu cuit. Pour une personne fragile, prolonge jusqu’à ce qu’une lame ressorte sèche.",
-  "conseil": "Beurre doux et pincée de sel, ou beurre demi-sel sans rien ajouter."
+  "conseil": "Beurre doux et pincée de sel, ou beurre demi-sel sans rien ajouter.",
+  "teinte": "#4a2420",
+  "principal": [
+   "chocolat-noir"
+  ]
  },
  {
   "id": "tiramisu",
@@ -2360,7 +3627,14 @@
    {
     "titre": "Prépare le café",
     "geste": "repos",
-    "texte": "Prépare {cafe} et laisse-le refroidir dans une assiette creuse."
+    "texte": "Prépare {cafe} et laisse-le refroidir dans une assiette creuse.",
+    "scenes": [
+     {
+      "scene": "cafe",
+      "mot": "Fais le café, puis laisse refroidir",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Fouette la crème",
@@ -2369,29 +3643,99 @@
     "astuces": {
      "batteur": "Fouette juste assez pour lisser : trop battu, le mascarpone se liquéfie.",
      "robot-patissier": "Utilise le fouet à vitesse moyenne, et arrête dès que c’est lisse."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "separer",
+      "mot": "Sépare les œufs",
+      "aliments": []
+     },
+     {
+      "scene": "fouetter",
+      "mot": "Jaunes et sucre",
+      "aliments": [
+       "sucre"
+      ]
+     },
+     {
+      "scene": "verser",
+      "mot": "Mascarpone",
+      "aliments": [
+       "mascarpone"
+      ]
+     }
+    ]
    },
    {
     "titre": "Incorpore les blancs",
     "geste": "melanger",
-    "texte": "Monte les blancs en neige ferme et incorpore-les délicatement à la spatule."
+    "texte": "Monte les blancs en neige ferme et incorpore-les délicatement à la spatule.",
+    "scenes": [
+     {
+      "scene": "neige",
+      "mot": "Monte les blancs",
+      "aliments": []
+     },
+     {
+      "scene": "blancs",
+      "mot": "Ajoute-les",
+      "aliments": [
+       "mascarpone"
+      ]
+     },
+     {
+      "scene": "spatule",
+      "mot": "Mélange doucement",
+      "aliments": [
+       "mascarpone"
+      ]
+     }
+    ]
    },
    {
     "titre": "Monte le plat",
     "geste": "melanger",
-    "texte": "Trempe très vite la moitié des biscuits dans le café et range-les au fond. Couvre de la moitié de la crème, puis recommence. Il te faut {biscuits-cuillere} en tout."
+    "texte": "Trempe très vite la moitié des biscuits dans le café et range-les au fond. Couvre de la moitié de la crème, puis recommence. Il te faut {biscuits-cuillere} en tout.",
+    "scenes": [
+     {
+      "scene": "tremper",
+      "mot": "Trempe vite",
+      "aliments": []
+     },
+     {
+      "scene": "couches",
+      "mot": "Biscuits, crème",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Laisse prendre",
     "geste": "repos",
     "texte": "Couvre et mets au réfrigérateur au moins 6 heures, idéalement une nuit.",
     "minuteur": 21600,
-    "nomMinuteur": "Tiramisu au frais"
+    "nomMinuteur": "Tiramisu au frais",
+    "scenes": [
+     {
+      "scene": "frigo",
+      "mot": "Au frais 6 h",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Termine",
     "geste": "melanger",
-    "texte": "Juste avant de servir, saupoudre de {cacao}."
+    "texte": "Juste avant de servir, saupoudre de {cacao}.",
+    "scenes": [
+     {
+      "scene": "parsemer",
+      "mot": "Saupoudre",
+      "aliments": [
+       "cacao"
+      ]
+     }
+    ]
    }
   ],
   "photo": {
@@ -2401,7 +3745,8 @@
    "licence": "CC BY 2.0",
    "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
    "page": "https://commons.wikimedia.org/wiki/File:Classic_Italian_Tiramisu-3_%2829989504485%29.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Classic_Italian_Tiramisu-3_%2829989504485%29.jpg/1280px-Classic_Italian_Tiramisu-3_%2829989504485%29.jpg"
   },
   "tiktok": {
    "auteur": "antonio_morreale",
@@ -2422,7 +3767,11 @@
    }
   ],
   "securite": "Œufs crus : prends-les très frais, garde au froid et mange dans les 24 h. À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.",
-  "conseil": "Version sans alcool. Avec du décaféiné, il convient aussi le soir."
+  "conseil": "Version sans alcool. Avec du décaféiné, il convient aussi le soir.",
+  "teinte": "#6b3a1f",
+  "principal": [
+   "mascarpone"
+  ]
  },
  {
   "id": "crepes",
@@ -2489,26 +3838,102 @@
     "astuces": {
      "blender": "Mets tout dans le blender : 30 secondes et plus un grumeau.",
      "mixeur-plongeant": "Un coup de mixeur rattrape les grumeaux."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Farine et sucre",
+      "aliments": [
+       "farine",
+       "sucre"
+      ]
+     },
+     {
+      "scene": "casser",
+      "mot": "Ajoute les œufs",
+      "aliments": []
+     },
+     {
+      "scene": "fouetter",
+      "mot": "Verse le lait en fouettant",
+      "aliments": [
+       "lait"
+      ]
+     }
+    ]
    },
    {
     "titre": "Ajoute le beurre",
     "geste": "melanger",
-    "texte": "Fais fondre {beurre} et incorpore-le à la pâte."
+    "texte": "Fais fondre {beurre} dans une petite casserole à feu doux, puis incorpore-le à la pâte.",
+    "methode": "À la casserole",
+    "autrement": {
+     "nom": "Au micro-ondes",
+     "texte": "Coupe {beurre} en morceaux dans un bol qui va au micro-ondes. Couvre, chauffe par tranches de 15 secondes et arrête dès qu’il est fondu. Incorpore-le à la pâte.",
+     "minuteur": 15,
+     "nomMinuteur": "Beurre",
+     "scenes": [
+      {
+       "scene": "micro",
+       "mot": "Chauffe un peu",
+       "aliments": [
+        "beurre"
+       ]
+      },
+      {
+       "scene": "melanger",
+       "mot": "Incorpore à la pâte",
+       "aliments": []
+      }
+     ]
+    },
+    "scenes": [
+     {
+      "scene": "fondre",
+      "mot": "Fais fondre",
+      "aliments": [
+       "beurre"
+      ]
+     },
+     {
+      "scene": "fouetter",
+      "mot": "Mélange à la pâte",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Laisse reposer",
     "geste": "repos",
     "texte": "Couvre et laisse reposer 1 heure. Si tu es pressé, 30 minutes suffisent.",
     "minuteur": 3600,
-    "nomMinuteur": "Pâte à crêpes"
+    "nomMinuteur": "Pâte à crêpes",
+    "scenes": [
+     {
+      "scene": "repos",
+      "mot": "Laisse reposer",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Cuis les crêpes",
     "geste": "poele",
     "texte": "Chauffe une poêle légèrement huilée. Verse une petite louche, laisse dorer environ 1 min 30, retourne et compte 1 min de plus. Relance le minuteur à chaque crêpe.",
     "minuteur": 90,
-    "nomMinuteur": "Crêpe"
+    "nomMinuteur": "Crêpe",
+    "scenes": [
+     {
+      "scene": "louche",
+      "mot": "Une louche",
+      "aliments": []
+     },
+     {
+      "scene": "crepe",
+      "mot": "Retourne",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -2518,7 +3943,8 @@
    "licence": "Domaine public",
    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Eierkuchen_mit_Zucker.jpg",
    "page": "https://commons.wikimedia.org/wiki/File:Eierkuchen_mit_Zucker.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Eierkuchen_mit_Zucker.jpg/1280px-Eierkuchen_mit_Zucker.jpg"
   },
   "tiktok": {
    "auteur": "latelierderoxane",
@@ -2538,7 +3964,13 @@
     "url": "https://www.cuisineculinaire.com/?p=20366"
    }
   ],
-  "conseil": "La pâte se garde 24 h au réfrigérateur."
+  "conseil": "La pâte se garde 24 h au réfrigérateur.",
+  "teinte": "#1f4a78",
+  "principal": [
+   "farine",
+   "lait",
+   "oeuf"
+  ]
  },
  {
   "id": "gateau-yaourt",
@@ -2610,7 +4042,14 @@
     "titre": "Préchauffe le four",
     "geste": "four",
     "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "prechauffer",
+      "mot": "Allume le four",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Mélange la base",
@@ -2618,12 +4057,46 @@
     "texte": "Fouette {yaourt} avec {sucre} et {sucre-vanille}, puis ajoute {oeuf} un par un.",
     "astuces": {
      "robot-patissier": "Utilise le fouet, vitesse moyenne."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Yaourt et sucre",
+      "aliments": [
+       "yaourt",
+       "sucre"
+      ]
+     },
+     {
+      "scene": "casser",
+      "mot": "Un œuf à la fois",
+      "aliments": []
+     },
+     {
+      "scene": "fouetter",
+      "mot": "Fouette",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Ajoute le sec",
     "geste": "melanger",
-    "texte": "Incorpore {farine}, {levure-chimique} et {sel}, puis {huile-neutre}. Arrête dès que la pâte est lisse."
+    "texte": "Incorpore {farine}, {levure-chimique} et {sel}, puis {huile-neutre}. Arrête dès que la pâte est lisse.",
+    "scenes": [
+     {
+      "scene": "parsemerbol",
+      "mot": "Farine et levure",
+      "aliments": [
+       "farine"
+      ]
+     },
+     {
+      "scene": "melanger",
+      "mot": "Mélange",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Enfourne",
@@ -2631,14 +4104,33 @@
     "texte": "Verse dans le moule beurré et enfourne à 180 °C. Une lame plantée au centre doit ressortir sèche.",
     "minuteur": 2100,
     "nomMinuteur": "Gâteau au yaourt",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "moule",
+      "mot": "Dans le moule",
+      "aliments": []
+     },
+     {
+      "scene": "enfourner",
+      "mot": "Enfourne",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Laisse tiédir",
     "geste": "repos",
     "texte": "Laisse tiédir avant de démouler.",
     "minuteur": 600,
-    "nomMinuteur": "Repos gâteau"
+    "nomMinuteur": "Repos gâteau",
+    "scenes": [
+     {
+      "scene": "refroidir",
+      "mot": "Laisse tiédir",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -2648,7 +4140,8 @@
    "licence": "CC BY-SA 3.0",
    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
    "page": "https://commons.wikimedia.org/wiki/File:Recette_du_G%C3%A2teau_au_Yaourt_15.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Recette_du_G%C3%A2teau_au_Yaourt_15.jpg/1280px-Recette_du_G%C3%A2teau_au_Yaourt_15.jpg"
   },
   "tiktok": {
    "auteur": "clement_food",
@@ -2672,7 +4165,11 @@
    "cm": 22,
    "forme": "moule rond"
   },
-  "conseil": "Un zeste de citron ou des pépites de chocolat changent tout."
+  "conseil": "Un zeste de citron ou des pépites de chocolat changent tout.",
+  "teinte": "#8b5a14",
+  "principal": [
+   "yaourt"
+  ]
  },
  {
   "id": "cookies",
@@ -2749,25 +4246,80 @@
     "astuces": {
      "robot-patissier": "Utilise la feuille, pas le fouet.",
      "batteur": "Vitesse lente, juste pour obtenir une crème."
-    }
+    },
+    "scenes": [
+     {
+      "scene": "verser",
+      "mot": "Beurre mou et sucre",
+      "aliments": [
+       "beurre",
+       "sucre-roux"
+      ]
+     },
+     {
+      "scene": "casser",
+      "mot": "Ajoute l’œuf",
+      "aliments": []
+     },
+     {
+      "scene": "melanger",
+      "mot": "Mélange",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Ajoute le sec",
     "geste": "melanger",
-    "texte": "Incorpore {farine}, {levure-chimique} et {sel}, puis {pepites-chocolat}."
+    "texte": "Incorpore {farine}, {levure-chimique} et {sel}, puis {pepites-chocolat}.",
+    "scenes": [
+     {
+      "scene": "parsemerbol",
+      "mot": "Farine et levure",
+      "aliments": [
+       "farine"
+      ]
+     },
+     {
+      "scene": "verser",
+      "mot": "Pépites",
+      "aliments": [
+       "pepites-chocolat"
+      ]
+     },
+     {
+      "scene": "melanger",
+      "mot": "Mélange",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Repos au frais",
     "geste": "repos",
     "texte": "Mets la pâte au réfrigérateur : les cookies s’étaleront moins.",
     "minuteur": 1800,
-    "nomMinuteur": "Pâte à cookies"
+    "nomMinuteur": "Pâte à cookies",
+    "scenes": [
+     {
+      "scene": "frigo",
+      "mot": "Au frais 30 min",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Préchauffe le four",
     "geste": "four",
     "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "prechauffer",
+      "mot": "Allume le four",
+      "aliments": []
+     }
+    ]
    },
    {
     "titre": "Enfourne",
@@ -2775,7 +4327,19 @@
     "texte": "Forme des boules de la taille d’une noix, espace-les sur du papier cuisson et enfourne à 180 °C. Sors-les dès que les bords dorent : ils durcissent en refroidissant.",
     "minuteur": 600,
     "nomMinuteur": "Cookies",
-    "four": 180
+    "four": 180,
+    "scenes": [
+     {
+      "scene": "boules",
+      "mot": "Forme des boules",
+      "aliments": []
+     },
+     {
+      "scene": "enfourner",
+      "mot": "Enfourne",
+      "aliments": []
+     }
+    ]
    }
   ],
   "photo": {
@@ -2785,7 +4349,8 @@
    "licence": "CC0",
    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
    "page": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_on_cutting_board.jpg",
-   "source": "Wikimedia Commons"
+   "source": "Wikimedia Commons",
+   "immense": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Chocolate_chip_cookies_on_cutting_board.jpg/1280px-Chocolate_chip_cookies_on_cutting_board.jpg"
   },
   "tiktok": {
    "auteur": "plaisiretlegerete",
@@ -2805,6 +4370,10 @@
     "url": "https://cookidoo.co.uk/recipes/recipe/en-GB/r800845"
    }
   ],
-  "conseil": "Congèle les boules de pâte crue : tu auras des cookies frais en 12 minutes."
+  "conseil": "Congèle les boules de pâte crue : tu auras des cookies frais en 12 minutes.",
+  "teinte": "#75431c",
+  "principal": [
+   "pepites-chocolat"
+  ]
  }
 ]

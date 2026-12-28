@@ -1,59 +1,97 @@
-import { useMemo, useState } from 'react'
-import { CUISSONS, FAMILLES, INGREDIENTS, RAYONS, TYPES, court } from '../lib/donnees'
-import { bascule, disponibles, useEtat } from '../lib/etat'
-import { correspond, manquants, nomIngredient, parIngredients, plusProches, recettesPour, type Filtres } from '../lib/filtres'
+import { useDeferredValue, useMemo, useState, type ReactNode } from 'react'
+import { AnimatePresence, motion } from 'motion/react'
+import { FAMILLES, INGREDIENTS, PLATS, RAYONS, court, sansPorc, sansViande, tempsTotal } from '../lib/donnees'
+import { bascule, disponibles, modifier, useEtat } from '../lib/etat'
+import { autourDe, contient, manquants, parIngredients, plusProches, proposables } from '../lib/filtres'
 import { normaliser } from '../lib/liste-libre'
-import type { TypeRecette } from '../lib/types'
-import { Aimant, Bouton, Carte, Feuille, Puce } from '../ui/Commun'
+import type { Plat, TypeRecette } from '../lib/types'
+import { Aliment, Bouton, Carte, Chercher, Feuille, Puce, noms } from '../ui/Commun'
 import { Icone } from '../ui/Icones'
-import { remplacer, useRoute } from '../ui/route'
+import { aller, remplacer, useRoute } from '../ui/route'
 
-// Gardés en mémoire pour retrouver sa recherche en revenant d'une fiche.
-let memoire: { choix: string[]; f: Filtres } = { choix: [], f: {} }
-const CHOIX = [...Object.entries(FAMILLES).map(([id, f]) => ({ id, nom: f.nom, emoji: f.emoji, rayon: f.rayon, mots: [f.nom] })), ...Object.entries(INGREDIENTS).filter(([, i]) => i.rayon !== 'Condiments').map(([id, i]) => ({ id, nom: court(id), emoji: i.emoji, rayon: i.rayon, mots: [i.nom, i.pluriel, ...i.synonymes] }))]
-const RAPIDES = ['pates', 'haricots', 'oeuf', 'pomme-de-terre', 'riz', 'boeuf-hache', 'poulet', 'poivron', 'chocolat-noir']
-const grille = 'grid grid-cols-2 gap-x-3.5 gap-y-6 min-[640px]:grid-cols-3 min-[1100px]:grid-cols-4'
+interface Envie { type?: TypeRecette; autour?: string; avec: string[]; rapide?: boolean; vege?: boolean; porc?: boolean; montre: number }
+const VIDE: Envie = { avec: [], montre: 24 }
+// Gardée en mémoire pour retrouver sa recherche en revenant d'une recette.
+let memoire: Envie = VIDE
+const UN: Record<TypeRecette, string> = { plat: 'un plat', dessert: 'un dessert', gouter: 'un goûter' }
+const ALIMENTS = [...Object.entries(FAMILLES).map(([id, f]) => ({ id, nom: f.nom, emoji: f.emoji, rayon: f.rayon, mots: [normaliser(f.nom), id] })), ...Object.entries(INGREDIENTS).map(([id, i]) => ({ id, nom: court(id), emoji: i.emoji, rayon: i.rayon, mots: [i.nom, i.pluriel, ...i.synonymes].map(normaliser) }))]
+const seul = (id: string) => FAMILLES[id] ? FAMILLES[id].nom.replace(/ \(.*/, '') : court(id).toLowerCase()
+const emoji = (id: string) => FAMILLES[id]?.emoji ?? INGREDIENTS[id].emoji
+const grille = 'grid grid-cols-2 gap-x-3.5 gap-y-7 min-[640px]:grid-cols-3 min-[1000px]:grid-cols-4 min-[1300px]:grid-cols-5 min-[900px]:gap-x-6 min-[900px]:gap-y-10'
+const ENVIES = ['poulet', 'saumon', 'pates', 'crevettes', 'boeuf', 'pomme-de-terre', 'thon-en-boite', 'chocolat', 'courgette', 'bananes', 'oeuf', 'fraises', 'nouilles', 'pois-chiches', 'epinards', 'potimarron']
 
 export function Recettes() {
   const e = useEtat(), stock = useRoute() === '/recettes/stock'
-  const [choix, setC] = useState(memoire.choix), [f, setF] = useState(memoire.f), [ing, setIng] = useState(false), [fil, setFil] = useState(false), [q, setQ] = useState('')
-  const setChoix = (c: string[]) => { memoire = { ...memoire, choix: c }; setC(c) }
-  const setFiltres = (x: Filtres) => { memoire = { ...memoire, f: x }; setF(x) }
-  const base = useMemo(() => recettesPour(e).filter(r => correspond(r, f)), [e, f])
-  const resultats = parIngredients(base, choix), proches = !resultats.length && choix.length > 1 ? plusProches(base, choix) : []
+  const [v, setV] = useState(memoire), [choix, setChoix] = useState<'type' | 'autour' | 'avec'>()
+  const poser = (x: Partial<Envie>) => { memoire = { ...memoire, montre: 24, ...x }; setV(memoire) }
+  const base = useMemo(() => proposables(PLATS, e).filter(p => (!v.type || p.type === v.type) && (!v.rapide || (p.recette && tempsTotal(p.recette) <= 45)) && (!v.vege || sansViande(p)) && (!v.porc || sansPorc(p))), [e, v.type, v.rapide, v.vege, v.porc])
   const dispo = disponibles(e)
-  const avec = base.map(r => ({ r, m: manquants(r, dispo) })).sort((a, b) => a.m.length - b.m.length)
-  const nbF = Object.values(f).filter(Boolean).length
-  const nq = normaliser(q)
-  const n = stock ? avec.length : resultats.length
-  return (
-    <>
-      <header className="sticky top-0 z-20 border-b border-trait bg-porcelaine pb-3 pt-[calc(18px+env(safe-area-inset-top))]"><div className="mx-auto max-w-5xl">
-        <div className="flex items-center justify-between px-[var(--marge)]"><h1 className="text-[28px] font-extrabold">Recettes</h1><button onClick={() => setFil(true)} className={`inline-flex min-h-11 items-center gap-2 rounded-xl px-4 font-semibold ${nbF ? 'bg-beurre text-[#23213a]' : 'bg-carte'}`}><Icone nom="filtre" t={20} />Filtres{nbF ? ` (${nbF})` : ''}</button></div>
-        <div className="mx-[var(--marge)] mt-3 grid grid-cols-2 rounded-xl bg-email p-1" role="group" aria-label="Mode de recherche">{[['Par ingrédients', false], ['Avec ce que j’ai', true]].map(([t, v]) => <button key={String(t)} aria-pressed={stock === v} onClick={() => remplacer(v ? '/recettes/stock' : '/recettes')} className={`min-h-11 rounded-lg font-semibold ${stock === v ? 'bg-carte' : ''}`}>{t}</button>)}</div>
-        {!stock && <div className="defile mt-3"><button onClick={() => setIng(true)} className="inline-flex min-h-11 items-center gap-1.5 rounded-full bg-encre px-4 font-semibold text-porcelaine"><Icone nom="plus" t={18} />Ingrédient</button>{[...choix, ...RAPIDES.filter(x => !choix.includes(x))].map(id => <Puce key={id} actif={choix.includes(id)} onClick={() => setChoix(bascule(choix, id))}><span aria-hidden="true">{FAMILLES[id]?.emoji ?? INGREDIENTS[id].emoji}</span>{FAMILLES[id] ? id : court(id)}{choix.includes(id) && <Icone nom="croix" t={15} />}</Puce>)}</div>}
-      </div></header>
-      <div className="mx-auto max-w-5xl px-[var(--marge)] pt-4">
-        <p className="mb-4 font-semibold" aria-live="polite" data-compteur={n}>{n} recette{n > 1 ? 's' : ''}{!stock && choix.length > 0 && <> avec {choix.map(nomIngredient).join(' + ')}</>}</p>
-        {stock ? <div className={grille}>{avec.map(({ r, m }) => <Carte key={r.id} r={r} detail={!m.length ? 'Tu as tout' : m.length <= 3 ? `Il manque : ${m.map(nomIngredient).join(', ')}` : `Il manque ${m.length} ingrédients`} />)}</div>
-          : resultats.length ? <div className={grille}>{resultats.map(r => <Carte key={r.id} r={r} />)}</div>
-          : <><p className="mb-6 text-doux">Aucune recette ne contient tous ces ingrédients{nbF ? ' avec ces filtres' : ''}.</p>{proches.length > 0 && <><h2 className="mb-3 text-xl font-bold">Les plus proches</h2><div className={grille}>{proches.map(x => <Carte key={x.recette.id} r={x.recette} detail={`Sans : ${x.absents.map(nomIngredient).join(', ')}`} />)}</div></>}<Bouton genre="contour" className="mt-6" onClick={() => { setChoix([]); setFiltres({}) }}>Tout effacer</Bouton></>}
-      </div>
-      <Feuille titre="Recettes contenant…" ouvert={ing} fermer={() => setIng(false)}>
-        <input type="search" value={q} onChange={x => setQ(x.target.value)} placeholder="Chercher" aria-label="Chercher un ingrédient" className="mb-4 h-12 w-full rounded-xl border-2 border-trait bg-carte px-3 text-base" />
-        {RAYONS.map(ray => { const l = CHOIX.filter(c => c.rayon === ray && (!nq || c.mots.some(m => normaliser(m).includes(nq)))); return l.length > 0 && <section key={ray} className="mb-5"><h3 className="mb-2 text-lg font-bold">{ray}</h3><div className="grid grid-cols-[repeat(auto-fill,minmax(94px,1fr))] gap-2">{l.map(c => { const actif = choix.includes(c.id), nb = parIngredients(base, actif ? choix : [...choix, c.id]).length; return <Aimant key={c.id} emoji={c.emoji} nom={c.nom} actif={actif} detail={`${nb} recette${nb > 1 ? 's' : ''}`} onClick={() => setChoix(bascule(choix, c.id))} /> })}</div></section> })}
-        <div className="sticky bottom-0 -mx-5 bg-porcelaine px-5 pt-3"><Bouton className="w-full" onClick={() => setIng(false)}>Voir {resultats.length} recette{resultats.length > 1 ? 's' : ''}</Bouton></div>
-      </Feuille>
-      <Feuille titre="Filtres" ouvert={fil} fermer={() => setFil(false)}><div className="space-y-5">
-        <Groupe nom="Type">{Object.entries(TYPES).map(([k, t]) => <Puce key={k} actif={f.type === k} onClick={() => setFiltres({ ...f, type: f.type === k ? undefined : k as TypeRecette })}>{t}</Puce>)}</Groupe>
-        <Groupe nom="Temps total">{[30, 60, 90].map(t => <Puce key={t} actif={f.tempsMax === t} onClick={() => setFiltres({ ...f, tempsMax: f.tempsMax === t ? undefined : t })}>{t} min max</Puce>)}</Groupe>
-        <Groupe nom="Difficulté">{[[1, 'Facile'], [2, 'Facile ou moyen']].map(([k, t]) => <Puce key={k} actif={f.difficulteMax === k} onClick={() => setFiltres({ ...f, difficulteMax: f.difficulteMax === k ? undefined : k as number })}>{t}</Puce>)}</Groupe>
-        <Groupe nom="Cuisson">{Object.entries(CUISSONS).map(([k, t]) => <Puce key={k} actif={f.cuisson === k} onClick={() => setFiltres({ ...f, cuisson: f.cuisson === k ? undefined : k })}>{t}</Puce>)}</Groupe>
-        <Groupe nom="Régime"><Puce actif={!!f.vegetarien} onClick={() => setFiltres({ ...f, vegetarien: !f.vegetarien })}>Sans viande</Puce><Puce actif={!!f.sansPorc} onClick={() => setFiltres({ ...f, sansPorc: !f.sansPorc })}>Sans porc</Puce></Groupe>
-        <p className="text-sm text-doux">Tes allergies, tes « jamais » et ton équipement s’appliquent déjà partout. <a href="#/reglages" className="font-semibold text-encre underline">Les modifier</a></p>
-        <div className="flex gap-3"><Bouton genre="contour" onClick={() => setFiltres({})}>Effacer</Bouton><Bouton className="flex-1" onClick={() => setFil(false)}>Voir {n} recette{n > 1 ? 's' : ''}</Bouton></div>
-      </div></Feuille>
-    </>
-  )
+  const tri = (l: Plat[]) => stock ? [...l].sort((a, b) => manquants(a, dispo).length - manquants(b, dispo).length) : [...l].sort((a, b) => Number(!!b.recette) - Number(!!a.recette))
+  const avecTout = parIngredients(base, v.avec)
+  const coeur = tri(v.autour ? avecTout.filter(p => autourDe(p, v.autour!)) : avecTout)
+  const aussi = v.autour ? tri(avecTout.filter(p => !autourDe(p, v.autour!) && contient(p, v.autour!))) : []
+  const voulus = [...(v.autour ? [v.autour] : []), ...v.avec]
+  const proches = !coeur.length && !aussi.length && voulus.length > 1 ? plusProches(base, voulus, 8) : []
+  const n = coeur.length + aussi.length
+  const detail = (p: Plat) => { if (!stock) return {}; const m = manquants(p, dispo); return { detail: !m.length ? 'Vous avez tout' : m.length <= 3 ? `Il manque : ${noms(m)}` : `Il manque ${m.length} ingrédients`, bon: !m.length } }
+  const mot = 'inline-flex max-w-full items-baseline gap-1.5 rounded-[.3em] px-[.28em] py-[.04em] text-left leading-[1.08] transition-transform active:scale-95'
+  const recherche = encodeURIComponent(['recette', v.type && v.type !== 'plat' ? TYPE_MOT[v.type] : '', ...voulus.map(seul)].filter(Boolean).join(' '))
+  return <>
+    <header className="bg-jaune pb-6 pt-[calc(26px+env(safe-area-inset-top))] text-[#1d1420] min-[900px]:pb-10 min-[900px]:pt-14"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
+      <h1 className="max-w-[20ch] !leading-[1.28] text-[clamp(36px,9.6vw,84px)]">Je veux <button onClick={() => setChoix('type')} className={`${mot} bg-white`}><Mot>{v.type ? UN[v.type] : 'quelque chose'}</Mot></button> autour de <button onClick={() => setChoix('autour')} className={`${mot} ${v.autour ? 'bg-[#1d1420] text-white' : 'bg-white'}`}><Mot>{v.autour ? `${emoji(v.autour)} ${seul(v.autour)}` : '… choisis'}</Mot></button>
+        {v.avec.map(id => <span key={id}> + <button onClick={() => poser({ avec: v.avec.filter(x => x !== id) })} aria-label={`Retirer ${court(id)}`} className={`${mot} bg-white`}><Mot>{`${emoji(id)} ${seul(id)}`}</Mot><Icone nom="croix" t={18} className="self-center" /></button></span>)}{' '}
+        <button onClick={() => setChoix('avec')} aria-label="Ajouter un aliment" className="inline-grid size-[1.15em] place-items-center rounded-full bg-[#1d1420] align-middle text-white transition-transform active:scale-90"><Icone nom="plus" /></button></h1>
+    </div>
+      {!v.autour && <div className="onglets mt-5">{ENVIES.filter(id => base.some(p => autourDe(p, id))).map(id => <button key={id} onClick={() => poser({ autour: id })} className="flex min-h-13 items-center gap-2 rounded-full bg-white/70 pl-2.5 pr-4 font-semibold transition-transform active:scale-95"><span aria-hidden="true" className="text-2xl">{emoji(id)}</span>{seul(id)}</button>)}</div>}
+    </header>
+    <div className="onglets sticky top-0 z-20 bg-fond py-3">
+      <Puce actif={stock} onClick={() => remplacer(stock ? '/recettes' : '/recettes/stock')}>Avec ce que j’ai</Puce>
+      <Puce actif={!!v.rapide} onClick={() => poser({ rapide: !v.rapide })}>45 min max</Puce>
+      <Puce actif={!!v.vege} onClick={() => poser({ vege: !v.vege })}>Sans viande</Puce>
+      <Puce actif={!!v.porc} onClick={() => poser({ porc: !v.porc })}>Sans porc</Puce>
+      {(voulus.length > 0 || v.type || v.rapide || v.vege || v.porc) && <button onClick={() => poser(VIDE)} className="min-h-11 px-3 font-semibold underline underline-offset-4">Tout effacer</button>}
+    </div>
+    <div className="mx-auto max-w-[1500px] px-[var(--marge)] pt-3">
+      <p className="mb-5 text-lg" aria-live="polite" data-compteur={n}><strong className="chiffre text-2xl">{n}</strong> recette{n > 1 ? 's' : ''}{stock && ', les plus faciles à faire avec votre cuisine d’abord'}</p>
+      {v.rapide && <p className="-mt-3 mb-5 text-doux">La durée n’est connue que pour les recettes écrites : les vidéos sont mises de côté.</p>}
+      <Grille l={coeur.slice(0, v.montre)} detail={detail} />
+      {coeur.length > v.montre && <Bouton genre="contour" className="mt-8 w-full" onClick={() => poser({ montre: v.montre + 24 })}>En voir {Math.min(24, coeur.length - v.montre)} de plus</Bouton>}
+      {aussi.length > 0 && <section className={coeur.length ? 'mt-14' : ''}><h2 className="mb-5 text-[28px] min-[900px]:text-4xl">Il y en a aussi dedans</h2><Grille l={aussi.slice(0, 24)} detail={detail} /></section>}
+      {!n && <p className="mb-8 max-w-prose text-lg">{voulus.length ? `Kifrigo n’a pas encore de recette avec ${voulus.map(seul).join(' et ')}. Les boutons plus bas en cherchent pour toi.` : 'Aucune recette ne passe ces filtres. Enlève-en un pour en revoir.'}</p>}
+      {proches.length > 0 && <section><h2 className="mb-5 text-[28px]">Les plus proches</h2><div className={grille}>{proches.map(x => <Carte key={x.recette.id} p={x.recette} detail={`Sans : ${noms(x.absents)}`} />)}</div></section>}
+      {voulus.length > 0 && <section className="mt-14 rounded-[28px] bg-surface p-6"><h2 className="text-[26px]">Encore plus d’idées</h2><p className="mt-2 text-doux">Cette recherche s’ouvre hors de Kifrigo. Vos allergies n’y sont pas prises en compte.</p>
+        <div className="mt-4 flex flex-wrap gap-3">{[['Chercher sur TikTok', `https://www.tiktok.com/search?q=${recherche}`], ['Chercher sur Google', `https://www.google.com/search?q=${recherche}`]].map(([t, u]) => <a key={t} href={u} target="_blank" rel="noreferrer" className="inline-flex min-h-13 items-center gap-2 rounded-full bg-encre px-5 font-bold text-fond">{t}<Icone nom="lien" t={18} /></a>)}</div></section>}
+    </div>
+    <Feuille titre="Tu as envie de" ouvert={choix === 'type'} fermer={() => setChoix(undefined)}><div className="grid gap-2.5">{([undefined, 'plat', 'dessert', 'gouter'] as (TypeRecette | undefined)[]).map(t => <button key={t ?? 'tout'} aria-pressed={v.type === t} onClick={() => { poser({ type: t }); setChoix(undefined) }} className={`min-h-16 rounded-[20px] px-5 text-left font-titre text-2xl font-bold ${v.type === t ? 'bg-jaune text-[#1d1420]' : 'bg-surface'}`}>{t ? UN[t] : 'n’importe quoi'}</button>)}</div></Feuille>
+    <Feuille titre="Aliment principal" ouvert={choix === 'autour'} fermer={() => setChoix(undefined)}><Choisir base={base} compter={(b, id) => b.filter(p => autourDe(p, id)).length} actifs={v.autour ? [v.autour] : []} choisir={id => { poser({ autour: v.autour === id ? undefined : id, avec: v.avec.filter(x => x !== id) }); setChoix(undefined) }} /></Feuille>
+    <Feuille titre="Avec aussi" ouvert={choix === 'avec'} fermer={() => setChoix(undefined)}><Choisir base={v.autour ? base.filter(p => contient(p, v.autour!)) : base} compter={(b, id) => parIngredients(b, v.avec.includes(id) ? v.avec : [...v.avec, id]).length} actifs={v.avec} choisir={id => poser({ avec: bascule(v.avec, id) })} />
+      <div className="sticky bottom-0 -mx-5 bg-fond px-5 pt-3"><Bouton className="w-full" onClick={() => setChoix(undefined)}>Voir {n} recette{n > 1 ? 's' : ''}</Bouton></div></Feuille>
+  </>
 }
-const Groupe = ({ nom, children }: { nom: string; children: React.ReactNode }) => <fieldset><legend className="mb-2 font-titre text-lg font-bold">{nom}</legend><div className="flex flex-wrap gap-2">{children}</div></fieldset>
+const TYPE_MOT: Record<string, string> = { dessert: 'dessert', gouter: 'goûter' }
+const Mot = ({ children }: { children: string }) => <span className="mot"><span key={children}>{children}</span></span>
+const Grille = ({ l, detail }: { l: Plat[]; detail: (p: Plat) => { detail?: string; bon?: boolean; panier?: boolean } }) => <div className={grille}><AnimatePresence mode="popLayout" initial={false}>{l.map(p => <motion.div key={p.id} layout="position" initial={{ opacity: 0, scale: .85 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .85, transition: { duration: .15 } }} transition={{ type: 'spring', stiffness: 380, damping: 34 }}><Carte p={p} {...detail(p)} /></motion.div>)}</AnimatePresence></div>
+/** Tous les aliments : ceux qui donnent une recette d'abord, les autres par la recherche. */
+function Choisir({ base, compter, actifs, choisir }: { base: Plat[]; compter: (b: Plat[], id: string) => number; actifs: string[]; choisir: (id: string) => void }) {
+  const [q, setQ] = useState(''), nq = useDeferredValue(normaliser(q))
+  const nb = useMemo(() => new Map(ALIMENTS.map(a => [a.id, compter(base, a.id)])), [base, actifs.join()])
+  const tri = (l: typeof ALIMENTS) => [...l].sort((a, b) => nb.get(b.id)! - nb.get(a.id)!)
+  const tuile = (a: typeof ALIMENTS[number]) => { const n = nb.get(a.id)!; return <Aliment key={a.id} id={a.id} emoji={a.emoji} nom={a.nom} actif={actifs.includes(a.id)} detail={n ? `${n} recette${n > 1 ? 's' : ''}` : 'à chercher'} onClick={() => choisir(a.id)} /> }
+  const cases = (x: ReactNode) => <div className="grid grid-cols-[repeat(auto-fill,minmax(98px,1fr))] gap-2.5">{x}</div>
+  const trouves = nq ? tri(ALIMENTS.filter(a => a.mots.some(m => m.includes(nq)))) : []
+  return <>
+    <div className="mb-5 flex"><Chercher valeur={q} changer={setQ} texte="Chercher parmi tous les aliments" /></div>
+    {nq ? trouves.length ? cases(trouves.slice(0, 60).map(tuile)) : <p className="py-4 text-doux">Aucun aliment ne s’appelle « {q} ».</p>
+      : RAYONS.map(r => { const l = tri(ALIMENTS.filter(a => a.rayon === r && ((nb.get(a.id)! > 0 && !INGREDIENTS[a.id]?.vaut) || actifs.includes(a.id)))); return l.length > 0 && <section key={r} className="mb-7"><h3 className="mb-3 text-xl">{r}</h3>{cases(l.map(tuile))}</section> })}
+  </>
+}
+/** Les plats marqués d'un cœur. */
+export function Aimes() {
+  const e = useEtat(), l = e.aimes.map(id => PLATS.find(p => p.id === id)).filter(p => !!p).reverse(), ok = proposables(l, { ...e, refus: [] })
+  return <div className="mx-auto max-w-[1500px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
+    <h1 className="text-[clamp(44px,12vw,96px)]">Vos favoris</h1>
+    {ok.length > 0 && <div className="mt-6"><Bouton onClick={() => { modifier(s => ({ courses: [...s.courses, ...ok.filter(p => !s.courses.some(c => c.id === p.id)).map(p => ({ id: p.id, personnes: s.personnes }))] })); aller('/courses') }}><Icone nom="panier" t={22} />Tout mettre dans les courses</Bouton><p className="mt-2 text-doux">Ou touche le panier d’un plat pour n’ajouter que lui.</p></div>}
+    {ok.length ? <div className="mt-8"><Grille l={ok} detail={() => ({ panier: true })} /></div> : <><p className="mb-6 mt-4 max-w-prose text-lg text-doux">Touche le cœur d’un plat qui vous fait envie : il vous attendra ici.</p><Bouton onClick={() => aller('/')}>Découvrir des plats</Bouton></>}
+    {l.length > ok.length && <p className="mt-8 text-doux">{l.length - ok.length} autre(s) caché(s) par vos allergies, vos « jamais » ou votre matériel.</p>}
+  </div>
+}

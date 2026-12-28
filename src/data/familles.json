@@ -2,7 +2,7 @@
  "haricots": {
   "nom": "haricots (tous)",
   "emoji": "🫘",
-  "rayon": "Épicerie",
+  "rayon": "Conserves",
   "membres": [
    "haricots-rouges",
    "haricots-blancs",
@@ -15,7 +15,73 @@
   "rayon": "Viandes",
   "membres": [
    "cuisse-poulet",
-   "blanc-poulet"
+   "blanc-poulet",
+   "pilons-de-poulet",
+   "hauts-de-cuisse",
+   "poulet-entier",
+   "ailes-de-poulet"
+  ]
+ },
+ "boeuf": {
+  "nom": "bœuf (tous)",
+  "emoji": "🥩",
+  "rayon": "Viandes",
+  "membres": [
+   "boeuf-hache",
+   "steak",
+   "roti-de-boeuf",
+   "boeuf-a-braiser",
+   "carpaccio-de-boeuf",
+   "joue-de-boeuf",
+   "queue-de-boeuf"
+  ]
+ },
+ "porc": {
+  "nom": "porc (tous)",
+  "emoji": "🥩",
+  "rayon": "Viandes",
+  "membres": [
+   "cotes-de-porc",
+   "filet-mignon-de-porc",
+   "roti-de-porc",
+   "echine-de-porc",
+   "travers-de-porc",
+   "porc-hache",
+   "poitrine-de-porc",
+   "lardons",
+   "chorizo"
+  ]
+ },
+ "nouilles": {
+  "nom": "nouilles (toutes)",
+  "emoji": "🍜",
+  "rayon": "Féculents",
+  "membres": [
+   "nouilles-de-riz",
+   "nouilles-chinoises",
+   "udon",
+   "nouilles-instantanees"
+  ]
+ },
+ "lentilles": {
+  "nom": "lentilles (toutes)",
+  "emoji": "🍲",
+  "rayon": "Féculents",
+  "membres": [
+   "lentilles-vertes",
+   "lentilles-corail",
+   "lentilles-noires"
+  ]
+ },
+ "chocolat": {
+  "nom": "chocolat (tous)",
+  "emoji": "🍫",
+  "rayon": "Pâtisserie",
+  "membres": [
+   "chocolat-noir",
+   "chocolat-au-lait",
+   "chocolat-blanc",
+   "pepites-chocolat"
   ]
  }
 }

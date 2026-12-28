@@ -1,5 +1,5 @@
 import { useSyncExternalStore } from 'react'
-import { BASIQUES_DEFAUT } from './donnees'
+import { BASIQUES_DEFAUT, INGREDIENTS, baseDe } from './donnees'
 import type { Equipement, LigneIngredient, Unite } from './types'
 
 export interface Stock { q?: number; u?: Unite; date?: string }
@@ -7,10 +7,12 @@ export interface Etat {
   version: 1; pret: boolean
   stock: Record<string, Stock>; basiques: string[]
   equipement: Equipement[]; allergies: string[]; jamais: string[]
-  personnes: number; theme: 'auto' | 'clair' | 'sombre'
+  personnes: number; theme: 'auto' | 'clair' | 'sombre'; mouvement: boolean
+  aimes: string[]; refus: string[]
+  courses: { id: string; personnes: number }[]; deja: Record<string, boolean>; pris: string[]; ajouts: string[]
 }
 const CLE = 'kifrigo'
-const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto' }
+const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: [], courses: [], deja: {}, pris: [], ajouts: [] }
 function charger(): Etat { try { const b = localStorage.getItem(CLE); return b ? { ...DEFAUT, ...JSON.parse(b) } : DEFAUT } catch { return DEFAUT } }
 let etat = charger()
 const abonnes = new Set<() => void>()
@@ -24,7 +26,10 @@ if (typeof window !== 'undefined') window.addEventListener('storage', e => { if 
 const sabonner = (f: () => void) => { abonnes.add(f); return () => { abonnes.delete(f) } }
 export const useEtat = () => useSyncExternalStore(sabonner, () => etat)
 export const lireEtat = () => etat
-export const disponibles = (e: Etat) => new Set([...Object.keys(e.stock), ...e.basiques])
+export const disponibles = (e: Etat) => new Set([...Object.keys(e.stock), ...e.basiques].flatMap(i => [i, baseDe(i)]))
+/** Ce qui, dans le stock, correspond à l'ingrédient d'une recette (lui-même ou une variante). */
+export const cleStock = (stock: Record<string, Stock>, id: string) => stock[id] ? id : Object.keys(stock).find(k => INGREDIENTS[k]?.vaut === id)
+export const datesParBase = (stock: Record<string, Stock>) => { const d: Record<string, string> = {}; for (const [k, v] of Object.entries(stock)) { const b = baseDe(k); if (v.date && (!d[b] || v.date < d[b])) d[b] = v.date } return d }
 export const bascule = <T,>(l: T[], v: T) => l.includes(v) ? l.filter(x => x !== v) : [...l, v]
 export function basculerStock(id: string) {
   modifier(e => { const s = { ...e.stock }; if (s[id]) delete s[id]; else s[id] = {}; return { stock: s } })
@@ -33,10 +38,11 @@ export function basculerStock(id: string) {
 export function deduire(stock: Record<string, Stock>, utilises: LigneIngredient[], finis: string[]) {
   const s = { ...stock }
   for (const l of utilises) {
-    const x = s[l.id]
-    if (!x) continue
-    if (finis.includes(l.id)) { delete s[l.id]; continue }
-    if (x.q !== undefined && x.u === l.u) { const reste = +(x.q - l.q).toFixed(2); if (reste <= 0) delete s[l.id]; else s[l.id] = { ...x, q: reste } }
+    const cle = cleStock(s, l.id)
+    if (!cle) continue
+    const x = s[cle]
+    if (finis.includes(l.id)) { delete s[cle]; continue }
+    if (x.q !== undefined && x.u === l.u) { const reste = +(x.q - l.q).toFixed(2); if (reste <= 0) delete s[cle]; else s[cle] = { ...x, q: reste } }
   }
   return s
 }

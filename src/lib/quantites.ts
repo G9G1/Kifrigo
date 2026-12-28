@@ -54,7 +54,7 @@ export function nombre(q: number): string {
   const s = FRAC[String(r)]
   return s ? (e ? `${e} ${s}` : s) : entier(+q.toFixed(1))
 }
-const de = (mot: string) => /^[aeiouyhéèêœ]/i.test(mot) ? `d’${mot}` : `de ${mot}`
+const de = (mot: string) => /^[aeiouyhéèêœ]/i.test(mot) && !/^(haricot|hareng|homard|houmous|yaourt)/i.test(mot) ? `d’${mot}` : `de ${mot}`
 export function quantite(q: number, u: Unite): string {
   if (u === 'g') return q >= 1000 ? `${entier(+(q / 1000).toFixed(2))} kg` : `${q} g`
   if (u === 'ml') return q >= 1000 ? `${entier(+(q / 1000).toFixed(2))} l` : q >= 100 && q % 10 === 0 ? `${q / 10} cl` : `${q} ml`

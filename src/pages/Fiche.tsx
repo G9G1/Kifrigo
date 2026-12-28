@@ -1,49 +1,99 @@
-import { useState } from 'react'
-import { ALLERGENES, CUISSONS, EQUIPEMENTS, INGREDIENTS, allergenesDe, sansViande } from '../lib/donnees'
-import { disponibles, modifier, useEtat } from '../lib/etat'
-import { autorisee, manquants } from '../lib/filtres'
+import { useRef, useState } from 'react'
+import { motion, useScroll, useTransform } from 'motion/react'
+import { ALLERGENES, CUISSONS, EQUIPEMENTS, INGREDIENTS, PLATS, allergenesDe, court, platParId, sansViande } from '../lib/donnees'
+import { bascule, disponibles, modifier, useEtat } from '../lib/etat'
+import { autorisee, manquants, proposables } from '../lib/filtres'
 import { calculer, composer, duree, quantite, reste } from '../lib/quantites'
-import type { Recette } from '../lib/types'
-import { Bouton, Compteur, Photo, Rond } from '../ui/Commun'
+import type { Plat, Recette } from '../lib/types'
+import { Actions, Bouton, Carte, CoeurBouton, Compteur, Feuille, Rond, Roule, Visuel, useAvis } from '../ui/Commun'
+import { Explication, Phrase } from '../ui/Technique'
+import type { Technique } from '../lib/techniques'
 import { Icone } from '../ui/Icones'
-import { aller, retour } from '../ui/route'
+import { aller, mouvementActif, retour } from '../ui/route'
 
 export const nomEquip = (id: string) => EQUIPEMENTS.find(x => x.id === id)!.nom.toLowerCase()
+const Etiquette = ({ a }: { a: boolean }) => <span className={`flex shrink-0 items-center gap-1 whitespace-nowrap text-sm font-semibold ${a ? 'text-basilic' : 'text-alerte'}`}>{a && <Icone nom="coche" t={16} />}{a ? 'j’ai' : 'il manque'}</span>
+const titreTaille = (n: number) => n < 18 ? 'text-[clamp(46px,12.5vw,104px)]' : n < 30 ? 'text-[clamp(38px,10vw,88px)]' : 'text-[clamp(32px,8.4vw,72px)]'
+
 export function Fiche({ r }: { r: Recette }) {
-  const e = useEtat(), [video, setVideo] = useState(false)
-  const c = calculer(r, e.personnes), m = manquants(r, disponibles(e)), all = allergenesDe(r)
+  const e = useEtat(), p = platParId(r.id)!, c = calculer(r, e.personnes), m = manquants(r, disponibles(e)), all = allergenesDe(r)
+  const { scrollY } = useScroll(), bouge = mouvementActif(), y = useTransform(scrollY, [0, 700], [0, bouge ? 190 : 0]), avant = useRef(e.personnes)
+  const sens = e.personnes >= avant.current ? 1 : -1, [tech, setTech] = useState<Technique>(); avant.current = e.personnes
   const temps = [['Préparation', r.temps.preparation], ['Cuisson', r.temps.cuisson], ['Repos', r.temps.repos]].filter(t => t[1]) as [string, number][]
   return <article>
-    <div className="relative mx-auto max-w-5xl min-[900px]:px-[var(--marge)] min-[900px]:pt-8"><Photo r={r} grande charge="eager" className="aspect-[4/3] w-full min-[900px]:aspect-[21/9] min-[900px]:rounded-3xl" />
-      <Rond nom="retour" label="Retour" onClick={() => retour('/recettes')} className="absolute left-4 top-[calc(14px+env(safe-area-inset-top))] bg-carte min-[900px]:left-[calc(var(--marge)+16px)] min-[900px]:top-12" /></div>
-    <div className="mx-auto max-w-5xl px-[var(--marge)] pt-5">
-      <h1 className="text-[34px] font-extrabold min-[900px]:text-5xl">{r.nom}</h1>
-      <dl className="mt-4 flex flex-wrap gap-x-7 gap-y-3">{temps.map(([n, t]) => <div key={n}><dt className="text-sm text-doux">{n}</dt><dd className="font-titre text-xl font-bold">{duree(t)}</dd></div>)}<div><dt className="text-sm text-doux">Difficulté</dt><dd className="font-titre text-xl font-bold">{['Facile', 'Moyen', 'Exigeant'][r.difficulte - 1]}</dd></div></dl>
-      {!autorisee(r, e) && <p className="mt-4 rounded-xl bg-framboise-clair p-4 font-semibold text-framboise">Attention : cette recette ne respecte pas tes réglages (allergie, aliment exclu ou équipement).</p>}
-      <div className="mt-7 grid gap-9 min-[900px]:grid-cols-[1fr_1.1fr]">
+    <header className="relative h-[68svh] max-h-[820px] min-h-[430px] overflow-hidden text-white" style={{ background: r.teinte }}>
+      <motion.div style={{ y }} className="absolute inset-0"><Visuel p={p} taille={innerWidth > 700 ? 'immense' : 'grande'} charge="eager" className="h-full w-full" style={{ viewTransitionName: 'visuel' }} /></motion.div>
+      <div className="pointer-events-none absolute inset-0" style={{ background: `linear-gradient(to top, ${r.teinte} 4%, color-mix(in srgb, ${r.teinte} 70%, transparent) 32%, transparent 62%), linear-gradient(to bottom, rgb(0 0 0 / .4), transparent 24%)` }} />
+      <Haut p={p} />
+      <h1 className={`absolute inset-x-0 bottom-7 mx-auto max-w-[1300px] px-[var(--marge)] !leading-[.95] ${titreTaille(r.nom.length)}`}><span className="block max-w-[15ch]">{r.nom}</span></h1>
+    </header>
+    <dl className="text-white" style={{ background: r.teinte }}><div className="mx-auto flex max-w-[1300px] flex-wrap gap-x-9 gap-y-3 px-[var(--marge)] pb-7">{temps.map(([n, t]) => <div key={n}><dt className="text-sm opacity-85">{n}</dt><dd className="chiffre text-2xl">{duree(t)}</dd></div>)}<div><dt className="text-sm opacity-85">Difficulté</dt><dd className="chiffre text-2xl">{['Facile', 'Moyen', 'Exigeant'][r.difficulte - 1]}</dd></div></div></dl>
+    <div className="mx-auto max-w-[1300px] px-[var(--marge)]">
+      {!autorisee(p, e) && <p className="mt-6 rounded-[20px] bg-alerte-clair p-4 font-semibold text-alerte">Attention : cette recette ne respecte pas tes réglages (allergie, aliment exclu ou équipement).</p>}
+      <div className="grid gap-12 pt-8 min-[900px]:grid-cols-[1fr_1.15fr] min-[900px]:gap-20 min-[900px]:pt-14">
         <section>
-          <div className="rounded-2xl bg-email p-4"><div className="flex flex-wrap items-center justify-between gap-2"><h2 className="text-xl font-bold">Ingrédients</h2><Compteur n={e.personnes} changer={p => modifier(() => ({ personnes: p }))} unite="personne" /></div>
-            <ul className="mt-3 divide-y divide-trait rounded-xl bg-carte">{c.ingredients.map(i => { const x = INGREDIENTS[i.id], a = !m.includes(i.id); return <li key={i.id} className="flex min-h-12 items-center gap-3 px-3 py-2"><span aria-hidden="true" className="text-xl">{x.emoji}</span><span className="flex-1"><strong data-q={i.id}>{quantite(i.q, i.u)}</strong>{reste(i)}</span><span className={`flex items-center gap-1 whitespace-nowrap rounded-full px-2.5 py-1 text-sm font-semibold ${a ? 'bg-feuille-clair text-feuille' : 'bg-framboise-clair text-framboise'}`}>{a && <Icone nom="coche" t={15} />}{a ? 'j’ai' : 'il manque'}</span></li> })}</ul>
-          </div>
-          {c.moule && <p className="mt-4"><strong>Moule :</strong> {c.moule}.</p>}
+          <h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2>
+          <div className="mt-4"><Compteur n={e.personnes} changer={n => modifier(() => ({ personnes: n }))} unite="personne" /></div>
+          <div className="mt-5"><Actions p={p} /></div>
+          <ul className="mt-4 divide-y divide-trait">{c.ingredients.map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none">{INGREDIENTS[i.id].emoji}</span><span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}</span><Etiquette a={!m.includes(i.id)} /></li>)}</ul>
+          {c.moule && <p className="mt-5"><strong>Moule :</strong> {c.moule}.</p>}
           {c.notes.map(n => <p key={n} className="mt-2 text-doux">{n}</p>)}
-          <p className="mt-4"><strong>Allergènes :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : 'aucun parmi les 14 principaux'}. <span className="text-doux">Vérifie les étiquettes.</span></p>
+          <p className="mt-5"><strong>Allergènes :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : 'aucun parmi les 14 principaux'}. <span className="text-doux">Vérifie les étiquettes.</span></p>
           <p className="mt-2"><strong>Matériel :</strong> {r.equipement.map(g => g.map(nomEquip).join(' ou ')).join(', ') || 'aucun appareil'} <span className="text-doux">({r.cuissons.map(k => CUISSONS[k].toLowerCase()).join(', ')})</span></p>
           {sansViande(r) && r.ingredients.some(i => i.id === 'parmesan') && <p className="mt-2 text-doux">Sans viande, mais le parmesan contient de la présure animale. Pour un repas végétarien, prends un fromage dur végétarien.</p>}
         </section>
         <section>
-          <h2 className="text-2xl font-bold">Étapes</h2>
-          <ol className="mt-3 space-y-5">{r.etapes.map((s, k) => <li key={k} className="grid grid-cols-[34px_1fr] gap-2"><span className="font-titre text-2xl font-extrabold text-email-fonce">{k + 1}</span><div><h3 className="text-lg font-bold">{s.titre}{s.minuteur && <span className="ml-2 whitespace-nowrap font-sans text-sm font-semibold text-doux">{duree(Math.round(s.minuteur / 60 * 10) / 10)}</span>}</h3><p className="mt-0.5 leading-relaxed">{composer(s.texte, c.ingredients).map((t, j) => t.fort ? <strong key={j}>{t.texte}</strong> : t.texte)}</p></div></li>)}</ol>
-          {r.securite && <p className="mt-6 rounded-xl bg-framboise-clair p-4"><strong className="text-framboise">Sécurité.</strong> {r.securite}</p>}
-          {r.conseil && <p className="mt-4 rounded-xl bg-carte p-4"><strong>Bon à savoir.</strong> {r.conseil}</p>}
+          <h2 className="text-[34px] min-[900px]:text-5xl">Comment faire</h2>
+          <ol className="mt-5 space-y-7">{r.etapes.map((s, k) => <li key={k} className="grid grid-cols-[46px_1fr]"><span className="chiffre text-[40px] leading-[.9] text-tomate">{k + 1}</span><div><h3 className="text-[21px]">{s.titre}{s.minuteur && <span className="ml-2 whitespace-nowrap font-sans text-sm font-semibold tracking-normal text-doux">{duree(Math.round(s.minuteur / 60 * 10) / 10)}</span>}</h3><p className="mt-1.5 text-[17px] leading-relaxed"><Phrase morceaux={composer(s.texte, c.ingredients)} ouvrir={setTech} /></p>{s.autrement && <p className="mt-2 text-doux"><strong className="text-encre">Ou {s.autrement.nom.toLowerCase()}.</strong> <Phrase morceaux={composer(s.autrement.texte, c.ingredients)} ouvrir={setTech} /></p>}</div></li>)}</ol>
+          {r.securite && <p className="mt-8 rounded-[20px] bg-alerte-clair p-5"><strong className="text-alerte">Sécurité.</strong> {r.securite}</p>}
+          {r.conseil && <p className="mt-3 rounded-[20px] bg-surface p-5"><strong>Bon à savoir.</strong> {r.conseil}</p>}
         </section>
       </div>
-      {r.tiktok && <section className="mt-10"><h2 className="text-2xl font-bold">Le rendu en vidéo</h2><p className="mt-1 text-doux">Une version de @{r.tiktok.auteur} sur TikTok. Ses quantités peuvent être différentes : suis celles de Kifrigo.</p>
-        {video ? <iframe title={`Vidéo TikTok : ${r.nom}`} src={`https://www.tiktok.com/player/v1/${r.tiktok.id}?rel=0&autoplay=1&description=0`} allow="autoplay; fullscreen; encrypted-media" allowFullScreen className="mt-4 aspect-[9/16] w-full max-w-[340px] rounded-2xl bg-black" />
-          : <button onClick={() => setVideo(true)} className="relative mt-4 block w-full max-w-[340px] overflow-hidden rounded-2xl"><Photo r={r} className="aspect-[4/5] w-full brightness-[.55]" /><span className="absolute inset-0 grid place-content-center justify-items-center gap-3 p-6 font-semibold text-white"><span className="grid size-16 place-items-center rounded-full bg-beurre text-[#23213a]"><Icone nom="lecture" t={30} /></span>Lire la vidéo TikTok</span></button>}
-        <p className="mt-2 text-sm text-doux">{video ? <a className="underline" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/@${r.tiktok.auteur}/video/${r.tiktok.id}`}>Ouvrir dans TikTok</a> : 'Rien n’est chargé depuis TikTok avant que tu lances la vidéo. Il faut une connexion.'}</p></section>}
-      <footer className="mt-10 border-t border-trait pt-4 text-sm leading-relaxed text-doux"><p>Photo : <a className="underline" target="_blank" rel="noreferrer" href={r.photo.page}>{r.photo.auteur}</a>, {r.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={r.photo.licenceUrl}>{r.photo.licence}</a>, recadrée.</p><p className="mt-1">Proportions comparées avec : {r.sources.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}.</p></footer>
+      {r.tiktok && <section className="mt-16 grid items-center gap-7 min-[900px]:grid-cols-[340px_1fr] min-[900px]:gap-16"><Lecteur p={p} /><div className="min-[900px]:order-last"><h2 className="text-[34px] min-[900px]:text-6xl">Regarde le geste en vidéo</h2><p className="mt-3 max-w-prose text-doux">Une version de @{r.tiktok.auteur} sur TikTok. Ses quantités peuvent être différentes : suis celles de Kifrigo.</p></div></section>}
+      <MemeEsprit p={p} />
+      <footer className="mt-14 text-sm leading-relaxed text-doux"><p>Photo : <a className="underline" target="_blank" rel="noreferrer" href={r.photo.page}>{r.photo.auteur}</a>, {r.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={r.photo.licenceUrl}>{r.photo.licence}</a>, recadrée.</p><p className="mt-1">Proportions comparées avec : {r.sources.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}.</p></footer>
     </div>
-    <div className="pointer-events-none fixed inset-x-0 bottom-[calc(var(--nav)+12px)] z-20 flex justify-center px-5 min-[900px]:pl-[124px]"><Bouton onClick={() => aller(`/cuisiner/${r.id}`)} className="pointer-events-auto w-full max-w-md !min-h-14 text-lg shadow-[0_10px_24px_-8px_rgb(20_20_50/.5)]">Cuisiner pour {e.personnes}</Bouton></div>
+    <div className="pointer-events-none fixed inset-x-0 bottom-[calc(var(--nav)+8px)] z-20 flex justify-center px-5 min-[1200px]:bottom-3 min-[1200px]:justify-end"><Bouton onClick={() => aller(`/cuisiner/${r.id}`)} className="pointer-events-auto !min-h-15 w-full max-w-md text-lg min-[1200px]:max-w-[300px] shadow-[0_12px_30px_-10px_rgb(30_0_0/.6)]">Cuisiner pour {e.personnes}</Bouton></div>
+    <Feuille titre={tech?.nom ?? ''} ouvert={!!tech} fermer={() => setTech(undefined)}>{tech && <Explication t={tech} titre={false} />}</Feuille>
   </article>
+}
+function Haut({ p }: { p: Plat }) {
+  const avis = useAvis(), refuse = useEtat().refus.includes(p.id)
+  const non = () => { modifier(s => ({ refus: [...s.refus, p.id], aimes: s.aimes.filter(a => a !== p.id) })); avis('D’accord, je ne le propose plus', () => modifier(s => ({ refus: s.refus.filter(a => a !== p.id) }))); retour('/') }
+  return <div className="absolute inset-x-0 top-0 z-10 flex items-center gap-2 px-[var(--marge)] pt-[calc(14px+env(safe-area-inset-top))]"><Rond nom="retour" label="Retour" onClick={() => retour('/recettes')} className="mr-auto bg-black/45 text-white" />
+    {refuse ? <button onClick={() => modifier(s => ({ refus: bascule(s.refus, p.id) }))} className="min-h-12 rounded-full bg-black/45 px-4 font-semibold text-white">Proposer à nouveau</button> : <button onClick={non} className="inline-flex min-h-12 items-center gap-1.5 rounded-full bg-black/45 px-4 font-semibold text-white"><Icone nom="croix" t={18} />Non, pas ça</button>}<CoeurBouton id={p.id} nom={p.nom} className="!size-12" /></div>
+}
+// Une première vidéo lancée vaut accord : les suivantes démarrent seules pendant la visite.
+let accord = false
+function Lecteur({ p }: { p: Plat }) {
+  const [lit, setLit] = useState(accord), t = p.tiktok!
+  return <div className="w-full max-w-[340px] justify-self-center">
+    <div className="relative aspect-[9/16] w-full overflow-hidden rounded-[26px] bg-black">
+      {lit ? <iframe title={`Vidéo TikTok : ${p.nom}`} src={`https://www.tiktok.com/player/v1/${t.id}?rel=0&autoplay=1&description=1`} allow="autoplay; fullscreen; encrypted-media" allowFullScreen className="absolute inset-0 h-full w-full" />
+        : <button onClick={() => { accord = true; setLit(true) }} className="absolute inset-0 text-white"><Visuel p={p} className="h-full w-full brightness-[.72]" /><span className="absolute inset-0 grid place-content-center justify-items-center gap-4 p-6 text-lg font-bold"><motion.span animate={mouvementActif() ? { scale: [1, 1.12, 1] } : {}} transition={{ repeat: Infinity, duration: 1.8 }} className="grid size-20 place-items-center rounded-full bg-white pl-1 text-[#1d1420]"><Icone nom="lecture" t={36} plein /></motion.span>Lire la vidéo</span></button>}
+    </div>
+    <p className="mt-3 text-center text-sm text-doux">{lit ? <a className="font-semibold text-encre underline" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/@${t.auteur}/video/${t.id}`}>Ouvrir dans TikTok</a> : 'La vidéo vient de TikTok. Il faut une connexion.'}</p></div>
+}
+/** Recette d'un créateur : la vidéo d'abord, les ingrédients à côté. */
+export function PageVideo({ p }: { p: Plat }) {
+  const e = useEtat(), m = manquants(p, disponibles(e)), all = allergenesDe(p)
+  return <article>
+    <header className="relative overflow-hidden text-white" style={{ background: p.teinte }}>
+      <Haut p={p} />
+      <div className="mx-auto grid max-w-[1300px] items-center gap-6 px-[var(--marge)] pb-9 pt-[calc(80px+env(safe-area-inset-top))] min-[900px]:grid-cols-[1fr_340px] min-[900px]:gap-16 min-[900px]:pb-16 min-[900px]:pt-28">
+        <div><h1 className={`!leading-[.95] ${titreTaille(p.nom.length)}`}>{p.nom}</h1><p className="mt-4 text-lg">La recette de <a className="font-bold underline" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/@${p.tiktok!.auteur}/video/${p.id}`}>@{p.tiktok!.auteur}</a></p></div>
+        <div className="[&_.text-doux]:text-white/85 [&_.text-encre]:text-white"><Lecteur p={p} /></div>
+      </div></header>
+    <div className="mx-auto max-w-[1300px] px-[var(--marge)]">
+      {!autorisee(p, e) && <p className="mt-6 rounded-[20px] bg-alerte-clair p-4 font-semibold text-alerte">Attention : cette recette ne respecte pas tes réglages (allergie, aliment exclu ou équipement).</p>}
+      <section className="pt-9"><h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2><p className="mt-2 max-w-prose text-doux">Les quantités sont dans la vidéo ou sa description sur TikTok.</p><div className="mt-5"><Actions p={p} /></div>
+        <ul className="mt-4 grid gap-x-12 min-[700px]:grid-cols-2">{p.ingredients.map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 border-b border-trait py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none">{INGREDIENTS[i.id].emoji}</span><span className="block flex-1 text-[17px] first-letter:uppercase">{court(i.id)}</span><Etiquette a={!m.includes(i.id)} /></li>)}</ul>
+        <p className="mt-6 max-w-prose rounded-[20px] bg-surface p-5"><strong>Allergènes repérés :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : 'aucun'}. Cette liste vient de la description de la vidéo et peut être incomplète. En cas d’allergie, vérifie chaque ingrédient avant de cuisiner.</p></section>
+      <MemeEsprit p={p} />
+    </div>
+  </article>
+}
+function MemeEsprit({ p }: { p: Plat }) {
+  const e = useEtat(), l = proposables(PLATS, e).filter(x => x.id !== p.id && x.type === p.type).map(x => ({ x, n: x.principal.filter(i => p.principal.includes(i)).length })).filter(x => x.n).sort((a, b) => b.n - a.n || Number(!!b.x.recette) - Number(!!a.x.recette)).slice(0, 4)
+  return l.length ? <section className="mt-16"><h2 className="mb-5 text-[30px] min-[900px]:text-5xl">Dans le même esprit</h2><div className="grid grid-cols-2 gap-x-3.5 gap-y-7 min-[800px]:grid-cols-4 min-[900px]:gap-x-6">{l.map(({ x }) => <Carte key={x.id} p={x} />)}</div></section> : null
 }

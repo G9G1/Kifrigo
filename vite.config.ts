@@ -10,9 +10,9 @@ export default defineConfig({
     includeAssets: ['icone.svg', 'apple-touch-icon.png'],
     manifest: {
       name: 'Kifrigo', short_name: 'Kifrigo', lang: 'fr', dir: 'ltr',
-      description: 'Des recettes réalisables avec ce que tu as dans la cuisine.',
+      description: 'Des plats autour de ce que vous aimez, avec ce que vous avez.',
       start_url: './', scope: './', display: 'standalone',
-      background_color: '#a9d3df', theme_color: '#a9d3df', categories: ['food', 'lifestyle'],
+      background_color: '#ffc61a', theme_color: '#ffc61a', categories: ['food', 'lifestyle'],
       icons: [
         { src: 'icone-192.png', sizes: '192x192', type: 'image/png' },
         { src: 'icone-512.png', sizes: '512x512', type: 'image/png' },

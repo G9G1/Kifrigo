@@ -3,7 +3,9 @@ import type { Unite } from './types'
 export const normaliser = (s: string) => s.toLowerCase().replace(/œ/g, 'oe').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’']/g, "'").replace(/\s+/g, ' ').trim()
 const sing = (s: string) => s.split(' ').map(m => m.length > 3 ? m.replace(/[sx]$/, '') : m).join(' ')
 const index = new Map<string, string>()
-for (const [id, i] of Object.entries(INGREDIENTS)) for (const n of [i.nom, i.pluriel, ...i.synonymes]) { const k = normaliser(n); if (!index.has(k)) index.set(k, id); if (!index.has(sing(k))) index.set(sing(k), id) }
+const noter = (choisir: (i: (typeof INGREDIENTS)[string]) => string[]) => { for (const [id, i] of Object.entries(INGREDIENTS)) for (const n of choisir(i)) { const k = normaliser(n); if (!index.has(k)) index.set(k, id); if (!index.has(sing(k))) index.set(sing(k), id) } }
+// Les vrais noms d'abord, les synonymes ensuite.
+noter(i => [i.court ?? i.nom, i.nom, i.pluriel]); noter(i => i.synonymes)
 export interface Detecte { brut: string; id?: string; q?: number; u?: Unite; incertain?: boolean }
 export function lireListe(texte: string): Detecte[] {
   return texte.split(/[\n,;•]+| et /).map(s => s.trim()).filter(Boolean).map(brut => {

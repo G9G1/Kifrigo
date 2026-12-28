@@ -10,3 +10,6 @@ Application web installable qui propose des recettes réalisables avec ce qu'il 
 Chaque envoi sur `main` est validé, testé puis publié sur GitHub Pages.
 
 Les recettes sont dans `src/data/recettes.json`, avec leurs sources. Les photos viennent de Wikimedia Commons, créditées dans chaque fiche. Les vidéos sont lues par le lecteur officiel de TikTok.
+
+- `src/data/videos.json` est produit par `scripts/videos.py`, `ingredients.json` par `scripts/catalogue.py` et les dessins des étapes sont associés par `scripts/scenes.py`.
+- Les techniques expliquées sont dans `src/lib/techniques.ts`, la liste de courses dans `src/lib/courses.ts`.

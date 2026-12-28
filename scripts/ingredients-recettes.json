@@ -1,0 +1,622 @@
+{
+ "pates": {
+  "nom": "pâtes",
+  "pluriel": "pâtes",
+  "emoji": "🍝",
+  "rayon": "Épicerie",
+  "allergenes": [
+   "gluten"
+  ],
+  "synonymes": [
+   "spaghetti",
+   "spaghettis",
+   "coquillettes",
+   "penne",
+   "macaroni",
+   "tagliatelles",
+   "fusilli",
+   "pate"
+  ]
+ },
+ "riz": {
+  "nom": "riz",
+  "pluriel": "riz",
+  "emoji": "🍚",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "riz basmati",
+   "riz long"
+  ]
+ },
+ "riz-risotto": {
+  "nom": "riz à risotto",
+  "pluriel": "riz à risotto",
+  "emoji": "🍚",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "arborio",
+   "carnaroli",
+   "riz rond"
+  ]
+ },
+ "haricots-rouges": {
+  "nom": "haricots rouges",
+  "pluriel": "haricots rouges",
+  "emoji": "🫘",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "haricot rouge"
+  ]
+ },
+ "haricots-blancs": {
+  "nom": "haricots blancs",
+  "pluriel": "haricots blancs",
+  "emoji": "🫘",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "haricot blanc",
+   "cannellini"
+  ]
+ },
+ "haricots-verts": {
+  "nom": "haricots verts",
+  "pluriel": "haricots verts",
+  "emoji": "🫛",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": [
+   "haricot vert"
+  ]
+ },
+ "tomates-concassees": {
+  "nom": "tomates concassées",
+  "pluriel": "tomates concassées",
+  "emoji": "🥫",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "tomate concassee",
+   "pulpe de tomate",
+   "tomates pelees",
+   "tomates en boite"
+  ]
+ },
+ "concentre-tomate": {
+  "nom": "concentré de tomates",
+  "pluriel": "concentré de tomates",
+  "emoji": "🥫",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "concentre de tomate"
+  ]
+ },
+ "lait-coco": {
+  "nom": "lait de coco",
+  "pluriel": "lait de coco",
+  "emoji": "🥥",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "bouillon": {
+  "nom": "bouillon",
+  "pluriel": "bouillon",
+  "emoji": "🍲",
+  "rayon": "Épicerie",
+  "allergenes": [
+   "celeri"
+  ],
+  "synonymes": [
+   "bouillon cube",
+   "cube de bouillon"
+  ]
+ },
+ "compote": {
+  "nom": "compote de pommes",
+  "pluriel": "compote de pommes",
+  "emoji": "🍏",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "compote"
+  ]
+ },
+ "farine": {
+  "nom": "farine",
+  "pluriel": "farine",
+  "emoji": "🌾",
+  "rayon": "Épicerie",
+  "allergenes": [
+   "gluten"
+  ],
+  "synonymes": []
+ },
+ "sucre": {
+  "nom": "sucre",
+  "pluriel": "sucre",
+  "emoji": "🍬",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "sucre blanc",
+   "sucre en poudre"
+  ]
+ },
+ "sucre-roux": {
+  "nom": "sucre roux",
+  "pluriel": "sucre roux",
+  "emoji": "🟤",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "cassonade",
+   "vergeoise"
+  ]
+ },
+ "sucre-vanille": {
+  "nom": "sachet de sucre vanillé",
+  "pluriel": "sachets de sucre vanillé",
+  "emoji": "🍦",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "sucre vanille"
+  ],
+  "court": "sucre vanillé"
+ },
+ "levure-chimique": {
+  "nom": "levure chimique",
+  "pluriel": "levure chimique",
+  "emoji": "🧂",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "levure"
+  ]
+ },
+ "chocolat-noir": {
+  "nom": "chocolat noir",
+  "pluriel": "chocolat noir",
+  "emoji": "🍫",
+  "rayon": "Épicerie",
+  "allergenes": [
+   "lait",
+   "soja"
+  ],
+  "synonymes": [
+   "chocolat"
+  ]
+ },
+ "pepites-chocolat": {
+  "nom": "pépites de chocolat",
+  "pluriel": "pépites de chocolat",
+  "emoji": "🍫",
+  "rayon": "Épicerie",
+  "allergenes": [
+   "lait",
+   "soja"
+  ],
+  "synonymes": [
+   "pepites"
+  ]
+ },
+ "cacao": {
+  "nom": "cacao en poudre",
+  "pluriel": "cacao en poudre",
+  "emoji": "☕",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "cacao"
+  ]
+ },
+ "cafe": {
+  "nom": "café fort",
+  "pluriel": "café fort",
+  "emoji": "☕",
+  "rayon": "Épicerie",
+  "allergenes": [],
+  "synonymes": [
+   "cafe"
+  ]
+ },
+ "biscuits-cuillere": {
+  "nom": "biscuit à la cuillère",
+  "pluriel": "biscuits à la cuillère",
+  "emoji": "🍪",
+  "rayon": "Épicerie",
+  "allergenes": [
+   "gluten",
+   "oeufs"
+  ],
+  "synonymes": [
+   "boudoirs"
+  ]
+ },
+ "oignon": {
+  "nom": "oignon",
+  "pluriel": "oignons",
+  "emoji": "🧅",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "ail": {
+  "nom": "gousse d’ail",
+  "pluriel": "gousses d’ail",
+  "emoji": "🧄",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": [
+   "ail"
+  ],
+  "court": "ail"
+ },
+ "carotte": {
+  "nom": "carotte",
+  "pluriel": "carottes",
+  "emoji": "🥕",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "celeri": {
+  "nom": "branche de céleri",
+  "pluriel": "branches de céleri",
+  "emoji": "🌿",
+  "rayon": "Légumes",
+  "allergenes": [
+   "celeri"
+  ],
+  "synonymes": [
+   "celeri"
+  ],
+  "court": "céleri"
+ },
+ "pomme-de-terre": {
+  "nom": "pommes de terre",
+  "pluriel": "pommes de terre",
+  "emoji": "🥔",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": [
+   "pomme de terre",
+   "patates",
+   "patate"
+  ]
+ },
+ "courgette": {
+  "nom": "courgette",
+  "pluriel": "courgettes",
+  "emoji": "🥒",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "aubergine": {
+  "nom": "aubergine",
+  "pluriel": "aubergines",
+  "emoji": "🍆",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "poivron": {
+  "nom": "poivron",
+  "pluriel": "poivrons",
+  "emoji": "🫑",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "tomate": {
+  "nom": "tomate",
+  "pluriel": "tomates",
+  "emoji": "🍅",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "champignon": {
+  "nom": "champignons",
+  "pluriel": "champignons",
+  "emoji": "🍄",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": [
+   "champignon",
+   "champignons de paris"
+  ]
+ },
+ "gingembre": {
+  "nom": "gingembre râpé",
+  "pluriel": "gingembre râpé",
+  "emoji": "🫚",
+  "rayon": "Légumes",
+  "allergenes": [],
+  "synonymes": [
+   "gingembre"
+  ]
+ },
+ "pomme": {
+  "nom": "pomme",
+  "pluriel": "pommes",
+  "emoji": "🍎",
+  "rayon": "Fruits",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "boeuf-hache": {
+  "nom": "bœuf haché",
+  "pluriel": "bœuf haché",
+  "emoji": "🥩",
+  "rayon": "Viandes",
+  "allergenes": [],
+  "synonymes": [
+   "viande hachee",
+   "steak hache",
+   "boeuf",
+   "steaks haches"
+  ],
+  "viande": true
+ },
+ "lardons": {
+  "nom": "lardons fumés",
+  "pluriel": "lardons fumés",
+  "emoji": "🥓",
+  "rayon": "Viandes",
+  "allergenes": [],
+  "synonymes": [
+   "lardons",
+   "lardon",
+   "bacon",
+   "poitrine fumee"
+  ],
+  "viande": true,
+  "porc": true
+ },
+ "cuisse-poulet": {
+  "nom": "cuisse de poulet",
+  "pluriel": "cuisses de poulet",
+  "emoji": "🍗",
+  "rayon": "Viandes",
+  "allergenes": [],
+  "synonymes": [],
+  "viande": true
+ },
+ "blanc-poulet": {
+  "nom": "blancs de poulet",
+  "pluriel": "blancs de poulet",
+  "emoji": "🍗",
+  "rayon": "Viandes",
+  "allergenes": [],
+  "synonymes": [
+   "poulet",
+   "blanc de poulet",
+   "escalope de poulet",
+   "filet de poulet"
+  ],
+  "viande": true
+ },
+ "oeuf": {
+  "nom": "œuf",
+  "pluriel": "œufs",
+  "emoji": "🥚",
+  "rayon": "Frais",
+  "allergenes": [
+   "oeufs"
+  ],
+  "synonymes": [
+   "oeufs"
+  ]
+ },
+ "lait": {
+  "nom": "lait",
+  "pluriel": "lait",
+  "emoji": "🥛",
+  "rayon": "Frais",
+  "allergenes": [
+   "lait"
+  ],
+  "synonymes": []
+ },
+ "creme": {
+  "nom": "crème liquide entière",
+  "pluriel": "crème liquide entière",
+  "emoji": "🥛",
+  "rayon": "Frais",
+  "allergenes": [
+   "lait"
+  ],
+  "synonymes": [
+   "creme",
+   "creme fraiche",
+   "creme liquide"
+  ]
+ },
+ "beurre": {
+  "nom": "beurre",
+  "pluriel": "beurre",
+  "emoji": "🧈",
+  "rayon": "Frais",
+  "allergenes": [
+   "lait"
+  ],
+  "synonymes": []
+ },
+ "parmesan": {
+  "nom": "parmesan",
+  "pluriel": "parmesan",
+  "emoji": "🧀",
+  "rayon": "Frais",
+  "allergenes": [
+   "lait"
+  ],
+  "synonymes": []
+ },
+ "fromage-rape": {
+  "nom": "fromage râpé",
+  "pluriel": "fromage râpé",
+  "emoji": "🧀",
+  "rayon": "Frais",
+  "allergenes": [
+   "lait"
+  ],
+  "synonymes": [
+   "gruyere",
+   "emmental",
+   "gruyere rape",
+   "emmental rape"
+  ]
+ },
+ "mascarpone": {
+  "nom": "mascarpone",
+  "pluriel": "mascarpone",
+  "emoji": "🍶",
+  "rayon": "Frais",
+  "allergenes": [
+   "lait"
+  ],
+  "synonymes": []
+ },
+ "yaourt": {
+  "nom": "yaourt nature",
+  "pluriel": "yaourt nature",
+  "emoji": "🥣",
+  "rayon": "Frais",
+  "allergenes": [
+   "lait"
+  ],
+  "synonymes": [
+   "yaourt",
+   "yaourts"
+  ]
+ },
+ "pate-brisee": {
+  "nom": "pâte brisée",
+  "pluriel": "pâtes brisées",
+  "emoji": "🥧",
+  "rayon": "Frais",
+  "allergenes": [
+   "gluten",
+   "lait"
+  ],
+  "synonymes": [
+   "pate a tarte"
+  ],
+  "court": "pâte brisée"
+ },
+ "sel": {
+  "nom": "sel",
+  "pluriel": "sel",
+  "emoji": "🧂",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "poivre": {
+  "nom": "poivre",
+  "pluriel": "poivre",
+  "emoji": "⚫",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "huile-olive": {
+  "nom": "huile d’olive",
+  "pluriel": "huile d’olive",
+  "emoji": "🫒",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": [
+   "huile"
+  ]
+ },
+ "huile-neutre": {
+  "nom": "huile de tournesol",
+  "pluriel": "huile de tournesol",
+  "emoji": "🌻",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": [
+   "huile neutre",
+   "huile tournesol",
+   "huile de colza"
+  ]
+ },
+ "muscade": {
+  "nom": "muscade",
+  "pluriel": "muscade",
+  "emoji": "🌰",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": [
+   "noix de muscade"
+  ]
+ },
+ "cumin": {
+  "nom": "cumin",
+  "pluriel": "cumin",
+  "emoji": "🟠",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "paprika": {
+  "nom": "paprika",
+  "pluriel": "paprika",
+  "emoji": "🔴",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": []
+ },
+ "piment": {
+  "nom": "piment en poudre",
+  "pluriel": "piment en poudre",
+  "emoji": "🌶️",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": [
+   "piment",
+   "piment d'espelette"
+  ]
+ },
+ "curry": {
+  "nom": "curry en poudre",
+  "pluriel": "curry en poudre",
+  "emoji": "🟡",
+  "rayon": "Condiments",
+  "allergenes": [
+   "moutarde"
+  ],
+  "synonymes": [
+   "curry"
+  ]
+ },
+ "thym": {
+  "nom": "thym",
+  "pluriel": "thym",
+  "emoji": "🌿",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": [
+   "herbes de provence"
+  ]
+ },
+ "laurier": {
+  "nom": "feuille de laurier",
+  "pluriel": "feuilles de laurier",
+  "emoji": "🍃",
+  "rayon": "Condiments",
+  "allergenes": [],
+  "synonymes": [
+   "laurier"
+  ],
+  "court": "laurier"
+ }
+}
