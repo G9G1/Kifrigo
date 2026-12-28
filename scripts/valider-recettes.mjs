@@ -1,0 +1,61 @@
+// Contrôle les recettes avant chaque mise en ligne. Une seule erreur bloque la publication.
+import fs from 'node:fs'
+const lire = f => JSON.parse(fs.readFileSync(new URL('../src/data/' + f, import.meta.url), 'utf8'))
+const recettes = lire('recettes.json'), ing = lire('ingredients.json'), familles = lire('familles.json')
+const erreurs = [], err = (r, m) => erreurs.push(`${r.id ?? r} : ${m}`)
+const UNITES = ['g', 'ml', 'piece', 'cs', 'cc', 'pincee']
+const ALLERGENES = ['gluten','lait','oeufs','celeri','fruits-a-coque','soja','moutarde','poisson','crustaces','arachide','sesame','sulfites','mollusques','lupin']
+const ATTENDUS = { gluten: ['pates','farine','pate-brisee','biscuits-cuillere'], lait: ['lait','creme','beurre','parmesan','fromage-rape','mascarpone','yaourt','pate-brisee'], oeufs: ['oeuf','biscuits-cuillere'], celeri: ['celeri','bouillon'] }
+const EQUIP = ['plaques','four','micro-ondes','airfryer','batteur','robot-patissier','robot-multifonction','mixeur-plongeant','blender','balance']
+const GESTES = ['couper','melanger','bouillir','poele','four','repos']
+for (const [a, ids] of Object.entries(ATTENDUS)) for (const id of ids) if (!ing[id]?.allergenes.includes(a)) err(id, `allergène ${a} manquant`)
+for (const [id, i] of Object.entries(ing)) for (const a of i.allergenes) if (!ALLERGENES.includes(a)) err(id, `allergène inconnu ${a}`)
+for (const [id, f] of Object.entries(familles)) for (const m of f.membres) if (!ing[m]) err(id, `membre inconnu ${m}`)
+// repères par personne pour un plat principal
+const REPERES = { pates: [80, 100], riz: [60, 80], 'riz-risotto': [60, 80], 'boeuf-hache': [120, 150], 'blanc-poulet': [120, 150] }
+const vus = new Set(), photos = new Set()
+for (const r of recettes) {
+  if (vus.has(r.id)) err(r, 'identifiant en double'); vus.add(r.id)
+  if (!['plat','dessert','gouter'].includes(r.type)) err(r, 'type inconnu')
+  if (!(r.portions > 0)) err(r, 'portions absentes')
+  const ids = r.ingredients.map(i => i.id)
+  if (new Set(ids).size !== ids.length) err(r, 'ingrédient en double')
+  for (const i of r.ingredients) {
+    if (!ing[i.id]) err(r, `ingrédient inconnu ${i.id}`)
+    if (!(i.q > 0)) err(r, `quantité absente pour ${i.id}`)
+    if (!UNITES.includes(i.u)) err(r, `unité inconnue pour ${i.id}`)
+    const rep = REPERES[i.id]
+    if (r.type === 'plat' && rep) { const p = i.q / r.portions; if ((p < rep[0] || p > rep[1]) && !r.ecarts?.[i.id]) err(r, `${i.id} : ${p} par personne, hors repère ${rep.join('-')} sans justification`) }
+  }
+  const cites = new Set()
+  let prechauffe = null
+  for (const [n, e] of r.etapes.entries()) {
+    for (const m of e.texte.matchAll(/\{([a-z-]+)(:nom)?\}/g)) { if (!ids.includes(m[1])) err(r, `étape ${n + 1} : ${m[1]} n'est pas dans la liste`); if (!m[2]) { if (cites.has(m[1])) err(r, `${m[1]} : quantité annoncée deux fois`); cites.add(m[1]) } }
+    if (!GESTES.includes(e.geste)) err(r, `étape ${n + 1} : geste inconnu`)
+    if (e.minuteur !== undefined && !(e.minuteur >= 30 && e.minuteur <= 12 * 3600)) err(r, `étape ${n + 1} : durée invraisemblable`)
+    if (e.minuteur && !e.nomMinuteur) err(r, `étape ${n + 1} : minuteur sans nom`)
+    if (e.four !== undefined && !(e.four >= 100 && e.four <= 250)) err(r, `étape ${n + 1} : température invraisemblable`)
+    if (e.geste === 'four') { if (!e.minuteur) prechauffe = e.four; else if (prechauffe !== e.four) err(r, `étape ${n + 1} : préchauffage absent ou différent`) }
+    for (const a of Object.keys(e.astuces ?? {})) if (!EQUIP.includes(a)) err(r, `équipement inconnu ${a}`)
+  }
+  for (const i of ids) if (!cites.has(i)) err(r, `${i} n'est utilisé dans aucune étape`)
+  for (const g of r.equipement) for (const e of g) if (!EQUIP.includes(e)) err(r, `équipement inconnu ${e}`)
+  if (prechauffe && !r.equipement.some(g => g.includes('four'))) err(r, 'four non déclaré')
+  const cuit = r.etapes.filter(e => e.geste !== 'repos').reduce((s, e) => s + (e.minuteur ?? 0), 0) / 60
+  if (r.temps.cuisson && cuit > r.temps.cuisson * 1.6 + 5) err(r, `cuisson annoncée ${r.temps.cuisson} min, minuteurs ${cuit} min`)
+  if (r.ingredients.some(i => ing[i.id]?.viande && i.id !== 'lardons') && !r.securite) err(r, 'consigne de cuisson sûre absente')
+  if (r.echelle.mode === 'pivot' && !ids.includes(r.echelle.ingredient)) err(r, 'pivot absent')
+  if (r.type !== 'plat' && r.cuissons.includes('four') && !r.moule && !r.echelle.piece) err(r, 'taille du moule absente')
+  if ((r.sources?.length ?? 0) < 2) err(r, 'moins de deux sources')
+  const p = r.photo
+  if (!p?.petite?.startsWith('https://upload.wikimedia.org/') || !p.grande || !p.auteur || !p.licence || !p.page) err(r, 'photo ou crédit incomplet')
+  if (photos.has(p?.grande)) err(r, 'photo déjà utilisée'); photos.add(p?.grande)
+  if (r.tiktok && !/^\d{15,20}$/.test(r.tiktok.id)) err(r, 'vidéo invalide')
+}
+if (process.argv.includes('--photos')) for (const r of recettes) for (const u of [r.photo.petite, r.photo.grande]) {
+  const x = await fetch(u, { method: 'HEAD', headers: { 'User-Agent': 'Kifrigo/1.0 (https://github.com/G9G1/Kifrigo)' } })
+  if (x.status === 404 || x.status === 410) err(r, `photo introuvable (${x.status})`); else if (!x.ok) console.warn(`${r.id} : photo non vérifiée (${x.status})`)
+  await new Promise(f => setTimeout(f, 250))
+}
+if (erreurs.length) { console.error(erreurs.join('\n')); console.error(`\n${erreurs.length} erreur(s) dans les recettes.`); process.exit(1) }
+console.log(`${recettes.length} recettes valides.`)

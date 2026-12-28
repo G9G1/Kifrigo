@@ -1,0 +1,2810 @@
+[
+ {
+  "id": "pates-carbonara",
+  "nom": "Pâtes à la carbonara",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 10,
+   "cuisson": 12,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "poele",
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "pates",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "id": "lardons",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "id": "oeuf",
+    "q": 4,
+    "u": "piece"
+   },
+   {
+    "id": "parmesan",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Prépare la sauce",
+    "geste": "melanger",
+    "texte": "Casse la moitié des œufs entiers dans un saladier et ne garde que le jaune des autres. Il te faut {oeuf} en tout. Ajoute {parmesan} et {poivre}, puis fouette.",
+    "astuces": {
+     "balance": "Pèse le parmesan râpé : c’est lui qui épaissit la sauce."
+    }
+   },
+   {
+    "titre": "Lance les pâtes",
+    "geste": "bouillir",
+    "texte": "Porte une grande casserole d’eau à ébullition, ajoute {sel}, puis verse {pates}. Suis le temps du paquet : il va souvent de 8 à 11 min.",
+    "minuteur": 540,
+    "nomMinuteur": "Pâtes"
+   },
+   {
+    "titre": "Fais dorer les lardons",
+    "geste": "poele",
+    "texte": "Pendant ce temps, fais dorer {lardons} à sec dans une grande poêle, à feu moyen, jusqu’à ce qu’ils soient croustillants. Coupe le feu.",
+    "minuteur": 360,
+    "nomMinuteur": "Lardons"
+   },
+   {
+    "titre": "Mélange hors du feu",
+    "geste": "melanger",
+    "texte": "Garde un verre d’eau de cuisson et égoutte les pâtes. Verse-les dans la poêle éteinte, attends 30 secondes, puis ajoute la sauce. Remue sans arrêt et détends avec un peu d’eau de cuisson. Sers tout de suite."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Espaguetis_carbonara.jpg/500px-Espaguetis_carbonara.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/33/Espaguetis_carbonara.jpg/960px-Espaguetis_carbonara.jpg",
+   "auteur": "Javier Somoza",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Espaguetis_carbonara.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "lapetitecuisinedebea",
+   "id": "7246835538882219291"
+  },
+  "sources": [
+   {
+    "nom": "Les recettes de Margaux",
+    "url": "https://www.tiktok.com/@les_recettes_de_margaux/video/7353310404325444897"
+   },
+   {
+    "nom": "Poutivacook",
+    "url": "https://www.tiktok.com/@poutivacook/video/7361101354548464929"
+   }
+  ],
+  "securite": "Les œufs restent peu cuits. Prends-les très frais et évite ce plat pour les femmes enceintes, les jeunes enfants et les personnes fragiles.",
+  "conseil": "Pas de crème : c’est l’eau de cuisson qui rend la sauce onctueuse."
+ },
+ {
+  "id": "pates-bolognaise",
+  "nom": "Pâtes à la bolognaise",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 15,
+   "cuisson": 60,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "pates",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "id": "boeuf-hache",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "id": "tomates-concassees",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "id": "concentre-tomate",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "oignon",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "carotte",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "celeri",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "bouillon",
+    "q": 200,
+    "u": "ml"
+   },
+   {
+    "id": "huile-olive",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "laurier",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "parmesan",
+    "q": 60,
+    "u": "g"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Coupe les légumes",
+    "geste": "couper",
+    "texte": "Hache finement {oignon}, {carotte}, {celeri} et {ail}.",
+    "astuces": {
+     "robot-multifonction": "Hache tout en quelques impulsions au robot.",
+     "blender": "Quelques impulsions suffisent, sans réduire en purée."
+    }
+   },
+   {
+    "titre": "Fais-les fondre",
+    "geste": "poele",
+    "texte": "Chauffe {huile-olive} dans une cocotte à feu moyen. Fais suer les légumes en remuant de temps en temps.",
+    "minuteur": 480,
+    "nomMinuteur": "Légumes"
+   },
+   {
+    "titre": "Saisis la viande",
+    "geste": "poele",
+    "texte": "Ajoute {boeuf-hache} à feu vif et émiette-le. Il ne doit plus rester de rose.",
+    "minuteur": 360,
+    "nomMinuteur": "Viande"
+   },
+   {
+    "titre": "Laisse mijoter",
+    "geste": "bouillir",
+    "texte": "Ajoute {tomates-concassees}, {concentre-tomate}, {bouillon}, {laurier}, {sel} et {poivre}. Laisse mijoter à feu doux, couvercle entrouvert, en remuant de temps en temps.",
+    "minuteur": 2700,
+    "nomMinuteur": "Sauce bolognaise"
+   },
+   {
+    "titre": "Cuis les pâtes",
+    "geste": "bouillir",
+    "texte": "Quand il reste environ 15 min de mijotage, fais cuire {pates} dans une grande casserole d’eau bouillante salée. Suis le temps du paquet.",
+    "minuteur": 540,
+    "nomMinuteur": "Pâtes"
+   },
+   {
+    "titre": "Sers",
+    "geste": "melanger",
+    "texte": "Retire le laurier. Mélange les pâtes égouttées avec la sauce et parsème de {parmesan}."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Spaghetti_Bolognese_von_Unico_Tauberbischofsheim.jpg/500px-Spaghetti_Bolognese_von_Unico_Tauberbischofsheim.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Spaghetti_Bolognese_von_Unico_Tauberbischofsheim.jpg/960px-Spaghetti_Bolognese_von_Unico_Tauberbischofsheim.jpg",
+   "auteur": "Triplec85",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Spaghetti_Bolognese_von_Unico_Tauberbischofsheim.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "cestarpinbon",
+   "id": "7252349433549999386"
+  },
+  "sources": [
+   {
+    "nom": "NR Magazine",
+    "url": "https://www.nrmagazine.com/?p=9415"
+   },
+   {
+    "nom": "eVous",
+    "url": "https://www.evous.fr/recettes-de-cuisine/Recettes-Plat/Recette-Sauce-bolognaise-facile,1116976/"
+   },
+   {
+    "nom": "Du bocal à l’assiette",
+    "url": "https://dubocalalassiette.fr/blog/recette-spaghetti-bolognaise-en-espagnol/"
+   }
+  ],
+  "securite": "Cuis la viande hachée à cœur : 70 °C, sans partie rosée.",
+  "conseil": "La sauce se congèle très bien : prépare le double."
+ },
+ {
+  "id": "pasta-e-fagioli",
+  "nom": "Pasta e fagioli (pâtes aux haricots)",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 10,
+   "cuisson": 35,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "pates",
+    "q": 240,
+    "u": "g"
+   },
+   {
+    "id": "haricots-blancs",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "id": "tomates-concassees",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "id": "oignon",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "carotte",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "celeri",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "bouillon",
+    "q": 1000,
+    "u": "ml"
+   },
+   {
+    "id": "huile-olive",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "thym",
+    "q": 1,
+    "u": "cc"
+   },
+   {
+    "id": "parmesan",
+    "q": 40,
+    "u": "g"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Coupe les légumes",
+    "geste": "couper",
+    "texte": "Coupe {oignon}, {carotte} et {celeri} en petits dés. Hache {ail}."
+   },
+   {
+    "titre": "Fais-les revenir",
+    "geste": "poele",
+    "texte": "Chauffe {huile-olive} dans une cocotte et fais revenir les légumes à feu moyen.",
+    "minuteur": 480,
+    "nomMinuteur": "Légumes"
+   },
+   {
+    "titre": "Ajoute haricots et tomates",
+    "geste": "bouillir",
+    "texte": "Rince et égoutte {haricots-blancs}. Écrase le quart à la fourchette pour épaissir. Verse le tout dans la cocotte avec {tomates-concassees}, {thym} et {bouillon}. Laisse frémir.",
+    "minuteur": 900,
+    "nomMinuteur": "Base haricots",
+    "astuces": {
+     "mixeur-plongeant": "Mixe une louche de haricots au lieu de les écraser."
+    }
+   },
+   {
+    "titre": "Cuis les pâtes dedans",
+    "geste": "bouillir",
+    "texte": "Ajoute {pates} directement dans la cocotte. Remue souvent et rajoute un peu d’eau chaude si ça accroche.",
+    "minuteur": 600,
+    "nomMinuteur": "Pâtes"
+   },
+   {
+    "titre": "Assaisonne",
+    "geste": "melanger",
+    "texte": "Goûte, puis ajoute {sel} et {poivre}. Sers avec {parmesan}."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Pasta_e_fagioli_cannellini.jpg/500px-Pasta_e_fagioli_cannellini.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/85/Pasta_e_fagioli_cannellini.jpg/960px-Pasta_e_fagioli_cannellini.jpg",
+   "auteur": "Spinoziano",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Pasta_e_fagioli_cannellini.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "fattoincasadabenedetta",
+   "id": "7421812250316475680"
+  },
+  "sources": [
+   {
+    "nom": "Demotivateur",
+    "url": "https://www.demotivateur.fr/food/recette/pasta-e-fagioli-2950"
+   },
+   {
+    "nom": "RTBF, Laura Zavan",
+    "url": "https://www.rtbf.be/article/economique-simple-savoureuse-la-recette-de-pates-aux-haricots-de-laura-zavan-11454690"
+   }
+  ],
+  "ecarts": {
+   "pates": "60 g par personne : les haricots complètent le féculent."
+  },
+  "conseil": "Le plat épaissit en refroidissant. Allonge-le avec un peu d’eau pour le réchauffer."
+ },
+ {
+  "id": "minestrone",
+  "nom": "Minestrone",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 20,
+   "cuisson": 38,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "pates",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "id": "haricots-blancs",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "id": "haricots-verts",
+    "q": 100,
+    "u": "g"
+   },
+   {
+    "id": "carotte",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "courgette",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "celeri",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "pomme-de-terre",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "id": "oignon",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "tomates-concassees",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "id": "bouillon",
+    "q": 1500,
+    "u": "ml"
+   },
+   {
+    "id": "huile-olive",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "parmesan",
+    "q": 40,
+    "u": "g"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Coupe les légumes",
+    "geste": "couper",
+    "texte": "Coupe {carotte}, {courgette}, {celeri} et {pomme-de-terre} en dés de 1 cm. Émince {oignon}, hache {ail} et coupe {haricots-verts} en tronçons.",
+    "astuces": {
+     "robot-multifonction": "Utilise la lame à cubes ou la grosse râpe."
+    }
+   },
+   {
+    "titre": "Fais suer",
+    "geste": "poele",
+    "texte": "Chauffe {huile-olive} dans une grande cocotte. Fais revenir oignon, carottes et céleri, puis ajoute l’ail à la fin.",
+    "minuteur": 480,
+    "nomMinuteur": "Légumes"
+   },
+   {
+    "titre": "Laisse mijoter",
+    "geste": "bouillir",
+    "texte": "Ajoute les pommes de terre, les haricots verts, la courgette, {tomates-concassees} et {bouillon}. Laisse mijoter à petits bouillons.",
+    "minuteur": 1200,
+    "nomMinuteur": "Soupe"
+   },
+   {
+    "titre": "Ajoute pâtes et haricots",
+    "geste": "bouillir",
+    "texte": "Verse {pates} et {haricots-blancs} rincés et égouttés. Poursuis jusqu’à ce que les pâtes soient tendres.",
+    "minuteur": 600,
+    "nomMinuteur": "Pâtes"
+   },
+   {
+    "titre": "Sers",
+    "geste": "melanger",
+    "texte": "Goûte, ajoute {sel} et {poivre}, puis parsème de {parmesan}."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Minestrone_soup.jpg/500px-Minestrone_soup.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Minestrone_soup.jpg/960px-Minestrone_soup.jpg",
+   "auteur": "Katrin Morenz",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Minestrone_soup.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "tylerbutt_eats",
+   "id": "7430528117816462624"
+  },
+  "sources": [
+   {
+    "nom": "Croq’Kilos",
+    "url": "https://www.croq-kilos.com/actus/recette-de-soupe-minestrone-legere"
+   },
+   {
+    "nom": "WW, façon minestrone",
+    "url": "https://www.weightwatchers.com/fr/recette/soupe-facon-minestrone/5625ad7eb7878c0b34e76418"
+   },
+   {
+    "nom": "WW, à la tessinoise",
+    "url": "https://www.weightwatchers.com/ch/fr/recette/minestrone-la-tessinoise/584fbb2f75d132d31567ac4d"
+   }
+  ],
+  "ecarts": {
+   "pates": "25 g par personne : c’est une soupe, avec pommes de terre et haricots."
+  },
+  "conseil": "Les légumes changent selon la saison : poireau et chou en hiver, par exemple."
+ },
+ {
+  "id": "chili-con-carne",
+  "nom": "Chili con carne",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 15,
+   "cuisson": 62,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "boeuf-hache",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "id": "haricots-rouges",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "id": "tomates-concassees",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "id": "concentre-tomate",
+    "q": 1,
+    "u": "cs"
+   },
+   {
+    "id": "poivron",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "oignon",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "bouillon",
+    "q": 200,
+    "u": "ml"
+   },
+   {
+    "id": "riz",
+    "q": 240,
+    "u": "g"
+   },
+   {
+    "id": "huile-olive",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "cumin",
+    "q": 2,
+    "u": "cc"
+   },
+   {
+    "id": "paprika",
+    "q": 2,
+    "u": "cc"
+   },
+   {
+    "id": "piment",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Coupe les légumes",
+    "geste": "couper",
+    "texte": "Émince {oignon}, coupe {poivron} en dés et hache {ail}."
+   },
+   {
+    "titre": "Fais-les revenir",
+    "geste": "poele",
+    "texte": "Chauffe {huile-olive} dans une cocotte et fais revenir les légumes à feu moyen.",
+    "minuteur": 360,
+    "nomMinuteur": "Légumes"
+   },
+   {
+    "titre": "Saisis la viande",
+    "geste": "poele",
+    "texte": "Ajoute {boeuf-hache} à feu vif, émiette-le, puis ajoute {cumin}, {paprika}, {piment}, {sel} et {poivre}.",
+    "minuteur": 360,
+    "nomMinuteur": "Viande"
+   },
+   {
+    "titre": "Laisse mijoter",
+    "geste": "bouillir",
+    "texte": "Verse {tomates-concassees}, {concentre-tomate} et {bouillon}. Couvre et laisse mijoter à feu doux.",
+    "minuteur": 1800,
+    "nomMinuteur": "Chili"
+   },
+   {
+    "titre": "Ajoute les haricots",
+    "geste": "bouillir",
+    "texte": "Rince et égoutte {haricots-rouges}, puis ajoute-les. Poursuis sans couvercle pour que la sauce épaississe.",
+    "minuteur": 900,
+    "nomMinuteur": "Fin du chili"
+   },
+   {
+    "titre": "Cuis le riz",
+    "geste": "bouillir",
+    "texte": "En parallèle, fais cuire {riz} dans une casserole d’eau bouillante salée. Vérifie le temps du paquet.",
+    "minuteur": 660,
+    "nomMinuteur": "Riz"
+   },
+   {
+    "titre": "Sers",
+    "geste": "melanger",
+    "texte": "Égoutte le riz, goûte le chili et rectifie les épices. Sers bien chaud."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Bowl_of_chili.jpg/500px-Bowl_of_chili.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/Bowl_of_chili.jpg/960px-Bowl_of_chili.jpg",
+   "auteur": "Carstor",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Bowl_of_chili.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "juliethoumire",
+   "id": "7328380495497137441"
+  },
+  "sources": [
+   {
+    "nom": "Darty / 750g",
+    "url": "https://www.darty.com/darty-et-vous/cuisine/idees-recettes/plats-principaux/chili-con-carne"
+   },
+   {
+    "nom": "Qooq",
+    "url": "https://www.qooq.com/printpdf/140609"
+   },
+   {
+    "nom": "WW",
+    "url": "https://www.weightwatchers.com/fr/recette/chili-con-carne/5a2152afe846c10841b5518e"
+   }
+  ],
+  "securite": "Cuis la viande hachée à cœur : 70 °C, sans partie rosée.",
+  "conseil": "Encore meilleur réchauffé le lendemain."
+ },
+ {
+  "id": "quiche-lorraine",
+  "nom": "Quiche lorraine",
+  "type": "plat",
+  "portions": 6,
+  "temps": {
+   "preparation": 15,
+   "cuisson": 40,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "four",
+   "poele"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ],
+   [
+    "four"
+   ]
+  ],
+  "echelle": {
+   "mode": "entier",
+   "piece": "quiche"
+  },
+  "ingredients": [
+   {
+    "id": "pate-brisee",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "lardons",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "id": "oeuf",
+    "q": 4,
+    "u": "piece"
+   },
+   {
+    "id": "creme",
+    "q": 200,
+    "u": "ml"
+   },
+   {
+    "id": "lait",
+    "q": 200,
+    "u": "ml"
+   },
+   {
+    "id": "muscade",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Préchauffe le four",
+    "geste": "four",
+    "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
+    "four": 180
+   },
+   {
+    "titre": "Prépare le fond",
+    "geste": "couper",
+    "texte": "Déroule {pate-brisee} dans le moule avec son papier. Pique le fond à la fourchette et garde au frais."
+   },
+   {
+    "titre": "Fais revenir les lardons",
+    "geste": "poele",
+    "texte": "Fais dorer {lardons} à sec, puis égoutte-les sur du papier absorbant.",
+    "minuteur": 300,
+    "nomMinuteur": "Lardons"
+   },
+   {
+    "titre": "Fouette l’appareil",
+    "geste": "melanger",
+    "texte": "Fouette {oeuf} avec {creme} et {lait}. Ajoute {muscade}, {poivre} et {sel}. Sale peu : les lardons le sont déjà."
+   },
+   {
+    "titre": "Enfourne",
+    "geste": "four",
+    "texte": "Répartis les lardons sur la pâte et verse l’appareil. Enfourne à 180 °C jusqu’à ce que la quiche soit dorée et prise au centre.",
+    "minuteur": 2400,
+    "nomMinuteur": "Quiche",
+    "four": 180
+   },
+   {
+    "titre": "Laisse tiédir",
+    "geste": "repos",
+    "texte": "Attends un peu avant de couper : les parts se tiendront mieux.",
+    "minuteur": 300,
+    "nomMinuteur": "Repos quiche"
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Quiche_lorraine_04.jpg/500px-Quiche_lorraine_04.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5e/Quiche_lorraine_04.jpg/960px-Quiche_lorraine_04.jpg",
+   "auteur": "Arnaud 25",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Quiche_lorraine_04.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "krakfood",
+   "id": "7202294524142472454"
+  },
+  "sources": [
+   {
+    "nom": "Jardiner Malin",
+    "url": "https://www.jardiner-malin.fr/recettes/quiche-lorraine.html"
+   },
+   {
+    "nom": "Demotivateur",
+    "url": "https://www.demotivateur.fr/food/recette/quiche-lorraine-traditionnelle-1560"
+   },
+   {
+    "nom": "Île aux épices",
+    "url": "https://ileauxepices.com/blog/?p=4964"
+   }
+  ],
+  "moule": {
+   "cm": 28,
+   "forme": "moule à tarte"
+  },
+  "conseil": "La version traditionnelle se fait sans fromage. Ajoute-en si tu aimes."
+ },
+ {
+  "id": "gratin-dauphinois",
+  "nom": "Gratin dauphinois",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 20,
+   "cuisson": 70,
+   "repos": 0
+  },
+  "difficulte": 2,
+  "cuissons": [
+   "four",
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ],
+   [
+    "four"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "pomme-de-terre",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "id": "creme",
+    "q": 400,
+    "u": "ml"
+   },
+   {
+    "id": "lait",
+    "q": 400,
+    "u": "ml"
+   },
+   {
+    "id": "ail",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "beurre",
+    "q": 20,
+    "u": "g"
+   },
+   {
+    "id": "muscade",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "sel",
+    "q": 2,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Préchauffe le four",
+    "geste": "four",
+    "texte": "Allume le four à 160 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
+    "four": 160
+   },
+   {
+    "titre": "Tranche les pommes de terre",
+    "geste": "couper",
+    "texte": "Épluche {pomme-de-terre} et coupe-les en rondelles de 3 mm. Ne les rince pas : l’amidon lie la sauce.",
+    "astuces": {
+     "robot-multifonction": "Le disque trancheur fait des rondelles bien régulières."
+    }
+   },
+   {
+    "titre": "Précuis dans le lait",
+    "geste": "bouillir",
+    "texte": "Mets les rondelles dans une casserole avec {lait}, {creme}, {muscade}, {sel} et {poivre}. Laisse frémir à feu doux en remuant délicatement.",
+    "minuteur": 600,
+    "nomMinuteur": "Précuisson"
+   },
+   {
+    "titre": "Monte le plat",
+    "geste": "melanger",
+    "texte": "Frotte le plat avec {ail} coupé en deux et graisse-le avec la moitié du {beurre:nom}. Verse les pommes de terre et leur crème, puis ajoute le reste du beurre en noisettes. Il t’en faut {beurre} en tout."
+   },
+   {
+    "titre": "Enfourne",
+    "geste": "four",
+    "texte": "Enfourne à 160 °C. Une lame doit s’enfoncer sans résistance. Couvre si le dessus dore trop vite.",
+    "minuteur": 3600,
+    "nomMinuteur": "Gratin",
+    "four": 160
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Gratin_dauphinois.jpg/500px-Gratin_dauphinois.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Gratin_dauphinois.jpg/960px-Gratin_dauphinois.jpg",
+   "auteur": "Ludovic Péron",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gratin_dauphinois.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "marmiton_org",
+   "id": "7431947409195879713"
+  },
+  "sources": [
+   {
+    "nom": "Slate",
+    "url": "https://www.slate.fr/story/95069/vraie-recette-gratin-dauphinois"
+   },
+   {
+    "nom": "RTBF",
+    "url": "https://www.rtbf.be/article/le-gratin-dauphinois-nous-met-en-emoi-11258925"
+   },
+   {
+    "nom": "Demotivateur",
+    "url": "https://www.demotivateur.fr/food/recette-gratin-dauphinois-creme-pommes-de-terre-7877"
+   }
+  ],
+  "conseil": "Plat riche : avec une salade verte, il fait un repas complet."
+ },
+ {
+  "id": "hachis-parmentier",
+  "nom": "Hachis parmentier",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 25,
+   "cuisson": 55,
+   "repos": 0
+  },
+  "difficulte": 2,
+  "cuissons": [
+   "four",
+   "casserole",
+   "poele"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ],
+   [
+    "four"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "pomme-de-terre",
+    "q": 1000,
+    "u": "g"
+   },
+   {
+    "id": "boeuf-hache",
+    "q": 500,
+    "u": "g"
+   },
+   {
+    "id": "oignon",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "concentre-tomate",
+    "q": 1,
+    "u": "cs"
+   },
+   {
+    "id": "lait",
+    "q": 200,
+    "u": "ml"
+   },
+   {
+    "id": "beurre",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "id": "fromage-rape",
+    "q": 60,
+    "u": "g"
+   },
+   {
+    "id": "huile-olive",
+    "q": 1,
+    "u": "cs"
+   },
+   {
+    "id": "muscade",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Cuis les pommes de terre",
+    "geste": "bouillir",
+    "texte": "Épluche {pomme-de-terre}, coupe-les en gros morceaux et mets-les dans l’eau froide salée. Compte le temps à partir de l’ébullition.",
+    "minuteur": 1200,
+    "nomMinuteur": "Pommes de terre"
+   },
+   {
+    "titre": "Prépare la viande",
+    "geste": "poele",
+    "texte": "Émince {oignon} et {ail}. Fais-les revenir dans {huile-olive}, puis ajoute {boeuf-hache} et {concentre-tomate}. Cuis jusqu’à ce que la viande ne soit plus rosée.",
+    "minuteur": 720,
+    "nomMinuteur": "Viande"
+   },
+   {
+    "titre": "Préchauffe le four",
+    "geste": "four",
+    "texte": "Allume le four à 200 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
+    "four": 200
+   },
+   {
+    "titre": "Écrase la purée",
+    "geste": "melanger",
+    "texte": "Égoutte et écrase les pommes de terre avec {beurre} et {lait} chaud. Ajoute {muscade}, {sel} et {poivre}.",
+    "astuces": {
+     "robot-patissier": "Utilise la feuille à vitesse lente. Ne mixe jamais à la lame : la purée deviendrait élastique."
+    }
+   },
+   {
+    "titre": "Monte et enfourne",
+    "geste": "four",
+    "texte": "Étale la viande dans un plat, couvre de purée et parsème de {fromage-rape}. Enfourne à 200 °C jusqu’à ce que le dessus soit doré.",
+    "minuteur": 1200,
+    "nomMinuteur": "Hachis",
+    "four": 200
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Hachis_parmentier_01.jpg/500px-Hachis_parmentier_01.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Hachis_parmentier_01.jpg/960px-Hachis_parmentier_01.jpg",
+   "auteur": "Bycro",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Hachis_parmentier_01.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "cookwithbash",
+   "id": "7426428205021662497"
+  },
+  "sources": [
+   {
+    "nom": "Demotivateur",
+    "url": "https://www.demotivateur.fr/food/hachis-parmentier-43936"
+   },
+   {
+    "nom": "Laiterie de l’Outaouais",
+    "url": "https://laiterieoutaouais.ca/wp-content/uploads/2022/09/hachisparmentier.pdf"
+   },
+   {
+    "nom": "Plat et Recette",
+    "url": "https://platetrecette.com/hachis-parmentier-2"
+   }
+  ],
+  "securite": "Cuis la viande hachée à cœur avant de monter le plat : 70 °C, sans partie rosée.",
+  "conseil": "Parfait pour utiliser un reste de pot-au-feu à la place du bœuf haché."
+ },
+ {
+  "id": "ratatouille",
+  "nom": "Ratatouille",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 25,
+   "cuisson": 55,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "aubergine",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "courgette",
+    "q": 3,
+    "u": "piece"
+   },
+   {
+    "id": "poivron",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "tomate",
+    "q": 4,
+    "u": "piece"
+   },
+   {
+    "id": "oignon",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 3,
+    "u": "piece"
+   },
+   {
+    "id": "huile-olive",
+    "q": 4,
+    "u": "cs"
+   },
+   {
+    "id": "thym",
+    "q": 1,
+    "u": "cc"
+   },
+   {
+    "id": "laurier",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Coupe les légumes",
+    "geste": "couper",
+    "texte": "Coupe {aubergine}, {courgette}, {poivron} et {tomate} en morceaux de 2 cm. Émince {oignon} et hache {ail}."
+   },
+   {
+    "titre": "Démarre la cuisson",
+    "geste": "poele",
+    "texte": "Chauffe {huile-olive} dans une cocotte. Fais revenir les oignons et les poivrons à feu moyen.",
+    "minuteur": 480,
+    "nomMinuteur": "Oignons et poivrons"
+   },
+   {
+    "titre": "Ajoute les aubergines",
+    "geste": "poele",
+    "texte": "Ajoute les aubergines et laisse-les dorer en remuant.",
+    "minuteur": 480,
+    "nomMinuteur": "Aubergines"
+   },
+   {
+    "titre": "Laisse mijoter",
+    "geste": "bouillir",
+    "texte": "Ajoute les courgettes, les tomates, l’ail, {thym}, {laurier}, {sel} et {poivre}. Couvre et laisse mijoter à feu doux. Retire le couvercle vers la fin s’il y a trop de jus.",
+    "minuteur": 2400,
+    "nomMinuteur": "Ratatouille"
+   },
+   {
+    "titre": "Sers",
+    "geste": "melanger",
+    "texte": "Retire le laurier, goûte et sers chaud ou froid."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Ratatouille_001.jpg/500px-Ratatouille_001.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/Ratatouille_001.jpg/960px-Ratatouille_001.jpg",
+   "auteur": "Arnaud 25",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ratatouille_001.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "diegoalary",
+   "id": "7011096951265479942"
+  },
+  "sources": [
+   {
+    "nom": "Superprof",
+    "url": "https://www.superprof.fr/blog/apprendre-cuisiner-ratatouille-mediterranee/"
+   },
+   {
+    "nom": "Banque alimentaire de l’Isère",
+    "url": "https://ba38.banquealimentaire.org/sites/default/files/2023-09/Ratatouille.pdf"
+   },
+   {
+    "nom": "Jardiner Malin",
+    "url": "https://www.jardiner-malin.fr/recettes/ratatouille.html"
+   }
+  ],
+  "conseil": "Encore meilleure le lendemain. Elle accompagne aussi des œufs ou du riz."
+ },
+ {
+  "id": "poulet-basquaise",
+  "nom": "Poulet basquaise",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 20,
+   "cuisson": 65,
+   "repos": 0
+  },
+  "difficulte": 2,
+  "cuissons": [
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "cuisse-poulet",
+    "q": 4,
+    "u": "piece"
+   },
+   {
+    "id": "poivron",
+    "q": 4,
+    "u": "piece"
+   },
+   {
+    "id": "tomates-concassees",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "id": "oignon",
+    "q": 3,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 3,
+    "u": "piece"
+   },
+   {
+    "id": "riz",
+    "q": 240,
+    "u": "g"
+   },
+   {
+    "id": "huile-olive",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "piment",
+    "q": 2,
+    "u": "pincee"
+   },
+   {
+    "id": "thym",
+    "q": 1,
+    "u": "cc"
+   },
+   {
+    "id": "laurier",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Coupe les légumes",
+    "geste": "couper",
+    "texte": "Coupe {poivron} en lanières, émince {oignon} et hache {ail}."
+   },
+   {
+    "titre": "Dore le poulet",
+    "geste": "poele",
+    "texte": "Chauffe {huile-olive} dans une cocotte. Fais dorer {cuisse-poulet} sur toutes les faces, puis réserve.",
+    "minuteur": 600,
+    "nomMinuteur": "Poulet doré"
+   },
+   {
+    "titre": "Fais fondre les légumes",
+    "geste": "poele",
+    "texte": "Dans la même cocotte, fais revenir les oignons et les poivrons. Ajoute l’ail à la fin.",
+    "minuteur": 600,
+    "nomMinuteur": "Légumes"
+   },
+   {
+    "titre": "Laisse mijoter",
+    "geste": "bouillir",
+    "texte": "Ajoute {tomates-concassees}, {piment}, {thym}, {laurier}, {sel} et {poivre}. Remets le poulet, couvre et laisse mijoter à feu doux.",
+    "minuteur": 2700,
+    "nomMinuteur": "Poulet basquaise"
+   },
+   {
+    "titre": "Cuis le riz",
+    "geste": "bouillir",
+    "texte": "Vers la fin, fais cuire {riz} dans une casserole d’eau bouillante salée. Vérifie le temps du paquet.",
+    "minuteur": 660,
+    "nomMinuteur": "Riz"
+   },
+   {
+    "titre": "Vérifie et sers",
+    "geste": "melanger",
+    "texte": "Pique le poulet près de l’os : le jus doit être clair. Retire le laurier et sers avec le riz."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Poulet_basquaise_02.jpg/500px-Poulet_basquaise_02.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Poulet_basquaise_02.jpg/960px-Poulet_basquaise_02.jpg",
+   "auteur": "Arnaud 25",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Poulet_basquaise_02.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "demotivateurfood",
+   "id": "7280829537804487969"
+  },
+  "sources": [
+   {
+    "nom": "Demotivateur",
+    "url": "https://www.demotivateur.fr/food/poulet-basquaise-35936"
+   },
+   {
+    "nom": "Sabine91, Paperblog",
+    "url": "https://www.paperblog.fr/10520310/poulet-basquaise/"
+   },
+   {
+    "nom": "RTBF",
+    "url": "https://ds.static.rtbf.be/article/pdf/poulet-basquaise_d-1537800902.pdf"
+   }
+  ],
+  "securite": "Volaille : 74 °C à cœur, chair blanche et jus clair, sans trace rosée.",
+  "conseil": "Le vin blanc, fréquent dans cette recette, n’est pas nécessaire."
+ },
+ {
+  "id": "curry-poulet-coco",
+  "nom": "Curry de poulet au lait de coco",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 10,
+   "cuisson": 26,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "poele",
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "blanc-poulet",
+    "q": 600,
+    "u": "g"
+   },
+   {
+    "id": "lait-coco",
+    "q": 400,
+    "u": "ml"
+   },
+   {
+    "id": "oignon",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "gingembre",
+    "q": 1,
+    "u": "cc"
+   },
+   {
+    "id": "curry",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "concentre-tomate",
+    "q": 1,
+    "u": "cs"
+   },
+   {
+    "id": "riz",
+    "q": 240,
+    "u": "g"
+   },
+   {
+    "id": "huile-neutre",
+    "q": 1,
+    "u": "cs"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Coupe le tout",
+    "geste": "couper",
+    "texte": "Émince {oignon} et hache {ail}. Coupe {blanc-poulet} en morceaux de 3 cm sur une autre planche."
+   },
+   {
+    "titre": "Fais dorer",
+    "geste": "poele",
+    "texte": "Chauffe {huile-neutre} dans une sauteuse. Fais revenir l’oignon, puis ajoute le poulet et fais-le dorer.",
+    "minuteur": 480,
+    "nomMinuteur": "Poulet"
+   },
+   {
+    "titre": "Ajoute les épices",
+    "geste": "poele",
+    "texte": "Ajoute l’ail, {gingembre}, {curry} et {concentre-tomate}. Remue jusqu’à ce que ça embaume.",
+    "minuteur": 60,
+    "nomMinuteur": "Épices"
+   },
+   {
+    "titre": "Laisse mijoter",
+    "geste": "bouillir",
+    "texte": "Verse {lait-coco}, ajoute {sel} et {poivre}, puis laisse mijoter à feu doux sans couvrir.",
+    "minuteur": 900,
+    "nomMinuteur": "Curry"
+   },
+   {
+    "titre": "Cuis le riz",
+    "geste": "bouillir",
+    "texte": "En parallèle, fais cuire {riz} dans une casserole d’eau bouillante salée. Vérifie le temps du paquet.",
+    "minuteur": 660,
+    "nomMinuteur": "Riz"
+   },
+   {
+    "titre": "Vérifie et sers",
+    "geste": "melanger",
+    "texte": "Coupe un gros morceau de poulet : il doit être blanc à cœur. Sers avec le riz."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Asian_Chicken_Curry_%284652719000%29.jpg/500px-Asian_Chicken_Curry_%284652719000%29.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/Asian_Chicken_Curry_%284652719000%29.jpg/960px-Asian_Chicken_Curry_%284652719000%29.jpg",
+   "auteur": "Katrin Gilger",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Asian_Chicken_Curry_%284652719000%29.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "faiza_cooking",
+   "id": "7204509711226440965"
+  },
+  "sources": [
+   {
+    "nom": "Jardiner Malin",
+    "url": "https://www.jardiner-malin.fr/recettes/poulet-au-curry.html"
+   },
+   {
+    "nom": "Demotivateur",
+    "url": "https://www.demotivateur.fr/food/curry-de-poulet-cremeux-50948"
+   },
+   {
+    "nom": "Viande Suisse",
+    "url": "https://viandesuisse.ch/print/pdf/node/227"
+   }
+  ],
+  "securite": "Volaille : 74 °C à cœur, sans trace rosée. Lave la planche et le couteau après le poulet cru.",
+  "conseil": "Le curry du commerce est plus ou moins fort : commence par la moitié, puis goûte."
+ },
+ {
+  "id": "risotto-champignons",
+  "nom": "Risotto aux champignons",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 10,
+   "cuisson": 30,
+   "repos": 0
+  },
+  "difficulte": 2,
+  "cuissons": [
+   "poele",
+   "casserole"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "riz-risotto",
+    "q": 320,
+    "u": "g"
+   },
+   {
+    "id": "champignon",
+    "q": 400,
+    "u": "g"
+   },
+   {
+    "id": "oignon",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "bouillon",
+    "q": 1200,
+    "u": "ml"
+   },
+   {
+    "id": "parmesan",
+    "q": 60,
+    "u": "g"
+   },
+   {
+    "id": "beurre",
+    "q": 40,
+    "u": "g"
+   },
+   {
+    "id": "huile-olive",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Prépare",
+    "geste": "couper",
+    "texte": "Émince {champignon} et {oignon}. Hache {ail}. Garde {bouillon} bien chaud dans une casserole."
+   },
+   {
+    "titre": "Dore les champignons",
+    "geste": "poele",
+    "texte": "Fais-les sauter à feu vif avec la moitié de l’huile jusqu’à ce que l’eau soit évaporée. Ajoute l’ail et réserve. Il te faut {huile-olive} en tout.",
+    "minuteur": 480,
+    "nomMinuteur": "Champignons"
+   },
+   {
+    "titre": "Nacre le riz",
+    "geste": "poele",
+    "texte": "Fais fondre l’oignon dans le reste d’huile. Verse {riz-risotto} et remue jusqu’à ce que les grains deviennent translucides.",
+    "minuteur": 240,
+    "nomMinuteur": "Riz nacré"
+   },
+   {
+    "titre": "Ajoute le bouillon",
+    "geste": "bouillir",
+    "texte": "Verse une louche de bouillon chaud, remue et attends qu’elle soit absorbée avant la suivante. Continue jusqu’à ce que le riz soit crémeux et encore un peu ferme.",
+    "minuteur": 1080,
+    "nomMinuteur": "Risotto"
+   },
+   {
+    "titre": "Lie hors du feu",
+    "geste": "melanger",
+    "texte": "Coupe le feu. Ajoute {beurre}, {parmesan} et les champignons. Goûte, puis ajoute {sel} et {poivre}. Couvre 2 min et sers."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Mushroom_and_Leek_Risotto_%2849535206656%29.jpg/500px-Mushroom_and_Leek_Risotto_%2849535206656%29.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Mushroom_and_Leek_Risotto_%2849535206656%29.jpg/960px-Mushroom_and_Leek_Risotto_%2849535206656%29.jpg",
+   "auteur": "spurekar",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Mushroom_and_Leek_Risotto_%2849535206656%29.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "thecheftomy",
+   "id": "7449041985857391894"
+  },
+  "sources": [
+   {
+    "nom": "Cuisine Culinaire",
+    "url": "https://www.cuisineculinaire.com/risotto-aux-champignons-parmesan"
+   },
+   {
+    "nom": "Demotivateur",
+    "url": "https://www.demotivateur.fr/food/recette/risotto-cremeux-aux-champignons-2954"
+   },
+   {
+    "nom": "Stéphane Larue",
+    "url": "https://stephanelarue.com/?p=230229"
+   }
+  ],
+  "conseil": "Tu n’auras peut-être pas besoin de tout le bouillon : c’est la texture du riz qui décide."
+ },
+ {
+  "id": "shakshuka",
+  "nom": "Shakshuka",
+  "type": "plat",
+  "portions": 4,
+  "temps": {
+   "preparation": 10,
+   "cuisson": 32,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "poele"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "lineaire"
+  },
+  "ingredients": [
+   {
+    "id": "oeuf",
+    "q": 4,
+    "u": "piece"
+   },
+   {
+    "id": "tomates-concassees",
+    "q": 800,
+    "u": "g"
+   },
+   {
+    "id": "poivron",
+    "q": 2,
+    "u": "piece"
+   },
+   {
+    "id": "oignon",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "ail",
+    "q": 3,
+    "u": "piece"
+   },
+   {
+    "id": "huile-olive",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "cumin",
+    "q": 1,
+    "u": "cc"
+   },
+   {
+    "id": "paprika",
+    "q": 1,
+    "u": "cc"
+   },
+   {
+    "id": "piment",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   },
+   {
+    "id": "poivre",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Coupe les légumes",
+    "geste": "couper",
+    "texte": "Émince {oignon}, coupe {poivron} en lanières et hache {ail}."
+   },
+   {
+    "titre": "Fais-les fondre",
+    "geste": "poele",
+    "texte": "Chauffe {huile-olive} dans une grande poêle et fais revenir l’oignon et les poivrons.",
+    "minuteur": 480,
+    "nomMinuteur": "Poivrons"
+   },
+   {
+    "titre": "Prépare la sauce",
+    "geste": "bouillir",
+    "texte": "Ajoute l’ail, {cumin}, {paprika} et {piment}, puis {tomates-concassees}, {sel} et {poivre}. Laisse épaissir.",
+    "minuteur": 900,
+    "nomMinuteur": "Sauce tomate"
+   },
+   {
+    "titre": "Poche les œufs",
+    "geste": "poele",
+    "texte": "Creuse des puits dans la sauce et casse {oeuf} dedans, un par puits. Couvre à feu doux : le blanc doit être pris.",
+    "minuteur": 420,
+    "nomMinuteur": "Œufs"
+   },
+   {
+    "titre": "Sers",
+    "geste": "melanger",
+    "texte": "Pose la poêle au milieu de la table, avec du pain pour saucer."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shakshuka_by_Calliopejen1.jpg/500px-Shakshuka_by_Calliopejen1.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Shakshuka_by_Calliopejen1.jpg/960px-Shakshuka_by_Calliopejen1.jpg",
+   "auteur": "Calliopejen1",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Shakshuka_by_Calliopejen1.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "laurenbouffe",
+   "id": "7231950802812767514"
+  },
+  "sources": [
+   {
+    "nom": "Qui veut du fromage",
+    "url": "https://www.quiveutdufromage.com/r-shakshuka-traditionnelle"
+   },
+   {
+    "nom": "Guide alimentaire canadien",
+    "url": "https://guide-alimentaire.canada.ca/fr/recettes/chakchouka"
+   },
+   {
+    "nom": "Bosch",
+    "url": "https://www.bosch-home.fr/nos-astuces/recettes/plats-principaux/vegetariens/chakchouka"
+   }
+  ],
+  "securite": "Blanc bien pris. Pour les femmes enceintes, les jeunes enfants et les personnes fragiles, cuis aussi le jaune.",
+  "conseil": "Un peu de feta émiettée par-dessus va très bien."
+ },
+ {
+  "id": "mousse-chocolat",
+  "nom": "Mousse au chocolat",
+  "type": "dessert",
+  "portions": 6,
+  "temps": {
+   "preparation": 20,
+   "cuisson": 5,
+   "repos": 240
+  },
+  "difficulte": 2,
+  "cuissons": [
+   "sans-cuisson"
+  ],
+  "equipement": [
+   [
+    "plaques",
+    "micro-ondes"
+   ]
+  ],
+  "echelle": {
+   "mode": "pivot",
+   "ingredient": "oeuf"
+  },
+  "ingredients": [
+   {
+    "id": "chocolat-noir",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "id": "oeuf",
+    "q": 6,
+    "u": "piece"
+   },
+   {
+    "id": "sucre",
+    "q": 40,
+    "u": "g"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Fais fondre le chocolat",
+    "geste": "bouillir",
+    "texte": "Fais fondre {chocolat-noir} au bain-marie, à feu doux. Retire du feu et laisse tiédir.",
+    "minuteur": 300,
+    "nomMinuteur": "Chocolat",
+    "astuces": {
+     "micro-ondes": "Au micro-ondes, procède par tranches de 30 secondes et remue à chaque fois."
+    }
+   },
+   {
+    "titre": "Ajoute les jaunes",
+    "geste": "melanger",
+    "texte": "Sépare les blancs des jaunes de {oeuf}. Incorpore les jaunes un par un dans le chocolat tiède, pas chaud."
+   },
+   {
+    "titre": "Monte les blancs",
+    "geste": "melanger",
+    "texte": "Bats les blancs avec {sel}. Quand ils moussent, ajoute {sucre} et bats jusqu’à ce qu’ils soient fermes.",
+    "astuces": {
+     "batteur": "Commence doucement, puis accélère : compte environ 4 min.",
+     "robot-patissier": "Au fouet, vitesse moyenne puis rapide, environ 4 min."
+    }
+   },
+   {
+    "titre": "Mélange en douceur",
+    "geste": "melanger",
+    "texte": "Détends le chocolat avec un tiers des blancs, puis incorpore le reste à la spatule, de bas en haut."
+   },
+   {
+    "titre": "Laisse prendre",
+    "geste": "repos",
+    "texte": "Répartis en ramequins et mets au réfrigérateur au moins 4 heures.",
+    "minuteur": 14400,
+    "nomMinuteur": "Mousse au frais"
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chocolate_coffee_mousse.jpg/500px-Chocolate_coffee_mousse.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/Chocolate_coffee_mousse.jpg/960px-Chocolate_coffee_mousse.jpg",
+   "auteur": "Lu (Seattle)",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_coffee_mousse.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "lesrecettesdeclairette",
+   "id": "7327757605139451169"
+  },
+  "sources": [
+   {
+    "nom": "Larousse",
+    "url": "https://www.larousse.fr/articles/cuisine/du-chocolat-noir-des-blancs-doeufs-et-de-la-magie-cette-mousse-fondante-fait-lunanimite-autour-de-la-table"
+   },
+   {
+    "nom": "Demotivateur",
+    "url": "https://www.demotivateur.fr/food/recette/mousse-au-chocolat-inratable-2567"
+   },
+   {
+    "nom": "Vikidia",
+    "url": "https://fr.vikidia.org/wiki/Mousse_au_chocolat"
+   }
+  ],
+  "securite": "Œufs crus : prends-les très frais, garde au froid et mange la mousse dans les 24 h. À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.",
+  "conseil": "Des œufs à température ambiante montent mieux."
+ },
+ {
+  "id": "tarte-pommes",
+  "nom": "Tarte aux pommes",
+  "type": "dessert",
+  "portions": 6,
+  "temps": {
+   "preparation": 20,
+   "cuisson": 35,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "four"
+  ],
+  "equipement": [
+   [
+    "four"
+   ]
+  ],
+  "echelle": {
+   "mode": "entier",
+   "piece": "tarte"
+  },
+  "ingredients": [
+   {
+    "id": "pate-brisee",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "pomme",
+    "q": 5,
+    "u": "piece"
+   },
+   {
+    "id": "compote",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "id": "beurre",
+    "q": 20,
+    "u": "g"
+   },
+   {
+    "id": "sucre",
+    "q": 2,
+    "u": "cs"
+   },
+   {
+    "id": "sucre-vanille",
+    "q": 1,
+    "u": "piece"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Préchauffe le four",
+    "geste": "four",
+    "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
+    "four": 180
+   },
+   {
+    "titre": "Prépare le fond",
+    "geste": "couper",
+    "texte": "Déroule {pate-brisee} dans le moule avec son papier et pique-la à la fourchette. Étale {compote}."
+   },
+   {
+    "titre": "Tranche les pommes",
+    "geste": "couper",
+    "texte": "Épluche {pomme}, retire le cœur et coupe-les en fines lamelles.",
+    "astuces": {
+     "robot-multifonction": "Le disque trancheur va plus vite pour les lamelles."
+    }
+   },
+   {
+    "titre": "Garnis",
+    "geste": "melanger",
+    "texte": "Range les lamelles en rosace en les faisant se chevaucher. Parsème de {sucre}, de {sucre-vanille} et de {beurre} en petits morceaux."
+   },
+   {
+    "titre": "Enfourne",
+    "geste": "four",
+    "texte": "Enfourne à 180 °C jusqu’à ce que les bords et les pommes soient bien dorés.",
+    "minuteur": 2100,
+    "nomMinuteur": "Tarte",
+    "four": 180
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Tarte_aux_pommes_de_Colette_01.jpg/500px-Tarte_aux_pommes_de_Colette_01.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Tarte_aux_pommes_de_Colette_01.jpg/960px-Tarte_aux_pommes_de_Colette_01.jpg",
+   "auteur": "Bycro",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Tarte_aux_pommes_de_Colette_01.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "on.mange.quoi.ce.soir",
+   "id": "7335132066360741153"
+  },
+  "sources": [
+   {
+    "nom": "Larousse",
+    "url": "https://www.larousse.fr/articles/cuisine/tarte-pommes-compote-la-recette-express-et-economique-qui-embaume-la-maison-et-regale-toute-la-tablee"
+   },
+   {
+    "nom": "Cuisine Actuelle",
+    "url": "https://www.circulaire-en-ligne.ca/recette/tarte-aux-pommes-et-a-la-compote"
+   },
+   {
+    "nom": "Darty / 750g",
+    "url": "https://www.darty.com/darty-et-vous/cuisine/idees-recettes/desserts-et-gouters/tarte-aux-pommes-facile"
+   }
+  ],
+  "moule": {
+   "cm": 28,
+   "forme": "moule à tarte"
+  },
+  "conseil": "Golden et reinettes tiennent bien à la cuisson."
+ },
+ {
+  "id": "fondant-chocolat",
+  "nom": "Fondant au chocolat",
+  "type": "dessert",
+  "portions": 6,
+  "temps": {
+   "preparation": 10,
+   "cuisson": 22,
+   "repos": 10
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "four"
+  ],
+  "equipement": [
+   [
+    "four"
+   ],
+   [
+    "plaques",
+    "micro-ondes"
+   ]
+  ],
+  "echelle": {
+   "mode": "pivot",
+   "ingredient": "oeuf"
+  },
+  "ingredients": [
+   {
+    "id": "chocolat-noir",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "id": "beurre",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "id": "sucre",
+    "q": 120,
+    "u": "g"
+   },
+   {
+    "id": "oeuf",
+    "q": 4,
+    "u": "piece"
+   },
+   {
+    "id": "farine",
+    "q": 60,
+    "u": "g"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Préchauffe le four",
+    "geste": "four",
+    "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
+    "four": 180
+   },
+   {
+    "titre": "Fais fondre",
+    "geste": "bouillir",
+    "texte": "Fais fondre {chocolat-noir} avec {beurre} à feu très doux, puis laisse tiédir.",
+    "minuteur": 240,
+    "nomMinuteur": "Chocolat",
+    "astuces": {
+     "micro-ondes": "Au micro-ondes, procède par tranches de 30 secondes et remue à chaque fois."
+    }
+   },
+   {
+    "titre": "Fouette œufs et sucre",
+    "geste": "melanger",
+    "texte": "Fouette {oeuf} avec {sucre} et {sel} jusqu’à ce que le mélange mousse.",
+    "astuces": {
+     "batteur": "Environ 2 min à vitesse moyenne.",
+     "robot-patissier": "Environ 2 min au fouet."
+    }
+   },
+   {
+    "titre": "Assemble",
+    "geste": "melanger",
+    "texte": "Verse le chocolat fondu, puis incorpore {farine} sans trop travailler la pâte. Verse dans le moule beurré."
+   },
+   {
+    "titre": "Enfourne",
+    "geste": "four",
+    "texte": "Enfourne à 180 °C. Les bords doivent être pris et le centre encore un peu tremblant.",
+    "minuteur": 1320,
+    "nomMinuteur": "Fondant",
+    "four": 180
+   },
+   {
+    "titre": "Laisse reposer",
+    "geste": "repos",
+    "texte": "Attends avant de démouler : le gâteau est fragile à chaud.",
+    "minuteur": 600,
+    "nomMinuteur": "Repos fondant"
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Fondant_au_chocolat_fait_maison_-_French_Coffee_Shop%2C_Dieppe_2026-05-11.jpg/500px-Fondant_au_chocolat_fait_maison_-_French_Coffee_Shop%2C_Dieppe_2026-05-11.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Fondant_au_chocolat_fait_maison_-_French_Coffee_Shop%2C_Dieppe_2026-05-11.jpg/960px-Fondant_au_chocolat_fait_maison_-_French_Coffee_Shop%2C_Dieppe_2026-05-11.jpg",
+   "auteur": "Andy Li",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Fondant_au_chocolat_fait_maison_-_French_Coffee_Shop%2C_Dieppe_2026-05-11.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "750g",
+   "id": "7465273942236810528"
+  },
+  "sources": [
+   {
+    "nom": "750g",
+    "url": "https://www.750g.com/fondant-au-chocolat-r3136.htm"
+   },
+   {
+    "nom": "Meilleur du Chef",
+    "url": "https://meilleurduchef.com/fr/recette/fondant-chocolat.html"
+   },
+   {
+    "nom": "Stéphane Larue",
+    "url": "https://stephanelarue.com/fondant-au-chocolat-la-recette-moelleuse-prete-en-30-minutes/"
+   }
+  ],
+  "moule": {
+   "cm": 22,
+   "forme": "moule rond"
+  },
+  "securite": "Le cœur reste peu cuit. Pour une personne fragile, prolonge jusqu’à ce qu’une lame ressorte sèche.",
+  "conseil": "Beurre doux et pincée de sel, ou beurre demi-sel sans rien ajouter."
+ },
+ {
+  "id": "tiramisu",
+  "nom": "Tiramisu",
+  "type": "dessert",
+  "portions": 6,
+  "temps": {
+   "preparation": 25,
+   "cuisson": 0,
+   "repos": 360
+  },
+  "difficulte": 2,
+  "cuissons": [
+   "sans-cuisson"
+  ],
+  "equipement": [],
+  "echelle": {
+   "mode": "pivot",
+   "ingredient": "oeuf"
+  },
+  "ingredients": [
+   {
+    "id": "mascarpone",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "id": "oeuf",
+    "q": 3,
+    "u": "piece"
+   },
+   {
+    "id": "sucre",
+    "q": 80,
+    "u": "g"
+   },
+   {
+    "id": "biscuits-cuillere",
+    "q": 24,
+    "u": "piece"
+   },
+   {
+    "id": "cafe",
+    "q": 250,
+    "u": "ml"
+   },
+   {
+    "id": "cacao",
+    "q": 2,
+    "u": "cs"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Prépare le café",
+    "geste": "repos",
+    "texte": "Prépare {cafe} et laisse-le refroidir dans une assiette creuse."
+   },
+   {
+    "titre": "Fouette la crème",
+    "geste": "melanger",
+    "texte": "Sépare les blancs des jaunes de {oeuf}. Fouette les jaunes avec {sucre} jusqu’à ce qu’ils blanchissent, puis ajoute {mascarpone}.",
+    "astuces": {
+     "batteur": "Fouette juste assez pour lisser : trop battu, le mascarpone se liquéfie.",
+     "robot-patissier": "Utilise le fouet à vitesse moyenne, et arrête dès que c’est lisse."
+    }
+   },
+   {
+    "titre": "Incorpore les blancs",
+    "geste": "melanger",
+    "texte": "Monte les blancs en neige ferme et incorpore-les délicatement à la spatule."
+   },
+   {
+    "titre": "Monte le plat",
+    "geste": "melanger",
+    "texte": "Trempe très vite la moitié des biscuits dans le café et range-les au fond. Couvre de la moitié de la crème, puis recommence. Il te faut {biscuits-cuillere} en tout."
+   },
+   {
+    "titre": "Laisse prendre",
+    "geste": "repos",
+    "texte": "Couvre et mets au réfrigérateur au moins 6 heures, idéalement une nuit.",
+    "minuteur": 21600,
+    "nomMinuteur": "Tiramisu au frais"
+   },
+   {
+    "titre": "Termine",
+    "geste": "melanger",
+    "texte": "Juste avant de servir, saupoudre de {cacao}."
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Classic_Italian_Tiramisu-3_%2829989504485%29.jpg/500px-Classic_Italian_Tiramisu-3_%2829989504485%29.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Classic_Italian_Tiramisu-3_%2829989504485%29.jpg/960px-Classic_Italian_Tiramisu-3_%2829989504485%29.jpg",
+   "auteur": "Sharon Chen",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Classic_Italian_Tiramisu-3_%2829989504485%29.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "antonio_morreale",
+   "id": "7362878297266523424"
+  },
+  "sources": [
+   {
+    "nom": "AVF Donges",
+    "url": "https://avf.asso.fr/donges/wp-content/uploads/sites/280/2022/03/LE-TIRAMISU-AVF.pdf"
+   },
+   {
+    "nom": "Le Tribunal du Net",
+    "url": "https://www.letribunaldunet.fr/recettes/buche-noel-tiramisu-chocolat-sans-cuisson.html"
+   },
+   {
+    "nom": "Université Paris-Saclay (LRI)",
+    "url": "https://www.lri.fr/~gobert/recipes/tiramisu"
+   }
+  ],
+  "securite": "Œufs crus : prends-les très frais, garde au froid et mange dans les 24 h. À éviter pour les femmes enceintes, les jeunes enfants et les personnes fragiles.",
+  "conseil": "Version sans alcool. Avec du décaféiné, il convient aussi le soir."
+ },
+ {
+  "id": "crepes",
+  "nom": "Crêpes",
+  "type": "gouter",
+  "portions": 4,
+  "temps": {
+   "preparation": 10,
+   "cuisson": 30,
+   "repos": 60
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "poele"
+  ],
+  "equipement": [
+   [
+    "plaques"
+   ]
+  ],
+  "echelle": {
+   "mode": "pivot",
+   "ingredient": "oeuf",
+   "rendement": 15,
+   "piece": "crêpes"
+  },
+  "ingredients": [
+   {
+    "id": "farine",
+    "q": 250,
+    "u": "g"
+   },
+   {
+    "id": "lait",
+    "q": 500,
+    "u": "ml"
+   },
+   {
+    "id": "oeuf",
+    "q": 3,
+    "u": "piece"
+   },
+   {
+    "id": "beurre",
+    "q": 50,
+    "u": "g"
+   },
+   {
+    "id": "sucre",
+    "q": 1,
+    "u": "cs"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Prépare la pâte",
+    "geste": "melanger",
+    "texte": "Mélange {farine}, {sucre} et {sel}. Ajoute {oeuf}, puis verse {lait} petit à petit en fouettant pour éviter les grumeaux.",
+    "astuces": {
+     "blender": "Mets tout dans le blender : 30 secondes et plus un grumeau.",
+     "mixeur-plongeant": "Un coup de mixeur rattrape les grumeaux."
+    }
+   },
+   {
+    "titre": "Ajoute le beurre",
+    "geste": "melanger",
+    "texte": "Fais fondre {beurre} et incorpore-le à la pâte."
+   },
+   {
+    "titre": "Laisse reposer",
+    "geste": "repos",
+    "texte": "Couvre et laisse reposer 1 heure. Si tu es pressé, 30 minutes suffisent.",
+    "minuteur": 3600,
+    "nomMinuteur": "Pâte à crêpes"
+   },
+   {
+    "titre": "Cuis les crêpes",
+    "geste": "poele",
+    "texte": "Chauffe une poêle légèrement huilée. Verse une petite louche, laisse dorer environ 1 min 30, retourne et compte 1 min de plus. Relance le minuteur à chaque crêpe.",
+    "minuteur": 90,
+    "nomMinuteur": "Crêpe"
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Eierkuchen_mit_Zucker.jpg/500px-Eierkuchen_mit_Zucker.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8e/Eierkuchen_mit_Zucker.jpg/960px-Eierkuchen_mit_Zucker.jpg",
+   "auteur": "Jan Homann",
+   "licence": "Domaine public",
+   "licenceUrl": "https://commons.wikimedia.org/wiki/File:Eierkuchen_mit_Zucker.jpg",
+   "page": "https://commons.wikimedia.org/wiki/File:Eierkuchen_mit_Zucker.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "latelierderoxane",
+   "id": "7465756919228091670"
+  },
+  "sources": [
+   {
+    "nom": "Paul Bocuse, Zwilling",
+    "url": "https://www.zwilling.com/fr/magazine/recettes/pate-a-crepes-paul-bocuse.html"
+   },
+   {
+    "nom": "Femmexpat",
+    "url": "https://www.femmexpat.com/expatriation/vie-dexpat/gastronomie/les-crepes-la-recette/"
+   },
+   {
+    "nom": "Cuisine Culinaire",
+    "url": "https://www.cuisineculinaire.com/?p=20366"
+   }
+  ],
+  "conseil": "La pâte se garde 24 h au réfrigérateur."
+ },
+ {
+  "id": "gateau-yaourt",
+  "nom": "Gâteau au yaourt",
+  "type": "gouter",
+  "portions": 8,
+  "temps": {
+   "preparation": 10,
+   "cuisson": 35,
+   "repos": 0
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "four"
+  ],
+  "equipement": [
+   [
+    "four"
+   ]
+  ],
+  "echelle": {
+   "mode": "pivot",
+   "ingredient": "oeuf"
+  },
+  "ingredients": [
+   {
+    "id": "yaourt",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "id": "oeuf",
+    "q": 3,
+    "u": "piece"
+   },
+   {
+    "id": "sucre",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "id": "farine",
+    "q": 210,
+    "u": "g"
+   },
+   {
+    "id": "huile-neutre",
+    "q": 60,
+    "u": "ml"
+   },
+   {
+    "id": "levure-chimique",
+    "q": 11,
+    "u": "g"
+   },
+   {
+    "id": "sucre-vanille",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Préchauffe le four",
+    "geste": "four",
+    "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
+    "four": 180
+   },
+   {
+    "titre": "Mélange la base",
+    "geste": "melanger",
+    "texte": "Fouette {yaourt} avec {sucre} et {sucre-vanille}, puis ajoute {oeuf} un par un.",
+    "astuces": {
+     "robot-patissier": "Utilise le fouet, vitesse moyenne."
+    }
+   },
+   {
+    "titre": "Ajoute le sec",
+    "geste": "melanger",
+    "texte": "Incorpore {farine}, {levure-chimique} et {sel}, puis {huile-neutre}. Arrête dès que la pâte est lisse."
+   },
+   {
+    "titre": "Enfourne",
+    "geste": "four",
+    "texte": "Verse dans le moule beurré et enfourne à 180 °C. Une lame plantée au centre doit ressortir sèche.",
+    "minuteur": 2100,
+    "nomMinuteur": "Gâteau au yaourt",
+    "four": 180
+   },
+   {
+    "titre": "Laisse tiédir",
+    "geste": "repos",
+    "texte": "Laisse tiédir avant de démouler.",
+    "minuteur": 600,
+    "nomMinuteur": "Repos gâteau"
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Recette_du_G%C3%A2teau_au_Yaourt_15.jpg/500px-Recette_du_G%C3%A2teau_au_Yaourt_15.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f8/Recette_du_G%C3%A2teau_au_Yaourt_15.jpg/960px-Recette_du_G%C3%A2teau_au_Yaourt_15.jpg",
+   "auteur": "Mathieu MD",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Recette_du_G%C3%A2teau_au_Yaourt_15.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "clement_food",
+   "id": "7241228966315429147"
+  },
+  "sources": [
+   {
+    "nom": "Danone",
+    "url": "https://www.danone.com/fr/fr/recettes/recette/gateau-au-yaourt.html"
+   },
+   {
+    "nom": "Patissland",
+    "url": "https://patissland.fr/en/blogs/blog-de-recettes-patissland/la-recette-du-gateau-au-yaourt-ultra-moelleux"
+   },
+   {
+    "nom": "Département de la Charente",
+    "url": "https://www.lacharente.fr/fileadmin/user_upload/01-Actualite/01-A_la_une/2025/05-Mai/04_AVRIL2025_CARTE_OUTIL.pdf"
+   }
+  ],
+  "moule": {
+   "cm": 22,
+   "forme": "moule rond"
+  },
+  "conseil": "Un zeste de citron ou des pépites de chocolat changent tout."
+ },
+ {
+  "id": "cookies",
+  "nom": "Cookies aux pépites de chocolat",
+  "type": "gouter",
+  "portions": 6,
+  "temps": {
+   "preparation": 15,
+   "cuisson": 10,
+   "repos": 30
+  },
+  "difficulte": 1,
+  "cuissons": [
+   "four"
+  ],
+  "equipement": [
+   [
+    "four"
+   ]
+  ],
+  "echelle": {
+   "mode": "pivot",
+   "ingredient": "oeuf",
+   "rendement": 15,
+   "piece": "cookies"
+  },
+  "ingredients": [
+   {
+    "id": "farine",
+    "q": 200,
+    "u": "g"
+   },
+   {
+    "id": "beurre",
+    "q": 125,
+    "u": "g"
+   },
+   {
+    "id": "sucre-roux",
+    "q": 130,
+    "u": "g"
+   },
+   {
+    "id": "oeuf",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "pepites-chocolat",
+    "q": 150,
+    "u": "g"
+   },
+   {
+    "id": "levure-chimique",
+    "q": 5,
+    "u": "g"
+   },
+   {
+    "id": "sucre-vanille",
+    "q": 1,
+    "u": "piece"
+   },
+   {
+    "id": "sel",
+    "q": 1,
+    "u": "pincee"
+   }
+  ],
+  "etapes": [
+   {
+    "titre": "Prépare la pâte",
+    "geste": "melanger",
+    "texte": "Travaille {beurre} mou avec {sucre-roux} et {sucre-vanille}. Ajoute {oeuf} et mélange.",
+    "astuces": {
+     "robot-patissier": "Utilise la feuille, pas le fouet.",
+     "batteur": "Vitesse lente, juste pour obtenir une crème."
+    }
+   },
+   {
+    "titre": "Ajoute le sec",
+    "geste": "melanger",
+    "texte": "Incorpore {farine}, {levure-chimique} et {sel}, puis {pepites-chocolat}."
+   },
+   {
+    "titre": "Repos au frais",
+    "geste": "repos",
+    "texte": "Mets la pâte au réfrigérateur : les cookies s’étaleront moins.",
+    "minuteur": 1800,
+    "nomMinuteur": "Pâte à cookies"
+   },
+   {
+    "titre": "Préchauffe le four",
+    "geste": "four",
+    "texte": "Allume le four à 180 °C, chaleur traditionnelle. En chaleur tournante, règle-le 20 °C plus bas.",
+    "four": 180
+   },
+   {
+    "titre": "Enfourne",
+    "geste": "four",
+    "texte": "Forme des boules de la taille d’une noix, espace-les sur du papier cuisson et enfourne à 180 °C. Sors-les dès que les bords dorent : ils durcissent en refroidissant.",
+    "minuteur": 600,
+    "nomMinuteur": "Cookies",
+    "four": 180
+   }
+  ],
+  "photo": {
+   "petite": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Chocolate_chip_cookies_on_cutting_board.jpg/500px-Chocolate_chip_cookies_on_cutting_board.jpg",
+   "grande": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Chocolate_chip_cookies_on_cutting_board.jpg/960px-Chocolate_chip_cookies_on_cutting_board.jpg",
+   "auteur": "Mshuang2",
+   "licence": "CC0",
+   "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Chocolate_chip_cookies_on_cutting_board.jpg",
+   "source": "Wikimedia Commons"
+  },
+  "tiktok": {
+   "auteur": "plaisiretlegerete",
+   "id": "7326461763430386976"
+  },
+  "sources": [
+   {
+    "nom": "E.Leclerc",
+    "url": "https://mesrecettes.leclerc/fr/pdf/recette/794"
+   },
+   {
+    "nom": "Demotivateur",
+    "url": "https://www.demotivateur.fr/food/recette/cookies-moelleux-aux-pepites-de-chocolat-ultra-faciles-2955"
+   },
+   {
+    "nom": "Cookidoo",
+    "url": "https://cookidoo.co.uk/recipes/recipe/en-GB/r800845"
+   }
+  ],
+  "conseil": "Congèle les boules de pâte crue : tu auras des cookies frais en 12 minutes."
+ }
+]

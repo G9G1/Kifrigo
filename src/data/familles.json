@@ -1,0 +1,21 @@
+{
+ "haricots": {
+  "nom": "haricots (tous)",
+  "emoji": "🫘",
+  "rayon": "Épicerie",
+  "membres": [
+   "haricots-rouges",
+   "haricots-blancs",
+   "haricots-verts"
+  ]
+ },
+ "poulet": {
+  "nom": "poulet (tous)",
+  "emoji": "🍗",
+  "rayon": "Viandes",
+  "membres": [
+   "cuisse-poulet",
+   "blanc-poulet"
+  ]
+ }
+}
