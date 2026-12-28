@@ -1,4 +1,10 @@
 import { describe, expect, it } from 'vitest'
+import { chargerEtapes } from '../src/lib/donnees'
+import { FAMILLE, PROCHES, videoDe } from '../src/lib/videos'
+import { assainir, modifier } from '../src/lib/etat'
+import { lireIngredients } from '../src/lib/perso'
+import { lignes as lignesCourses } from '../src/lib/courses'
+await chargerEtapes()
 import { RECETTES, recetteParId } from '../src/lib/donnees'
 import { calculer, composer, phrase } from '../src/lib/quantites'
 import { autorisee, contient, parIngredients, plusProches, recettesPour } from '../src/lib/filtres'
@@ -80,7 +86,7 @@ describe('liste de courses', () => {
 })
 
 import { chercher, chercherDedans, compter } from '../src/lib/chercher'
-import { PROCHES } from '../src/lib/videos'
+
 import { ecartes } from '../src/lib/etat'
 import { pour } from '../src/lib/portions'
 describe('recettes composées', () => {
@@ -117,7 +123,6 @@ describe('recherche cohérente', () => {
   it('carbonara, faute comprise', () => { for (const t of ['pates carbonara', 'spaghetti carbonara', 'carbonnara', 'pate carbo']) { expect(noms(t).length, t).toBeGreaterThan(1); for (const n of noms(t)) expect(n, t).toMatch(/carbonara/i) } })
   it('la pâte à tarte n’est pas un plat de pâtes', () => { expect(noms('pates').join()).not.toMatch(/quiche|tarte|fruits|tartiner/i) })
   it('un aliment tapé seul montre aussi les plats qui en contiennent', () => { const l = chercher(PLATS, 'mascarpone'); expect(chercherDedans(PLATS, 'mascarpone', l).some(p => /tiramisu/i.test(p.nom))).toBe(true) })
-  it('chaque vidéo proche existe', () => { for (const [r, n] of PROCHES) { expect(PLATS.some(p => p.nom === n && p.tiktok), n).toBe(true); expect(PLATS.some(p => !p.tiktok && r.test(p.nom)), String(r)).toBe(true) } })
 })
 describe('semaine et sauvegarde', () => {
   const e = { ...lireEtat(), allergies: ['lait'], equipement: ['plaques', 'four'] as never[] }
@@ -126,4 +131,21 @@ describe('semaine et sauvegarde', () => {
       for (const [j, p] of l) { expect(allergenesPlat(p)).not.toContain('lait'); expect(p.type).toBe('plat'); if (!j.repos) expect(dureePlat(p.recette!)).toBeLessThanOrEqual(60) } } })
   it('garde ce qui est déjà choisi et oublie le passé', () => { const j = sept()[2].cle, s = remplir({ ...e, semaine: { [j]: 'pates-carbonara', '2020-01-01': 'crepes' } }); expect(s[j]).toBe('pates-carbonara'); expect(s['2020-01-01']).toBeUndefined() })
   it('refuse un fichier étranger', () => { expect(restaurer('{}')).toBe(false); expect(restaurer('bla')).toBe(false); expect(restaurer(sauvegarde())).toBe(true) })
+})
+
+describe('fond en comble', () => {
+  it('chaque plat composé a ses étapes', () => { for (const r of COMPOSEES) expect(r.etapes.length, r.id).toBeGreaterThan(0) })
+  it('chaque association de vidéo mène quelque part', () => { const noms = new Set(PLATS.filter(p => p.tiktok).map(p => p.nom)); for (const [r, n] of PROCHES) expect(noms.has(n) || !!FAMILLE[n] || RECETTES.some(x => x.nom === n), `${r} → ${n}`).toBe(true); const l = PLATS.filter(p => videoDe(p)); console.log('plats avec vidéo', l.length, '/', PLATS.length); for (const p of l) { const v = videoDe(p)!; if (p.type !== 'plat' && v.proche) expect(v.proche, p.nom).not.toMatch(/salé|poulet|saumon/) } })
+  it('un état abîmé ne bloque jamais l’app', () => { const e = assainir({ stock: { 'aliment-disparu': {}, oeuf: {} }, jamais: ['rien'], courses: null, personnes: 'x', semaine: [] } as never); expect(Object.keys(e.stock)).toEqual(['oeuf']); expect(e.jamais).toEqual([]); expect(e.courses).toEqual([]); expect(e.personnes).toBe(2); expect(e.semaine).toEqual({}) })
+  it('lit les ingrédients d’une recette perso', () => {
+    const l = lireIngredients('500 g de bœuf haché\n2 oignons\n1 c. à soupe d’huile d’olive\n½ cuillère à café de cumin\nsel et poivre\n200 g de truc bizarre\n1/2 citron')
+    expect(l.map(i => [i.id, i.q, i.u])).toEqual([['boeuf-hache', 500, 'g'], ['oignon', 2, 'piece'], ['huile-olive', 1, 'cs'], ['cumin', .5, 'cc'], ['sel', 0, 'piece'], ['poivre', 0, 'piece'], ['x-truc-bizarre', 200, 'g'], ['citrons', .5, 'piece']])
+  })
+  it('une recette perso se comporte comme les autres', () => {
+    modifier(() => ({ perso: [{ id: 'perso-a', nom: 'Lasagnes de maman', type: 'plat', personnes: 4, ingredients: '400 g de bœuf haché\nsel\nherbe secrète', etapes: '1. Fais cuire 1 h 10\nSers', lien: 'https://www.tiktok.com/@moi/video/123?x=1' }], courses: [{ id: 'perso-a', personnes: 2 }] }))
+    const p = platParId('perso-a')!; expect(p.recette!.etapes.map(s => s.minuteur)).toEqual([4200, undefined]); expect(p.tiktok).toEqual({ auteur: 'moi', id: '123' }); expect(chercher(PLATS, 'lasagnes maman')[0].id).toBe('perso-a')
+    expect(calculer(p.recette!, 2).ingredients.map(phrase)).toEqual(['200 g de bœuf haché', 'sel', 'herbe secrète'])
+    expect(lignesCourses(lireEtat()).map(l => [l.nom, l.texte])).toContainEqual(['Bœuf haché', '200 g'])
+    modifier(() => ({ perso: [], courses: [] })); expect(platParId('perso-a')).toBeUndefined()
+  })
 })

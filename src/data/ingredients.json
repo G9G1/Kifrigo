@@ -337,7 +337,7 @@
 "celeri-rave": {
 "nom": "céleri-rave",
 "pluriel": "céleri-rave",
-"emoji": "🌿",
+"emoji": "#celeri-rave",
 "rayon": "Légumes",
 "allergenes": [
 "celeri"
@@ -347,7 +347,7 @@
 "fenouil": {
 "nom": "fenouil",
 "pluriel": "fenouil",
-"emoji": "🌿",
+"emoji": "#fenouil",
 "rayon": "Légumes",
 "allergenes": [],
 "synonymes": []
@@ -355,7 +355,7 @@
 "poireaux": {
 "nom": "poireaux",
 "pluriel": "poireaux",
-"emoji": "🌿",
+"emoji": "#poireaux",
 "rayon": "Légumes",
 "allergenes": [],
 "synonymes": []
@@ -363,7 +363,7 @@
 "asperges": {
 "nom": "asperges",
 "pluriel": "asperges",
-"emoji": "🌿",
+"emoji": "#asperges",
 "rayon": "Légumes",
 "allergenes": [],
 "synonymes": []
@@ -371,7 +371,7 @@
 "artichauts": {
 "nom": "artichauts",
 "pluriel": "artichauts",
-"emoji": "🌿",
+"emoji": "#artichauts",
 "rayon": "Légumes",
 "allergenes": [],
 "synonymes": []
@@ -978,7 +978,7 @@
 "groseilles": {
 "nom": "groseilles",
 "pluriel": "groseilles",
-"emoji": "🔴",
+"emoji": "#fruit:cf3a26",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -994,7 +994,7 @@
 "airelles": {
 "nom": "airelles",
 "pluriel": "airelles",
-"emoji": "🔴",
+"emoji": "#fruit:cf3a26",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": [
@@ -1054,7 +1054,7 @@
 "prunes": {
 "nom": "prunes",
 "pluriel": "prunes",
-"emoji": "🟣",
+"emoji": "#fruit:6d3b78",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1062,7 +1062,7 @@
 "mirabelles": {
 "nom": "mirabelles",
 "pluriel": "mirabelles",
-"emoji": "🟡",
+"emoji": "#fruit:e9b83a",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1070,7 +1070,7 @@
 "quetsches": {
 "nom": "quetsches",
 "pluriel": "quetsches",
-"emoji": "🟣",
+"emoji": "#fruit:6d3b78",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1078,7 +1078,7 @@
 "reines-claudes": {
 "nom": "reines-claudes",
 "pluriel": "reines-claudes",
-"emoji": "🟢",
+"emoji": "#fruit:7da33f",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1086,7 +1086,7 @@
 "figues": {
 "nom": "figues",
 "pluriel": "figues",
-"emoji": "🟣",
+"emoji": "#fruit:6d3b78",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1126,7 +1126,7 @@
 "fruits-de-la-passion": {
 "nom": "fruits de la passion",
 "pluriel": "fruits de la passion",
-"emoji": "🟣",
+"emoji": "#fruit:6d3b78",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": [
@@ -1194,7 +1194,7 @@
 "grenade": {
 "nom": "grenade",
 "pluriel": "grenade",
-"emoji": "🔴",
+"emoji": "#fruit:cf3a26",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1202,7 +1202,7 @@
 "kakis": {
 "nom": "kakis",
 "pluriel": "kakis",
-"emoji": "🟠",
+"emoji": "#fruit:e5812f",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1210,7 +1210,7 @@
 "coings": {
 "nom": "coings",
 "pluriel": "coings",
-"emoji": "🟡",
+"emoji": "#fruit:e9b83a",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1218,7 +1218,7 @@
 "nefles": {
 "nom": "nèfles",
 "pluriel": "nèfles",
-"emoji": "🟡",
+"emoji": "#fruit:e9b83a",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1234,7 +1234,7 @@
 "goyave": {
 "nom": "goyave",
 "pluriel": "goyave",
-"emoji": "🟢",
+"emoji": "#fruit:7da33f",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1242,7 +1242,7 @@
 "mangoustan": {
 "nom": "mangoustan",
 "pluriel": "mangoustan",
-"emoji": "🟣",
+"emoji": "#fruit:6d3b78",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1250,7 +1250,7 @@
 "corossol": {
 "nom": "corossol",
 "pluriel": "corossol",
-"emoji": "🟢",
+"emoji": "#fruit:7da33f",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1258,7 +1258,7 @@
 "jacquier": {
 "nom": "jacquier",
 "pluriel": "jacquier",
-"emoji": "🟢",
+"emoji": "#fruit:7da33f",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": [
@@ -1268,7 +1268,7 @@
 "durian": {
 "nom": "durian",
 "pluriel": "durian",
-"emoji": "🟡",
+"emoji": "#fruit:e9b83a",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1276,7 +1276,7 @@
 "physalis": {
 "nom": "physalis",
 "pluriel": "physalis",
-"emoji": "🟠",
+"emoji": "#fruit:e5812f",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1292,7 +1292,7 @@
 "pruneaux": {
 "nom": "pruneaux",
 "pluriel": "pruneaux",
-"emoji": "🟤",
+"emoji": "#fruit:43283a",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1316,7 +1316,7 @@
 "figues-sechees": {
 "nom": "figues séchées",
 "pluriel": "figues séchées",
-"emoji": "🟣",
+"emoji": "#fruit:8d6a4a",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1324,7 +1324,7 @@
 "cranberries-sechees": {
 "nom": "cranberries séchées",
 "pluriel": "cranberries séchées",
-"emoji": "🔴",
+"emoji": "#graines:cf3a26",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1340,7 +1340,7 @@
 "tamarin": {
 "nom": "tamarin",
 "pluriel": "tamarin",
-"emoji": "🟤",
+"emoji": "#graines:8a5a35",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1375,7 +1375,7 @@
 "baies-de-goji": {
 "nom": "baies de goji",
 "pluriel": "baies de goji",
-"emoji": "🔴",
+"emoji": "#graines:cf3a26",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1383,7 +1383,7 @@
 "acai": {
 "nom": "açaï",
 "pluriel": "açaï",
-"emoji": "🟣",
+"emoji": "#graines:6d3b78",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": []
@@ -1399,7 +1399,7 @@
 "cactus-figue": {
 "nom": "cactus figue",
 "pluriel": "cactus figue",
-"emoji": "🟢",
+"emoji": "#fruit:7da33f",
 "rayon": "Fruits",
 "allergenes": [],
 "synonymes": [
@@ -2560,7 +2560,7 @@
 "oeufs-de-lump": {
 "nom": "œufs de lump",
 "pluriel": "œufs de lump",
-"emoji": "🟠",
+"emoji": "#graines:e5812f",
 "rayon": "Poissons",
 "allergenes": [
 "poisson"
@@ -2571,7 +2571,7 @@
 "oeufs-de-saumon": {
 "nom": "œufs de saumon",
 "pluriel": "œufs de saumon",
-"emoji": "🟠",
+"emoji": "#graines:e5812f",
 "rayon": "Poissons",
 "allergenes": [
 "poisson"
@@ -2582,7 +2582,7 @@
 "caviar": {
 "nom": "caviar",
 "pluriel": "caviar",
-"emoji": "⚫",
+"emoji": "#graines:3a3530",
 "rayon": "Poissons",
 "allergenes": [
 "poisson"
@@ -2593,7 +2593,7 @@
 "tarama": {
 "nom": "tarama",
 "pluriel": "tarama",
-"emoji": "🟠",
+"emoji": "#pot:e5812f",
 "rayon": "Poissons",
 "allergenes": [
 "poisson",
@@ -3234,7 +3234,7 @@
 "tofu": {
 "nom": "tofu",
 "pluriel": "tofu",
-"emoji": "⬜",
+"emoji": "#bloc:f6f1e4",
 "rayon": "Frais",
 "allergenes": [
 "soja"
@@ -3244,7 +3244,7 @@
 "tofu-fume": {
 "nom": "tofu fumé",
 "pluriel": "tofu fumé",
-"emoji": "⬜",
+"emoji": "#bloc:f6f1e4",
 "rayon": "Frais",
 "allergenes": [
 "soja"
@@ -3254,7 +3254,7 @@
 "tofu-soyeux": {
 "nom": "tofu soyeux",
 "pluriel": "tofu soyeux",
-"emoji": "⬜",
+"emoji": "#bloc:f6f1e4",
 "rayon": "Frais",
 "allergenes": [
 "soja"
@@ -3264,7 +3264,7 @@
 "tempeh": {
 "nom": "tempeh",
 "pluriel": "tempeh",
-"emoji": "🟫",
+"emoji": "#bloc:a9764a",
 "rayon": "Frais",
 "allergenes": [
 "soja"
@@ -3274,7 +3274,7 @@
 "seitan": {
 "nom": "seitan",
 "pluriel": "seitan",
-"emoji": "🟫",
+"emoji": "#bloc:a9764a",
 "rayon": "Frais",
 "allergenes": [
 "gluten"
@@ -3294,7 +3294,7 @@
 "houmous": {
 "nom": "houmous",
 "pluriel": "houmous",
-"emoji": "🟡",
+"emoji": "#pot:e6cf9d",
 "rayon": "Frais",
 "allergenes": [
 "sesame"
@@ -3304,7 +3304,7 @@
 "guacamole": {
 "nom": "guacamole",
 "pluriel": "guacamole",
-"emoji": "🟢",
+"emoji": "#pot:7da33f",
 "rayon": "Frais",
 "allergenes": [],
 "synonymes": []
@@ -3322,7 +3322,7 @@
 "pesto": {
 "nom": "pesto",
 "pluriel": "pesto",
-"emoji": "🟢",
+"emoji": "#pot:7da33f",
 "rayon": "Frais",
 "allergenes": [
 "lait",
@@ -3376,7 +3376,7 @@
 "levure-fraiche": {
 "nom": "levure fraîche",
 "pluriel": "levure fraîche",
-"emoji": "🟫",
+"emoji": "#bloc:d6bd97",
 "rayon": "Frais",
 "allergenes": [],
 "synonymes": [
@@ -4590,7 +4590,7 @@
 "perles-de-tapioca": {
 "nom": "perles de tapioca",
 "pluriel": "perles de tapioca",
-"emoji": "⚪",
+"emoji": "#graines:f4efe2",
 "rayon": "Féculents",
 "allergenes": [],
 "synonymes": []
@@ -4726,7 +4726,7 @@
 "pois-chiches": {
 "nom": "pois chiches",
 "pluriel": "pois chiches",
-"emoji": "🟡",
+"emoji": "#graines:dfb66e",
 "rayon": "Conserves",
 "allergenes": [],
 "synonymes": []
@@ -4734,7 +4734,7 @@
 "lentilles-vertes": {
 "nom": "lentilles vertes",
 "pluriel": "lentilles vertes",
-"emoji": "🟤",
+"emoji": "#graines:7c7a45",
 "rayon": "Conserves",
 "allergenes": [],
 "synonymes": [
@@ -4744,7 +4744,7 @@
 "lentilles-corail": {
 "nom": "lentilles corail",
 "pluriel": "lentilles corail",
-"emoji": "🟠",
+"emoji": "#graines:e5812f",
 "rayon": "Conserves",
 "allergenes": [],
 "synonymes": []
@@ -4752,7 +4752,7 @@
 "lentilles-noires": {
 "nom": "lentilles noires",
 "pluriel": "lentilles noires",
-"emoji": "⚫",
+"emoji": "#graines:3a3530",
 "rayon": "Conserves",
 "allergenes": [],
 "synonymes": []
@@ -4760,7 +4760,7 @@
 "pois-casses": {
 "nom": "pois cassés",
 "pluriel": "pois cassés",
-"emoji": "🟢",
+"emoji": "#graines:7da33f",
 "rayon": "Conserves",
 "allergenes": [],
 "synonymes": []
@@ -4768,7 +4768,7 @@
 "haricots-de-lima": {
 "nom": "haricots de Lima",
 "pluriel": "haricots de Lima",
-"emoji": "🟢",
+"emoji": "#graines:7da33f",
 "rayon": "Conserves",
 "allergenes": [],
 "synonymes": []
@@ -4801,7 +4801,7 @@
 "capres": {
 "nom": "câpres",
 "pluriel": "câpres",
-"emoji": "🟢",
+"emoji": "#graines:7da33f",
 "rayon": "Conserves",
 "allergenes": [],
 "synonymes": []
@@ -4887,7 +4887,7 @@
 "lupins": {
 "nom": "lupins",
 "pluriel": "lupins",
-"emoji": "🟡",
+"emoji": "#graines:e9b83a",
 "rayon": "Conserves",
 "allergenes": [
 "lupin"
@@ -4897,7 +4897,7 @@
 "proteines-de-soja-texturees": {
 "nom": "protéines de soja texturées",
 "pluriel": "protéines de soja texturées",
-"emoji": "🟤",
+"emoji": "#graines:8a5a35",
 "rayon": "Conserves",
 "allergenes": [
 "soja"
@@ -5138,7 +5138,7 @@
 "graines-de-sesame": {
 "nom": "graines de sésame",
 "pluriel": "graines de sésame",
-"emoji": "⚪",
+"emoji": "#graines:f4efe2",
 "rayon": "Noix et graines",
 "allergenes": [
 "sesame"
@@ -5148,7 +5148,7 @@
 "tahini": {
 "nom": "tahini",
 "pluriel": "tahini",
-"emoji": "🟤",
+"emoji": "#pot:d9bb8c",
 "rayon": "Noix et graines",
 "allergenes": [
 "sesame"
@@ -5174,7 +5174,7 @@
 "graines-de-lin": {
 "nom": "graines de lin",
 "pluriel": "graines de lin",
-"emoji": "🟤",
+"emoji": "#graines:8a5a35",
 "rayon": "Noix et graines",
 "allergenes": [],
 "synonymes": []
@@ -5182,7 +5182,7 @@
 "graines-de-chia": {
 "nom": "graines de chia",
 "pluriel": "graines de chia",
-"emoji": "⚫",
+"emoji": "#graines:3a3530",
 "rayon": "Noix et graines",
 "allergenes": [],
 "synonymes": []
@@ -5190,7 +5190,7 @@
 "graines-de-pavot": {
 "nom": "graines de pavot",
 "pluriel": "graines de pavot",
-"emoji": "⚫",
+"emoji": "#graines:3a3530",
 "rayon": "Noix et graines",
 "allergenes": [],
 "synonymes": []
@@ -5284,7 +5284,7 @@
 "maizena": {
 "nom": "maïzena",
 "pluriel": "maïzena",
-"emoji": "⚪",
+"emoji": "#poudre:f4efe2",
 "rayon": "Pâtisserie",
 "allergenes": [],
 "synonymes": [
@@ -5294,7 +5294,7 @@
 "fecule-de-pomme-de-terre": {
 "nom": "fécule de pomme de terre",
 "pluriel": "fécule de pomme de terre",
-"emoji": "⚪",
+"emoji": "#poudre:f4efe2",
 "rayon": "Pâtisserie",
 "allergenes": [],
 "synonymes": []
@@ -5323,7 +5323,7 @@
 "nom": "sucre roux",
 "pluriel": "sucre roux",
 "court": "sucre roux",
-"emoji": "🟤",
+"emoji": "#poudre:c08a4c",
 "rayon": "Pâtisserie",
 "allergenes": [],
 "synonymes": []
@@ -5331,7 +5331,7 @@
 "cassonade": {
 "nom": "cassonade",
 "pluriel": "cassonade",
-"emoji": "🟤",
+"emoji": "#poudre:c79a5f",
 "rayon": "Pâtisserie",
 "allergenes": [],
 "synonymes": [],
@@ -5340,7 +5340,7 @@
 "vergeoise": {
 "nom": "vergeoise",
 "pluriel": "vergeoise",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Pâtisserie",
 "allergenes": [],
 "synonymes": [],
@@ -5349,7 +5349,7 @@
 "sucre-complet": {
 "nom": "sucre complet",
 "pluriel": "sucre complet",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Pâtisserie",
 "allergenes": [],
 "synonymes": []
@@ -5451,7 +5451,7 @@
 "levure-de-boulanger-seche": {
 "nom": "levure de boulanger sèche",
 "pluriel": "levure de boulanger sèche",
-"emoji": "🟫",
+"emoji": "#poudre:a9764a",
 "rayon": "Pâtisserie",
 "allergenes": [],
 "synonymes": []
@@ -5459,7 +5459,7 @@
 "gelatine": {
 "nom": "gélatine",
 "pluriel": "gélatine",
-"emoji": "⚪",
+"emoji": "#bloc:f4efe2",
 "rayon": "Pâtisserie",
 "allergenes": [],
 "synonymes": []
@@ -5727,7 +5727,7 @@
 "nom": "poivre",
 "pluriel": "poivre",
 "court": "poivre",
-"emoji": "⚫",
+"emoji": "#graines:3a3530",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5765,7 +5765,7 @@
 "nom": "paprika",
 "pluriel": "paprika",
 "court": "paprika",
-"emoji": "🔴",
+"emoji": "#poudre:cf3a26",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5773,7 +5773,7 @@
 "paprika-fume": {
 "nom": "paprika fumé",
 "pluriel": "paprika fumé",
-"emoji": "🔴",
+"emoji": "#poudre:cf3a26",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": [],
@@ -5783,7 +5783,7 @@
 "nom": "cumin",
 "pluriel": "cumin",
 "court": "cumin",
-"emoji": "🟠",
+"emoji": "#poudre:b98645",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5792,7 +5792,7 @@
 "nom": "curry en poudre",
 "pluriel": "curry en poudre",
 "court": "curry",
-"emoji": "🟡",
+"emoji": "#poudre:e9b83a",
 "rayon": "Herbes et épices",
 "allergenes": [
 "moutarde"
@@ -5802,7 +5802,7 @@
 "curcuma": {
 "nom": "curcuma",
 "pluriel": "curcuma",
-"emoji": "🟡",
+"emoji": "#poudre:e9b83a",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5810,7 +5810,7 @@
 "ras-el-hanout": {
 "nom": "ras el-hanout",
 "pluriel": "ras el-hanout",
-"emoji": "🟤",
+"emoji": "#poudre:a8692f",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5818,7 +5818,7 @@
 "garam-masala": {
 "nom": "garam masala",
 "pluriel": "garam masala",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5826,7 +5826,7 @@
 "cinq-epices": {
 "nom": "cinq-épices",
 "pluriel": "cinq-épices",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5834,7 +5834,7 @@
 "quatre-epices": {
 "nom": "quatre-épices",
 "pluriel": "quatre-épices",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5842,7 +5842,7 @@
 "epices-a-couscous": {
 "nom": "épices à couscous",
 "pluriel": "épices à couscous",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5850,7 +5850,7 @@
 "epices-mexicaines": {
 "nom": "épices mexicaines",
 "pluriel": "épices mexicaines",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": [
@@ -5860,7 +5860,7 @@
 "colombo": {
 "nom": "colombo",
 "pluriel": "colombo",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5868,7 +5868,7 @@
 "zaatar": {
 "nom": "zaatar",
 "pluriel": "zaatar",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [
 "sesame"
@@ -5878,7 +5878,7 @@
 "sumac": {
 "nom": "sumac",
 "pluriel": "sumac",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5886,7 +5886,7 @@
 "cannelle": {
 "nom": "cannelle",
 "pluriel": "cannelle",
-"emoji": "🟤",
+"emoji": "#poudre:a5602c",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5905,7 +5905,7 @@
 "clous-de-girofle": {
 "nom": "clous de girofle",
 "pluriel": "clous de girofle",
-"emoji": "🟤",
+"emoji": "#graines:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5913,7 +5913,7 @@
 "cardamome": {
 "nom": "cardamome",
 "pluriel": "cardamome",
-"emoji": "🟢",
+"emoji": "#graines:7da33f",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5921,7 +5921,7 @@
 "coriandre-en-poudre": {
 "nom": "coriandre en poudre",
 "pluriel": "coriandre en poudre",
-"emoji": "🟤",
+"emoji": "#poudre:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5929,7 +5929,7 @@
 "fenugrec": {
 "nom": "fenugrec",
 "pluriel": "fenugrec",
-"emoji": "🟡",
+"emoji": "#poudre:e9b83a",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5947,7 +5947,7 @@
 "gingembre-en-poudre": {
 "nom": "gingembre en poudre",
 "pluriel": "gingembre en poudre",
-"emoji": "🟤",
+"emoji": "#poudre:d8b878",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": [],
@@ -5956,7 +5956,7 @@
 "safran": {
 "nom": "safran",
 "pluriel": "safran",
-"emoji": "🟡",
+"emoji": "#poudre:e9b83a",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5964,7 +5964,7 @@
 "baies-roses": {
 "nom": "baies roses",
 "pluriel": "baies roses",
-"emoji": "🔴",
+"emoji": "#graines:cf3a26",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -5972,7 +5972,7 @@
 "graines-de-moutarde": {
 "nom": "graines de moutarde",
 "pluriel": "graines de moutarde",
-"emoji": "🟤",
+"emoji": "#graines:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [
 "moutarde"
@@ -5982,7 +5982,7 @@
 "nigelle": {
 "nom": "nigelle",
 "pluriel": "nigelle",
-"emoji": "🟤",
+"emoji": "#graines:8a5a35",
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
@@ -6234,7 +6234,7 @@
 "huile-de-sesame": {
 "nom": "huile de sésame",
 "pluriel": "huile de sésame",
-"emoji": "⚪",
+"emoji": "#flacon:c98a3a",
 "rayon": "Sauces",
 "allergenes": [
 "sesame"
@@ -6304,7 +6304,7 @@
 "moutarde": {
 "nom": "moutarde",
 "pluriel": "moutarde",
-"emoji": "🟡",
+"emoji": "#pot:e9b83a",
 "rayon": "Sauces",
 "allergenes": [
 "moutarde"
@@ -6314,7 +6314,7 @@
 "moutarde-a-l-ancienne": {
 "nom": "moutarde à l’ancienne",
 "pluriel": "moutarde à l’ancienne",
-"emoji": "🟡",
+"emoji": "#pot:e9b83a",
 "rayon": "Sauces",
 "allergenes": [
 "moutarde"
@@ -6343,7 +6343,7 @@
 "sauce-barbecue": {
 "nom": "sauce barbecue",
 "pluriel": "sauce barbecue",
-"emoji": "🟤",
+"emoji": "#flacon:8a5a35",
 "rayon": "Sauces",
 "allergenes": [],
 "synonymes": []
@@ -6351,7 +6351,7 @@
 "sauce-worcestershire": {
 "nom": "sauce Worcestershire",
 "pluriel": "sauce Worcestershire",
-"emoji": "🟤",
+"emoji": "#flacon:8a5a35",
 "rayon": "Sauces",
 "allergenes": [
 "poisson"
@@ -6387,7 +6387,7 @@
 "sauce-soja": {
 "nom": "sauce soja",
 "pluriel": "sauce soja",
-"emoji": "🟤",
+"emoji": "#flacon:3b2417",
 "rayon": "Sauces",
 "allergenes": [
 "soja",
@@ -6398,7 +6398,7 @@
 "sauce-teriyaki": {
 "nom": "sauce teriyaki",
 "pluriel": "sauce teriyaki",
-"emoji": "🟤",
+"emoji": "#flacon:8a5a35",
 "rayon": "Sauces",
 "allergenes": [
 "soja",
@@ -6432,7 +6432,7 @@
 "sauce-hoisin": {
 "nom": "sauce hoisin",
 "pluriel": "sauce hoisin",
-"emoji": "🟤",
+"emoji": "#flacon:8a5a35",
 "rayon": "Sauces",
 "allergenes": [
 "soja",
@@ -6444,7 +6444,7 @@
 "miso": {
 "nom": "miso",
 "pluriel": "miso",
-"emoji": "🟤",
+"emoji": "#pot:b57d3e",
 "rayon": "Sauces",
 "allergenes": [
 "soja"
@@ -6454,7 +6454,7 @@
 "wasabi": {
 "nom": "wasabi",
 "pluriel": "wasabi",
-"emoji": "🟢",
+"emoji": "#pot:7da33f",
 "rayon": "Sauces",
 "allergenes": [],
 "synonymes": []
@@ -6481,7 +6481,7 @@
 "pate-de-curry-rouge": {
 "nom": "pâte de curry rouge",
 "pluriel": "pâte de curry rouge",
-"emoji": "🔴",
+"emoji": "#pot:cf3a26",
 "rayon": "Sauces",
 "allergenes": [
 "crustaces"
@@ -6491,7 +6491,7 @@
 "pate-de-curry-vert": {
 "nom": "pâte de curry vert",
 "pluriel": "pâte de curry vert",
-"emoji": "🟢",
+"emoji": "#pot:7da33f",
 "rayon": "Sauces",
 "allergenes": [
 "crustaces"
@@ -6501,7 +6501,7 @@
 "pate-de-tikka-masala": {
 "nom": "pâte de tikka masala",
 "pluriel": "pâte de tikka masala",
-"emoji": "🟠",
+"emoji": "#pot:e5812f",
 "rayon": "Sauces",
 "allergenes": [],
 "synonymes": []
@@ -6509,7 +6509,7 @@
 "bechamel": {
 "nom": "béchamel",
 "pluriel": "béchamel",
-"emoji": "⚪",
+"emoji": "#pot:f4efe2",
 "rayon": "Sauces",
 "allergenes": [
 "lait",
@@ -6520,7 +6520,7 @@
 "sauce-hollandaise": {
 "nom": "sauce hollandaise",
 "pluriel": "sauce hollandaise",
-"emoji": "🟡",
+"emoji": "#pot:e9b83a",
 "rayon": "Sauces",
 "allergenes": [
 "oeufs",
@@ -6531,7 +6531,7 @@
 "chimichurri": {
 "nom": "chimichurri",
 "pluriel": "chimichurri",
-"emoji": "🟢",
+"emoji": "#pot:7da33f",
 "rayon": "Sauces",
 "allergenes": [],
 "synonymes": []
@@ -6539,7 +6539,7 @@
 "tapenade": {
 "nom": "tapenade",
 "pluriel": "tapenade",
-"emoji": "🟢",
+"emoji": "#pot:4a4632",
 "rayon": "Sauces",
 "allergenes": [],
 "synonymes": []
@@ -6575,7 +6575,7 @@
 "mirin": {
 "nom": "mirin",
 "pluriel": "mirin",
-"emoji": "🟤",
+"emoji": "#flacon:8a5a35",
 "rayon": "Sauces",
 "allergenes": [],
 "synonymes": []
@@ -6583,7 +6583,7 @@
 "jus-de-viande": {
 "nom": "jus de viande",
 "pluriel": "jus de viande",
-"emoji": "🟤",
+"emoji": "#flacon:8a5a35",
 "rayon": "Sauces",
 "allergenes": [],
 "synonymes": []
@@ -6591,7 +6591,7 @@
 "chutney-de-mangue": {
 "nom": "chutney de mangue",
 "pluriel": "chutney de mangue",
-"emoji": "🟡",
+"emoji": "#pot:e9b83a",
 "rayon": "Sauces",
 "allergenes": [],
 "synonymes": []

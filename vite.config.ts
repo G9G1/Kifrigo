@@ -13,6 +13,8 @@ export default defineConfig({
       description: 'Des plats autour de ce que vous aimez, avec ce que vous avez.',
       start_url: './', scope: './', display: 'standalone',
       background_color: '#0e4b3a', theme_color: '#0e4b3a', categories: ['food', 'lifestyle'],
+      shortcuts: [['Les courses', 'courses'], ['La semaine', 'semaine'], ['Ma cuisine', 'cuisine'], ['Ajouter une recette', 'ajouter']].map(([name, r]) => ({ name, url: `./#/${r}`, icons: [{ src: 'logo-192.png', sizes: '192x192', type: 'image/png' }] })),
+      share_target: { action: './', method: 'GET', params: { title: 'titre', text: 'texte', url: 'url' } },
       icons: [
         { src: 'logo-192.png', sizes: '192x192', type: 'image/png' },
         { src: 'logo-512.png', sizes: '512x512', type: 'image/png' },

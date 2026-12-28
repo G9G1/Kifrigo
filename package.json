@@ -4,10 +4,13 @@
   "version": "0.1.0",
   "type": "module",
   "scripts": {
+    "alleger": "node scripts/alleger.mjs",
+    "predev": "npm run alleger",
     "dev": "vite",
     "valider": "node scripts/valider-recettes.mjs",
+    "pretest": "npm run alleger",
     "test": "vitest run",
-    "build": "npm run valider && tsc --noEmit && vite build",
+    "build": "npm run valider && npm run alleger && tsc --noEmit && vite build",
     "preview": "vite preview"
   },
   "dependencies": {

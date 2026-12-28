@@ -1,9 +1,10 @@
 import { createContext, useContext, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { INGREDIENTS, court, lienPlat, tempsTotal, tresGrande } from '../lib/donnees'
+import { INGREDIENTS, court, lienPlat, platParId, tempsTotal, tresGrande } from '../lib/donnees'
 import { bascule, modifier, useEtat } from '../lib/etat'
 import { copier, texteIngredients } from '../lib/courses'
-import { duree } from '../lib/quantites'
+import { environ } from '../lib/quantites'
+import { nettoyer, sept } from '../lib/semaine'
 import type { Plat, Recette } from '../lib/types'
 import { aller } from './route'
 import { Icone } from './Icones'
@@ -16,13 +17,11 @@ export function Photo({ r, taille = 'petite', className = '', charge = 'lazy', s
 }
 // Places des aliments sur l'affiche : le principal au centre, les autres autour, coupés par le bord.
 const PLACES = [{ l: 50, t: 44, s: 54 }, { l: 13, t: 20, s: 30 }, { l: 88, t: 24, s: 27 }, { l: 90, t: 66, s: 31 }, { l: 11, t: 68, s: 27 }]
-// Pastilles de couleur : lisibles dans une liste, pas en grand.
-const RONDS = /[⚪⚫🔴🔵🟠🟡🟢🟣🟤🟥🟧🟨🟩🟫⬜⬛]/u
 const FADES = new Set(['sel', 'poivre', 'sucre', 'huile-olive', 'huile-neutre', 'farine', 'levure-chimique', 'sucre-vanille', 'laurier', 'bouillon'])
 /** Affiche dessinée avec les aliments du plat, quand la photo ne peut pas se charger. */
 export function Affiche({ p, className = '', style }: { p: Plat; className?: string; style?: CSSProperties }) {
   const vus = new Set<string>()
-  const emojis = [...p.principal, ...p.ingredients.map(i => i.id).filter(i => !FADES.has(i))].map((i, k) => RONDS.test(INGREDIENTS[i].emoji) ? k ? '' : '🍲' : INGREDIENTS[i].emoji).filter(e => e && !vus.has(e) && vus.add(e)).slice(0, 5)
+  const emojis = [...p.principal, ...p.ingredients.map(i => i.id).filter(i => !FADES.has(i))].map(i => INGREDIENTS[i].emoji).filter(e => e && !vus.has(e) && vus.add(e)).slice(0, 5)
   return <div role="img" aria-label={p.nom} className={`relative overflow-hidden [container-type:size] ${className}`} style={{ background: `radial-gradient(circle at 50% 42%, color-mix(in oklab, ${p.teinte}, #ffb020 38%), ${p.teinte} 72%)`, ...style }}>
     {emojis.map((x, i) => <span key={x} aria-hidden="true" className="absolute -translate-x-1/2 -translate-y-1/2 leading-none" style={{ left: PLACES[i].l + '%', top: PLACES[i].t + '%', fontSize: `min(${PLACES[i].s}cqw, ${PLACES[i].s}cqh)` }}><span className="flotte block" style={{ animationDelay: `${-i * 1.7}s` }}><Emo c={x} /></span></span>)}
   </div>
@@ -40,15 +39,17 @@ function PanierBouton({ p }: { p: Plat }) {
   const a = useEtat().courses.some(c => c.id === p.id)
   return <motion.button whileTap={{ scale: .8 }} aria-pressed={a} aria-label={a ? `Enlever ${p.nom} des courses` : `Mettre ${p.nom} dans les courses`} onClick={() => basculerCourse(p.id)} className={`absolute left-2 top-2 grid size-11 place-items-center rounded-full ${a ? 'bg-menthe text-[#12211b]' : 'bg-black/45 text-white'}`}><Icone nom={a ? 'coche' : 'panier'} t={22} /></motion.button>
 }
-/** Favori, courses, copie : les trois gestes du quotidien sur une recette. */
+/** Courses, semaine, copie, partage : les gestes du quotidien, sur une seule ligne. Le cœur est en haut de la photo. */
 export function Actions({ p }: { p: Plat }) {
-  const e = useEtat(), avis = useAvis(), fav = e.aimes.includes(p.id), dans = e.courses.some(c => c.id === p.id)
-  const b = 'inline-flex min-h-13 items-center gap-2 whitespace-nowrap rounded-full px-5 font-semibold transition active:scale-95'
-  return <div className="flex flex-wrap gap-2.5">
-    <button aria-pressed={fav} onClick={() => modifier(s => ({ aimes: bascule(s.aimes, p.id) }))} className={`${b} ${fav ? 'bg-alerte-clair text-alerte' : 'bg-surface'}`}><Icone nom="coeur" t={22} plein={fav} />{fav ? 'Dans les favoris' : 'Favori'}</button>
-    <button aria-pressed={dans} onClick={() => { basculerCourse(p.id); if (!dans) avis('Ajouté aux courses', () => modifier(s => ({ courses: s.courses.filter(c => c.id !== p.id) }))) }} className={`${b} ${dans ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><Icone nom={dans ? 'coche' : 'panier'} t={22} />{dans ? 'Dans les courses' : 'Mettre dans les courses'}</button>
-    <button onClick={async () => avis(await copier(texteIngredients(p, e.personnes)) ? 'Ingrédients copiés' : 'La copie n’a pas marché')} className={`${b} bg-surface`}><Icone nom="copier" t={20} />Copier les ingrédients</button>
-    <button onClick={async () => { const url = `${location.origin}${location.pathname}#${lienPlat(p)}`; try { if (navigator.share) { await navigator.share({ title: p.nom, text: p.nom, url }); return } } catch (x) { if ((x as Error).name === 'AbortError') return } avis(await copier(url) ? 'Lien copié' : 'La copie n’a pas marché') }} className={`${b} bg-surface`}><Icone nom="partage" t={20} />Partager</button>
+  const e = useEtat(), avis = useAvis(), dans = e.courses.some(c => c.id === p.id), [jour, setJour] = useState(false), jours = sept(), s = nettoyer(e.semaine, jours), prevu = jours.find(j => s[j.cle] === p.id)
+  const b = 'flex min-h-[74px] flex-col items-center justify-center gap-1.5 rounded-[20px] px-1 text-center text-[13.5px] font-semibold leading-tight transition active:scale-95'
+  const mettre = (cle: string, nom: string) => { const avant = e.semaine, enlever = s[cle] === p.id; modifier(x => { const y = nettoyer(x.semaine, jours); if (enlever) delete y[cle]; else y[cle] = p.id; return { semaine: y } }); setJour(false); avis(enlever ? 'Enlevé de la semaine' : `Prévu : ${nom.toLowerCase()}`, () => modifier(() => ({ semaine: avant }))) }
+  return <div className="grid grid-cols-4 gap-2 min-[500px]:max-w-lg">
+    <button aria-pressed={dans} onClick={() => { basculerCourse(p.id); if (!dans) avis('Ajouté aux courses', () => modifier(s => ({ courses: s.courses.filter(c => c.id !== p.id) }))) }} className={`${b} ${dans ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><Icone nom={dans ? 'coche' : 'panier'} t={25} />{dans ? 'Dans la liste' : 'Courses'}</button>
+    <button aria-pressed={!!prevu} onClick={() => setJour(true)} className={`${b} ${prevu ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><Icone nom="semaine" t={25} />{prevu ? prevu.nom : 'Prévoir'}</button>
+    <button onClick={async () => avis(await copier(texteIngredients(p, e.personnes)) ? 'Ingrédients copiés' : 'La copie n’a pas marché')} className={`${b} bg-surface`}><Icone nom="copier" t={25} />Copier</button>
+    <button onClick={async () => { const perso = p.recette?.perso, url = `${location.origin}${location.pathname}#${lienPlat(p)}`, texte = perso ? texteIngredients(p, e.personnes) + '\n\n' + p.recette!.etapes.map((x, k) => `${k + 1}. ${x.texte}`).join('\n') : p.nom; try { if (navigator.share) { await navigator.share(perso ? { title: p.nom, text: texte } : { title: p.nom, text: p.nom, url }); return } } catch (x) { if ((x as Error).name === 'AbortError') return } avis(await copier(perso ? texte : url) ? perso ? 'Recette copiée' : 'Lien copié' : 'La copie n’a pas marché') }} className={`${b} bg-surface`}><Icone nom="partage" t={25} />Partager</button>
+    <Feuille titre="Quel soir ?" ouvert={jour} fermer={() => setJour(false)}><ul className="space-y-2">{jours.map(j => { const q = s[j.cle] ? platParId(s[j.cle]) : undefined, ici = q?.id === p.id; return <li key={j.cle}><button aria-pressed={ici} onClick={() => mettre(j.cle, j.nom)} className={`flex min-h-16 w-full items-center gap-3 rounded-[20px] px-5 py-2 text-left ${ici ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><span className="flex-1"><strong className="text-lg">{j.nom}</strong><span className="ml-2 text-doux">{j.date}</span><span className="block text-sm text-doux">{ici ? 'Touche pour l’enlever' : q ? `Remplace : ${q.nom}` : 'Rien de prévu'}</span></span><Icone nom={ici ? 'coche' : 'plus'} /></button></li> })}</ul></Feuille>
   </div>
 }
 export function Carte({ p, detail, bon, panier, forme = 'aspect-square' }: { p: Plat; detail?: string; bon?: boolean; panier?: boolean; forme?: string }) {
@@ -56,9 +57,9 @@ export function Carte({ p, detail, bon, panier, forme = 'aspect-square' }: { p: 
   return (
     <div className="relative w-full">
       <a href={'#' + lienPlat(p)} draggable={false} onClick={e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); aller(lienPlat(p), ref.current) }} className="group block w-full text-left">
-        <div ref={ref} className={`relative w-full overflow-hidden rounded-[22px] ${forme}`}><Visuel p={p} className="absolute inset-0 h-full w-full transition-transform duration-500 group-active:scale-105 min-[900px]:group-hover:scale-105" />{!p.recette && <PastilleVideo className="absolute bottom-2.5 left-2.5" />}</div>
+        <div ref={ref} className={`relative w-full overflow-hidden rounded-[22px] ${forme}`}><Visuel p={p} className="absolute inset-0 h-full w-full transition-transform duration-500 group-active:scale-105 min-[900px]:group-hover:scale-105" />{p.tiktok && !p.recette?.sources && <PastilleVideo className="absolute bottom-2.5 left-2.5" />}</div>
         <span className="mt-2.5 block font-titre text-[17px] font-bold leading-[1.08] [font-stretch:84%]">{p.nom}</span>
-        <span className={`mt-1 block text-sm ${bon ? 'font-semibold text-basilic' : 'text-doux'}`}>{detail ?? (p.recette ? duree(tempsTotal(p.recette)) : `par @${p.tiktok!.auteur}`)}</span>
+        <span className={`mt-1 block text-sm ${bon ? 'font-semibold text-basilic' : 'text-doux'}`}>{detail ?? (p.recette ? tempsTotal(p.recette) ? environ(tempsTotal(p.recette)) : 'Ta recette' : `par @${p.tiktok!.auteur}`)}</span>
       </a>
       <CoeurBouton id={p.id} nom={p.nom} className="absolute right-2 top-2" />
       {panier && <PanierBouton p={p} />}

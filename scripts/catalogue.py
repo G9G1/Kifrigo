@@ -50,5 +50,17 @@ assert not set(base) - set(out), set(base) - set(out)
 # un synonyme ne doit pas masquer un aliment qui existe vraiment
 noms = {slug(n) for o in out.values() for n in (o.get('court', o['nom']),)}
 for o in out.values(): o['synonymes'] = [s for s in o['synonymes'] if not {slug(s), slug(s) + 's', slug(s).rstrip('s')} & noms]
+# Une pastille de couleur ne dit rien : ces aliments ont un dessin (src/ui/Emo.tsx), « #forme:couleur ».
+TEINTE = {'⚪': 'f4efe2', '⚫': '3a3530', '🔴': 'cf3a26', '🟠': 'e5812f', '🟡': 'e9b83a', '🟢': '7da33f', '🟣': '6d3b78', '🟤': '8a5a35', '⬜': 'f6f1e4', '🟫': 'a9764a'}
+SORTE = {'fruit': 'groseilles airelles prunes mirabelles quetsches reines-claudes figues fruits-de-la-passion grenade kakis coings nefles goyave mangoustan corossol jacquier durian physalis pruneaux figues-sechees cactus-figue',
+ 'graines': 'poivre cranberries-sechees tamarin baies-de-goji acai oeufs-de-lump oeufs-de-saumon caviar perles-de-tapioca pois-chiches lentilles-vertes lentilles-corail lentilles-noires pois-casses haricots-de-lima capres lupins proteines-de-soja-texturees graines-de-sesame graines-de-lin graines-de-chia graines-de-pavot clous-de-girofle cardamome baies-roses graines-de-moutarde nigelle',
+ 'bloc': 'tofu tofu-fume tofu-soyeux tempeh seitan levure-fraiche gelatine',
+ 'flacon': 'huile-de-sesame sauce-barbecue sauce-worcestershire sauce-soja sauce-teriyaki sauce-hoisin mirin jus-de-viande',
+ 'pot': 'tarama houmous guacamole pesto tahini moutarde moutarde-a-l-ancienne miso wasabi pate-de-curry-rouge pate-de-curry-vert pate-de-tikka-masala bechamel sauce-hollandaise chimichurri tapenade chutney-de-mangue'}
+FORME = {i: f for f, l in SORTE.items() for i in l.split()}
+COULEUR = {'huile-de-sesame': 'c98a3a', 'sauce-soja': '3b2417', 'cannelle': 'a5602c', 'cumin': 'b98645', 'sucre-roux': 'c08a4c', 'cassonade': 'c79a5f', 'tahini': 'd9bb8c', 'tapenade': '4a4632', 'gingembre-en-poudre': 'd8b878', 'pruneaux': '43283a', 'figues-sechees': '8d6a4a', 'pois-chiches': 'dfb66e', 'lentilles-vertes': '7c7a45', 'levure-fraiche': 'd6bd97', 'houmous': 'e6cf9d', 'miso': 'b57d3e', 'ras-el-hanout': 'a8692f'}
+for i, o in out.items():
+    if o['emoji'] in TEINTE: o['emoji'] = f"#{FORME.get(i, 'poudre')}:{COULEUR.get(i, TEINTE[o['emoji']])}"
+for i in 'poireaux asperges fenouil celeri-rave artichauts'.split(): out[i]['emoji'] = '#' + i
 json.dump(out, open(P, 'w'), ensure_ascii=False, indent=0)
 print(len(out), 'aliments', {r: sum(o['rayon'] == r for o in out.values()) for r in C})

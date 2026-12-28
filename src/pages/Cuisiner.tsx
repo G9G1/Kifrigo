@@ -1,4 +1,4 @@
-import { useState, useSyncExternalStore, type CSSProperties } from 'react'
+import { useEffect, useState, useSyncExternalStore, type CSSProperties } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { INGREDIENTS, court } from '../lib/donnees'
 import { bascule, cleStock, cuisine, deduire, modifier, useEtat } from '../lib/etat'
@@ -13,12 +13,20 @@ import { Icone } from '../ui/Icones'
 import { remplacer } from '../ui/route'
 import { nomEquip } from './Fiche'
 import { Emo } from '../ui/Emo'
+import { useEtapes } from '../ui/etapes'
 import { ChoixAlarme } from '../ui/Alarme'
 import { useEcranAllume } from '../lib/alarme'
 
 const LARGE = '(min-width: 1060px)'
 const useLarge = () => useSyncExternalStore(f => { const m = matchMedia(LARGE); m.addEventListener('change', f); return () => m.removeEventListener('change', f) }, () => matchMedia(LARGE).matches)
-export function Cuisiner({ r, etape }: { r: Recette; etape: number }) {
+/** Attend les étapes si on arrive directement ici. */
+export function Cuisiner(x: { r: Recette; etape: number }) {
+  const [pretes, reessayer] = useEtapes()
+  return x.r.etapes.length ? <EnCuisine {...x} /> : <main className="grid min-h-dvh place-content-center justify-items-center gap-4 p-6 text-center text-lg">{pretes === 'ko' ? <><p>Les étapes n’ont pas pu être chargées.</p><Bouton onClick={reessayer}>Réessayer</Bouton></> : pretes === 'ok' ? <><p>Cette recette n’a pas encore d’étapes.</p><Bouton onClick={() => remplacer(`/recette/${x.r.id}`)}>Retour à la recette</Bouton></> : 'Un instant…'}</main>
+}
+let voix = false
+const parle = typeof speechSynthesis !== 'undefined'
+function EnCuisine({ r, etape }: { r: Recette; etape: number }) {
   const e = useEtat(), allume = useEcranAllume(), c = calculer(r, e.personnes)
   const N = r.etapes.length, k = Math.min(Math.max(0, etape), N + 1)
   const va = (n: number) => { preparerSon(); remplacer(`/cuisiner/${r.id}/${n}`); scrollTo(0, 0) }
@@ -27,15 +35,18 @@ export function Cuisiner({ r, etape }: { r: Recette; etape: number }) {
   const [autre, setAutre] = useState<number>(), [tech, setTech] = useState<Technique>()
   const s = brut && autre === k && brut.autrement ? { ...brut, scenes: brut.autrement.scenes, texte: brut.autrement.texte, minuteur: brut.autrement.minuteur, nomMinuteur: brut.autrement.nomMinuteur } : brut
   const large = useLarge(), techs = s ? techniquesDe(s.texte.replace(/\{[^}]+\}/g, ' ')) : []
+  // Mains occupées : le téléphone lit l'étape tout haut.
+  const [lit, setLit] = useState(voix), dit = s ? `${s.titre}. ${composer(s.texte, c.ingredients).map(m => m.texte).join('')}` : ''
+  useEffect(() => { if (!parle) return; speechSynthesis.cancel(); if (lit && dit) { const u = new SpeechSynthesisUtterance(dit.replace(/c\. à soupe/g, 'cuillère à soupe').replace(/c\. à café/g, 'cuillère à café').replace(/½/g, 'demi').replace(/ °C/g, ' degrés').replace(/(\d) g\b/g, '$1 grammes')); u.lang = 'fr-FR'; u.rate = .95; speechSynthesis.speak(u) } return () => speechSynthesis.cancel() }, [lit, dit])
   const montre = tech && techs.includes(tech) ? tech : techs[0]
   return <div className="flex min-h-dvh flex-col bg-fond text-encre" style={{ '--fond': r.teinte, '--encre': '#fff', '--doux': 'rgb(255 255 255 / .86)', '--surface': 'rgb(255 255 255 / .15)', '--trait': 'rgb(255 255 255 / .28)', '--tomate': '#fff', '--sur': '#12211b', '--basilic-clair': 'rgb(255 255 255 / .1)', '--alerte-clair': '#fff', '--alerte': '#b3200f', colorScheme: 'dark' } as CSSProperties}>
-    <header className="sticky top-0 z-20 bg-fond px-4 pb-3 pt-[calc(12px+env(safe-area-inset-top))]"><div className="mx-auto flex max-w-[1180px] items-center gap-3"><Rond nom="croix" label="Quitter le mode cuisine" onClick={() => remplacer(`/recette/${r.id}`)} className="bg-surface" /><div className="min-w-0 flex-1"><p className="truncate font-semibold">{r.nom}</p><div className="mt-1.5 flex gap-1" role="progressbar" aria-valuemin={0} aria-valuemax={N} aria-valuenow={Math.min(k, N)} aria-label="Avancement">{r.etapes.map((_, j) => <span key={j} className={`h-1.5 flex-1 rounded-full ${j < k ? 'bg-tomate' : 'bg-trait'}`} />)}</div></div></div></header>
+    <header className="sticky top-0 z-20 bg-fond px-4 pb-3 pt-[calc(12px+env(safe-area-inset-top))]"><div className="mx-auto flex max-w-[1180px] items-center gap-3"><Rond nom="croix" label="Quitter le mode cuisine" onClick={() => remplacer(`/recette/${r.id}`)} className="bg-surface" /><div className="min-w-0 flex-1"><p className="truncate font-semibold">{r.nom}</p><div className="mt-1.5 flex gap-1" role="progressbar" aria-valuemin={0} aria-valuemax={N} aria-valuenow={Math.min(k, N)} aria-label="Avancement">{r.etapes.map((_, j) => <span key={j} className={`h-1.5 flex-1 rounded-full ${j < k ? 'bg-tomate' : 'bg-trait'}`} />)}</div></div>{parle && <button aria-pressed={lit} aria-label={lit ? 'Arrêter la lecture à voix haute' : 'Lire les étapes à voix haute'} onClick={() => { voix = !lit; setLit(voix) }} className={`grid size-12 shrink-0 place-items-center rounded-full ${lit ? 'bg-white text-[#12211b]' : 'bg-surface'}`}><Icone nom="son" t={24} /></button>}</div></header>
     <main className={`mx-auto w-full flex-1 px-5 pb-[230px] pt-3 ${large && montre ? 'grid max-w-[1180px] grid-cols-[1fr_360px] items-start gap-12' : 'max-w-3xl'}`}>
       <AnimatePresence mode="wait" initial={false}><motion.div key={k} initial={{ opacity: 0, x: 70 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -70 }} transition={{ duration: .22, ease: [.2, .8, .2, 1] }}>
         {k === 0 && <Avant r={r} allume={allume} />}
         {s && <>
-          <Vignettes key={autre === k ? "b" : "a"} l={s.scenes} />
-          <p className="mt-5 font-semibold text-doux">Étape {k} sur {N}</p><h1 className="mt-1 text-[clamp(38px,10vw,72px)]">{s.titre}</h1>
+          {s.scenes.length > 0 && <Vignettes key={autre === k ? "b" : "a"} l={s.scenes} />}
+          <p className="mt-5 font-semibold text-doux">Étape {k} sur {N}</p>{!r.perso && <h1 className="mt-1 text-[clamp(38px,10vw,72px)]">{s.titre}</h1>}
           {brut!.autrement && <div role="group" aria-label="Méthode" className="mt-4 grid w-full max-w-md grid-cols-2 rounded-full bg-surface p-1">{[brut!.methode!, brut!.autrement.nom].map((x, j) => { const a = (autre === k) === !!j; return <button key={x} aria-pressed={a} onClick={() => setAutre(j ? k : undefined)} className={`min-h-12 rounded-full px-2 text-[15.5px] font-semibold min-[420px]:text-lg ${a ? 'bg-white text-[#12211b]' : ''}`}>{j ? `ou ${x.toLowerCase()}` : x}</button> })}</div>}
           <p className="mt-4 text-[22px] leading-[1.45] min-[700px]:text-[28px]"><Phrase fort="font-bold text-menthe" morceaux={composer(s.texte, c.ingredients)} ouvrir={setTech} /></p>
           {Object.entries(s.astuces ?? {}).filter(([a]) => e.equipement.includes(a as never)).map(([a, t]) => <p key={a} className="mt-4 rounded-xl bg-surface p-4 text-lg"><strong >Avec {nomEquip(a)}.</strong> {t}</p>)}

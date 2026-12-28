@@ -9,6 +9,7 @@ const PATE = /\bpate (?=brisee|feuillete|sable|filo|a pizza|a tartiner|d.amande|
 const mots = (s: string) => normaliser(s).replace(/['’-]/g, ' ').replace(PATE, 'lapate ').split(/[^a-z0-9]+/).filter(m => m && !VIDES.has(m)).map(m => m.length > 3 ? m.replace(/[sx]$/, '') : m)
 type Index = { nom: string[]; sujet: string[]; dedans: string[] }
 const cache = new Map<string, Index>()
+export const oublierIndex = (id: string) => cache.delete(id)
 function index(p: Plat) {
   let x = cache.get(p.id)
   if (!x) {

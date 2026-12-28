@@ -153,6 +153,9 @@ for i, p in ids.items():
     if r: out[i] = prendre(i, reserves[r]) | {'semblable': 1}
     elif x and x[0] not in moches: out[i] = {**table0['photos'][x[0]], 'source': 'Wikimedia Commons'}
     else: manque.append(i); out[i] = {**table0['photos'][x[0]], 'source': 'Wikimedia Commons'}
+# Plats dont la photo ressemble beaucoup sans être exacte, choisis à l'œil ; « @ » reprend la photo d'un autre plat.
+proches = dict(x.split('=') for x in sect('proches').split()); assert not [k for k in proches if k not in ids], [k for k in proches if k not in ids]
+for i, k in proches.items(): out[i] = {**(out[k[1:]] if k[0] == '@' else ref(k)), 'semblable': 1}
 print('gardées faute de mieux :', len(manque), [ids[i]['nom'] for i in manque])
 autres = {}
 for x in re.split(r'[|\n]', sect('videos').strip()):

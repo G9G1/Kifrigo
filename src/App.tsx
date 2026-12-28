@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect } from 'react'
 import { MotionConfig, motion } from 'motion/react'
-import { RECETTES, platParId, recetteParId } from './lib/donnees'
+import { RECETTES, chargerEtapes, platParId, recetteParId } from './lib/donnees'
 import { modifier, useEtat } from './lib/etat'
 import { demarrerSurveillance, useMinuteurs } from './lib/minuteurs'
 import { useEcranAllume } from './lib/alarme'
@@ -14,6 +14,7 @@ import { Courses } from './pages/Courses'
 import { Aimes, Recettes } from './pages/Recettes'
 import { Fiche, PageVideo } from './pages/Fiche'
 import { Semaine } from './pages/Semaine'
+import { Ajouter } from './pages/Ajouter'
 import { Cuisiner } from './pages/Cuisiner'
 import { Bienvenue, Reglages } from './pages/Reglages'
 
@@ -26,6 +27,8 @@ export function App() {
   useEcranAllume(useMinuteurs().some(m => m.fin !== undefined || m.sonne))
   useEffect(() => { const d = document.documentElement; if (etat.theme === 'auto') delete d.dataset.theme; else d.dataset.theme = etat.theme; if (etat.mouvement) delete d.dataset.calme; else d.dataset.calme = '' }, [etat.theme, etat.mouvement])
   useLayoutEffect(() => { if (page !== 'cuisiner') scrollTo(0, enArriere ? positionDe(route) : 0) }, [page, id])
+  // Les étapes arrivent dès que l'écran est affiché : ouvrir une recette ne fait pas attendre.
+  useEffect(() => { const t = setTimeout(() => void chargerEtapes().catch(() => {}), 300); return () => clearTimeout(t) }, [])
   // Une fois l'app installée, garde les petites photos pour la cuisine hors connexion.
   useEffect(() => {
     if (!('serviceWorker' in navigator)) return
@@ -40,10 +43,10 @@ export function App() {
   const contenu = () => {
     if (!etat.pret) return <Bienvenue finir={() => modifier(() => ({ pret: true }))} />
     if (page === 'cuisiner' && recette) return <><Cuisiner key={recette.id} r={recette} etape={Number(n) || 0} /><BarreMinuteurs sauf={`${recette.id}-${Number(n) || 0}`} decalage="calc(92px + env(safe-area-inset-bottom))" /></>
-    const actif = page === 'recette' || page === 'video' ? '/recettes' : page === 'semaine' ? '/courses' : '/' + page
+    const actif = page === 'recette' || page === 'video' ? '/recettes' : page === 'semaine' ? '/courses' : page === 'ajouter' ? '/aimes' : '/' + page
     return <>
       <main className="pb-[calc(var(--nav)+96px)]">
-        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'aimes' ? <Aimes /> : page === 'reglages' ? <Reglages /> : <Accueil />}
+        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'aimes' ? <Aimes /> : page === 'ajouter' ? <Ajouter key={route} id={id} lien={n && decodeURIComponent(n)} /> : page === 'reglages' ? <Reglages /> : <Accueil />}
       </main>
       <BarreMinuteurs decalage={page === 'recette' ? 'calc(var(--nav) + 72px)' : 'var(--nav)'} />
       <nav aria-label="Navigation" className="fixed inset-x-3 bottom-[calc(10px+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-[520px] rounded-[26px] bg-[#12211b] p-1.5 text-white shadow-[0_14px_34px_-12px_rgb(20_0_20/.7)] [view-transition-name:nav] dark:ring-1 dark:ring-white/15">

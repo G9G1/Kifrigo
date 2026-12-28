@@ -44,7 +44,7 @@ export function calculer(r: Recette, personnes: number): Calcul {
     ? (f < 1 ? 'Moule plus petit : commence à vérifier la cuisson 10 min avant la fin.' : 'Plus de pâte : la cuisson peut être un peu plus longue. Vérifie avec une lame.')
     : `Les minuteurs sont prévus pour ${r.portions} personnes. ${f < 1 ? 'Surveille : ce sera un peu plus rapide.' : 'Surveille : ce sera un peu plus long, surtout pour dorer.'}`)
   if (r.echelle.mode === 'entier' && f > 1) notes.push('À plusieurs dans le four, échange les places à mi-cuisson et prolonge si besoin.')
-  return { facteur: f, moule, notes, surveiller, ingredients: r.ingredients.map(i => ({ ...i, q: arrondir(i.q * f, i.u, i.id) })) }
+  return { facteur: f, moule, notes, surveiller, ingredients: r.ingredients.map(i => ({ ...i, q: i.q ? arrondir(i.q * f, i.u, i.id) : 0 })) }
 }
 
 const FRAC: Record<string, string> = { '0.25': '¼', '0.5': '½', '0.75': '¾' }
@@ -55,7 +55,9 @@ export function nombre(q: number): string {
   return s ? (e ? `${e} ${s}` : s) : entier(+q.toFixed(1))
 }
 const de = (mot: string) => /^[aeiouyhéèêœ]/i.test(mot) && !/^(haricot|hareng|homard|houmous|yaourt)/i.test(mot) ? `d’${mot}` : `de ${mot}`
+/** 0 = quantité libre (« sel »), rien à afficher. */
 export function quantite(q: number, u: Unite): string {
+  if (!q) return ''
   if (u === 'g') return q >= 1000 ? `${entier(+(q / 1000).toFixed(2))} kg` : `${q} g`
   if (u === 'ml') return q >= 1000 ? `${entier(+(q / 1000).toFixed(2))} l` : q >= 100 && q % 10 === 0 ? `${q / 10} cl` : `${q} ml`
   if (u === 'cs') return `${nombre(q)} c. à soupe`
@@ -65,6 +67,7 @@ export function quantite(q: number, u: Unite): string {
 }
 export function phrase(l: LigneIngredient): string {
   const i = INGREDIENTS[l.id]
+  if (!l.q) return i.nom
   if (l.u === 'piece') return `${nombre(l.q)} ${l.q >= 2 ? i.pluriel : i.nom}`
   return `${quantite(l.q, l.u)} ${de(i.nom)}`
 }
@@ -80,6 +83,8 @@ export function composer(texte: string, ings: LigneIngredient[]): Morceau[] {
     return { texte: phrase(ings.find(i => i.id === m[1])!), fort: true }
   })
 }
+/** Une durée totale annoncée : à 5 minutes près, personne ne cuisine en 43 minutes pile. */
+export const environ = (min: number) => duree(min < 20 ? min : Math.round(min / 5) * 5)
 export function duree(min: number): string {
   if (min < 60) return `${min} min`
   const h = Math.floor(min / 60), m = min % 60

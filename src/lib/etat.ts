@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
-import { BASIQUES_DEFAUT, INGREDIENTS, baseDe } from './donnees'
+import { BASIQUES_DEFAUT, FAMILLES, INGREDIENTS, baseDe } from './donnees'
+import { enregistrerPerso, type RecettePerso } from './perso'
 import type { Equipement, LigneIngredient, Unite } from './types'
 
 export interface Stock { q?: number; u?: Unite; date?: string }
@@ -14,18 +15,36 @@ export interface Etat {
   courses: { id: string; personnes: number }[]; deja: Record<string, boolean>; pris: string[]; ajouts: string[]
   /** Dîners prévus : jour → plat. */ semaine: Record<string, string>
   /** Notre avis sur les plats cuisinés. */ carnet: Record<string, Carnet>
+  /** Recettes ajoutées par l'utilisateur. */ perso: RecettePerso[]
 }
 export interface Carnet { note?: number; texte?: string; fois?: number; dernier?: string }
 const CLE = 'kifrigo'
-const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {} }
-function charger(): Etat { try { const b = localStorage.getItem(CLE); if (!b) return DEFAUT; const e = { ...DEFAUT, ...JSON.parse(b) }; if (Array.isArray(e.refus)) e.refus = {}; return e } catch { return DEFAUT } }
+const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, perso: [] }
+const objet = (x: unknown) => !!x && typeof x === 'object' && !Array.isArray(x)
+/** Remet d'aplomb un état ancien, abîmé ou venu d'une sauvegarde : un aliment disparu du catalogue ne doit jamais bloquer l'app. */
+export function assainir(x: Partial<Etat>): Etat {
+  const e = { ...DEFAUT, ...x } as Etat, d = DEFAUT as unknown as Record<string, unknown>, v = e as unknown as Record<string, unknown>
+  for (const k of Object.keys(DEFAUT)) if (Array.isArray(d[k]) ? !Array.isArray(v[k]) : objet(d[k]) ? !objet(v[k]) : typeof v[k] !== typeof d[k]) v[k] = d[k]
+  enregistrerPerso(e.perso = e.perso.filter(p => objet(p) && typeof p.id === 'string' && typeof p.nom === 'string' && typeof p.ingredients === 'string' && typeof p.etapes === 'string'))
+  const connu = (id: string) => !!INGREDIENTS[id]
+  e.stock = Object.fromEntries(Object.entries(e.stock).filter(([k, s]) => connu(k) && objet(s)))
+  e.basiques = e.basiques.filter(connu); e.jamais = e.jamais.filter(id => connu(id) || !!FAMILLES[id])
+  e.courses = e.courses.filter(c => objet(c) && typeof c.id === 'string' && c.personnes >= 1)
+  e.personnes = Math.min(12, Math.max(1, Math.round(e.personnes) || 2))
+  return e
+}
+function charger(): Etat { try { const b = localStorage.getItem(CLE); return b ? assainir(JSON.parse(b)) : DEFAUT } catch { return DEFAUT } }
 let etat = charger()
 const abonnes = new Set<() => void>()
 const avertir = () => abonnes.forEach(f => f())
-export function modifier(f: (e: Etat) => Partial<Etat>) {
+/** Rend faux si l'appareil n'a plus de place : le changement n'est alors gardé qu'en mémoire. */
+export function modifier(f: (e: Etat) => Partial<Etat>): boolean {
+  const avant = etat.perso
   etat = { ...etat, ...f(etat) }
-  try { localStorage.setItem(CLE, JSON.stringify(etat)) } catch { /* stockage plein ou bloqué : on garde en mémoire */ }
-  avertir()
+  if (etat.perso !== avant) enregistrerPerso(etat.perso)
+  let ok = true
+  try { localStorage.setItem(CLE, JSON.stringify(etat)) } catch { ok = false }
+  avertir(); return ok
 }
 if (typeof window !== 'undefined') window.addEventListener('storage', e => { if (e.key === CLE) { etat = charger(); avertir() } })
 const sabonner = (f: () => void) => { abonnes.add(f); return () => { abonnes.delete(f) } }
@@ -41,7 +60,7 @@ export const cuisine = (id: string) => modifier(s => ({ carnet: { ...s.carnet, [
 /** Une copie de tout, pour changer de téléphone. Rend faux si le fichier ne vient pas de Kifrigo. */
 export const sauvegarde = () => JSON.stringify({ kifrigo: 1, etat })
 export function restaurer(texte: string) {
-  try { const x = JSON.parse(texte); if (x.kifrigo !== 1 || typeof x.etat !== 'object' || !Array.isArray(x.etat.aimes) || !Array.isArray(x.etat.allergies)) return false; modifier(() => ({ ...DEFAUT, ...x.etat })); return true } catch { return false }
+  try { const x = JSON.parse(texte); if (x.kifrigo !== 1 || typeof x.etat !== 'object' || !Array.isArray(x.etat.aimes) || !Array.isArray(x.etat.allergies)) return false; modifier(() => assainir(x.etat)); return true } catch { return false }
 }
 export const disponibles = (e: Etat) => new Set([...Object.keys(e.stock), ...e.basiques].flatMap(i => [i, baseDe(i)]))
 /** Ce qui, dans le stock, correspond à l'ingrédient d'une recette (lui-même ou une variante). */

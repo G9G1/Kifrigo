@@ -1,6 +1,7 @@
 import { PLATS, baseDe, bellePhoto, sansViande, tempsTotal } from './donnees'
 import { datesParBase, disponibles, ecartes, jourDe, type Etat } from './etat'
 import { manquants, perime, proposables } from './filtres'
+import { deSaison } from './saison'
 import type { Plat } from './types'
 
 /** Les sept jours à venir, aujourd'hui compris. */
@@ -15,11 +16,11 @@ const facon = (p: Plat) => p.nom.split(' ')[0].toLowerCase()
  */
 export function choisirPour(e: Etat, jour: { cle: string; repos: boolean }, semaine: Etat['semaine'], hasard = Math.random, sauf: string[] = []): Plat | undefined {
   const pris = Object.entries(semaine).filter(([k]) => k !== jour.cle).map(([, id]) => PLATS.find(p => p.id === id)).filter(p => !!p)
-  const bases = new Set(pris.flatMap(p => p.principal.map(baseDe))), facons = new Set(pris.map(facon)), viandes = pris.filter(p => !sansViande(p)).length
+  const bases = new Set(pris.flatMap(p => p.principal.map(baseDe))), facons = new Set(pris.map(facon)), viandes = pris.filter(p => !sansViande(p)).length, saison = new Set(deSaison(new Date(jour.cle + 'T12:00')))
   const dispo = disponibles(e), dates = datesParBase(e.stock), stocke = Object.keys(e.stock).length > 0
-  const l = proposables(PLATS, e, [...ecartes(e), ...sauf, ...pris.map(p => p.id)]).filter(p => p.type === 'plat' && p.recette && bellePhoto(p) && tempsTotal(p.recette) <= (jour.repos ? 150 : 60))
+  const l = proposables(PLATS, e, [...ecartes(e), ...sauf, ...pris.map(p => p.id)]).filter(p => p.type === 'plat' && p.recette && (p.recette.perso || bellePhoto(p)) && tempsTotal(p.recette) <= (jour.repos ? 150 : 60))
   const note = (p: Plat) => hasard() * 3 - (p.principal.some(x => bases.has(baseDe(x))) ? 6 : 0) - (facons.has(facon(p)) ? 4 : 0) - (viandes >= 4 && !sansViande(p) ? 3 : 0)
-    + (e.aimes.includes(p.id) ? 1.5 : 0) + (e.carnet[p.id]?.note ? e.carnet[p.id].note! - 3 : 0) + (stocke ? perime(p, dates).length * 4 - Math.min(6, manquants(p, dispo).length) * .5 : 0)
+    + (p.principal.some(x => saison.has(baseDe(x))) ? 1.5 : 0) + (e.aimes.includes(p.id) ? 1.5 : 0) + (e.carnet[p.id]?.note ? e.carnet[p.id].note! - 3 : 0) + (stocke ? perime(p, dates).length * 4 - Math.min(6, manquants(p, dispo).length) * .5 : 0)
   let mieux: Plat | undefined, n = -Infinity
   for (const p of l) { const x = note(p); if (x > n) { n = x; mieux = p } }
   return mieux

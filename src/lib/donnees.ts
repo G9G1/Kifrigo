@@ -3,10 +3,10 @@ import ingredientsJson from '../data/ingredients.json'
 import famillesJson from '../data/familles.json'
 import videosJson from '../data/videos.json'
 import photosJson from '../data/photos-videos.json'
-import platsJson from '../data/plats.json'
-import photosPlatsJson from '../data/photos-plats.json'
+import platsJson from '../data/leger/plats.json'
+import photosPlatsJson from '../data/leger/photos.json'
 import quantitesJson from '../data/quantites-videos.json'
-import type { Equipement, Famille, Ingredient, PhotoCreditee, Plat, QuantitesVideo, Recette, Video } from './types'
+import type { Equipement, Etape, Famille, Ingredient, LigneIngredient, Vignette, PhotoCreditee, Plat, QuantitesVideo, Recette, Video, Unite } from './types'
 
 export const RECETTES = recettesJson as unknown as Recette[]
 export const INGREDIENTS = ingredientsJson as Record<string, Ingredient>
@@ -14,7 +14,7 @@ export const FAMILLES = famillesJson as Record<string, Famille>
 /** Nom affiché seul, sans quantité. */
 export const court = (id: string) => FAMILLES[id]?.nom ?? INGREDIENTS[id]?.court ?? INGREDIENTS[id]?.pluriel ?? id
 export const RAYONS = ['Légumes', 'Fruits', 'Viandes', 'Poissons', 'Frais', 'Fromages', 'Féculents', 'Conserves', 'Herbes et épices', 'Sauces', 'Pâtisserie', 'Noix et graines', 'Boissons']
-export const EMOJI_RAYON: Record<string, string> = { Légumes: '🥕', Fruits: '🍓', Viandes: '🥩', Poissons: '🐟', Frais: '🥚', Fromages: '🧀', Féculents: '🍝', Conserves: '🥫', 'Herbes et épices': '🌿', Sauces: '🫒', Pâtisserie: '🍫', 'Noix et graines': '🌰', Boissons: '☕' }
+export const EMOJI_RAYON: Record<string, string> = { Légumes: '🥕', Fruits: '🍓', Viandes: '🥩', Poissons: '🐟', Frais: '🥚', Fromages: '🧀', Féculents: '🍝', Conserves: '🥫', 'Herbes et épices': '🌿', Sauces: '🫒', Pâtisserie: '🍫', 'Noix et graines': '🌰', Boissons: '☕', Autres: '🛒' }
 /** Une variante remplace sa base dans les recettes : spaghetti vaut pâtes. */
 export const baseDe = (id: string) => INGREDIENTS[id]?.vaut ?? id
 export const BASIQUES_DEFAUT = ['sel', 'poivre', 'huile-olive', 'huile-neutre', 'sucre']
@@ -65,9 +65,16 @@ function materiel(v: Video): Equipement[][] {
 const PHOTOS = photosJson as Record<string, PhotoCreditee>
 export const VIDEOS = videosJson as Video[]
 const QUANTITES = quantitesJson as unknown as Record<string, QuantitesVideo>
-const teinteDe = (id: string, principal: string) => { const t = TEINTES[INGREDIENTS[principal].rayon] ?? TEINTES.Pâtisserie; let n = 0; for (const c of id) n = (n * 31 + c.charCodeAt(0)) % 9973; return t[n % t.length] }
-const pp = photosPlatsJson as unknown as { photos: Omit<PhotoCreditee, 'source'>[]; plats: Record<string, [number, 1?]>; autres: Record<string, number> }
-const credit = (n: number, semblable?: boolean): PhotoCreditee => ({ ...pp.photos[n], source: 'Wikimedia Commons', ...(semblable ? { semblable } : {}) })
+export const teinteDe = (id: string, principal: string) => { const t = TEINTES[INGREDIENTS[principal].rayon] ?? TEINTES.Pâtisserie; let n = 0; for (const c of id) n = (n * 31 + c.charCodeAt(0)) % 9973; return t[n % t.length] }
+const pp = photosPlatsJson as unknown as { photos: (Omit<PhotoCreditee, 'source' | 'petite' | 'grande' | 'immense' | 'page'> & { f?: string; v?: string; g?: 0; i?: 0; petite?: string; grande?: string; immense?: string; page?: string })[]; plats: Record<string, [number, 1?]>; autres: Record<string, number> }
+const COMMONS = 'https://upload.wikimedia.org/wikipedia/commons/'
+/** Les adresses des trois tailles se déduisent du nom du fichier (voir scripts/alleger.mjs). */
+const adresses = pp.photos.map(({ f, v, g, i, ...p }) => {
+  if (!f) return p as Omit<PhotoCreditee, 'source'>
+  const fichier = f.slice(5), url = (w: number) => `${COMMONS}thumb/${f}/${w}px-${v ?? fichier}`
+  return { ...p, petite: url(500), grande: g === 0 ? COMMONS + f : url(960), immense: i === 0 ? COMMONS + f : url(1280), page: 'https://commons.wikimedia.org/wiki/File:' + fichier }
+})
+const credit = (n: number, semblable?: boolean): PhotoCreditee => ({ ...adresses[n], source: 'Wikimedia Commons', ...(semblable ? { semblable } : {}) })
 const PHOTOS_PLATS: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.plats).map(([id, [n, x]]) => [id, credit(n, !!x)]))
 /** Les recettes et les vidéos dont une plus belle photo a été trouvée. */
 const PHOTOS_AUTRES: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.autres).map(([id, n]) => [id, credit(n)]))
@@ -77,7 +84,7 @@ export const bellePhoto = (p: { photo?: PhotoCreditee }) => !!p.photo && (!p.pho
 /** En plein écran sur ordinateur, la version 1920 px quand elle existe. */
 export const tresGrande = (p?: PhotoCreditee) => !p ? '' : p.xl ? p.immense.replace('/1280px-', '/1920px-') : p.immense
 /** Recettes composées par Kifrigo : un aliment, une façon de le cuisiner, des proportions classiques. */
-export const COMPOSEES: Recette[] = (platsJson as unknown as Recette[]).map(r => ({ ...r, teinte: teinteDe(r.id, r.principal[0]), photo: PHOTOS_PLATS[r.id] }))
+export const COMPOSEES: Recette[] = (platsJson as unknown as (Omit<Recette, 'ingredients'> & { ingredients: [string, number, Unite][] })[]).map(r => ({ ...r, etapes: [], ingredients: r.ingredients.map(([id, q, u]): LigneIngredient => ({ id, q, u })), teinte: teinteDe(r.id, r.principal[0]), photo: PHOTOS_PLATS[r.id] }))
 const enPlat = (r: Recette): Plat => ({ id: r.id, nom: r.nom, type: r.type, teinte: r.teinte, principal: r.principal, ingredients: r.ingredients, equipement: r.equipement, photo: r.photo, recette: r, tiktok: r.tiktok })
 export const PLATS: Plat[] = [
   ...RECETTES.map(enPlat),
@@ -89,5 +96,19 @@ export const PLATS: Plat[] = [
   ...COMPOSEES.map(enPlat),
 ]
 const PLATS_PAR_ID = new Map(PLATS.map(p => [p.id, p]))
+/** Les étapes des plats composés arrivent juste après l'ouverture : les listes n'en ont pas besoin. */
+let etapes: Promise<void> | undefined
+export let etapesPretes = false
+export const chargerEtapes = () => etapes ??= import('../data/leger/etapes.json').then(m => {
+  const d = m.default as unknown as { etapes: (Omit<Etape, 'texte' | 'scenes'> & { t: number; s: number[] })[]; textes: string[]; scenes: Vignette[]; reperes: { nom: string; url: string }[]; securite: string[]; plats: Record<string, [number[], number[], number]> }
+  const l = d.etapes.map(({ t, s, ...e }) => ({ ...e, texte: d.textes[t], scenes: s.map(i => d.scenes[i]) }) as Etape)
+  for (const r of COMPOSEES) { const [e, rep, sec] = d.plats[r.id]; r.etapes = e.map(i => l[i]); if (rep.length) r.reperes = rep.map(i => d.reperes[i]); if (sec >= 0) r.securite = d.securite[sec] }
+  etapesPretes = true
+}).catch(x => { etapes = undefined; throw x })
+/** Remplace les recettes écrites par l'utilisateur, en tête de liste. */
+export function poserPerso(l: Recette[]) {
+  for (const p of PLATS.filter(p => p.recette?.perso)) { PLATS.splice(PLATS.indexOf(p), 1); PLATS_PAR_ID.delete(p.id); cacheAll.delete(p.id) }
+  for (const r of l) { const p = enPlat(r); PLATS.unshift(p); PLATS_PAR_ID.set(p.id, p); cacheAll.delete(p.id) }
+}
 export const platParId = (id: string) => PLATS_PAR_ID.get(id)
 export const lienPlat = (p: Plat) => p.recette ? `/recette/${p.id}` : `/video/${p.id}`

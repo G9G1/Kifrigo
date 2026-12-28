@@ -1,10 +1,12 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react'
-import { INGREDIENTS, PLATS, TYPES, lienPlat, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
-import { bascule, datesParBase, disponibles, ecarter, ecartes, modifier, reprendrePlat, useEtat } from '../lib/etat'
+import { INGREDIENTS, PLATS, TYPES, lienPlat, platParId, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
+import { bascule, datesParBase, disponibles, ecarter, ecartes, jourDe, modifier, reprendrePlat, useEtat } from '../lib/etat'
 import { manquants, melanger, perime, proposables } from '../lib/filtres'
 import { nettoyer } from '../lib/semaine'
-import { duree } from '../lib/quantites'
+import { environ } from '../lib/quantites'
+import { envieDuMoment, saisonFroide } from '../lib/saison'
+import { lignes } from '../lib/courses'
 import type { Plat, TypeRecette } from '../lib/types'
 import { Bouton, Carte, Feuille, PastilleVideo, Visuel, noms, useAvis } from '../ui/Commun'
 import { Defile } from '../ui/Defile'
@@ -40,11 +42,18 @@ export function Accueil() {
   const de = (t: TypeRecette, n = 14) => alterner(beaux.filter(p => p.type === t)).slice(0, n)
   const soirs = Object.keys(nettoyer(e.semaine)).length
   const surprise = () => { const l = beaux.filter(p => p.type === memoire.type && p.recette); if (l.length) aller(lienPlat(l[Math.floor(Math.random() * l.length)])) }
+  const express = useMemo(() => beaux.filter(p => p.type === 'plat' && p.recette && tempsTotal(p.recette) <= 30).slice(0, 16), [beaux]), saison = useMemo(() => alterner(beaux.filter(p => p.type === 'plat' && envieDuMoment(p.nom))).slice(0, 18), [beaux])
+  const cePlat = platParId(nettoyer(e.semaine)[jourDe()] ?? ''), acheter = useMemo(() => e.courses.length || e.ajouts.length ? lignes(e).filter(l => !l.deja && !l.pris).length : 0, [e])
   const aimes = ok.filter(p => e.aimes.includes(p.id))
   return <>
     <Vedette ok={beaux} />
     <div className="space-y-14 pt-10 min-[900px]:space-y-20 min-[900px]:pt-16">
       <section className="px-[var(--marge)]">
+        {cePlat && <div className="mb-3 flex items-stretch gap-4 rounded-[28px] bg-menthe p-3 text-[#12211b] min-[900px]:p-5">
+          <button onClick={() => aller(lienPlat(cePlat))} aria-label={`Ouvrir ${cePlat.nom}`} className="relative w-[112px] shrink-0 overflow-hidden rounded-[20px] min-[900px]:w-[200px]"><Visuel p={cePlat} className="absolute inset-0 h-full w-full" /></button>
+          <div className="min-w-0 flex-1 py-1"><p className="font-semibold">Prévu ce soir{cePlat.recette && tempsTotal(cePlat.recette) > 0 && `, ${environ(tempsTotal(cePlat.recette))}`}</p><h2 className="mt-1 text-[25px] !leading-none min-[900px]:text-5xl">{cePlat.nom}</h2>
+            <button onClick={() => aller(cePlat.recette?.etapes.length || (cePlat.recette && !cePlat.recette.perso) ? `/cuisiner/${cePlat.id}` : lienPlat(cePlat))} className="mt-3 min-h-12 rounded-full bg-[#12211b] px-6 font-bold text-white transition-transform active:scale-95">Cuisiner</button></div></div>}
+        {acheter > 0 && <button onClick={() => aller('/courses')} className="mb-3 flex min-h-16 w-full items-center gap-3 rounded-[24px] bg-surface px-5 text-left text-lg font-semibold transition-transform active:scale-[.98]"><Icone nom="panier" t={26} /><span className="flex-1">{acheter} chose{acheter > 1 ? 's' : ''} à acheter</span><Icone nom="suivant" t={22} /></button>}
         <button onClick={() => aller('/cuisine')} className="flex w-full items-center gap-4 rounded-[28px] bg-heros p-5 text-left text-white transition-transform active:scale-[.98] min-[900px]:p-8">
           <span className="min-w-0 flex-1"><span className="block font-titre text-[28px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-5xl">{stocke ? 'Il reste quoi chez vous ?' : 'Dis-moi ce que tu as'}</span><span className="mt-2 block">{stocke ? `${Object.keys(e.stock).length} aliments notés. Touche pour les mettre à jour.` : 'Touche tes aliments, je te montre ce que vous pouvez cuisiner tout de suite.'}</span></span>
           <span className="flex shrink-0 text-[34px] leading-none min-[900px]:text-6xl" aria-hidden="true">{(stocke ? Object.keys(e.stock).slice(0, 3).map(i => INGREDIENTS[i].emoji) : ['🥚', '🥔', '🧀']).map((x, i) => <span key={i} className="flotte -ml-2" style={{ animationDelay: `${-i * 1.4}s` }}><Emo c={x} /></span>)}</span>
@@ -55,11 +64,12 @@ export function Accueil() {
       {stocke && faisables.length > 0 && <Rangee titre="Vous avez tout pour" vers="/recettes/stock">{faisables.map(({ p }) => <Haute key={p.id} p={p} detail="Tout est là" bon />)}</Rangee>}
       {stocke && presque.length > 0 && <Rangee titre="Il manque presque rien" vers="/recettes/stock" sens={-1}>{presque.map(({ p, m }) => <Haute key={p.id} p={p} detail={`Il manque : ${noms(m)}`} />)}</Rangee>}
       {aimes.length > 0 && <Rangee titre="Vos favoris" vers="/aimes" sens={-1}>{aimes.slice(0, 16).map(p => <Haute key={p.id} p={p} />)}</Rangee>}
-      <Rangee titre="Des plats qui tiennent chaud">{de('plat', 18).map(p => <Haute key={p.id} p={p} />)}</Rangee>
+      <Rangee titre="Prêt en 30 minutes" sens={-1}>{express.map(p => <Haute key={p.id} p={p} />)}</Rangee>
+      <Rangee titre={saisonFroide() ? 'Des plats qui tiennent chaud' : 'Du frais et du grillé'}>{saison.map(p => <Haute key={p.id} p={p} />)}</Rangee>
       <Rangee titre="Une envie de sucré" sens={-1}>{de('dessert', 16).map(p => <Assiette key={p.id} p={p} />)}</Rangee>
       <Rangee titre="Pour le goûter">{de('gouter', 16).map(p => <Haute key={p.id} p={p} large />)}</Rangee>
       <Rangee titre="Les gestes à connaître" sens={-1}>{TECHNIQUES.map(t => <button key={t.id} onClick={() => setTech(t)} className="w-[230px] shrink-0 rounded-[26px] bg-surface p-3 text-left"><span className="block h-[130px] rounded-[18px] bg-menthe p-2"><Scene scene={t.scene} e={t.aliments} /></span><span className="mt-3 block min-h-[2.2em] px-1 font-titre text-[18px] font-bold leading-[1.1] [font-stretch:84%]">{t.nom}</span></button>)}</Rangee>
-      <section className="px-[var(--marge)] pb-6"><Bouton className="w-full min-[600px]:w-auto" onClick={() => aller('/recettes')}>Choisir un aliment principal</Bouton></section>
+      <section className="px-[var(--marge)] pb-6"><Bouton className="w-full min-[600px]:w-auto" onClick={() => aller('/recettes')}>Chercher dans toutes les recettes</Bouton></section>
     </div>
     <Feuille titre={tech?.nom ?? ''} ouvert={!!tech} fermer={() => setTech(undefined)}>{tech && <Explication t={tech} titre={false} />}</Feuille>
   </>
@@ -132,5 +142,5 @@ function Titre({ p }: { p: Plat }) {
   const n = p.nom.length, t = n < 15 ? 'clamp(54px,15vw,150px)' : n < 26 ? 'clamp(42px,11.6vw,124px)' : 'clamp(34px,9vw,96px)'
   return <>
     <h1 className="max-w-[14ch] !leading-[.92] min-[900px]:max-w-[16ch]" style={{ fontSize: t }} aria-label={p.nom}>{p.nom.split(' ').map((m, k) => <span key={k} aria-hidden="true"><span className="mot"><span style={{ animationDelay: `${.25 + k * .07}s` }}>{m}</span></span>{' '}</span>)}</h1>
-    <p className="mt-3 flex items-center gap-2 text-lg">{p.recette ? <>{duree(tempsTotal(p.recette))}, {['facile', 'niveau moyen', 'demande du soin'][p.recette.difficulte - 1]}</> : <><PastilleVideo />par @{p.tiktok!.auteur}</>}</p></>
+    <p className="mt-3 flex items-center gap-2 text-lg">{p.recette ? <>{environ(tempsTotal(p.recette))}, {['facile', 'niveau moyen', 'demande du soin'][p.recette.difficulte - 1]}</> : <><PastilleVideo />par @{p.tiktok!.auteur}</>}</p></>
 }

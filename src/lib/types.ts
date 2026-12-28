@@ -20,6 +20,7 @@ export interface Recette {
   /** Plats composés : recettes publiées du même genre, comparées pour les quantités et les temps. */
   reperes?: { nom: string; url: string }[]
   securite?: string; conseil?: string
+  /** Écrite par l'utilisateur. */ perso?: boolean; lien?: string
 }
 export interface PhotoCreditee { petite: string; grande: string; immense: string; auteur: string; licence: string; licenceUrl: string; page: string; source: string;
   /** La photo montre un plat du même genre, pas exactement celui-ci. */ semblable?: boolean

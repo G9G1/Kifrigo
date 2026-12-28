@@ -4,7 +4,7 @@ import { PLATS, lienPlat, platParId, tempsTotal } from '../lib/donnees'
 import { ecartes, modifier, useEtat } from '../lib/etat'
 import { chercher } from '../lib/chercher'
 import { proposables } from '../lib/filtres'
-import { duree } from '../lib/quantites'
+import { environ } from '../lib/quantites'
 import { choisirPour, nettoyer, remplir, sept } from '../lib/semaine'
 import { Bouton, Chercher, Compteur, Feuille, Rond, Visuel, useAvis } from '../ui/Commun'
 import { Icone } from '../ui/Icones'
@@ -30,7 +30,7 @@ export function Semaine() {
       <button onClick={() => p ? aller(lienPlat(p)) : autre(j)} aria-label={p ? `Ouvrir ${p.nom}` : `Proposer un plat pour ${j.nom}`} className="relative w-[104px] shrink-0 overflow-hidden rounded-[18px] bg-fond">
         <AnimatePresence initial={false} mode="popLayout">{p ? <motion.span key={p.id} initial={{ opacity: 0, scale: 1.2 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: .35 }} className="absolute inset-0"><Visuel p={p} className="h-full w-full" /></motion.span> : <span className="absolute inset-0 grid place-items-center text-doux"><Icone nom="plus" t={30} /></span>}</AnimatePresence></button>
       <div className="flex min-w-0 flex-1 flex-col py-1"><p className="text-sm text-doux"><strong className="text-encre">{j.nom}</strong>, {j.date}</p>
-        <p className="mt-1 flex-1 font-titre text-[19px] font-bold leading-[1.1] [font-stretch:84%]">{p ? p.nom : <span className="text-doux">Rien de prévu</span>}{p?.recette && <span className="mt-1 block font-sans text-sm font-normal text-doux">{duree(tempsTotal(p.recette))}</span>}</p>
+        <p className="mt-1 flex-1 font-titre text-[19px] font-bold leading-[1.1] [font-stretch:84%]">{p ? p.nom : <span className="text-doux">Rien de prévu</span>}{p?.recette && <span className="mt-1 block font-sans text-sm font-normal text-doux">{tempsTotal(p.recette) > 0 && environ(tempsTotal(p.recette))}</span>}</p>
         <div className="-ml-2 flex items-center"><Rond nom="de" label={`Un autre plat pour ${j.nom}`} onClick={() => autre(j)} className="!size-11" /><button onClick={() => { setQ(''); setPour(j.cle) }} className="min-h-11 px-2 font-semibold underline underline-offset-4">Choisir</button>{p && <Rond nom="croix" label={`Enlever ${p.nom}`} onClick={() => mettre(j.cle)} className="!size-11 ml-auto" />}</div></div></li> })}</ol>
     <Feuille titre="Quel plat ?" ouvert={!!pour} fermer={() => setPour(undefined)}><div className="mb-4 flex"><Chercher valeur={q} changer={setQ} texte="Gratin, curry, saumon…" /></div>
       <div className="space-y-2">{liste.map(p => <button key={p.id} onClick={() => { mettre(pour!, p.id); setPour(undefined) }} className="flex w-full items-center gap-3 rounded-[20px] bg-surface p-2 pr-4 text-left"><span className="relative size-14 shrink-0 overflow-hidden rounded-[14px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></span><span className="flex-1 font-semibold">{p.nom}</span>{e.aimes.includes(p.id) && <Icone nom="coeur" t={18} plein />}</button>)}{!liste.length && <p className="py-4 text-doux">Aucun plat ne porte ce nom.</p>}</div></Feuille>
