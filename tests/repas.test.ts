@@ -17,7 +17,7 @@ describe('entrées', () => {
   it('a une section fournie, sans grosse salade-repas', () => {
     const l = PLATS.filter(p => estType(p, 'entree'))
     expect(l.length).toBeGreaterThan(80)
-    expect(PLATS.filter(p => p.type === 'entree')).toHaveLength(25)
+    expect(PLATS.filter(p => p.type === 'entree')).toHaveLength(26)
     for (const p of PLATS.filter(p => p.type === 'entree')) expect(p.photo, p.nom).toBeTruthy()
     if (VOIR) console.log(l.map(p => p.nom).join(" | "))
   })
@@ -94,11 +94,21 @@ describe('onglets', () => { for (const t of ['entree', 'plat', 'dessert', 'goute
 import { familleDe, parFamille } from '../src/lib/rubriques'
 it('les six familles couvrent tous les plats', () => { const f = parFamille(PLATS); expect(f.map(x => x[1].length)).toMatchInlineSnapshot(`
   [
-    194,
-    111,
-    261,
-    383,
-    441,
-    174,
+    200,
+    113,
+    265,
+    384,
+    461,
+    178,
   ]
 `); expect(f).toHaveLength(6); expect(f.reduce((s, x) => s + x[1].length, 0)).toBe(PLATS.filter(p => p.type === 'plat').length); expect(familleDe(PLATS.find(p => /^Curry de crevettes/.test(p.nom))!)).toBe('Poissons') })
+import { chercher } from '../src/lib/chercher'
+describe('plats simples', () => {
+  const noms = (q: string, n: number) => chercher(PLATS, q).slice(0, n).map(p => p.nom)
+  it('« pommes de terre » montre d’abord les cuissons simples', () => {
+    const l = noms('pommes de terre', 16); for (const n of ['Pommes de terre au four', 'Pommes de terre à l’eau', 'Pommes de terre vapeur', 'Purée de pommes de terre', 'Pommes de terre sautées à l’ail']) expect(l, l.join(' | ')).toContain(n)
+    expect(noms('patates', 16)).toEqual(l); expect(noms('patate douce', 1)[0]).toMatch(/atates? douce/); expect(noms('potatoes', 1)[0]).toMatch(/^Potatoes/)
+  })
+  it('le sel suit la taille du plat', () => { const s = (id: string) => platParId(id)!.recette!.ingredients.find(i => i.id === 'sel')!; expect(s('roti-pomme-de-terre')).toMatchObject({ q: 1, u: 'cc' }); expect(s('wok-chou-chinois')?.u ?? 'pincee').toBe('pincee') })
+  it('pas de miel sur les légumes qui n’en veulent pas', () => { for (const v of ['pomme-de-terre', 'brocoli', 'courgette', 'chou-fleur']) expect(platParId('roti-' + v)!.ingredients.some(i => i.id === 'miel'), v).toBe(false) })
+})

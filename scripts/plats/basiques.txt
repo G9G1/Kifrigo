@@ -1,0 +1,173 @@
+# Les plats tout simples : un aliment, une cuisson, le bon assaisonnement.
+@Pommes de terre entières au four, crème ciboulette|plat|4|pomme-de-terre|10|1|baked potato
+pomme-de-terre 1000 g, huile-olive 1 cs, creme-fraiche-epaisse 200 g, ciboulette 3 cs, beurre 30 g
+%FOUR 200
+Prépare > frotter:Frotte d’huile > couper > Choisis {pomme-de-terre} de même taille. Lave, sèche et pique la peau à la fourchette. Frotte avec {huile-olive}.
+Enfourne > enfourner:Enfourne > four 60 Pommes de terre @200 > Pose directement sur la grille ou sur une plaque. C’est cuit quand un couteau s’enfonce sans forcer.
+Sers > couper:Fends en croix / servir:Sers > melanger > Mélange {creme-fraiche-epaisse}, {ciboulette} ciselée et ~. Fends les pommes de terre, ajoute {beurre} et la crème.
+@Potatoes épicées au four|plat|4|pomme-de-terre|10|1|potato wedges
+pomme-de-terre 1000 g, huile-olive 3 cs, paprika-fume 2 cc, ail-en-poudre 1 cc, origan 1 cc, maizena 1 cs
+%FOUR 210
+Prépare > couper:Coupe en quartiers > couper > Lave {pomme-de-terre} et coupe en quartiers, avec la peau. Rince et sèche bien.
+Assaisonne > parsemerbol:Assaisonne > melanger > Mélange avec {huile-olive}, puis {maizena}, {paprika-fume}, {ail-en-poudre}, {origan} et ~. Étale sur une plaque, peau en dessous.
+Enfourne > enfourner:Enfourne > four 40 Potatoes @210 > Enfourne et retourne à mi-cuisson, jusqu’à ce que ce soit bien croustillant.
+@Pommes de terre à l’eau|plat|4|pomme-de-terre|5|1|boiled potatoes
+pomme-de-terre 1000 g, beurre 30 g, persil 2 cs
+Cuis > cocotte:Dans l’eau froide / bouillir:Fais cuire > bouillir 20 Pommes de terre > Lave {pomme-de-terre} et mets dans une casserole d’eau froide salée, avec la peau. Compte 20 min dès l’ébullition, un peu plus pour les grosses.
+Sers > egoutter:Égoutte / servir:Sers > melanger > Égoutte et épluche si tu veux. Ajoute {beurre}, {persil} haché et ~.
+@Pommes de terre vapeur|plat|4|pomme-de-terre|10|1|steamed potatoes
+pomme-de-terre 1000 g, beurre 30 g, ciboulette 2 cs
+Prépare > eplucher:Épluche / couper:Coupe > couper > Épluche {pomme-de-terre} et coupe en morceaux de même taille.
+Cuis > bouillir:À la vapeur > bouillir 22 Vapeur > Pose dans un panier vapeur, au-dessus de l’eau bouillante, et couvre. Sans panier, une passoire posée sur la casserole marche aussi.
+Sers > servir:Sers > melanger > Ajoute {beurre}, {ciboulette} ciselée et ~.
+@Grenailles rôties à l’ail et au romarin|plat|4|pommes-de-terre-grenaille|5|1|roasted baby potatoes rosemary
+pommes-de-terre-grenaille 800 g, huile-olive 3 cs, ail 6 piece, romarin 1 cs
+%FOUR 200
+Assaisonne > parsemerbol:Assaisonne > melanger > Lave et sèche {pommes-de-terre-grenaille}, et coupe les plus grosses en deux. Mélange avec {huile-olive}, {romarin}, ~ et {ail} avec la peau.
+Enfourne > enfourner:Enfourne > four 35 Grenailles @200 > Étale sur une plaque et enfourne. Remue à mi-cuisson.
+@Frites maison à la casserole|plat|4|pomme-de-terre|20|2|french fries
+pomme-de-terre 1000 g, huile-neutre 1000 ml
+Taille > couper:Taille en bâtonnets / egoutter:Rince et sèche > couper > Épluche {pomme-de-terre} et taille en bâtonnets de 1 cm. Rince, puis sèche très bien : l’eau fait gicler l’huile.
+Premier bain > cocotte:Fais cuire > poele 7 Premier bain > Chauffe {huile-neutre} à 150 °C dans une casserole haute, remplie au tiers au plus. Cuis en petites quantités, sans colorer, puis égoutte. Ne quitte jamais l’huile chaude.
+Second bain > cocotte:Fais dorer / egoutter:Égoutte > poele 4 Second bain > Monte l’huile à 180 °C et replonge les frites jusqu’à ce qu’elles soient dorées. Égoutte sur du papier absorbant et ajoute ~. Si l’huile prend feu, couvre et coupe le feu, jamais d’eau.
+@Pommes de terre à la suédoise, façon Hasselback|plat|4|pomme-de-terre|15|1|hasselback potatoes
+pomme-de-terre 1000 g, beurre 50 g, huile-olive 2 cs, ail 2 piece, thym 1 cc
+%FOUR 200
+Entaille > couper:Fines entailles > couper > Lave {pomme-de-terre}. Entaille tous les 3 mm sans aller jusqu’au bout : pose deux baguettes de chaque côté pour arrêter le couteau.
+Badigeonne > fondre:Fais fondre > melanger > Fais fondre {beurre} avec {huile-olive}, {ail} râpé, {thym} et ~. Badigeonne avec la moitié.
+Enfourne > enfourner:Enfourne > four 55 Pommes de terre @200 > Enfourne. À mi-cuisson, ajoute le reste du beurre entre les lamelles.
+@Pommes de terre boulangère|plat|6|pomme-de-terre|20|1|potatoes boulangere
+pomme-de-terre 1200 g, oignon 3 piece, bouillon-de-poulet 500 ml, beurre 40 g, thym 1 cc, laurier 1 piece
+%FOUR 180
+Prépare > eplucher:Épluche / couper:Fines rondelles > couper > Épluche {pomme-de-terre} et coupe en rondelles de 3 mm. Émince {oignon}.
+Fais fondre l’oignon > poele:Fais fondre > poele 10 Oignon > Fais fondre l’oignon dans {beurre}, sans le brûler.
+Monte le plat > verserplat:Dans le plat / verser:Verse > melanger > Alterne pommes de terre et oignon dans un plat, avec {thym}, {laurier} et ~. Verse {bouillon-de-poulet} chaud.
+Enfourne > enfourner:Enfourne > four 60 Boulangère @180 > Enfourne jusqu’à ce que ce soit tendre et doré dessus.
+@Écrasé de pommes de terre à l’huile d’olive|plat|4|pomme-de-terre|10|1|crushed potatoes olive oil
+pomme-de-terre 1000 g, huile-olive 5 cs, ciboulette 2 cs, jus-de-citron 1 cc
+Cuis > eplucher:Épluche / bouillir:Fais cuire > bouillir 20 Pommes de terre > Épluche {pomme-de-terre}, coupe en morceaux et cuis dans l’eau salée. Égoutte.
+Écrase > ecraser:Écrase / servir:Sers > melanger > Écrase à la fourchette en gardant des morceaux. Ajoute {huile-olive}, {jus-de-citron}, {ciboulette} et ~.
+@Pommes de terre au four farcies au fromage et aux lardons|plat|4|pomme-de-terre lardons|15|1|loaded baked potatoes
+pomme-de-terre 1000 g, lardons 150 g, cheddar 120 g, creme-fraiche-epaisse 100 g, ciboulette 2 cs
+%FOUR 200
+Enfourne > enfourner:Enfourne > four 60 Pommes de terre @200 > Lave {pomme-de-terre}, pique la peau et enfourne entières.
+Fais dorer les lardons > poele:Fais dorer > poele 7 Lardons > Fais dorer {lardons} à sec, puis égoutte-les.
+Garnis > ecraser:Écrase / parsemer:Fromage > four 12 Gratiner @200 > Coupe les pommes de terre en deux, creuse et écrase la chair avec {creme-fraiche-epaisse}, les lardons et ~. Remplis les peaux, couvre de {cheddar} râpé et enfourne. Termine avec {ciboulette}.
+@Riz blanc nature|plat|4|riz|2|1|plain white rice
+riz 280 g, beurre 15 g
+Cuis > bouillir:Fais cuire > bouillir 11 Riz > Verse {riz} dans un grand volume d’eau bouillante salée. Suis le temps du paquet et goûte.
+Sers > egoutter:Égoutte / servir:Sers > repos 3 Repos > Égoutte, remets dans la casserole hors du feu avec {beurre} et ~, couvre, puis égraine à la fourchette.
+@Pâtes au beurre et au parmesan|plat|4|pates|2|1|butter parmesan pasta
+beurre 50 g, parmesan 60 g
+%PATES pates
+Mélange > fondre:Fais fondre / servir:Sers > melanger > Remets les pâtes dans la casserole avec {beurre} et un peu d’eau de cuisson. Hors du feu, ajoute {parmesan} et ~.
+@Pâtes à la sauce tomate|plat|4|pates tomates-concassees|10|1|pasta tomato sauce
+tomates-concassees 500 g, oignon 1 piece, ail 2 piece, huile-olive 3 cs, basilic 2 cs, sucre 1 cc, parmesan 40 g
+Fais la sauce > couper:Hache / mijoterpoele:Laisse mijoter > bouillir 20 Sauce > Hache {oignon} et {ail}, et fais-les fondre 5 min dans {huile-olive}. Ajoute {tomates-concassees}, {sucre} et ~. Laisse mijoter à feu doux.
+%PATES pates
+Mélange > verser:Ajoute la sauce / servir:Sers > melanger > Mélange les pâtes et la sauce avec un peu d’eau de cuisson. Ajoute {basilic} et {parmesan}.
+@Pâtes à l’ail et à l’huile d’olive|plat|4|spaghetti|5|1|spaghetti aglio e olio
+ail 5 piece, huile-olive 6 cs, piment-d-espelette 1 cc, persil 3 cs
+%PATES spaghetti
+Fais infuser l’ail > couper:En lamelles / poele:À feu doux > poele 4 Ail > Coupe {ail} en fines lamelles. Chauffe doucement dans {huile-olive} avec {piment-d-espelette}. L’ail doit blondir, pas brunir.
+Mélange > verser:Mélange / servir:Sers > melanger > Ajoute les pâtes, un demi-verre d’eau de cuisson, {persil} haché et ~. Remue vivement pour lier.
+@Quinoa nature|plat|4|quinoa|5|1|plain quinoa
+quinoa 250 g, huile-olive 1 cs, jus-de-citron 1 cs
+Cuis > egoutter:Rince / bouillir:Fais cuire > bouillir 12 Quinoa > Rince bien {quinoa} pour enlever l’amertume. Cuis dans deux fois son volume d’eau salée, à couvert.
+Sers > repos:Laisse gonfler / servir:Sers > repos 5 Repos > Laisse gonfler hors du feu, puis égraine avec {huile-olive}, {jus-de-citron} et ~.
+@Œufs au plat|plat|2|oeuf|2|1|fried eggs sunny side
+oeuf 4 piece, beurre 15 g
+Cuis > casser:Casse les œufs / poele:À feu moyen > poele 4 Œufs > Fais fondre {beurre} dans une poêle, sans le brunir. Casse {oeuf} et cuis jusqu’à ce que les blancs soient bien pris. Ajoute ~ à la fin.
+@Œufs à la coque et mouillettes|plat|2|oeuf|2|1|soft boiled egg soldiers
+oeuf 4 piece, pain 120 g, beurre 20 g
+Cuis les œufs > bouillir:Fais cuire > bouillir 3 Œufs à la coque > Sors {oeuf} du frigo un peu avant. Plonge-les doucement à la cuillère dans l’eau frémissante. Le blanc doit être pris et le jaune coulant.
+Prépare les mouillettes > etaler:Tartine / servir:Sers > melanger > Grille {pain}, tartine de {beurre} et coupe en bâtonnets. Sers avec ~.
+@Œufs mollets|plat|2|oeuf|2|1|soft boiled eggs yolk
+oeuf 4 piece, ciboulette 1 cs
+Cuis > bouillir:Fais cuire > bouillir 6 Œufs mollets > Plonge {oeuf} dans l’eau frémissante. Les blancs doivent être bien pris et le jaune crémeux.
+Écale > refroidir:Eau froide / servir:Sers > melanger > Passe-les sous l’eau froide et retire la coquille doucement. Ajoute {ciboulette} et ~.
+@Omelette nature|plat|2|oeuf|3|1|plain omelette
+oeuf 5 piece, beurre 20 g, ciboulette 1 cs
+Bats > casser:Casse les œufs / fouetter:Bats > melanger > Bats {oeuf} à la fourchette avec {ciboulette} et ~, juste assez pour mélanger.
+Cuis > fondre:Fais fondre / poele:Ramène les bords > poele 4 Omelette > Fais mousser {beurre} dans une poêle. Verse et ramène les bords vers le centre. Cuis jusqu’à ce que ce soit pris, puis plie en deux.
+@Haricots verts à l’ail et au beurre|plat|4|haricots-verts|10|1|green beans garlic butter
+haricots-verts 700 g, ail 2 piece, beurre 30 g, persil 1 cs
+Cuis > couper:Équeute / bouillir:Fais cuire > bouillir 10 Haricots verts > Équeute {haricots-verts} et cuis dans l’eau bouillante salée, sans couvrir. Égoutte et passe sous l’eau froide pour garder la couleur.
+Fais revenir > poele:Fais revenir / servir:Sers > poele 4 Beurre > Fais revenir dans {beurre} avec {ail} haché. Ajoute {persil} et ~.
+@Brocoli vapeur au citron|plat|4|brocoli|5|1|steamed broccoli
+brocoli 700 g, huile-olive 2 cs, jus-de-citron 2 cs
+Cuis > couper:En bouquets / bouillir:À la vapeur > bouillir 7 Brocoli > Détache {brocoli} en petits bouquets. Cuis à la vapeur, jusqu’à ce qu’il soit tendre et encore bien vert.
+Sers > verser:Assaisonne / servir:Sers > melanger > Arrose de {huile-olive} et {jus-de-citron}, puis ajoute ~.
+@Carottes Vichy|plat|4|carotte|10|1|glazed carrots
+carotte 800 g, beurre 40 g, sucre 1 cs, persil 1 cs
+Cuis > couper:En rondelles / mijoterpoele:Couvre > bouillir 20 Carottes > Épluche {carotte} et coupe en rondelles. Mets dans une sauteuse avec {beurre}, {sucre}, ~ et de l’eau à mi-hauteur. Couvre et laisse mijoter.
+Glace > poele:Fais briller / servir:Sers > poele 5 Glacer > Retire le couvercle et laisse l’eau s’évaporer, jusqu’à ce que les carottes brillent. Ajoute {persil}.
+@Petits pois à la française|plat|4|petits-pois|10|1|petits pois francaise
+petits-pois 600 g, lardons 100 g, oignons-nouveaux 4 piece, salade-verte 80 g, beurre 20 g
+Fais dorer > couper:Coupe / cocotte:Fais dorer > poele 6 Lardons > Coupe {oignons-nouveaux} en deux. Fais dorer {lardons} et les oignons dans {beurre}.
+Cuis > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 15 Petits pois > Ajoute {petits-pois}, {salade-verte} en lanières et un verre d’eau. Couvre et laisse mijoter, puis ajoute ~.
+@Épinards à la crème|plat|4|epinards|10|1|creamed spinach
+epinards 900 g, creme-fraiche-epaisse 150 g, ail 1 piece, beurre 25 g, muscade 1 pincee
+Fais tomber > couper:Lave / poele:Fais tomber > poele 7 Épinards > Lave {epinards}. Fais fondre {beurre} avec {ail} haché, ajoute les épinards par poignées et laisse l’eau s’évaporer.
+Ajoute la crème > verser:Verse la crème / servir:Sers > poele 3 Crème > Ajoute {creme-fraiche-epaisse}, {muscade} et ~. Laisse épaissir.
+@Champignons à la persillade|plat|4|champignon|10|1|mushrooms garlic parsley
+champignon 600 g, ail 3 piece, persil 3 cs, beurre 20 g, huile-olive 1 cs
+Fais dorer > couper:En lamelles / poele:À feu vif > poele 12 Champignons > Coupe {champignon} en lamelles. Fais dorer dans {huile-olive} et {beurre} à feu vif, jusqu’à ce que l’eau soit partie. Ne sale pas tout de suite : ils rendraient leur eau.
+Termine > parsemer:Ail et persil / servir:Sers > poele 1 Persillade > Ajoute {ail} et {persil} hachés, puis ~.
+@Fondue de poireaux|plat|4|poireaux|10|1|melted leeks cream
+poireaux 900 g, beurre 40 g, creme-fraiche-epaisse 100 g
+Fais fondre > couper:Émince / mijoterpoele:À feu doux > poele 25 Poireaux > Fends {poireaux}, lave bien et émince. Fais fondre à feu doux dans {beurre}, à couvert, en remuant de temps en temps.
+Termine > verser:Ajoute la crème / servir:Sers > poele 3 Crème > Ajoute {creme-fraiche-epaisse} et ~, puis laisse épaissir.
+@Tomates à la provençale|plat|4|tomate|10|1|tomates provencale
+tomate 6 piece, chapelure 50 g, ail 3 piece, persil 4 cs, huile-olive 3 cs, herbes-de-provence 1 cc
+%FOUR 190
+Prépare > couper:Coupe en deux / parsemer:Parsème > melanger > Coupe {tomate} en deux et pose dans un plat. Mélange {chapelure}, {ail} et {persil} hachés, {herbes-de-provence} et ~. Répartis dessus et arrose de {huile-olive}.
+Enfourne > enfourner:Enfourne > four 35 Tomates @190 > Enfourne jusqu’à ce que les tomates soient fondantes et le dessus doré.
+@Artichauts entiers, sauce vinaigrette|plat|4|artichauts|10|1|boiled artichoke vinaigrette
+artichauts 4 piece, huile-olive 5 cs, vinaigre-de-vin 2 cs, moutarde 1 cs
+Cuis > couper:Casse la tige / bouillir:Fais cuire > bouillir 35 Artichauts > Casse la tige de {artichauts} et rince. Cuis dans un grand volume d’eau bouillante salée. C’est prêt quand une feuille se détache toute seule.
+Sers > fouetter:Fouette / servir:Sers > melanger > Égoutte tête en bas. Fouette {moutarde}, {vinaigre-de-vin}, {huile-olive} et ~. Mange le jour même : un artichaut cuit ne se garde pas.
+@Asperges vertes poêlées au citron|plat|4|asperges|5|1|pan fried asparagus
+asperges 800 g, huile-olive 2 cs, jus-de-citron 1 cs, parmesan 30 g
+Cuis > couper:Casse le bout / poele:Fais dorer > poele 9 Asperges > Casse le bout dur de {asperges}. Fais dorer dans {huile-olive} en les roulant, jusqu’à ce que la pointe d’un couteau s’enfonce.
+Sers > parsemer:Parmesan / servir:Sers > melanger > Ajoute {jus-de-citron}, {parmesan} en copeaux et ~.
+@Salade verte vinaigrette|entree|4|salade-verte|10|1|green salad vinaigrette
+salade-verte 250 g, huile-olive 3 cs, vinaigre-de-vin 1 cs, moutarde 1 cc, echalotes 1 piece
+Fais la vinaigrette > couper:Hache / fouetter:Fouette > melanger > Hache {echalotes}. Fouette {moutarde}, {vinaigre-de-vin} et ~, puis {huile-olive} petit à petit.
+Mélange > egoutter:Lave et essore / melanger:Mélange > melanger > Lave et essore bien {salade-verte}. Mélange avec la sauce au dernier moment, sinon elle ramollit.
+@Steak poêlé au beurre et au thym|plat|2|steak|5|1|pan seared steak butter
+steak 360 g, beurre 30 g, huile-neutre 1 cs, thym 1 cc, ail 2 piece
+Prépare > repos:À température / parsemer:Sale > repos 20 Repos > Sors {steak} du frigo et sèche bien avec du papier absorbant. Ajoute ~.
+Saisis > poele:À feu vif / fondre:Arrose de beurre > poele 6 Steak > Chauffe {huile-neutre} à feu vif. Saisis 2 à 3 min de chaque côté. Ajoute {beurre}, {thym} et {ail} écrasé, et arrose la viande.
+Laisse reposer > repos:Laisse reposer / servir:Sers > repos 4 Repos > Laisse reposer sous un papier alu : le jus reste dans la viande.
+@Steak haché poêlé|plat|2|boeuf-hache|3|1|hamburger steak
+boeuf-hache 300 g, huile-neutre 1 cs
+Cuis > boules:Forme / poele:Fais dorer > poele 9 Steaks hachés > Forme deux steaks avec {boeuf-hache} sans trop tasser. Cuis dans {huile-neutre} environ 4 min de chaque côté, sans les écraser, jusqu’à ce qu’il n’y ait plus de rose. Ajoute ~.
+@Blanc de poulet poêlé, bien moelleux|plat|2|blanc-poulet|5|1|pan fried chicken breast
+blanc-poulet 300 g, huile-olive 1 cs, beurre 15 g, paprika 1 cc, jus-de-citron 1 cs
+Prépare > couper:Dans l’épaisseur / parsemer:Assaisonne > couper > Ouvre {blanc-poulet} en deux dans l’épaisseur pour une cuisson régulière. Ajoute {paprika} et ~.
+Cuis > poele:Fais dorer / couperviande:Vérifie à cœur > poele 9 Poulet > Fais dorer dans {huile-olive} et {beurre}, 4 min de chaque côté à feu moyen. Couvre à la fin si besoin.
+Laisse reposer > repos:Laisse reposer / servir:Sers > repos 3 Repos > Arrose de {jus-de-citron} et attends avant de couper : il reste juteux.
+@Cuisses de poulet rôties au four|plat|4|cuisse-poulet|5|1|roasted chicken legs
+cuisse-poulet 4 piece, huile-olive 2 cs, paprika 1 cc, herbes-de-provence 1 cc, ail 4 piece
+%FOUR 200
+Assaisonne > frotter:Frotte > melanger > Sèche {cuisse-poulet}. Frotte avec {huile-olive}, {paprika}, {herbes-de-provence} et ~. Pose dans un plat avec {ail} en chemise.
+Enfourne > enfourner:Enfourne / couperviande:Vérifie à cœur > four 45 Poulet @200 > Enfourne peau vers le haut. Arrose avec le jus à mi-cuisson.
+@Saumon au four, citron et aneth|plat|4|saumon|5|1|baked salmon lemon dill
+saumon 600 g, citrons 1 piece, aneth 2 cs, huile-olive 2 cs
+%FOUR 180
+Prépare > parsemer:Assaisonne > melanger > Pose {saumon} dans un plat, peau en dessous. Ajoute {huile-olive}, {aneth}, {citrons} en rondelles et ~.
+Enfourne > enfourner:Enfourne > four 15 Saumon @180 > Enfourne. C’est cuit quand la chair est opaque et se détache à la fourchette.
+@Pavé de saumon poêlé à la peau croustillante|plat|2|saumon|5|1|crispy skin salmon
+saumon 300 g, huile-olive 1 cs, jus-de-citron 1 cs
+Cuis côté peau > poele:Côté peau > poele 7 Côté peau > Sèche bien {saumon} et ajoute ~. Pose côté peau dans {huile-olive} chaude et appuie quelques secondes. Laisse cuire à feu moyen sans toucher.
+Termine > poele:Retourne / servir:Sers > poele 3 Côté chair > Retourne et cuis jusqu’à ce que la chair soit opaque. Arrose de {jus-de-citron}.
+@Saucisses poêlées|plat|4|chipolatas|2|1|pan fried sausages
+chipolatas 600 g, huile-neutre 1 cc, moutarde 2 cs
+Cuis > poele:Fais dorer / couperviande:Vérifie à cœur > poele 14 Saucisses > Pose {chipolatas} dans une poêle froide avec {huile-neutre}, sans les piquer. Cuis à feu moyen en les tournant souvent, jusqu’à ce qu’il n’y ait plus de rose. Sers avec {moutarde}.
+@Rôti de porc au four|plat|6|filet-mignon-de-porc|10|1|pork roast
+filet-mignon-de-porc 900 g, moutarde 2 cs, huile-olive 2 cs, oignon 2 piece, thym 1 cc
+%FOUR 190
+Fais dorer > cocotte:Fais dorer > poele 8 Dorer > Fais dorer {filet-mignon-de-porc} de tous les côtés dans {huile-olive}. Enduis de {moutarde}, puis ajoute {thym} et ~.
+Enfourne > enfourner:Enfourne / couperviande:Vérifie à cœur > four 30 Rôti @190 > Pose sur {oignon} en rondelles avec un verre d’eau dans le plat. Enfourne et arrose à mi-cuisson.
+Laisse reposer > repos:Laisse reposer / servir:Sers > repos 8 Repos > Couvre de papier alu avant de trancher.

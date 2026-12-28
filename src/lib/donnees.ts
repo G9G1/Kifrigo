@@ -116,5 +116,7 @@ export function poserPerso(l: Recette[]) {
   for (const p of PLATS.filter(p => p.recette?.perso)) { PLATS.splice(PLATS.indexOf(p), 1); PLATS_PAR_ID.delete(p.id) }
   for (const r of l) { const p = enPlat(r); PLATS.unshift(p); PLATS_PAR_ID.set(p.id, p) }
 }
+/** Du riz blanc ou des carottes au four : un accompagnement, pas un dîner à proposer tout seul. */
+export const accompagnement = (p: Plat) => !!p.recette?.basique && !/velouté|gratin|pâtes|steak|saumon|poulet|omelette|œufs|rôti de|saucisses|farcies/i.test(p.nom)
 export const platParId = (id: string) => PLATS_PAR_ID.get(id)
 export const lienPlat = (p: Plat) => p.recette ? `/recette/${p.id}` : `/video/${p.id}`

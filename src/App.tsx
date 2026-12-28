@@ -11,7 +11,7 @@ import { aller, enArriere, positionDe, retour, useRoute } from './ui/route'
 import { Accueil } from './pages/Accueil'
 import { Cuisine } from './pages/Cuisine'
 import { Courses } from './pages/Courses'
-import { Aimes, Recettes } from './pages/Recettes'
+import { Aimes, Recettes, recommencer } from './pages/Recettes'
 import { Fiche, PageVideo } from './pages/Fiche'
 import { Semaine } from './pages/Semaine'
 import { Ajouter } from './pages/Ajouter'
@@ -55,7 +55,7 @@ export function App() {
       <BarreMinuteurs decalage={page === 'recette' ? 'calc(var(--nav) + 72px)' : 'var(--nav)'} />
       <nav aria-label="Navigation" className="fixed inset-x-3 bottom-[calc(10px+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-[520px] rounded-[26px] bg-[#12211b] p-1.5 text-white shadow-[0_14px_34px_-12px_rgb(20_0_20/.7)] [view-transition-name:nav] dark:ring-1 dark:ring-white/15">
         {ONGLETS.map(o => { const a = actif === o.r; return (
-          <a key={o.r} href={'#' + o.r} onClick={x => { x.preventDefault(); if (a && '/' + page === o.r) scrollTo({ top: 0, behavior: 'smooth' }); else aller(o.r) }} aria-current={a ? 'page' : undefined} className={`relative flex min-h-13 flex-1 flex-col items-center justify-center gap-0.5 rounded-[20px] text-[11px] max-[350px]:text-[9.5px] font-semibold ${a ? 'text-[#12211b]' : ''}`}>
+          <a key={o.r} href={'#' + o.r} onClick={x => { x.preventDefault(); if (a && '/' + page === o.r) scrollTo({ top: 0, behavior: 'smooth' }); else { if (o.r === '/recettes' && page !== 'recette' && page !== 'video') recommencer(); aller(o.r) } }} aria-current={a ? 'page' : undefined} className={`relative flex min-h-13 flex-1 flex-col items-center justify-center gap-0.5 rounded-[20px] text-[11px] max-[350px]:text-[9.5px] font-semibold ${a ? 'text-[#12211b]' : ''}`}>
             {a && <motion.span layoutId="onglet" className="absolute inset-0 rounded-[20px] bg-[#a5e8c3]" transition={{ type: 'spring', stiffness: 460, damping: 36 }} />}
             <span className="relative"><Icone nom={o.i} t={22} plein={a && o.i === 'coeur'} />{o.i === 'panier' && etat.courses.length > 0 && <span className="absolute -right-3 -top-1.5 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-[#db2b17] px-1 text-[11px] font-bold leading-none text-white">{etat.courses.length}</span>}</span><span className="relative">{o.nom}</span>
           </a>) })}

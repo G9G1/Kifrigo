@@ -32,7 +32,9 @@ function presque(a: string, b: string) {
 export function chercher(liste: Plat[], texte: string): Plat[] {
   let q = mots(texte)
   if (!q.length) return liste
-  const tri = (garde: (i: Index) => boolean) => liste.map(p => { const i = index(p); return { p, ok: garde(i), n: q.reduce((s, m) => s + (i.nom.includes(m) ? 14 : debut(i.nom, m) ? 10 : 0), 0) + (debut(i.nom.slice(0, 1), q[0]) ? 4 : 0) - i.nom.length } }).filter(x => x.ok).sort((a, b) => b.n - a.n).map(x => x.p)
+  // « patates » veut dire pommes de terre, sauf si on précise douces.
+  if (q.some(m => /^(patate|potatoe?|pdt)$/.test(m)) && !q.some(m => m.startsWith('douc'))) { const l = chercher(liste, texte.replace(/\b(patates?|potatoe?s?|pdt)\b/gi, 'pommes de terre')), n = /potato/i.test(texte) ? liste.filter(p => /potatoes/i.test(p.nom)) : []; return [...n, ...l.filter(p => !n.includes(p))] }
+  const tri = (garde: (i: Index) => boolean) => liste.map(p => { const i = index(p); return { p, ok: garde(i), n: q.reduce((s, m) => s + (i.nom.includes(m) ? 14 : debut(i.nom, m) ? 10 : 0), 0) + (debut(i.nom.slice(0, 1), q[0]) ? 4 : 0) - i.nom.length + (p.recette?.basique ? 9 : 0) } }).filter(x => x.ok).sort((a, b) => b.n - a.n).map(x => x.p)
   const sujet = () => tri(i => q.every(m => debut(i.nom, m) || debut(i.sujet, m)) && (q.length === 1 || q.some(m => debut(i.nom, m))))
   let l = sujet()
   if (l.length) return l

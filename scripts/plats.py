@@ -61,6 +61,14 @@ def securite(ids):
     p = {i for i in ids if ING[i]['rayon'] == 'Poissons'} - {'thon-en-boite','anchois','saumon-fume'}
     if p: s.append('Poisson et fruits de mer : cuis jusqu’à ce que la chair soit opaque, à 63 °C à cœur.')
     return ' '.join(s) or None
+# Une pincée de sel ne sale pas un kilo de pommes de terre : la dose suit ce qu'il y a déjà de salé dans le plat.
+TRES_SALE = set('sauce-soja nuoc-mam sauce-d-huitre bouillon bouillon-de-legumes bouillon-de-poulet bouillon-de-boeuf fond-de-veau lardons bacon chorizo jambon-cru jambon-blanc feta bleu roquefort reblochon anchois capres olives-noires olives-vertes saumon-fume morue-salee cornichons merguez saucisses-de-toulouse chipolatas pate-de-curry-rouge pate-de-tikka-masala sauce-pizza choucroute croutons'.split())
+UN_PEU_SALE = set('parmesan fromage-rape comte emmental gruyere cheddar buche-de-chevre fromage-ail-et-fines-herbes moutarde moutarde-a-l-ancienne pate-brisee pate-feuilletee pate-a-pizza mayonnaise ketchup pesto pain-burger tortillas-de-ble epices-mexicaines'.split())
+def assaisonner(x, ids, L, p, type_):
+    if type_ in ('dessert', 'gouter'): return 1, 'pincee'
+    if x == 'poivre': return max(1, round(p / 2)), 'pincee'
+    if ids & TRES_SALE: return 1, 'pincee'
+    return (.5 if ids & UN_PEU_SALE or type_ == 'entree' or p < 4 or any('eau salée' in l or 'bouillante salée' in l for l in L) else 1), 'cc'
 def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, pre=None, texteA='', extra=None, equip=None):
     I = [list(i) for i in I]
     L = []
@@ -89,7 +97,7 @@ def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, 
         tx = re.sub(r'\s+', ' ', tx).replace(' .', '.').strip()
         if '~' in tx:
             v = [x for x in ('sel', 'poivre') if x not in ids]
-            for x in v: ids.append(x); I.append([x, 1, 'pincee'])
+            for x in v: ids.append(x); I.append([x, *assaisonner(x, set(i[0] for i in I), L, p, type_)])
             tx = tx.replace('~', ' et '.join('{' + x + '}' for x in v))
             tx = re.sub(r'(?<!avec)(?<!ajoute) et \{sel\}', ', {sel}', tx); tx = re.sub(r'(\w|\}) et (\{[a-z-]+\}), \{sel\}', r'\1, \2, {sel}', tx) if len(v) > 1 else tx
         gm = re.match(r'(\w+)(?: (\[\w+\]|[\d.]+) ([^@]+?))?(?: ?@(\d+))?$', g)
@@ -182,6 +190,10 @@ VAR |= {('cake', v): 'cake-poele' for v in 'courgette epinards poireaux poivron 
 VAR |= {('flan', v): 'flan-poele' for v in 'courgette epinards poireaux'.split()}
 VAR |= {('farci', 'champignon'): 'farci-c', ('clafoutis', 'courgette'): 'clafoutis-poele', ('parmentier', 'poireaux'): 'parmentier-pdt'}
 VAR |= {('couscous', v): 'couscous-tendre' for v in 'courgette chou-fleur butternut potimarron patates-douces aubergine'.split()}
+VAR |= {('roti', v): 'roti-doux' for v in 'butternut potimarron potiron patisson carotte patates-douces panais navets rutabaga betterave'.split()}
+VAR |= {('roti', 'pomme-de-terre'): 'roti-pdt', ('poelee', 'pomme-de-terre'): 'poelee-pdt'}
+# Au four, un légume en fines rondelles brûle avant d'être tendre : on le coupe plus gros.
+PREP_FOUR = {'carotte': 'Épluche {X} et coupe-les en bâtonnets', 'courgette': 'Lave {X} et coupe-les en gros morceaux, sans les éplucher', 'betterave': 'Épluche {X} et coupe-les en dés de 2 cm', 'fenouil': 'Lave {X} et coupe-le en quartiers', 'asperges': 'Casse le bout dur et lave {X}, sans les couper'}
 BOUILLON = {'tomate': 400, 'courgette': 500, 'epinards': 700, 'champignon': 700, 'cepes': 700, 'poivron': 500, 'petits-pois': 700, 'feves': 700, 'asperges': 700, 'potiron': 700, 'fenouil': 800, 'endives': 600, 'mais': 700, 'oignon': 800}
 FRITES = {'pomme-de-terre': 38, 'courgette': 25, 'celeri-rave': 32}
 def arr(q): return round(q / 50) * 50
@@ -197,13 +209,14 @@ for v in lignes('legumes.txt'):
         X = [[id, arr(int(g) * fac * i[1]), 'g'] if i[0] == 'X' else i for i in I]
         if f == 'velouteg' and id in BOUILLON: X = [[i[0], BOUILLON[id], i[2]] if i[0] == 'bouillon-de-legumes' else i for i in X]
         if f == 'gratin' and id in ('pomme-de-terre', 'patates-douces'): X = [['lait', 200, 'ml'] if i[0] == 'lait' else i for i in X]
-        sub = {'X': id, 'le': a, 'PREP': prep, 'n': n}
+        sub = {'X': id, 'le': a, 'PREP': PREP_FOUR.get(id, prep) if f == 'roti' else prep, 'n': n}
         kw = [fabriquer(f'{f}-{id}', nom(h[1], n), 'plat', 4 if f not in ('houmous', 'cake') else 6, int(h[3]), int(h[4]), X, L, [id], sub, mins, f'{h[6]}|{id}')]
         tous = [c for c in ac if c in h[5]]; tour = RANG.get(id, 0); RANG[id] = tour + 2
         possibles = [tous[(tour + j) % len(tous)] for j in range(min(2, len(tous)))] if tous else []  # deux accords par façon, à tour de rôle
         for c in possibles:
             sf, ei, ta, pre, cle = ACC[c]
             kw.append(fabriquer(f'{f}-{id}-{cle}', nom(h[1], n) + ' ' + sf, 'plat', 4 if f != 'cake' else 6, int(h[3]) + 5, int(h[4]), X, L, [id, PR[c]], sub, mins, f'{h[6]}|{id}|{cle}', pre, ta, ei))
+        if f in ('roti', 'puree', 'frites', 'poelee', 'gratin', 'velouteg') and kw[0]: kw[0]['basique'] = 1
         OUT += [reperes(k, 'tarte-legume' if f == 'tarte' else VAR.get((f, id), f)) for k in kw if k]
 # --- viandes, poissons, œufs, tofu
 FP = {**facons('facons-proteines-1.txt', 5), **facons('facons-proteines-2.txt', 5)}; FP = {sl(k): v for k, v in FP.items()}
@@ -240,7 +253,8 @@ for v in lignes('fruits.txt'):
         else: print('doublon ingrédient', f, id)
 # --- plats du monde
 CRU = 'Poisson cru : prends-le très frais et congèle-le d’abord 7 jours au congélateur, à cause des parasites. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
-for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:]:
+for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [('B', b) for b in R('basiques.txt').split('\n@')[1:]]:
+    basique = isinstance(b, tuple); b = b[1] if basique else b
     L = b.strip().split('\n'); h = L[0].split('|')
     if len(h) != 7: err.append('monde ' + L[0]); continue
     I = ings(L[1]); I2 = [list(i) for i in I]
@@ -253,6 +267,8 @@ for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:]:
         x = p if p in ids else next((i for i in ids if ING[i].get('vaut') == p), None)
         if x: k['principal'].append(x)
         elif not k['principal']: err.append(f'{h[0]} : principal {p}')
+    if basique or h[0] in ('Pommes de terre sautées à l’ail', 'Œufs brouillés crémeux'): k['basique'] = 1
+    if h[0].startswith(('Œufs à la coque', 'Œufs mollets', 'Œufs au plat')): k['securite'] = 'Jaune coulant : prends des œufs très frais. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles, qui cuisent aussi le jaune.'
     OUT.append(reperes(k, k['id']))
 for f in set(REP) - SERVIS: err.append('sources jamais utilisées ' + f)
 vus = {}; F2 = []

@@ -73,3 +73,5 @@ chakchouka|L’Hôtellerie Restauration|https://www.lhotellerie-restauration.fr/
 chakchouka|Stéphane Larue|https://stephanelarue.com/?p=200095
 couscous couscous-tendre couscous-v|Ville de Paris|https://www.paris.fr/pages/on-prefere-manger-a-la-cantine-le-couscous-legumes-et-boulettes-de-pois-chiches-34976
 couscous couscous-tendre couscous-v|Mango Éditions|https://www.mangoeditions.com/media/wysiwyg/couscous1.pdf
+roti-pdt|Darty, potatoes maison|https://www.darty.com/darty-et-vous/cuisine/idees-recettes/plats-principaux/potatoes
+roti-pdt|E.Leclerc, potatoes maison|https://www.mesrecettes.leclerc/fr/pdf/recette/745

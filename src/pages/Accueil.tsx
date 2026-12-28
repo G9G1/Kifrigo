@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react'
-import { INGREDIENTS, PLATS, estType, lienPlat, platParId, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
+import { INGREDIENTS, PLATS, accompagnement, estType, lienPlat, platParId, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
 import { bascule, datesParBase, disponibles, ecarter, ecartes, jourDe, modifier, reprendrePlat, useEtat } from '../lib/etat'
 import { manquants, melanger, perime, proposables } from '../lib/filtres'
 import { nettoyer } from '../lib/semaine'
@@ -44,8 +44,8 @@ export function Accueil() {
   const vite = ok.map(p => ({ p, d: perime(p, dates) })).filter(x => x.d.length).sort((a, b) => b.d.length - a.d.length || Number(bellePhoto(b.p)) - Number(bellePhoto(a.p))).slice(0, 12)
   const frigo = useMemo(() => [...mq].filter(x => x.m.length <= 2).sort((a, b) => a.m.length - b.m.length || jolis(a, b)).slice(0, 18), [mq])
   const soirs = Object.keys(nettoyer(e.semaine)).length
-  const surprise = () => { const l = beaux.filter(p => p.type === MOMENT && p.recette); if (l.length) aller(lienPlat(l[Math.floor(Math.random() * l.length)])) }
-  const express = useMemo(() => beaux.filter(p => p.type === 'plat' && p.recette && tempsTotal(p.recette) <= 30).slice(0, 16), [beaux]), saison = useMemo(() => alterner(beaux.filter(p => p.type === 'plat' && envieDuMoment(p.nom))).slice(0, 18), [beaux])
+  const surprise = () => { const l = beaux.filter(p => p.type === MOMENT && p.recette && !accompagnement(p)); if (l.length) aller(lienPlat(l[Math.floor(Math.random() * l.length)])) }
+  const express = useMemo(() => beaux.filter(p => p.type === 'plat' && p.recette && !accompagnement(p) && tempsTotal(p.recette) <= 30).slice(0, 16), [beaux]), saison = useMemo(() => alterner(beaux.filter(p => p.type === 'plat' && envieDuMoment(p.nom))).slice(0, 18), [beaux])
   const cePlat = platParId(nettoyer(e.semaine)[jourDe()] ?? ''), acheter = useMemo(() => e.courses.length || e.ajouts.length ? lignes(e).filter(l => !l.deja && !l.pris).length : 0, [e])
   const nbMenu = (['entree', 'plat', 'dessert'] as const).filter(r => e.menu[r] && platParId(e.menu[r]!)).length
   const aimes = ok.filter(p => e.aimes.includes(p.id))
@@ -120,7 +120,7 @@ function Vedette({ ok, onglet, changer }: { ok: Plat[]; onglet: Onglet; changer:
   const e = useEtat(), avis = useAvis()
   const type: TypeRecette = onglet === 'tout' ? MOMENT : onglet, [i, setI] = useState(memoire.i), [sens, setSens] = useState('suite'), [arret, setArret] = useState(false), [coeur, setCoeur] = useState(0)
   const [visible, setVisible] = useState(true), [tire, setTire] = useState(false)
-  const file = useMemo(() => { const vues = new Set<string>(); return [...ok].sort((a, b) => Number(b.type === type) - Number(a.type === type)).filter(p => estType(p, type) && (p.photo?.vedette || (p.type === 'entree' && p.photo && !p.photo.semblable)) && !vues.has(p.photo.page) && vues.add(p.photo.page)) }, [ok, type])
+  const file = useMemo(() => { const vues = new Set<string>(); return [...ok].sort((a, b) => Number(b.type === type) - Number(a.type === type)).filter(p => estType(p, type) && !accompagnement(p) && (p.photo?.vedette || (p.type === 'entree' && p.photo && !p.photo.semblable)) && !vues.has(p.photo.page) && vues.add(p.photo.page)) }, [ok, type])
   const p = file[i % Math.max(1, file.length)], ref = useRef<HTMLElement>(null), img = useRef<HTMLDivElement>(null)
   const aime = !!p && e.aimes.includes(p.id), auto = e.mouvement && mouvementActif()
   const marche = auto && !arret && visible && !tire && !coeur

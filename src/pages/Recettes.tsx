@@ -1,6 +1,6 @@
 import { useDeferredValue, useMemo, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { FAMILLES, INGREDIENTS, PLATS, RAYONS, court, estType, platParId, sansPorc, sansViande, tempsTotal, bellePhoto } from '../lib/donnees'
+import { FAMILLES, INGREDIENTS, PLATS, RAYONS, TYPES, court, estType, platParId, sansPorc, sansViande, tempsTotal, bellePhoto } from '../lib/donnees'
 import { bascule, disponibles, modifier, useEtat } from '../lib/etat'
 import { autourDe, contient, manquants, parIngredients, plusProches, proposables } from '../lib/filtres'
 import { FACONS, chercher, chercherDedans, compter, estFacon } from '../lib/chercher'
@@ -27,7 +27,10 @@ const grille = 'grid grid-cols-2 gap-x-3.5 gap-y-7 min-[640px]:grid-cols-3 min-[
 const ENVIES = [...new Set([...deSaison().slice(0, 8), 'poulet', 'saumon', 'pates', 'crevettes', 'boeuf', 'pomme-de-terre', 'thon-en-boite', 'chocolat', 'courgette', 'bananes', 'oeuf', 'fraises', 'nouilles', 'pois-chiches', 'epinards'])]
 
 /** Ouvre la page Recettes déjà réglée sur un type. */
-export const voirType = (type: TypeRecette, facon?: string, famille?: string) => { memoire = { ...VIDE, type, facon, famille }; aller('/recettes') }
+let deLAccueil = false
+/** La barre du bas rouvre une recherche neuve si le type venait d'un raccourci de l'accueil. */
+export const recommencer = () => { if (deLAccueil) { memoire = VIDE; deLAccueil = false } }
+export const voirType = (type: TypeRecette, facon?: string, famille?: string) => { deLAccueil = true; memoire = { ...VIDE, type, facon, famille }; aller('/recettes') }
 export function Recettes() {
   const e = useEtat(), stock = useRoute() === '/recettes/stock'
   const [v, setV] = useState(memoire), [choix, setChoix] = useState<'type' | 'autour' | 'avec' | 'filtres'>()
@@ -35,7 +38,7 @@ export function Recettes() {
   const base = useMemo(() => proposables(PLATS, e).filter(p => estType(p, v.type) && (!v.famille || v.type !== 'plat' || familleDe(p) === v.famille) && (!v.minutes || (p.recette && tempsTotal(p.recette) > 0 && tempsTotal(p.recette) <= v.minutes)) && (!v.vege || sansViande(p)) && (!v.porc || sansPorc(p))), [e, v.type, v.famille, v.minutes, v.vege, v.porc])
   const dispo = disponibles(e), nbAutour = useMemo(() => compter(base, 'principal'), [base])
   const texte = useDeferredValue(v.texte)
-  const rang = (p: Plat) => p.recette?.perso ? -1 : p.recette?.sources ? 0 : !p.photo ? 4 : p.photo.vedette && !p.photo.semblable ? 1 : bellePhoto(p) ? 2 : 3
+  const rang = (p: Plat) => p.recette?.perso ? -1 : p.recette?.basique && (v.autour || v.avec.length) ? -.5 : p.recette?.sources ? 0 : !p.photo ? 4 : p.photo.vedette && !p.photo.semblable ? 1 : bellePhoto(p) ? 2 : 3
   const tri = (l: Plat[]) => { if (stock) { const m = new Map(l.map(p => [p.id, manquants(p, dispo).length])); return [...l].sort((a, b) => m.get(a.id)! - m.get(b.id)! || rang(a) - rang(b)) } return texte ? l : [...l].sort((a, b) => Number(!!v.type && a.type !== v.type) - Number(!!v.type && b.type !== v.type) || rang(a) - rang(b)) }
   const { avant, aussi } = useMemo(() => {
     const avecTout = chercher(parIngredients(base, v.avec), texte)
@@ -48,9 +51,11 @@ export function Recettes() {
   const voulus = [...(v.autour ? [v.autour] : []), ...v.avec]
   const proches = !coeur.length && !aussi.length && voulus.length > 1 ? plusProches(base, voulus, 8) : []
   const n = coeur.length + (facon ? 0 : aussi.length)
-  const actifs: [string, () => void][] = [...(stock ? [['Avec ce que j’ai', () => remplacer('/recettes')]] : []), ...(v.minutes ? [[`${v.minutes} min`, () => poser({ minutes: undefined })]] : []), ...(v.vege ? [['Sans viande', () => poser({ vege: false })]] : []), ...(v.porc ? [['Sans porc', () => poser({ porc: false })]] : []), ...(v.famille && v.type === 'plat' && !facon ? [[v.famille, () => poser({ famille: undefined })]] : []), ...(facon ? [[facon, () => poser({ facon: undefined })]] : [])] as [string, () => void][]
+  const actifs: [string, () => void][] = [...(v.type ? [[TYPES[v.type], () => poser({ type: undefined, famille: undefined, facon: undefined })]] : []), ...(stock ? [['Avec ce que j’ai', () => remplacer('/recettes')]] : []), ...(v.minutes ? [[`${v.minutes} min`, () => poser({ minutes: undefined })]] : []), ...(v.vege ? [['Sans viande', () => poser({ vege: false })]] : []), ...(v.porc ? [['Sans porc', () => poser({ porc: false })]] : []), ...(v.famille && v.type === 'plat' && !facon ? [[v.famille, () => poser({ famille: undefined })]] : []), ...(facon ? [[facon, () => poser({ facon: undefined })]] : [])] as [string, () => void][]
   const detail = (p: Plat) => { if (!stock) return {}; const m = manquants(p, dispo); return { detail: !m.length ? 'Vous avez tout' : m.length <= 3 ? `Il manque : ${noms(m)}` : `Il manque ${m.length} ingrédients`, bon: !m.length } }
   const mot = 'inline-flex max-w-full items-baseline gap-1.5 rounded-[.3em] px-[.28em] py-[.04em] text-left leading-[1.08] transition-transform active:scale-95'
+  // Un type choisi cache le reste : on le dit, et on l'enlève d'une touche.
+  const ailleurs = useMemo(() => !v.type || (!texte && !voulus.length) ? 0 : chercher(parIngredients(proposables(PLATS, e).filter(p => !estType(p, v.type)), v.avec), texte).filter(p => !v.autour || autourDe(p, v.autour)).length, [e, v.type, v.avec, v.autour, texte])
   const recherche = encodeURIComponent(['recette', facon?.toLowerCase() ?? '', v.texte, v.type && v.type !== 'plat' ? TYPE_MOT[v.type] : '', ...voulus.map(seul)].filter(Boolean).join(' '))
   return <>
     <header className="bg-heros pb-6 pt-[calc(26px+env(safe-area-inset-top))] text-white min-[900px]:pb-10 min-[900px]:pt-14"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
@@ -68,6 +73,7 @@ export function Recettes() {
     </div>
     <div className="mx-auto max-w-[1500px] px-[var(--marge)] pt-3">
       <p className="mb-5 text-lg" aria-live="polite" data-compteur={n}><strong className="chiffre text-2xl">{n}</strong> recette{n > 1 ? 's' : ''}{stock && ', les plus faciles à faire avec votre cuisine d’abord'}</p>
+      {ailleurs > 0 && <button data-ailleurs onClick={() => poser({ type: undefined, famille: undefined, facon: undefined })} className="mb-6 flex min-h-14 w-full items-center gap-3 rounded-[20px] bg-menthe px-5 py-3 text-left text-[#12211b] transition-transform active:scale-[.98] min-[700px]:max-w-xl"><span className="flex-1"><strong>Tu vois seulement : {TYPES[v.type!].toLowerCase()}.</strong> Il y a {ailleurs} autre{ailleurs > 1 ? 's' : ''} recette{ailleurs > 1 ? 's' : ''}.</span><span className="font-bold underline underline-offset-4">Tout voir</span></button>}
       {v.minutes && <p className="-mt-3 mb-5 text-doux">La durée des vidéos n’est pas connue : elles sont mises de côté.</p>}
       <Grille l={coeur.slice(0, v.montre)} detail={detail} />
       {coeur.length > v.montre && <Bouton genre="contour" className="mt-8 w-full" onClick={() => poser({ montre: v.montre + 24 })}>En voir {Math.min(24, coeur.length - v.montre)} de plus</Bouton>}

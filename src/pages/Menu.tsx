@@ -1,6 +1,6 @@
 import { useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { PLATS, bellePhoto, estType, lienPlat, platParId, sansViande, tempsTotal } from '../lib/donnees'
+import { PLATS, accompagnement, bellePhoto, estType, lienPlat, platParId, sansViande, tempsTotal } from '../lib/donnees'
 import { chercher } from '../lib/chercher'
 import { aNotreFacon } from '../lib/choisi'
 import { ecartes, modifier, useEtat, type Etat } from '../lib/etat'
@@ -27,7 +27,7 @@ export function Menu() {
   const mettre = (x: Partial<Etat['menu']>) => modifier(s => ({ menu: { ...s.menu, ...x } }))
   const tirer = (role: Role, m: Etat['menu']): string | undefined => {
     const autres = ROLES.flatMap(([r]) => r !== role && m[r] ? [platParId(m[r]!)] : []).filter(p => !!p), pris = new Set(autres.flatMap(p => p.principal)), fours = autres.flatMap(p => foursDe(p.recette!))
-    const l = bons.filter(p => VA[role](p) && bellePhoto(p) && p.id !== m[role] && tempsTotal(p.recette!) <= (role === 'dessert' ? 150 : role === 'plat' ? 75 : 45) && !p.principal.some(i => pris.has(i)) && (!fours.length || foursDe(p.recette!).every(f => fours.includes(f))) && !(role === 'entree' && autres.some(a => !sansViande(a)) && !sansViande(p)))
+    const l = bons.filter(p => VA[role](p) && !accompagnement(p) && bellePhoto(p) && p.id !== m[role] && tempsTotal(p.recette!) <= (role === 'dessert' ? 150 : role === 'plat' ? 75 : 45) && !p.principal.some(i => pris.has(i)) && (!fours.length || foursDe(p.recette!).every(f => fours.includes(f))) && !(role === 'entree' && autres.some(a => !sansViande(a)) && !sansViande(p)))
     return l[Math.floor(Math.random() * l.length)]?.id
   }
   const composer = () => { const m = { ...e.menu }; for (const [r] of ROLES) if (!m[r]) m[r] = tirer(r, m) ?? m[r]; modifier(() => ({ menu: m })) }

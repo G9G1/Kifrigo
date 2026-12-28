@@ -21,6 +21,7 @@ export interface Recette {
   sources?: { nom: string; url: string }[]
   /** Plats composés : recettes publiées du même genre, comparées pour les quantités et les temps. */
   reperes?: { nom: string; url: string }[]
+  /** Plat tout simple : il passe devant dans les recherches. */ basique?: 1
   securite?: string; conseil?: string
   /** Écrite par l'utilisateur. */ perso?: boolean; lien?: string
 }

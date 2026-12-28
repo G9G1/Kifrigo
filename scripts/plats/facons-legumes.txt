@@ -24,11 +24,11 @@ Prépare > couper:Coupe > couper > [PREP].
 Fais cuire > bouillir:Fais cuire / egoutter:Égoutte > bouillir [B2] Cuisson > Plonge [X] dans l’eau salée et cuis jusqu’à ce qu’une lame s’enfonce sans forcer. Égoutte.
 Écrase > ecraser:Écrase > melanger > Écrase avec {beurre} et {lait} chaud. Ajoute {muscade}, ~. [A]
 @roti|{X} au four|1|15|1|fhn|roasted
-X, huile-olive 3 cs, ail 2 piece, thym 1 cc, miel 1 cs
+X, huile-olive 3 cs, ail 3 piece, thym 1 cc, jus-de-citron 1 cs
 Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
-Prépare > couper:Coupe > couper > [PREP]. Hache {ail}.
-Assaisonne > parsemerbol:Assaisonne > melanger > Mélange [X] avec l’ail, {huile-olive}, {miel}, {thym}, ~. Étale sur une plaque, sans superposer.
-Fais rôtir > enfourner:Enfourne > four [R] Rôtir @200 > Enfourne et remue à mi-cuisson, jusqu’à ce que les bords soient dorés. [A]
+Prépare > couper:Coupe > couper > [PREP]. Écrase {ail} avec la peau, sans éplucher : l’ail haché brûlerait.
+Assaisonne > parsemerbol:Assaisonne > melanger > Mélange [X] avec l’ail, {huile-olive}, {thym}, ~. Étale sur une plaque, sans superposer.
+Fais rôtir > enfourner:Enfourne > four [R] Rôtir @200 > Enfourne et remue à mi-cuisson, jusqu’à ce que les bords soient dorés. Arrose de {jus-de-citron} à la sortie. [A]
 @curry|Curry {de} au lait de coco|1|20|1|pw|curry
 X, oignon 1 piece, ail 2 piece, gingembre-en-poudre 1 cc, curry 2 cs, lait-coco 400 ml, coriandre-fraiche 1 cs, huile-neutre 1 cs, riz-basmati 280 g
 Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et hache {ail}.
@@ -361,3 +361,21 @@ Fais revenir > cocotte:Fais revenir > poele 6 Oignon > Chauffe {huile-olive} dan
 Lance le bouillon > verser:Verse / mijoter:Laisse mijoter > bouillir 15 Bouillon > Ajoute {tomates-concassees} et {bouillon-de-legumes}. Laisse mijoter à couvert.
 Ajoute le reste > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 16 Légumes > Ajoute [X] et {pois-chiches} égouttés : ils cuisent plus vite que la carotte. Poursuis jusqu’à ce que tout soit tendre.
 Gonfle la semoule > verser:Eau chaude / repos:Laisse gonfler > repos 5 Semoule > Couvre {semoule} d’autant d’eau bouillante, laisse gonfler, puis égraine à la fourchette. Goûte et ajoute ~.
+
+@roti-doux|{X} au four|1|15|1|fhn|roasted
+X, huile-olive 3 cs, ail 3 piece, thym 1 cc, miel 1 cs
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Prépare > couper:Coupe > couper > [PREP]. Écrase {ail} avec la peau, sans éplucher : l’ail haché brûlerait.
+Assaisonne > parsemerbol:Assaisonne > melanger > Mélange [X] avec l’ail, {huile-olive}, {thym}, ~. Étale sur une plaque, sans superposer.
+Fais rôtir > enfourner:Enfourne > four [R] Rôtir @200 > Enfourne jusqu’à ce que les bords soient dorés. Remue à mi-cuisson, et ajoute {miel} pour les 10 dernières minutes. [A]
+@roti-pdt|{X} au four|1|10|1|fhn|roasted
+X, huile-olive 3 cs, ail 4 piece, paprika 1 cc, herbes-de-provence 1 cc
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Prépare > couper:Coupe en quartiers > couper > Lave {X} et coupe en quartiers, en gardant la peau. Rince, puis sèche bien dans un torchon : c’est ce qui rend croustillant.
+Assaisonne > parsemerbol:Assaisonne > melanger > Mélange [X] avec {huile-olive}, {paprika}, {herbes-de-provence}, ~. Ajoute {ail} avec la peau. Étale sur une plaque, sans superposer.
+Fais rôtir > enfourner:Enfourne > four [R] Pommes de terre @200 > Enfourne et retourne à mi-cuisson. C’est prêt quand c’est doré dehors et tendre dedans. [A]
+@poelee-pdt|Poêlée {de}|1|15|1|l|roasted sauteed
+X, oignon 1 piece, ail 2 piece, huile-neutre 3 cs, persil 2 cs
+Prépare > couper:Coupe en dés > couper > Épluche {X} et coupe en dés de 2 cm. Rince et sèche bien. Émince {oignon}, hache {ail} et {persil}.
+Fais dorer > poele:Fais dorer > poele 20 Pommes de terre > Chauffe {huile-neutre} dans une grande poêle. Fais dorer [X] à feu moyen, sans couvrir et sans trop remuer.
+Ajoute l’oignon > poele:Fais revenir / parsemer:Ail et persil > poele 6 Oignon > Ajoute l’oignon et laisse-le dorer. Ajoute l’ail et le persil pour la dernière minute, puis ~. [A]
