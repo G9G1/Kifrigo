@@ -184,7 +184,7 @@ X, beurre-de-cacahuete 150 g, oignon 1 piece, ail 2 piece, concentre-tomate 2 cs
 Prépare > - > couper > [CUT]. Émince {oignon}, hache {ail} et coupe {carotte} et {patates-douces} en morceaux.
 Fais dorer > cocotte:Fais dorer > poele 10 Dorer > Chauffe {huile-neutre} et fais dorer [X] avec l’oignon et l’ail. Ajoute {concentre-tomate}.
 %RIZ riz
-Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 30 Mijoter > Délaye {beurre-de-cacahuete} dans {bouillon}. Verse avec les légumes, couvre et laisse mijoter en remuant. Ajoute ~.
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir [ML] Mijoter > Délaye {beurre-de-cacahuete} dans {bouillon}. Verse, couvre et laisse mijoter à feu doux en remuant, avec les légumes pour les 30 dernières minutes. Ajoute ~.
 @colombo|Colombo {de}|15|1|colombo curry
 X, colombo 2 cs, oignon 1 piece, ail 2 piece, courgette 1 piece, pomme-de-terre 300 g, lait-coco 200 ml, citrons-verts 1 piece, huile-neutre 2 cs
 Prépare > - > couper > [CUT]. Émince {oignon}, hache {ail} et coupe {courgette} et {pomme-de-terre} en dés.
@@ -220,7 +220,7 @@ Ajoute les nouilles > bouillir:Cuis les nouilles / servir:Sers > bouillir 4 Noui
 X, oignon 2 piece, ail 2 piece, citrons 1 piece, olives-vertes 120 g, ras-el-hanout 1 cs, curcuma 1 cc, bouillon 400 ml, huile-olive 2 cs, coriandre-fraiche 2 cs
 Prépare > - > couper > [CUT]. Émince {oignon} et hache {ail}. Coupe {citrons} bien lavé en fines rondelles.
 Fais dorer > cocotte:Fais dorer > poele 10 Dorer > Chauffe {huile-olive} et fais dorer [X] avec l’oignon, l’ail, {ras-el-hanout} et {curcuma}.
-Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir [M] Tajine > Verse {bouillon}, couvre et laisse mijoter jusqu’à ce que la viande soit tendre. Ajoute le citron et {olives-vertes} pour la dernière demi-heure.
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir [ML] Tajine > Verse {bouillon}, couvre et laisse mijoter jusqu’à ce que la viande soit tendre. Ajoute le citron et {olives-vertes} pour la dernière demi-heure.
 %SEMOULE
 @parmentier_v|Parmentier {de}|20|1|chicken shepherd's pie
 X, pomme-de-terre 1000 g, oignon 1 piece, champignon 200 g, creme 150 ml, beurre 40 g, lait 100 ml, fromage-rape 80 g, huile-olive 1 cs
@@ -296,7 +296,7 @@ Ajoute les pruneaux > verser:Pruneaux et miel / parsemer:Amandes > bouillir 20 P
 @massaman|Curry massaman {de}|20|2|massaman curry
 X, lait-coco 600 ml, pate-de-curry-rouge 3 cs, pomme-de-terre 500 g, oignon 2 piece, cacahuetes 60 g, nuoc-mam 2 cs, sucre-roux 1 cs, cannelle 1 cc, huile-neutre 1 cs
 %DORER huile-neutre {oignon}, {pate-de-curry-rouge} et {cannelle}
-Laisse mijoter > verser:Verse le coco / mijoter:Laisse mijoter > bouillir 90 Mijoter > Verse {lait-coco} et un grand verre d’eau. Couvre et laisse mijoter à feu doux.
+Laisse mijoter > verser:Verse le coco / mijoter:Laisse mijoter > bouillir 110 Mijoter > Verse {lait-coco} et un grand verre d’eau. Couvre et laisse mijoter à feu doux.
 Termine > couper:Coupe / mijoter:Laisse mijoter > bouillir 25 Pommes de terre > Ajoute {pomme-de-terre} en morceaux, {cacahuetes}, {nuoc-mam} et {sucre-roux}. Poursuis jusqu’à ce que tout soit tendre.
 @daube|Daube {de} aux olives|20|1|daube provencale
 X, vin-rouge 500 ml, carotte 3 piece, oignon 2 piece, ail 3 piece, olives-noires 100 g, tomates-concassees 400 g, herbes-de-provence 1 cs, huile-olive 2 cs
@@ -320,7 +320,7 @@ Sers > parsemer:Parmesan / servir:Sers > melanger > Mélange avec la sauce, {par
 @cidre|{X} au cidre et aux champignons|15|1|cider braised
 X, cidre 500 ml, champignon 250 g, oignon 2 piece, lardons 100 g, creme-fraiche-epaisse 100 g, farine 1 cs, beurre 30 g, thym 1 cc
 %DORER beurre {oignon} et {lardons}
-Laisse mijoter > verser:Verse le cidre / mijoter:Laisse mijoter > bouillir 75 Mijoter > Saupoudre de {farine}. Verse {cidre}, ajoute {thym} et {champignon} en quartiers. Couvre et laisse mijoter jusqu’à ce que la viande soit tendre.
+Laisse mijoter > verser:Verse le cidre / mijoter:Laisse mijoter > bouillir [M] Mijoter > Saupoudre de {farine}. Verse {cidre}, ajoute {thym} et {champignon} en quartiers. Couvre et laisse mijoter jusqu’à ce que la viande soit tendre.
 Termine > verser:Ajoute la crème / servir:Sers > melanger > Ajoute {creme-fraiche-epaisse}, goûte et ajoute ~.
 @pulled|Pulled pork au four|15|1|pulled pork
 X, sauce-barbecue 200 ml, paprika-fume 2 cs, sucre-roux 2 cs, ail-en-poudre 1 cs, cumin 1 cc, vinaigre-de-cidre 3 cs, pain-burger 4 piece, chou-blanc 200 g
@@ -331,24 +331,24 @@ Effiloche > ecraser:Effiloche / servir:Monte > melanger > Effiloche à la fourch
 @curry_mijote|Curry {de} aux épices douces|20|1|lamb curry
 X, oignon 2 piece, ail 3 piece, curry 3 cs, garam-masala 1 cs, tomates-concassees 400 g, yaourt 125 g, huile-neutre 2 cs, coriandre-fraiche 2 cs
 %DORER huile-neutre {oignon}, {ail}, {curry} et {garam-masala}
-Laisse mijoter > verser:Ajoute la tomate / mijoter:Laisse mijoter > bouillir 100 Mijoter > Verse {tomates-concassees} et un verre d’eau. Couvre et laisse mijoter à feu doux.
+Laisse mijoter > verser:Ajoute la tomate / mijoter:Laisse mijoter > bouillir [ML] Mijoter > Verse {tomates-concassees} et un verre d’eau. Couvre et laisse mijoter à feu doux.
 %RIZ riz-basmati
 Termine > verser:Ajoute le yaourt / servir:Sers > melanger > Hors du feu, ajoute {yaourt}, {coriandre-fraiche} et ~.
 @navarin|Navarin {de}|25|1|navarin lamb stew
 X, carotte 4 piece, navets 400 g, pommes-de-terre-grenaille 500 g, petits-pois 200 g, oignon 1 piece, concentre-tomate 2 cs, bouillon 700 ml, bouquet-garni 1 piece, farine 1 cs, huile-olive 2 cs
 %DORER huile-olive {oignon}
-Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 60 Mijoter > Saupoudre de {farine}. Ajoute {concentre-tomate}, {bouillon} et {bouquet-garni}. Couvre et laisse mijoter.
+Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 75 Mijoter > Saupoudre de {farine}. Ajoute {concentre-tomate}, {bouillon} et {bouquet-garni}. Couvre et laisse mijoter.
 Ajoute les légumes > couper:Coupe / mijoter:Laisse mijoter > bouillir 30 Légumes > Ajoute {carotte} et {navets} en morceaux et {pommes-de-terre-grenaille}, puis {petits-pois} pour les dix dernières minutes. Ajoute ~.
 @blanquette|Blanquette {de}|20|2|blanquette de veau
 X, carotte 4 piece, champignon 250 g, oignon 1 piece, bouquet-garni 1 piece, beurre 40 g, farine 40 g, creme-fraiche-epaisse 150 g, jus-de-citron 1 cs
-Lance la viande > couper:Prépare / bouillir:Couvre d’eau > bouillir 75 Viande > [CUT]. Couvre d’eau froide, porte à petits bouillons et écume. Ajoute {oignon} entier, {carotte} en rondelles et {bouquet-garni}.
+Lance la viande > couper:Prépare / bouillir:Couvre d’eau > bouillir 90 Viande > [CUT]. Couvre d’eau froide, porte à petits bouillons et écume. Ajoute {oignon} entier, {carotte} en rondelles et {bouquet-garni}.
 Ajoute les champignons > couper:Coupe / verser:Ajoute-les > bouillir 15 Champignons > Coupe {champignon} en quartiers et ajoute-les.
 %RIZ riz
 Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 8 Sauce > Fais fondre {beurre}, ajoute {farine}, puis 500 ml du bouillon de cuisson en fouettant. Hors du feu, ajoute {creme-fraiche-epaisse}, {jus-de-citron} et ~, puis la viande et les légumes.
 @marengo|{X} marengo|20|1|veal marengo
 X, champignon 250 g, tomates-concassees 400 g, vin-blanc 250 ml, oignon 2 piece, ail 2 piece, farine 1 cs, bouquet-garni 1 piece, huile-olive 2 cs
 %DORER huile-olive {oignon} et {ail}
-Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 80 Mijoter > Saupoudre de {farine}. Verse {vin-blanc} et {tomates-concassees}, ajoute {bouquet-garni}. Couvre et laisse mijoter, avec {champignon} en quartiers pour les 20 dernières minutes. Ajoute ~.
+Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 90 Mijoter > Saupoudre de {farine}. Verse {vin-blanc} et {tomates-concassees}, ajoute {bouquet-garni}. Couvre et laisse mijoter, avec {champignon} en quartiers pour les 20 dernières minutes. Ajoute ~.
 @saltimbocca|Saltimbocca {de}|10|1|saltimbocca
 X, jambon-cru 4 piece, sauge 1 cs, vin-blanc 150 ml, beurre 40 g
 Garnis > etaler:Jambon et sauge > melanger > [CUT]. Pose {jambon-cru} et {sauge} dessus, puis fixe avec un cure-dent.

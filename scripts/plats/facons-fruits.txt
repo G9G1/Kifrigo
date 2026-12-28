@@ -113,7 +113,7 @@ Enfourne > foncer:Couvre de pâte / enfourner:Enfourne > four 30 Tatin @190 > Co
 X, menthe 1 cs, jus-de-citron 2 cs, sucre 1 cs
 Mélange > couper:Coupe / frigo:Au frais > repos 30 Au frais > [CUT]. Mélange avec {jus-de-citron}, {sucre} et {menthe} ciselée, puis laisse au frigo.
 @tarte_citron|Tarte au citron|dessert|8|25|2|lemon tart
-X, pate-sablee 1 piece, sucre 140 g, oeuf 4 piece, beurre 80 g, maizena 1 cs
+X, pate-sablee 1 piece, sucre 150 g, oeuf 4 piece, beurre 80 g, maizena 1 cs
 %FOUR 180
 Cuis le fond > foncer:Pose la pâte / enfourner:Enfourne > four 20 Fond @180 > Étale {pate-sablee} dans un moule de 26 cm, pique le fond à la fourchette et enfourne à blanc jusqu’à ce qu’il soit doré.
 Fais la crème > fouetter:Fouette sur le feu > poele 9 Crème > Mets le zeste et le jus de {X}, {sucre}, {oeuf} et {maizena} dans une casserole. Fouette sans arrêt à feu doux jusqu’à ce que la crème soit bien épaisse.
@@ -152,7 +152,8 @@ X, pate-sablee 1 piece, creme 250 ml, lait 80 ml, oeuf 2 piece, sucre 40 g
 %FOUR 180
 Cuis le fond > foncer:Pose la pâte / enfourner:Enfourne > four 18 Fond @180 > Étale {pate-sablee} dans un moule de 26 cm, pique le fond à la fourchette et enfourne à blanc.
 Fais la crème > versechoco:Verse la crème chaude > melanger > Chauffe {creme} et {lait}, verse sur {X} en morceaux et mélange. Ajoute {oeuf} et {sucre}.
-Termine > verser:Verse / enfourner:Enfourne > four 20 Tarte @180 > Verse sur le fond et enfourne jusqu’à ce que la crème soit prise. Laisse refroidir.
+Baisse le four > prechauffer:Baisse le four > four @150 > Baisse le four à 150 °C et attends quelques minutes, porte entrouverte.
+Termine > verser:Verse / enfourner:Enfourne > four 20 Tarte @150 > Verse sur le fond et enfourne jusqu’à ce que la crème soit prise, encore un peu tremblante au centre. Laisse refroidir.
 @pudding_c|Crème dessert au chocolat|dessert|6|5|1|chocolate pudding
 X, lait 800 ml, maizena 50 g, sucre 60 g
 Épaissis > fouetter:Délaye / melanger:Remue > poele 9 Crème > Délaye {maizena} et {sucre} dans {lait} froid. Ajoute {X} en morceaux et chauffe en remuant jusqu’à ce que ça épaississe.
@@ -172,3 +173,13 @@ Laisse prendre > ramequins:Remplis / frigo:Au frais > repos 180 Au frais > Verse
 X, petits-beurre 120 g, beurre 100 g, guimauves 80 g, sucre-glace 50 g
 Mélange > bain:Fais fondre / melanger:Mélange > melanger > Fais fondre {X} et {beurre}. Ajoute {petits-beurre} cassés et {guimauves} en morceaux, puis laisse tiédir.
 Roule > boules:Forme un boudin / frigo:Au frais > repos 180 Au frais > Forme un boudin dans du film, laisse au frigo 3 h, puis roule dans {sucre-glace} et coupe en tranches.
+@verrine_k|Verrines {aux}, mascarpone et spéculoos|dessert|6|20|1|trifle verrine
+X*.7, mascarpone 250 g, creme 200 ml, sucre-glace 50 g, speculoos 120 g
+Fais la crème > fouetter:Fouette / frigo:Au frais > repos 60 Au frais > Fouette {mascarpone}, {creme} bien froide et {sucre-glace} jusqu’à ce que la crème tienne. Garde au frigo.
+Monte et sers > couches:Biscuit, crème, fruits / servir:Sers > melanger > [CUT]. Alterne dans des verres {speculoos} émiettés, crème et fruits, juste avant de servir : le kiwi cru rend la crème amère si on attend.
+@crumble_acide|Crumble {aux}|dessert|6|20|1|crumble
+X, sucre 90 g, farine 150 g, beurre 110 g, sucre-roux 100 g, flocons-d-avoine 40 g, sel 1 pincee
+%FOUR 180
+Prépare les fruits > couper:Coupe / verserplat:Dans le plat > melanger > [CUT]. Mélange avec {sucre} dans le plat.
+Fais la pâte > melanger:Du bout des doigts > melanger > Mélange {farine}, {sucre-roux}, {flocons-d-avoine}, {sel} et {beurre} froid en dés, du bout des doigts, pour former du gros sable.
+Enfourne > parsemer:Couvre / enfourner:Enfourne > four 35 Crumble @180 > Couvre les fruits de pâte et enfourne jusqu’à ce que le dessus soit doré.

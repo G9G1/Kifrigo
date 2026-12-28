@@ -17,7 +17,7 @@ rhubarbe|la rhubarbe|900|Lave {X}, retire les fils et les feuilles, puis coupe e
 figues|les figues|700|Lave {X} et coupe en quartiers|tarte crumble roti clafoutis moelleux poele|fig
 mangue|les mangues|800|Épluche {X} et coupe la chair en dés|smoothie glace verrine tiramisu panna salade crumble poele milkshake cheesecake|mango
 ananas|l’ananas|900|Épluche {X}, retire le cœur dur et coupe en morceaux|roti poele smoothie crumble glace yaourt salade beignets|pineapple
-kiwis|les kiwis|600|Épluche {X} et coupe en rondelles|smoothie salade verrine glace|kiwi
+kiwis|les kiwis|600|Épluche {X} et coupe en rondelles|smoothie salade verrine_k glace|kiwi
 oranges|les oranges|800|Épluche {X} à vif et coupe en rondelles|salade smoothie|orange
 melon|le melon|900|Retire les graines et la peau de {X}, puis coupe en dés|smoothie salade glace|melon
 pasteque|la pastèque|1000|Retire la peau et les pépins de {X}, puis coupe en dés|smoothie salade glace|watermelon

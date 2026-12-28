@@ -17,6 +17,8 @@ export interface Recette {
   photo?: PhotoCreditee
   tiktok?: { auteur: string; id: string }
   sources?: { nom: string; url: string }[]
+  /** Plats composés : recettes publiées du même genre, comparées pour les quantités et les temps. */
+  reperes?: { nom: string; url: string }[]
   securite?: string; conseil?: string
 }
 export interface PhotoCreditee { petite: string; grande: string; immense: string; auteur: string; licence: string; licenceUrl: string; page: string; source: string;

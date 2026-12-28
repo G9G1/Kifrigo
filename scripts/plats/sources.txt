@@ -1,0 +1,75 @@
+# façon(s) ou identifiant(s) du plat|nom du site|adresse. Recettes publiées avec lesquelles les quantités et les temps ont été comparés.
+gratin gratin-eau|Banque alimentaire de l’Isère|https://ba38.banquealimentaire.org/sites/default/files/2023-09/Gratin%20de%20courgettes.pdf
+gratin-eau|Cuisine culinaire|https://www.cuisineculinaire.com/?p=29309
+quiche quiche-p|Banque alimentaire de l’Isère|https://ba38.banquealimentaire.org/sites/default/files/2024-01/Quiche%20aux%20poireaux.pdf
+quiche quiche-p|Croq’Kilos|https://www.croq-kilos.com/actus/recette-de-quiche-aux-3-fromages-facile-fondante-et-gourmande
+cake cake-poele|Qooq|https://www.qooq.com/printpdf/140479
+cake cake-poele|Jardiner Malin|https://www.jardiner-malin.fr/recettes/cake-auvergnat-cantal-jambon-champignon.html
+souffle souffle-au-fromage|Hachette Vins|https://www.hachette-vins.com/cuisine-vins/759/souffle-au-fromage
+risotto risotto-p|Elle|https://www.elle.be/fr/?p=342908
+risotto risotto-p|Guide Michelin|https://guide.michelin.com/fr/fr/article/dining-in/l-art-du-risotto
+roti|consoGlobe|https://www.consoglobe.com/cuisine/legumes-d-hiver/butternut/au-four
+frites|consoGlobe|https://www.consoglobe.com/cuisine/legumes-d-hiver/patate-douce/au-four
+frites|Cuisine et création|https://www.cuisineetcreation.fr/?p=35701
+velouteg|Cookidoo, tomates|https://cookidoo.co.uk/recipes/recipe/en-GB/r54171
+velouteg|Cookidoo, courgettes|https://cookidoo.thermomix.com/recipes/recipe/en-US/r54155
+galettes galettes-rape|Filière laitière|https://presse.filiere-laitiere.fr/assets/galettes-de-courgettes-et-creme-epicee-4875-ef05e.html
+farci|Banque alimentaire de l’Isère|https://ba38.banquealimentaire.org/sites/default/files/2023-09/Courgettes%20farcies.pdf
+farci-c|Bonial|https://www.bonial.fr/magazine/recette-6-legumes-farcis-saison/
+lasagnes lasagnes-h|Ville de Lagny-sur-Marne|https://www.lagny-sur-marne.fr/wp-content/uploads/2025/05/Lasagnes-a-la-Bolognaise.pdf
+flan flan-poele|Jardiner Malin|https://www.jardiner-malin.fr/recettes/flan-de-courgette.html
+dahl dahl-de-lentilles-corail|RTBF|https://www.rtbf.be/article/recette-riz-et-lentilles-corail-facon-dahl-10429201
+dahl dahl-de-lentilles-corail|Demotivateur|https://www.demotivateur.fr/food/recette/dahl-de-lentilles-corail-au-lait-de-coco-1777
+parmentier parmentier-pdt parmentier-v|Centre hospitalier GHT d’Armor|https://ghtarmor.bzh/app/uploads/2025/11/Recette-hachis-parmentier.pdf
+parmentier parmentier-pdt parmentier-v|Jardiner Malin|https://www.jardiner-malin.fr/recettes/hachis-parmentier.html
+blanquette|RTBF|https://www.rtbf.be/article/recette-de-candice-la-blanquette-de-veau-9031086
+blanquette|Demotivateur|https://www.demotivateur.fr/food/blanquette-de-veau-33059
+bourguignon|Hachette Vins|https://www.hachette-vins.com/cuisine-vins/9/boeuf-bourguignon/
+bourguignon|Spar|https://www.spar.be/fr/print/pdf/node/2318
+goulash|Viande Suisse|https://viandesuisse.ch/print/pdf/node/1058
+navarin|RTBF|https://www.rtbf.be/article/agneau-en-navarin-printanier-8945404
+navarin|Do it in Paris|https://www.doitinparis.com/fr/recette-navarin-agneau-24904
+mafe|Nkosi Agro|https://www.nkosiagro.com/blogs/culture-africaine/recette-mafe-au-boeuf
+tikka|Demotivateur|https://www.demotivateur.fr/food/recette/poulet-tikka-masala-1288
+basquaise|Weight Watchers|https://www.weightwatchers.com/fr/recette/poulet-basquaise/5625ad49b7878c0b34e739fe
+tajine-pruneaux|Futura|https://www.futura-sciences.com/sante/recettes/cuisine-tajine-agneau-pruneaux-147/
+tajine-pruneaux|Qooq|https://www.qooq.com/printpdf/141141
+papillote|Île aux épices|https://ileauxepices.com/blog/2026/04/02/poisson-papillote-poivre-kampot/wpid53821/
+padthai|Île aux épices|https://ileauxepices.com/blog/?p=5786
+tarte|Jardiner Malin|https://www.jardiner-malin.fr/recettes/tarte-a-la-rhubarbe-pate-sablee.html|rhubarbe
+crumble-sucre crumble_acide|Jardiner Malin|https://www.jardiner-malin.fr/recettes/crumble-aux-pommes.html
+crumble-sucre crumble_acide|École Champs-Moutons|https://elem-champsmoutons-chatou.ac-versailles.fr/IMG/pdf/crumble_pommes.pdf
+clafoutis-sucre|Cookidoo|https://cookidoo.com.au/recipes/recipe/en-NZ/r59026
+clafoutis-sucre|Zwilling|https://www.zwilling.com/be-fr/magazine/recettes-inspirantes/dessert-selection/cherry-clafoutis.html
+compote|Tribunal du Net|https://www.letribunaldunet.fr/recettes/compote-rhubarbe-une-recette-douceur-ideale-fin-repas.html|rhubarbe
+yaourt|Jardiner Malin|https://www.jardiner-malin.fr/recettes/gateau-au-yaourt-poires.html
+muffins|Cookidoo|https://cookidoo.co.uk/recipes/recipe/en/r68236
+panna|Croq’Kilos|https://www.croq-kilos.com/actus/recette-de-panna-cotta-aux-fruits-rouges
+panna|Qooq|https://www.qooq.com/printpdf/142103
+tatin|Slate|https://www.slate.fr/story/93575/vraie-recette-tarte-tatin
+verrine_k|Utopia, sur le kiwi et le lait|https://utopia.de/ratgeber/bitterer-joghurt-durch-kiwi-und-ananas-tipps-fuer-guten-geschmack_768271/
+tarte_citron|Qooq|https://www.qooq.com/printpdf/141157
+tarte_citron|Minuty|https://minuty.com/cdn/shop/files/281_RECETTE.pdf
+tarte_c|Barry Callebaut|https://barry-callebaut.com/fr-BE/artisans/ogonblink/recettes/tarte-chocolat-concorde
+curry curry-coco|Paris Match|https://www.parismatch.be/lifestyle/food/2025/01/13/la-recette-de-la-semaine-un-savoureux-curry-de-legumes-dhiver-au-lait-de-coco-F2TUVQIPP5E2BL5QRFBGMHB6S4/
+curry|RTBF|https://www.rtbf.be/article/curry-de-legumes-a-l-indienne-10693137
+pates|Demotivateur|https://www.demotivateur.fr/food/recette/one-pot-pasta-aux-champignons-et-parmesan-3002
+pates|Du bocal à l’assiette|https://dubocalalassiette.fr/blog/pates-aux-champignons-cremeuse/
+tarte-legume|Marie Food Tips|https://mariefoodtips.com/tarte-spirale-aux-courgettes
+tarte-legume|Physagreg|https://www.physagreg.fr/recettes/lesplatsuniques/tarteauchevretomatesetcourgettes.doc
+omelette|Leclerc|https://mesrecettes.leclerc/fr/pdf/recette/289
+omelette|Croq’Kilos|https://www.croq-kilos.com/actus/recette-domelette-a-la-ratatouille
+puree|Croq’Kilos|https://www.croq-kilos.com/actus/puree-de-carotte-maison-un-accompagnement-doux-sain-et-reconfortant
+puree|Noovo Moi|https://www.noovomoi.ca/cuisiner/recettes/recette.puree-de-panais.1.1132158.html
+crumble|Association François Aupetit|https://www.afa.asso.fr/wp-content/uploads/2022/06/crumble-courgettes-vf.pdf
+crumble|Bonial|https://www.bonial.fr/magazine/4-idees-de-crumble-sale/
+rizsaute riz-cantonais|Routard|https://www.routard.com/contenu-dossier/cid139464-recette-du-riz-cantonais-vegetarien.html
+wok|Darty, recette de Chef Damien|https://www.darty.com/darty-et-vous/cuisine/idees-recettes/plats-principaux/nouilles-sautees-facon-veggie
+poelee|Agglo Valence Romans|https://valenceromansagglo.fr/app/uploads/2024/11/Legumes-Sautes.pdf
+poelee|Guide alimentaire canadien|https://www.canada.ca/fr/sante-canada/services/guide-alimentaire/manger-favoriser/cuisine/recettes/legumes-verts-sesame.html
+pizza pizza-margherita|Darty|https://www.darty.com/darty-et-vous/cuisine/idees-recettes/repas-festifs-et-conviviaux/pizza-maison-le-secret-du-100-de-reussite
+pizza pizza-margherita|Weight Watchers|https://www.weightwatchers.com/ch/fr/recette/pizza-napolitaine-aux-lgumes/62444c4a691b9303843e9af5
+chakchouka|L’Hôtellerie Restauration|https://www.lhotellerie-restauration.fr/actualite/chakchouka
+chakchouka|Stéphane Larue|https://stephanelarue.com/?p=200095
+couscous couscous-tendre couscous-v|Ville de Paris|https://www.paris.fr/pages/on-prefere-manger-a-la-cantine-le-couscous-legumes-et-boulettes-de-pois-chiches-34976
+couscous couscous-tendre couscous-v|Mango Éditions|https://www.mangoeditions.com/media/wysiwyg/couscous1.pdf

@@ -146,6 +146,18 @@ def facons(f, n):
 lignes = lambda f: [l.split('|') for l in R(f).split('\n') if l and l[0] != '#']
 G = lambda e: {'g': 1}.get(e, 1)
 OUT = []
+# Recettes publiées de comparaison. Seules les façons vraiment comparées en ont.
+REP = {}
+for l in R('sources.txt').split('\n'):
+    if l and l[0] != '#':
+        c = l.split('|')
+        for f in c[0].split(): REP.setdefault(f, []).append((c[3] if len(c) > 3 else '', {'nom': c[1], 'url': c[2]}))
+SERVIS = set()
+def reperes(k, cle, id=''):
+    SERVIS.add(cle)
+    s = [x for seul, x in REP.get(cle, []) if not seul or seul == id]
+    if k and s: k['reperes'] = s
+    return k
 # --- légumes
 ACC = {'h': ('et chèvre', [['buche-de-chevre', 150, 'g']], 'Ajoute {buche-de-chevre} en rondelles.', None, 'chevre'),
  'l': ('et lardons', [['lardons', 150, 'g']], 'Ajoute les lardons.', 'Fais dorer les lardons > poele:Fais dorer > poele 7 Lardons > Fais dorer {lardons} à sec dans une poêle, puis égoutte-les.', 'lardons'),
@@ -163,6 +175,15 @@ ACC = {'h': ('et chèvre', [['buche-de-chevre', 150, 'g']], 'Ajoute {buche-de-ch
 PR = {'s': 'saumon', 'p': 'blanc-poulet', 'w': 'crevettes', 'l': 'lardons', 'h': 'buche-de-chevre', 'r': 'reblochon', 'o': 'chorizo', 'j': 'jambon-blanc', 'f': 'feta', 'b': 'bleu', 'm': 'comte', 'c': 'curry', 'n': 'noix'}
 FL = facons('facons-legumes.txt', 7); FL = {sl(k): v for k, v in FL.items()}
 RANG = {}
+# Un légume plein d'eau ne se cuit pas comme une racine : même plat, autre méthode.
+VAR = {('gratin', v): 'gratin-eau' for v in 'courgette aubergine epinards champignon tomate'.split()}
+VAR |= {('galettes', v): 'galettes-rape' for v in 'courgette carotte pomme-de-terre patates-douces panais betterave butternut potimarron potiron chou-blanc'.split()}
+VAR |= {('cake', v): 'cake-poele' for v in 'courgette epinards poireaux poivron tomate oignon champignon blettes chataignes'.split()}
+VAR |= {('flan', v): 'flan-poele' for v in 'courgette epinards poireaux'.split()}
+VAR |= {('farci', 'champignon'): 'farci-c', ('clafoutis', 'courgette'): 'clafoutis-poele', ('parmentier', 'poireaux'): 'parmentier-pdt'}
+VAR |= {('couscous', v): 'couscous-tendre' for v in 'courgette chou-fleur butternut potimarron patates-douces aubergine'.split()}
+BOUILLON = {'tomate': 400, 'courgette': 500, 'epinards': 700, 'champignon': 700, 'cepes': 700, 'poivron': 500, 'petits-pois': 700, 'feves': 700, 'asperges': 700, 'potiron': 700, 'fenouil': 800, 'endives': 600, 'mais': 700, 'oignon': 800}
+FRITES = {'pomme-de-terre': 38, 'courgette': 25, 'celeri-rave': 32}
 def arr(q): return round(q / 50) * 50
 for v in lignes('legumes.txt'):
     if len(v) != 9: err.append('légume ' + v[0]); continue
@@ -171,9 +192,11 @@ for v in lignes('legumes.txt'):
     for f in fs.split():
         f = sl(f)
         if f not in FL: err.append(f'façon {f} inconnue ({id})'); continue
-        h, I, L = FL[f]; fac = float(h[2])
-        mins = {'B': b, 'B1': max(4, round(b * .6)), 'B2': b + 5, 'B5': b + 5, 'R': r, 'S': s}
+        h, I, L = FL[VAR.get((f, id), f)]; fac = float(h[2])
+        mins = {'B': b, 'B1': max(4, round(b * .6)), 'B2': b + 5, 'B5': b + 5, 'R': r, 'S': s, 'F': FRITES.get(id, 30), 'T': min(35, b + 12)}
         X = [[id, arr(int(g) * fac * i[1]), 'g'] if i[0] == 'X' else i for i in I]
+        if f == 'velouteg' and id in BOUILLON: X = [[i[0], BOUILLON[id], i[2]] if i[0] == 'bouillon-de-legumes' else i for i in X]
+        if f == 'gratin' and id in ('pomme-de-terre', 'patates-douces'): X = [['lait', 200, 'ml'] if i[0] == 'lait' else i for i in X]
         sub = {'X': id, 'le': a, 'PREP': prep, 'n': n}
         kw = [fabriquer(f'{f}-{id}', nom(h[1], n), 'plat', 4 if f not in ('houmous', 'cake') else 6, int(h[3]), int(h[4]), X, L, [id], sub, mins, f'{h[6]}|{id}')]
         tous = [c for c in ac if c in h[5]]; tour = RANG.get(id, 0); RANG[id] = tour + 2
@@ -181,7 +204,7 @@ for v in lignes('legumes.txt'):
         for c in possibles:
             sf, ei, ta, pre, cle = ACC[c]
             kw.append(fabriquer(f'{f}-{id}-{cle}', nom(h[1], n) + ' ' + sf, 'plat', 4 if f != 'cake' else 6, int(h[3]) + 5, int(h[4]), X, L, [id, PR[c]], sub, mins, f'{h[6]}|{id}|{cle}', pre, ta, ei))
-        OUT += [k for k in kw if k]
+        OUT += [reperes(k, 'tarte-legume' if f == 'tarte' else VAR.get((f, id), f)) for k in kw if k]
 # --- viandes, poissons, œufs, tofu
 FP = {**facons('facons-proteines-1.txt', 5), **facons('facons-proteines-2.txt', 5)}; FP = {sl(k): v for k, v in FP.items()}
 for v in lignes('proteines.txt'):
@@ -198,19 +221,22 @@ for v in lignes('proteines.txt'):
         if court: L2 = [re.sub(r'bouillir (15|18|20|25|30) (Mijoter)', f'bouillir {m} \\2', l) for l in L]
         X = [[id, float(qn), u] if i[0] == 'X' else i for i in I]
         k = fabriquer(f'{f}-{id}', nom(h[1], n), 'plat', 4, int(h[2]), int(h[3]), X, L2, [id], {'X': id, 'le': a, 'CUT': cut, 'n': n}, mins, f'{h[4]}|{id}')
-        if k: OUT.append(k)
+        if k: OUT.append(reperes(k, f))
         else: print('doublon ingrédient', f, id)
 # --- fruits et chocolat
 FF = facons('facons-fruits.txt', 7)
+SUCRE = {('tarte', 'rhubarbe'): 150, ('compote', 'rhubarbe'): 130, ('muffins', 'rhubarbe'): 150, ('moelleux', 'rhubarbe'): 150, ('yaourt', 'rhubarbe'): 200}
+SUCRE |= {('tarte', v): 90 for v in 'abricots prunes quetsches mirabelles'.split()} | {('compote', v): 60 for v in 'abricots prunes quetsches mirabelles mures'.split()}
 for v in lignes('fruits.txt'):
     id, a, q, cut, fs, en = v; n = N(a); qn, _, u = q.partition(' ')
     for f in fs.split():
         if f not in FF: err.append(f'façon {f} inconnue ({id})'); continue
-        h, I, L = FF[f]
+        h, I, L = FF['crumble_acide' if (f, id) == ('crumble', 'rhubarbe') else f]
+        if (f, id) in SUCRE: I = [['sucre', SUCRE[f, id], 'g'] if i[0] == 'sucre' else i for i in I]
         def qx(c): x = float(qn) * c; return [id, x if u == 'piece' else arr(x), 'piece' if u == 'piece' else 'g']
         X = [qx(i[1]) if i[0] == 'X' else i for i in I]
-        k = fabriquer(f'{sl(f)}-{id}', nom(h[1], n), h[2], int(h[3]), int(h[4]), int(h[5]), X, L, [id], {'X': id, 'le': a, 'CUT': cut, 'n': n}, {}, f'{h[6]}|{id}')
-        if k: OUT.append(k)
+        k = fabriquer(f'{sl(f.replace("_k", ""))}-{id}', nom(h[1], n), h[2], int(h[3]), int(h[4]), int(h[5]), X, L, [id], {'X': id, 'le': a, 'CUT': cut, 'n': n}, {}, f'{h[6]}|{id}')
+        if k: OUT.append(reperes(k, 'crumble_acide' if (f, id) == ('crumble', 'rhubarbe') else f + '-sucre' if f in ('crumble', 'clafoutis') else 'fruits-' + f if f in ('roti', 'gratin') else f, id))
         else: print('doublon ingrédient', f, id)
 # --- plats du monde
 for b in R('monde.txt').split('\n@')[1:]:
@@ -223,7 +249,8 @@ for b in R('monde.txt').split('\n@')[1:]:
         x = p if p in ids else next((i for i in ids if ING[i].get('vaut') == p), None)
         if x: k['principal'].append(x)
         elif not k['principal']: err.append(f'{h[0]} : principal {p}')
-    OUT.append(k)
+    OUT.append(reperes(k, k['id']))
+for f in set(REP) - SERVIS: err.append('sources jamais utilisées ' + f)
 vus = {}; F2 = []
 for r in OUT:
     if r['id'] in vus: err.append('id en double ' + r['id'])

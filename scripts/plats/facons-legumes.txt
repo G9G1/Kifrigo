@@ -76,7 +76,7 @@ Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Garde un verre d’eau > b
 Fais la sauce > verser:Verse la crème > poele 5 Sauce > Verse {creme} sur [X]. [A] Laisse frémir doucement.
 Mélange et sers > melanger:Mélange / servir:Sers > melanger > Ajoute les pâtes, {parmesan} et un peu d’eau de cuisson. Goûte et ajoute ~.
 @lasagnes|Lasagnes {aux}|1|30|2|hfspbm|lasagna
-X, lasagnes 250 g, coulis-de-tomates 500 ml, ricotta 250 g, mozzarella 250 g, parmesan 40 g, ail 2 piece, huile-olive 2 cs
+X, lasagnes 250 g, coulis-de-tomates 750 ml, ricotta 250 g, mozzarella 250 g, parmesan 40 g, ail 2 piece, huile-olive 2 cs
 Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C.
 Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Hache {ail}. Fais revenir le tout dans {huile-olive}.
 Mélange la garniture > melanger:Mélange > melanger > Mélange [X] avec {ricotta}, ~. [A]
@@ -138,7 +138,7 @@ X, huile-olive 3 cs, paprika 1 cc, maizena 1 cs
 Allume le four > prechauffer:Allume le four > four @210 > Préchauffe le four à 210 °C.
 Taille > couper:En bâtonnets > couper > Lave ou épluche {X}, puis taille en bâtonnets de 1 cm. Sèche bien dans un torchon.
 Assaisonne > parsemerbol:Assaisonne > melanger > Mélange avec {maizena}, puis {huile-olive}, {paprika}, ~. Étale sur une plaque en une seule couche.
-Enfourne > enfourner:Enfourne > four 30 Frites @210 > Enfourne et retourne à mi-cuisson. Sale à la sortie.
+Enfourne > enfourner:Enfourne > four [F] Frites @210 > Enfourne et retourne à mi-cuisson. Sale à la sortie.
 @brick|Bricks {aux} et feta|.5|25|2||samosa borek
 X, feuilles-de-brick 8 piece, feta 200 g, oeuf 1 piece, cumin 1 cc, huile-olive 3 cs
 Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir dans une cuillère de {huile-olive} jusqu’à ce qu’il n’y ait plus d’eau.
@@ -227,7 +227,7 @@ Fais dorer > crepe:Retourne > poele 12 Quesadillas > Fais dorer à la poêle sè
 X, pois-chiches 400 g, oignon 2 piece, ail 2 piece, abricots-secs 80 g, ras-el-hanout 1 cs, coulis-de-tomates 200 ml, bouillon-de-legumes 300 ml, huile-olive 2 cs, coriandre-fraiche 2 cs
 Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et hache {ail}.
 Fais revenir > cocotte:Fais revenir > poele 7 Oignons > Chauffe {huile-olive} et fais fondre l’oignon et l’ail avec {ras-el-hanout}.
-Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 35 Tajine > Ajoute [X], {pois-chiches} égouttés, {abricots-secs}, {coulis-de-tomates} et {bouillon-de-legumes}. Couvre et laisse mijoter à feu doux.
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir [T] Tajine > Ajoute [X], {pois-chiches} égouttés, {abricots-secs}, {coulis-de-tomates} et {bouillon-de-legumes}. Couvre et laisse mijoter à feu doux.
 Sers > gouter:Goûte / servir:Sers > melanger > Goûte, ajoute ~ et parsème de {coriandre-fraiche}. Sers avec de la semoule.
 @chili|Chili végétarien {aux}|.7|20|1||vegetarian chili
 X, haricots-rouges 400 g, tomates-concassees 400 g, mais-en-boite 150 g, oignon 1 piece, ail 2 piece, epices-mexicaines 1 cs, cumin 1 cc, huile-olive 2 cs
@@ -308,3 +308,56 @@ X, yaourt-grec 300 g, ail 1 piece, menthe 1 cs, jus-de-citron 1 cs, huile-olive 
 Prépare > couper:Coupe > couper > Lave {X}, épluche à moitié et coupe en morceaux.
 Mixe > ecraser:Mixe > melanger > Mixe avec {yaourt-grec}, {ail}, {menthe}, {jus-de-citron}, {huile-olive}, ~.
 Sers frais > frigo:Au frais / servir:Sers > repos 60 Au frais > Laisse au frais avant de servir. [A]
+@gratin_eau|Gratin {de}|1|20|1|hlbfrsjpmocw|gratin
+X, creme 250 ml, ail 1 piece, fromage-rape 100 g, muscade 1 pincee, huile-olive 2 cs
+Allume le four > prechauffer:Allume le four > four @190 > Préchauffe le four à 190 °C.
+Enlève l’eau > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir dans {huile-olive} à feu assez vif, jusqu’à ce que toute l’eau soit partie.
+Remplis le plat > verserplat:Dans le plat > melanger > Frotte un plat avec {ail}, puis étale [X] dedans. [A]
+Ajoute la crème > verser:Mélange / parsemer:Parsème > melanger > Mélange {creme}, {muscade}, ~. Verse sur le plat et parsème de {fromage-rape}.
+Fais dorer > enfourner:Enfourne > four 25 Gratin @190 > Enfourne jusqu’à ce que le dessus soit bien doré.
+@galettes_rape|Galettes {de}|.75|25|1|hfmcl|fritters
+X, oeuf 2 piece, farine 80 g, fromage-rape 60 g, oignon 1 piece, persil 2 cs, huile-neutre 3 cs
+Râpe et presse > couper:Râpe / egoutter:Presse > repos 10 Dégorger > Lave, épluche si besoin et râpe {X} avec une râpe à gros trous. Mélange avec une bonne pincée de sel et laisse rendre l’eau, puis presse très fort dans un torchon.
+Prépare la pâte > casser:Ajoute les œufs / melanger:Mélange > melanger > Mélange [X] avec {oeuf}, {farine}, {fromage-rape}, {oignon} haché, {persil}, ~. [A]
+Fais dorer > poele:Fais dorer > poele 12 Galettes > Chauffe {huile-neutre} dans une poêle. Dépose des petits tas, aplatis-les et cuis à feu moyen, 5 à 6 min de chaque côté. Travaille en plusieurs fois.
+@farci_c|{X} farci§a§ à la viande|1|25|2||stuffed
+X, boeuf-hache 400 g, oignon 1 piece, ail 2 piece, chapelure 40 g, oeuf 1 piece, coulis-de-tomates 300 ml, persil 2 cs, huile-olive 1 cs
+Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C.
+Prépare > couper:Retire les pieds > couper > Choisis {X} de grande taille, à farcir. Brosse-les et retire les pieds. Hache {oignon}, {ail} et {persil}.
+Fais la farce > casser:Ajoute l’œuf / melanger:Mélange > melanger > Mélange {boeuf-hache}, l’oignon, l’ail, le persil, {chapelure}, {oeuf}, ~.
+Farcis > verserplat:Dans le plat > melanger > Verse {coulis-de-tomates} dans un plat. Remplis les chapeaux de farce sans tasser, pose-les dans la sauce et arrose de {huile-olive}.
+Enfourne > enfourner:Enfourne / piquerviande:Vérifie à cœur > four 28 Farcis @180 > Enfourne. La farce doit être bien cuite au centre, sans rose.
+@cake_poele|Cake salé {aux}|.35|20|1|hfjbnlom|savory loaf
+X, farine 180 g, levure-chimique 11 g, oeuf 3 piece, lait 100 ml, huile-olive 6 cs, fromage-rape 100 g
+Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C. Beurre un moule à cake de 26 cm.
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir à la poêle avec une petite cuillère d’huile, jusqu’à ce qu’il n’y ait plus d’eau.
+Fais la pâte > casser:Casse les œufs / fouetter:Fouette > melanger > Fouette {oeuf}, {lait} et {huile-olive}. Ajoute {farine}, {levure-chimique}, ~, puis mélange sans insister.
+Garnis > spatule:Mélange / moule:Dans le moule > melanger > Incorpore [X] et {fromage-rape}. [A] Verse dans le moule.
+Enfourne > enfourner:Enfourne > four 45 Cake @180 > Enfourne : une lame plantée au centre doit ressortir sèche.
+@flan_poele|Flan {de}|.75|20|1|hfsmj|vegetable flan
+X, oeuf 4 piece, creme 200 ml, lait 150 ml, maizena 2 cs, fromage-rape 80 g, huile-olive 1 cs
+Allume le four > prechauffer:Allume le four > four @170 > Préchauffe le four à 170 °C. Beurre un plat.
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir dans {huile-olive} jusqu’à ce que toute l’eau soit partie.
+Prépare l’appareil > casser:Casse les œufs / fouetter:Fouette > melanger > Délaye {maizena} dans {lait}. Fouette avec {oeuf}, {creme}, {fromage-rape}, ~.
+Assemble > verserplat:Dans le plat > melanger > Répartis [X] dans le plat. [A] Verse l’appareil dessus.
+Enfourne > enfourner:Enfourne > four 40 Flan @170 > Enfourne jusqu’à ce que le centre soit pris. Laisse tiédir avant de couper.
+@clafoutis_poele|Clafoutis salé {aux}|.6|15|1|hfmj|savory clafoutis
+X, oeuf 4 piece, farine 80 g, lait 250 ml, creme 150 ml, parmesan 50 g, basilic 1 cs, huile-olive 1 cs
+Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C. Beurre un plat.
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir dans {huile-olive} pour enlever l’eau, puis répartis dans le plat. [A]
+Fais la pâte > casser:Casse les œufs / fouetter:Fouette > melanger > Fouette {oeuf} et {farine}, puis ajoute {lait}, {creme}, {parmesan}, {basilic}, ~. Verse sur le plat.
+Enfourne > enfourner:Enfourne > four 40 Clafoutis @180 > Enfourne jusqu’à ce que le centre soit pris et le dessus doré.
+@parmentier_pdt|Parmentier {de} au bœuf|.75|25|2||shepherd's pie
+X, boeuf-hache 500 g, pomme-de-terre 800 g, oignon 1 piece, ail 2 piece, beurre 40 g, lait 100 ml, creme 80 ml, fromage-rape 80 g, huile-olive 1 cs
+Cuis les pommes de terre > eplucher:Épluche / bouillir:Fais cuire > bouillir 20 Pommes de terre > Épluche {pomme-de-terre}, coupe en morceaux et cuis dans l’eau salée.
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Cuis le légume > couper:Coupe / poele:Fais fondre > poele [S] Légume > [PREP]. Fais fondre dans {huile-olive}, puis ajoute {creme} et réserve.
+Cuis la viande > poele:Cuis la viande > poele 10 Viande > Émince {oignon} et {ail}. Fais-les revenir avec {boeuf-hache}, jusqu’à ce qu’il n’y ait plus de rose.
+Assemble et enfourne > ecraser:Écrase / enfourner:Enfourne > four 20 Parmentier @200 > Écrase les pommes de terre avec {beurre}, {lait}, ~. Dans un plat, étale la viande, [X], puis la purée. Parsème de {fromage-rape} et enfourne.
+@couscous_tendre|Couscous {aux} et pois chiches|.9|20|1||vegetable couscous
+X, pois-chiches 400 g, semoule 300 g, oignon 1 piece, carotte 2 piece, tomates-concassees 400 g, ras-el-hanout 1 cs, bouillon-de-legumes 700 ml, huile-olive 2 cs
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et coupe {carotte} en rondelles.
+Fais revenir > cocotte:Fais revenir > poele 6 Oignon > Chauffe {huile-olive} dans une cocotte. Fais revenir l’oignon et la carotte avec {ras-el-hanout}.
+Lance le bouillon > verser:Verse / mijoter:Laisse mijoter > bouillir 15 Bouillon > Ajoute {tomates-concassees} et {bouillon-de-legumes}. Laisse mijoter à couvert.
+Ajoute le reste > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 16 Légumes > Ajoute [X] et {pois-chiches} égouttés : ils cuisent plus vite que la carotte. Poursuis jusqu’à ce que tout soit tendre.
+Gonfle la semoule > verser:Eau chaude / repos:Laisse gonfler > repos 5 Semoule > Couvre {semoule} d’autant d’eau bouillante, laisse gonfler, puis égraine à la fourchette. Goûte et ajoute ~.
