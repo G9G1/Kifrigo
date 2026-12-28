@@ -4,6 +4,7 @@ import famillesJson from '../data/familles.json'
 import videosJson from '../data/videos.json'
 import photosJson from '../data/photos-videos.json'
 import platsJson from '../data/leger/plats.json'
+import cadrageJson from '../data/leger/cadrage.json'
 import photosPlatsJson from '../data/leger/photos.json'
 import quantitesJson from '../data/quantites-videos.json'
 import type { Equipement, Etape, Famille, Ingredient, LigneIngredient, Vignette, PhotoCreditee, Plat, QuantitesVideo, Recette, Video, Unite } from './types'
@@ -78,6 +79,7 @@ const credit = (n: number, semblable?: boolean): PhotoCreditee => ({ ...adresses
 const PHOTOS_PLATS: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.plats).map(([id, [n, x]]) => [id, credit(n, !!x)]))
 /** Les recettes et les vidéos dont une plus belle photo a été trouvée. */
 const PHOTOS_AUTRES: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.autres).map(([id, n]) => [id, credit(n)]))
+for (const [id, c] of Object.entries(cadrageJson as Record<string, number>)) { const p = PHOTOS[id] ?? RECETTES.find(r => r.id === id)?.photo; if (p) p.c = c }
 for (const r of RECETTES) if (PHOTOS_AUTRES[r.id]) r.photo = PHOTOS_AUTRES[r.id]
 /** Le plat a sa propre photo, ou une très belle photo d'un plat du même genre. */
 export const bellePhoto = (p: { photo?: PhotoCreditee }) => !!p.photo && (!p.photo.semblable || !!p.photo.vedette)

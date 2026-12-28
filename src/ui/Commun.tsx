@@ -13,7 +13,7 @@ import { Emo } from './Emo'
 export function Photo({ r, taille = 'petite', className = '', charge = 'lazy', style }: { r: Recette | Plat; taille?: 'petite' | 'grande' | 'immense' | 'ecran'; className?: string; charge?: 'lazy' | 'eager'; style?: CSSProperties }) {
   const [ko, setKo] = useState(false)
   if (ko || !r.photo) return <Affiche p={r as Plat} className={className} style={style} />
-  return <img src={taille === 'ecran' ? tresGrande(r.photo) : r.photo[taille]} alt={r.nom} crossOrigin="anonymous" loading={charge} decoding="async" draggable={false} onError={() => setKo(true)} className={`object-cover ${className}`} style={{ background: r.teinte, ...style }} />
+  return <img src={taille === 'ecran' ? tresGrande(r.photo) : r.photo[taille]} alt={r.nom} crossOrigin="anonymous" loading={charge} decoding="async" draggable={false} onError={() => setKo(true)} className={`object-cover ${className}`} style={{ background: r.teinte, objectPosition: r.photo.c === undefined ? undefined : `${r.photo.c}% 50%`, ...style }} />
 }
 // Places des aliments sur l'affiche : le principal au centre, les autres autour, coupés par le bord.
 const PLACES = [{ l: 50, t: 44, s: 54 }, { l: 13, t: 20, s: 30 }, { l: 88, t: 24, s: 27 }, { l: 90, t: 66, s: 31 }, { l: 11, t: 68, s: 27 }]

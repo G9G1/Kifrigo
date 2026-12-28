@@ -25,7 +25,8 @@ export interface Recette {
 export interface PhotoCreditee { petite: string; grande: string; immense: string; auteur: string; licence: string; licenceUrl: string; page: string; source: string;
   /** La photo montre un plat du même genre, pas exactement celui-ci. */ semblable?: boolean
   /** Une des plus belles : peut passer en grand à l'accueil. */ vedette?: 1
-  /** L'original dépasse 1920 px. */ xl?: 1 }
+  /** L'original dépasse 1920 px. */ xl?: 1
+  /** Position horizontale du plat dans la photo, en %. */ c?: number }
 /** Recette d'un créateur : la vidéo donne les quantités et les gestes. */
 export interface Video { id: string; nom: string; type: TypeRecette; auteur: string; principal: string[]; ingredients: string[] }
 /** Ce que l'app propose, recette écrite ou vidéo. */
