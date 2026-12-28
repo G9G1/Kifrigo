@@ -77,10 +77,11 @@ for (const p of pp.photos) {
   if (photos.has(p.page) || recettes.some(r => r.photo.page === p.page)) err({ id: p.page }, 'photo déjà utilisée'); photos.add(p.page)
 }
 for (const r of recettes) if (!r.principal?.length || r.principal.some(p => !r.ingredients.some(i => i.id === p))) err(r, 'aliment principal absent')
-if (process.argv.includes('--photos')) for (const r of [...recettes, ...videos.map(v => ({ id: v.nom, photo: photosVideos[v.id] })), ...pp.photos.map(p => ({ id: p.page, photo: p }))]) for (const u of r.etapes ? [r.photo.petite, r.photo.grande] : [r.photo.petite]) {
+// 60 photos des plats composés par jour : tout est revu en deux semaines, sans surcharger Wikimedia
+if (process.argv.includes('--photos')) verif: for (const r of [...recettes, ...videos.map(v => ({ id: v.nom, photo: photosVideos[v.id] })), ...pp.photos.filter((_, i) => i % 14 === Math.floor(Date.now() / 864e5) % 14).map(p => ({ id: p.page, photo: p }))]) for (const u of r.etapes ? [r.photo.petite, r.photo.grande] : [r.photo.petite]) {
   const x = await fetch(u, { method: 'HEAD', headers: { 'User-Agent': 'Kifrigo/1.0 (https://github.com/G9G1/Kifrigo)' } })
-  if (x.status === 404 || x.status === 410) err(r, `photo introuvable (${x.status})`); else if (!x.ok) console.warn(`${r.id} : photo non vérifiée (${x.status})`)
-  await new Promise(f => setTimeout(f, r.etapes ? 250 : 120))
+  if (x.status === 404 || x.status === 410) err(r, `photo introuvable (${x.status})`); else if (x.status === 429) { console.warn('Wikimedia demande une pause : contrôle des photos arrêté là.'); break verif } else if (!x.ok) console.warn(`${r.id} : photo non vérifiée (${x.status})`)
+  await new Promise(f => setTimeout(f, 250))
 }
 if (erreurs.length) { console.error(erreurs.join('\n')); console.error(`\n${erreurs.length} erreur(s) dans les recettes.`); process.exit(1) }
 console.log(`${recettes.length} recettes, ${plats.length} plats composés, ${videos.length} vidéos et ${pp.photos.length} photos valides.`)
