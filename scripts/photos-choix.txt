@@ -1,18 +1,18 @@
 # Réserves de belles photos par façon de cuisiner. U, E, N et mot.x : photos choisies à l'œil sur Wikimedia Commons (détail dans photos-belles.txt).
 # P, V, R : photos déjà utilisées par un plat composé, une vidéo ou une recette.
 [reserves]
-gratin: P1 P2 P137 V12 V14 V93 V90 gratin.0 gratin.1 tartiflette.4 tartiflette.0 P206
+gratin: P23 P1 P2 P137 V12 V14 V93 V90 gratin.0 gratin.1 tartiflette.4 tartiflette.0 P206
 soupeo: U454 E29 E39 V99 V101 V102 P21 P22 P14 P162 veloute.0 veloute.b
 soupev: soupever.3 soupever.8 P59 P171 P191 V95 soupever.c P31
 soupeb: P156 champi.c P209 champi.1 champi.2 soupec.5 soupec.3 E840
 souper: soupet.2 P121 P130 P131 P603 soupet.b soupet.3
-risotto: P12 P18 P19 P35 P95 P170 P186 P20
+risotto: R11 V33 P12 P18 P19 P35 P95 P170 P186 P20
 pates: U5 U163 U349 U103 U468 P42 P53 P66 P104 P118 P193 P205 P577 P578 E515 E555 E290
 wok: U344 V73 V74 V75 V76 V78 E281 E881 P265 P419 P225 P287 padthai.3 padthai.b
 riz: U522 P68 P189 P234 P377 P319 P621 rizcantonais.5 rizcantonais.8
 curry: U107 P33 P60 P113 P410 P437 P326 E254 pouletcurry.0 pouletcurry.5 V51 P596
 quiche: U118 P62 P63 P75 P93 P101 P126 P127 P174 P100 V10 E58
-tartef: P37 P89 P125 P214 V86 U619 P174 P101
+tartef: E58 U118 P37 P89 P125 P214 V86 U619 P174 P101
 pizza: N14 N19 N20 N24 N25 N26 N31 N32 N36 N279 U281 P581 N11 N49
 roti: E78 E89 P3 P17 P24 E200 E208 E455 P160 P177 legrotis.2
 poelee: U42 E489 P64 P179 P196 E18 U36 P213 E414 V22
@@ -83,6 +83,14 @@ thon: thon.3 thon.6 P406 nicoise.2
 moules: moules.7 P609 P429
 chocolat: E4 E126 U169 N62 E54 fondant.7
 calamars: calamars.3 calamars.2 P436
+[seuls]
+# Photos où l'on reconnaît un aliment précis : réservées à ces aliments.
+E89:chou-fleur,chou-romanesco E78:patates-douces,carotte P3:butternut,potimarron,potiron,patisson,patates-douces P17:potiron,potimarron,butternut P24:carotte,panais,salsifis P177:asperges E489:haricots-verts,asperges P64:brocoli,chou-romanesco P179:haricots-verts,pois-gourmands P196:epinards,pak-choi,chou-kale,blettes,pois-gourmands P213:mais,pomme-de-terre E414:carotte,patates-douces,potiron
+P138:pomme-de-terre,panais,celeri-rave,chou-fleur,navets,topinambours,rutabaga,fenouil,artichauts puree.3:pomme-de-terre,panais,celeri-rave,chou-fleur,navets,topinambours,rutabaga,fenouil,artichauts V89:pomme-de-terre,panais,celeri-rave,chou-fleur,navets,topinambours,rutabaga,fenouil,artichauts P148:patates-douces,carotte,butternut,potimarron,potiron,patisson P16:potiron,potimarron,butternut,patisson,carotte
+P44:courgette P45:courgette,brocoli,poireaux P174:asperges P37:courgette,aubergine V86:tomate,poivron P89:blettes,epinards U619:tomate,poivron P126:tomate P127:tomate P62:brocoli P63:brocoli P75:epinards,blettes P93:poireaux P100:champignon,pleurotes,cepes 
+P42:courgette P53:aubergine P66:brocoli,chou-romanesco P104:champignon,cepes,pleurotes P118:cepes,champignon,pleurotes P193:feves,petits-pois,asperges P205:chou-kale,epinards P170:fenouil P19:potiron,butternut,potimarron P20:potiron,butternut,potimarron P18:potiron,butternut,potimarron,carotte P12:potimarron,butternut,potiron
+P40:courgette P175:asperges P187:petits-pois P81:epinards P60:brocoli P33:courgette P113:champignon,pleurotes,cepes P82:epinards,blettes P149:patates-douces,carotte,butternut,potimarron P158:panais,celeri-rave P151:patates-douces U41:patates-douces,carotte,butternut,potimarron,potiron P49:courgette P55:aubergine P114:champignon,pleurotes P137:pomme-de-terre V12:patates-douces,pomme-de-terre,carotte tartiflette.4:pomme-de-terre tartiflette.0:pomme-de-terre P1:butternut,potimarron,potiron,patisson,carotte P2:butternut,potimarron,potiron,patisson,carotte P51:aubergine
+P28:carotte P29:carotte coleslaw.9:carotte coleslaw.d:chou-blanc,chou-chinois P165:betterave P180:haricots-verts E144:haricots-verts,asperges P167:betterave,artichauts P8:butternut,potimarron,potiron P9:butternut,potimarron,potiron P13:potimarron,butternut
 [plats]
 moelleux-pomme=E74 yaourt-pomme=gpomme.a yaourt-myrtilles=U744 yaourt-framboises=gframb.6 yaourt-fraises=gfraise.7 yaourt-poires=gpoire.0 yaourt-bananes=U471 yaourt-prunes=gprune.9 yaourt-mures=gmyrt.b yaourt-rhubarbe=gprune.8
 tarte-fraises=tartefraise.2 tarte-myrtilles=U444 tarte-cerises=U418 tarte-peches=tartepeche.3 tarte-nectarines=tartepeche.8 tarte-prunes=tartepruneau.8 tarte-quetsches=gprune.0 tarte-rhubarbe=tartefraise.5 tarte-figues=tartefigue.5 tarte-citron-citrons=tartecitron.a tatin-poires=tartepomme.b yaourt-citron-citrons=V147

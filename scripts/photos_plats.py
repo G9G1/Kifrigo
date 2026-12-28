@@ -32,6 +32,7 @@ def ref(r):
 reserves = {l.split(':')[0]: l.split(':')[1].split() for l in sect('reserves').strip().split('\n')}
 fixes = dict(x.split('=') for x in sect('plats').split()); moches = {int(x) for x in sect('moches').split()}
 assert not [k for k in fixes if k not in ids], [k for k in fixes if k not in ids]
+seuls = {x.split(':')[0]: x.split(':')[1].split(',') for l in sect('seuls').split('\n') if not l.startswith('#') for x in l.split()}
 ORANGE = 'butternut potimarron potiron carotte patates-douces patisson'.split(); ROUGE = 'tomate poivron betterave'.split()
 VERT = 'courgette brocoli epinards blettes poireaux asperges haricots-verts petits-pois feves pois-gourmands chou-vert chou-kale chou-romanesco artichauts pak-choi'.split()
 SMOOTH = {'r': 'fraises framboises pasteque', 'm': 'mures myrtilles cerises prunes quetsches raisin', 'v': 'kiwis poires pomme'}
@@ -138,6 +139,9 @@ def prendre(i, r):
         x = int(k[1:]) if k[0] == 'P' and k[1:].isdigit() else None
         sien = x is not None and any(ids[q]['principal'][0] == m for q in par_photo[x])
         return (parAliment[m, k], 0 if sien else 1, usage[k])
+    b0 = base(i); x = table0['plats'].get(b0) if b0 else None
+    if x and len(x) == 1 and x[0] not in moches: r = [f'P{x[0]}'] + [k for k in r if k != f'P{x[0]}']
+    r = [k for k in r if m in seuls.get(k, [m])] or r
     k = min(r, key=cout); usage[k] += 1; parAliment[m, k] += 1; return ref(k)
 par_photo = collections.defaultdict(list)
 for i, x in table0['plats'].items(): par_photo[x[0]].append(i)
