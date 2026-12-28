@@ -87,7 +87,7 @@ function Vedette({ ok }: { ok: Plat[] }) {
   useEffect(() => { const io = new IntersectionObserver(([x]) => setVisible(x.intersectionRatio > .45 && !document.hidden), { threshold: [0, .45, .5] }); io.observe(ref.current!); const h = () => setVisible(!document.hidden); document.addEventListener('visibilitychange', h); return () => { io.disconnect(); document.removeEventListener('visibilitychange', h) } }, [])
   useEffect(() => { if (!marche || file.length < 2) return; const t = setTimeout(() => va((i + 1) % file.length), PAUSE_ENTRE); return () => clearTimeout(t) }, [marche, i, file.length])
   // La photo suivante est prête avant d'apparaître.
-  useEffect(() => { const s = file[(i + 1) % Math.max(1, file.length)]; if (s?.recette) { const im = new Image(); im.crossOrigin = 'anonymous'; im.src = s.recette.photo[innerWidth > 700 ? 'immense' : 'grande'] } }, [i, file])
+  useEffect(() => { const s = file[(i + 1) % Math.max(1, file.length)]; if (s) { const im = new Image(); im.crossOrigin = 'anonymous'; im.src = s.photo[innerWidth > 700 ? 'immense' : 'grande'] } }, [i, file])
   const non = () => { const q = p; setSens('non'); setTimeout(() => modifier(s => ({ refus: [...s.refus, q.id], aimes: s.aimes.filter(a => a !== q.id) })), 0); avis('D’accord, je ne le propose plus', () => modifier(s => ({ refus: s.refus.filter(a => a !== q.id) }))) }
   const oui = () => { if (aime) { modifier(s => ({ aimes: bascule(s.aimes, p.id) })); return } modifier(s => ({ aimes: [...s.aimes, p.id] })); setCoeur(c => c + 1); avis('Ajouté aux favoris'); setTimeout(() => { setCoeur(0); va((i + 1) % file.length, 'oui') }, auto ? 750 : 300) }
   const x = useMotionValue(0), opNon = useTransform(x, [-110, -30], [1, 0]), opOui = useTransform(x, [30, 110], [0, 1])

@@ -8,8 +8,9 @@ import type { Plat, Recette } from '../lib/types'
 import { aller } from './route'
 import { Icone } from './Icones'
 
-export function Photo({ r, taille = 'petite', className = '', charge = 'lazy', style }: { r: Recette; taille?: 'petite' | 'grande' | 'immense'; className?: string; charge?: 'lazy' | 'eager'; style?: CSSProperties }) {
+export function Photo({ r, taille = 'petite', className = '', charge = 'lazy', style }: { r: Recette | Plat; taille?: 'petite' | 'grande' | 'immense'; className?: string; charge?: 'lazy' | 'eager'; style?: CSSProperties }) {
   const [ko, setKo] = useState(false)
+  if (ko && !('photo' in r && r.photo && 'etapes' in r)) return <Affiche p={r as Plat} className={className} style={style} />
   if (ko) return <div className={`grid place-items-center text-6xl ${className}`} style={{ background: r.teinte, ...style }} role="img" aria-label={r.nom}>{INGREDIENTS[r.principal[0]].emoji}</div>
   return <img src={r.photo[taille]} alt={r.nom} crossOrigin="anonymous" loading={charge} decoding="async" draggable={false} onError={() => setKo(true)} className={`object-cover ${className}`} style={{ background: r.teinte, ...style }} />
 }
@@ -18,7 +19,7 @@ const PLACES = [{ l: 50, t: 44, s: 54 }, { l: 13, t: 20, s: 30 }, { l: 88, t: 24
 // Pastilles de couleur : lisibles dans une liste, pas en grand.
 const RONDS = /[⚪⚫🔴🔵🟠🟡🟢🟣🟤🟥🟧🟨🟩🟫⬜⬛]/u
 const FADES = new Set(['sel', 'poivre', 'sucre', 'huile-olive', 'huile-neutre', 'farine', 'levure-chimique', 'sucre-vanille', 'laurier', 'bouillon'])
-/** Affiche dessinée avec les aliments du plat, pour les recettes en vidéo. */
+/** Affiche dessinée avec les aliments du plat, quand la photo ne peut pas se charger. */
 export function Affiche({ p, className = '', style }: { p: Plat; className?: string; style?: CSSProperties }) {
   const vus = new Set<string>()
   const emojis = [...p.principal, ...p.ingredients.map(i => i.id).filter(i => !FADES.has(i))].map((i, k) => RONDS.test(INGREDIENTS[i].emoji) ? k ? '' : '🍲' : INGREDIENTS[i].emoji).filter(e => e && !vus.has(e) && vus.add(e)).slice(0, 5)
@@ -26,7 +27,7 @@ export function Affiche({ p, className = '', style }: { p: Plat; className?: str
     {emojis.map((x, i) => <span key={x} aria-hidden="true" className="absolute -translate-x-1/2 -translate-y-1/2 leading-none" style={{ left: PLACES[i].l + '%', top: PLACES[i].t + '%', fontSize: `min(${PLACES[i].s}cqw, ${PLACES[i].s}cqh)` }}><span className="flotte block" style={{ animationDelay: `${-i * 1.7}s` }}>{x}</span></span>)}
   </div>
 }
-export const Visuel = ({ p, taille, ...o }: { p: Plat; taille?: 'petite' | 'grande' | 'immense'; className?: string; charge?: 'lazy' | 'eager'; style?: CSSProperties }) => p.recette ? <Photo r={p.recette} taille={taille} {...o} /> : <Affiche p={p} className={o.className} style={o.style} />
+export const Visuel = ({ p, taille, ...o }: { p: Plat; taille?: 'petite' | 'grande' | 'immense'; className?: string; charge?: 'lazy' | 'eager'; style?: CSSProperties }) => <Photo r={p} taille={taille} {...o} />
 export const PastilleVideo = ({ className = '' }: { className?: string }) => <span className={`inline-flex items-center gap-1 rounded-full bg-black/60 py-1 pl-1.5 pr-2.5 text-xs font-semibold text-white ${className}`}><Icone nom="lecture" t={13} plein />Vidéo</span>
 
 export function CoeurBouton({ id, nom, className = '' }: { id: string; nom: string; className?: string }) {

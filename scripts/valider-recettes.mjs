@@ -55,20 +55,23 @@ for (const r of recettes) {
   if (photos.has(p?.grande)) err(r, 'photo déjà utilisée'); photos.add(p?.grande)
   if (r.tiktok && !/^\d{15,20}$/.test(r.tiktok.id)) err(r, 'vidéo invalide')
 }
-if (process.argv.includes('--photos')) for (const r of recettes) for (const u of [r.photo.petite, r.photo.grande]) {
-  const x = await fetch(u, { method: 'HEAD', headers: { 'User-Agent': 'Kifrigo/1.0 (https://github.com/G9G1/Kifrigo)' } })
-  if (x.status === 404 || x.status === 410) err(r, `photo introuvable (${x.status})`); else if (!x.ok) console.warn(`${r.id} : photo non vérifiée (${x.status})`)
-  await new Promise(f => setTimeout(f, 250))
-}
-const videos = lire('videos.json')
+const videos = lire('videos.json'), photosVideos = lire('photos-videos.json')
 const dessins = new Set([...fs.readFileSync(new URL('../src/ui/Scene.tsx', import.meta.url), 'utf8').matchAll(/^    ([a-z]+): \(\) =>/gm)].map(m => m[1]))
 for (const r of recettes) for (const [n, e] of r.etapes.entries()) for (const v of [...(e.scenes ?? [{}]), ...(e.autrement?.scenes ?? [])]) if (!dessins.has(v.scene)) err(r, `étape ${n + 1} : dessin inconnu ${v.scene}`)
 const idsVideos = new Set(recettes.map(r => r.tiktok?.id))
 for (const v of videos) {
   if (!/^\d{15,20}$/.test(v.id) || idsVideos.has(v.id)) err({ id: v.nom }, 'vidéo invalide ou en double'); idsVideos.add(v.id)
   if (!v.principal.length || v.principal.some(p => !v.ingredients.includes(p))) err({ id: v.nom }, 'aliment principal absent')
+  const p = photosVideos[v.id]
+  if (!p?.petite?.startsWith('https://upload.wikimedia.org/') || !p.grande || !p.immense || !p.auteur || !p.licence || !p.page) err({ id: v.nom }, 'photo ou crédit incomplet')
+  if (photos.has(p?.page) || recettes.some(r => r.photo.page === p?.page)) err({ id: v.nom }, 'photo déjà utilisée'); photos.add(p?.page)
   for (const i of v.ingredients) if (!ing[i]) err({ id: v.nom }, `ingrédient inconnu ${i}`)
 }
 for (const r of recettes) if (!r.principal?.length || r.principal.some(p => !r.ingredients.some(i => i.id === p))) err(r, 'aliment principal absent')
+if (process.argv.includes('--photos')) for (const r of [...recettes, ...videos.map(v => ({ id: v.nom, photo: photosVideos[v.id] }))]) for (const u of r.etapes ? [r.photo.petite, r.photo.grande] : [r.photo.petite]) {
+  const x = await fetch(u, { method: 'HEAD', headers: { 'User-Agent': 'Kifrigo/1.0 (https://github.com/G9G1/Kifrigo)' } })
+  if (x.status === 404 || x.status === 410) err(r, `photo introuvable (${x.status})`); else if (!x.ok) console.warn(`${r.id} : photo non vérifiée (${x.status})`)
+  await new Promise(f => setTimeout(f, 250))
+}
 if (erreurs.length) { console.error(erreurs.join('\n')); console.error(`\n${erreurs.length} erreur(s) dans les recettes.`); process.exit(1) }
 console.log(`${recettes.length} recettes et ${videos.length} vidéos valides.`)

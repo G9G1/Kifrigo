@@ -2,7 +2,8 @@ import recettesJson from '../data/recettes.json'
 import ingredientsJson from '../data/ingredients.json'
 import famillesJson from '../data/familles.json'
 import videosJson from '../data/videos.json'
-import type { Equipement, Famille, Ingredient, Plat, Recette, Video } from './types'
+import photosJson from '../data/photos-videos.json'
+import type { Equipement, Famille, Ingredient, PhotoCreditee, Plat, Recette, Video } from './types'
 
 export const RECETTES = recettesJson as unknown as Recette[]
 export const INGREDIENTS = ingredientsJson as Record<string, Ingredient>
@@ -58,12 +59,13 @@ function materiel(v: Video): Equipement[][] {
   if (/tiramisu|mousse|sorbet|sans cuisson|sandwich|wrap|framboise/.test(n)) return []
   return [['plaques']]
 }
+const PHOTOS = photosJson as Record<string, PhotoCreditee>
 export const VIDEOS = videosJson as Video[]
 export const PLATS: Plat[] = [
-  ...RECETTES.map(r => ({ id: r.id, nom: r.nom, type: r.type, teinte: r.teinte, principal: r.principal, ingredients: r.ingredients, equipement: r.equipement, recette: r, tiktok: r.tiktok })),
+  ...RECETTES.map(r => ({ id: r.id, nom: r.nom, type: r.type, teinte: r.teinte, principal: r.principal, ingredients: r.ingredients, equipement: r.equipement, photo: r.photo, recette: r, tiktok: r.tiktok })),
   ...VIDEOS.map(v => {
     const t = TEINTES[INGREDIENTS[v.principal[0]].rayon] ?? TEINTES.Pâtisserie
-    return { id: v.id, nom: v.nom, type: v.type, teinte: t[Number(v.id.slice(-3)) % t.length], principal: v.principal, ingredients: v.ingredients.map(id => ({ id })), equipement: materiel(v), tiktok: { auteur: v.auteur, id: v.id } }
+    return { id: v.id, nom: v.nom, type: v.type, teinte: t[Number(v.id.slice(-3)) % t.length], principal: v.principal, ingredients: v.ingredients.map(id => ({ id })), equipement: materiel(v), photo: PHOTOS[v.id], tiktok: { auteur: v.auteur, id: v.id } }
   }),
 ]
 export const platParId = (id: string) => PLATS.find(p => p.id === id)

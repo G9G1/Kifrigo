@@ -90,6 +90,7 @@ export function PageVideo({ p }: { p: Plat }) {
         <ul className="mt-4 grid gap-x-12 min-[700px]:grid-cols-2">{p.ingredients.map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 border-b border-trait py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none">{INGREDIENTS[i.id].emoji}</span><span className="block flex-1 text-[17px] first-letter:uppercase">{court(i.id)}</span><Etiquette a={!m.includes(i.id)} /></li>)}</ul>
         <p className="mt-6 max-w-prose rounded-[20px] bg-surface p-5"><strong>Allergènes repérés :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : 'aucun'}. Cette liste vient de la description de la vidéo et peut être incomplète. En cas d’allergie, vérifie chaque ingrédient avant de cuisiner.</p></section>
       <MemeEsprit p={p} />
+      <footer className="mt-14 text-sm leading-relaxed text-doux">Photo d’illustration : <a className="underline" target="_blank" rel="noreferrer" href={p.photo.page}>{p.photo.auteur}</a>, {p.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={p.photo.licenceUrl}>{p.photo.licence}</a>, recadrée. Le résultat exact est celui de la vidéo.</footer>
     </div>
   </article>
 }
