@@ -33,6 +33,7 @@ reserves = {l.split(':')[0]: l.split(':')[1].split() for l in sect('reserves').s
 fixes = dict(x.split('=') for x in sect('plats').split()); moches = {int(x) for x in sect('moches').split()}
 assert not [k for k in fixes if k not in ids], [k for k in fixes if k not in ids]
 seuls = {x.split(':')[0]: x.split(':')[1].split(',') for l in sect('seuls').split('\n') if not l.startswith('#') for x in l.split()}
+proches = dict(x.split('=') for x in sect('proches').split()); assert not [k for k in proches if k not in ids], [k for k in proches if k not in ids]
 ORANGE = 'butternut potimarron potiron carotte patates-douces patisson'.split(); ROUGE = 'tomate poivron betterave'.split()
 VERT = 'courgette brocoli epinards blettes poireaux asperges haricots-verts petits-pois feves pois-gourmands chou-vert chou-kale chou-romanesco artichauts pak-choi'.split()
 SMOOTH = {'r': 'fraises framboises pasteque', 'm': 'mures myrtilles cerises prunes quetsches raisin', 'v': 'kiwis poires pomme'}
@@ -150,11 +151,11 @@ for i, p in ids.items():
     if i in fixes: out[i] = ref(fixes[i]); continue
     if x and len(x) == 1 and x[0] not in moches: out[i] = {**table0['photos'][x[0]], 'source': 'Wikimedia Commons'}; continue
     r = reserve(p)
+    if i in proches: continue
     if r: out[i] = prendre(i, reserves[r]) | {'semblable': 1}
     elif x and x[0] not in moches: out[i] = {**table0['photos'][x[0]], 'source': 'Wikimedia Commons'}
     else: manque.append(i); out[i] = {**table0['photos'][x[0]], 'source': 'Wikimedia Commons'}
 # Plats dont la photo ressemble beaucoup sans être exacte, choisis à l'œil ; « @ » reprend la photo d'un autre plat.
-proches = dict(x.split('=') for x in sect('proches').split()); assert not [k for k in proches if k not in ids], [k for k in proches if k not in ids]
 for i, k in proches.items(): out[i] = {**(out[k[1:]] if k[0] == '@' else ref(k)), 'semblable': 1}
 print('gardées faute de mieux :', len(manque), [ids[i]['nom'] for i in manque])
 autres = {}

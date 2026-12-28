@@ -37,13 +37,13 @@ export const ALLERGENES: Record<string, string> = {
   soja: 'Soja', moutarde: 'Moutarde', sesame: 'Sésame', poisson: 'Poisson', crustaces: 'Crustacés', mollusques: 'Mollusques', sulfites: 'Sulfites', lupin: 'Lupin',
 }
 export const CUISSONS: Record<string, string> = { poele: 'Poêle', casserole: 'Casserole', four: 'Four', 'sans-cuisson': 'Sans cuisson' }
-export const TYPES: Record<string, string> = { plat: 'Plats', dessert: 'Desserts', gouter: 'Goûters' }
+export const TYPES: Record<string, string> = { entree: 'Entrées', plat: 'Plats', dessert: 'Desserts', gouter: 'Goûters' }
 
-const cacheAll = new Map<string, string[]>()
+const cacheAll = new WeakMap<object, string[]>()
 type AvecIngredients = { id: string; ingredients: { id: string }[] }
 export function allergenesDe(r: AvecIngredients) {
-  let a = cacheAll.get(r.id)
-  if (!a) { a = [...new Set(r.ingredients.flatMap(i => INGREDIENTS[i.id].allergenes))]; cacheAll.set(r.id, a) }
+  let a = cacheAll.get(r.ingredients)
+  if (!a) { a = [...new Set(r.ingredients.flatMap(i => INGREDIENTS[i.id].allergenes))]; cacheAll.set(r.ingredients, a) }
   return a
 }
 export const sansViande = (r: AvecIngredients) => !r.ingredients.some(i => INGREDIENTS[i.id].viande)
@@ -87,7 +87,11 @@ export const bellePhoto = (p: { photo?: PhotoCreditee }) => !!p.photo && (!p.pho
 export const tresGrande = (p?: PhotoCreditee) => !p ? '' : p.xl ? p.immense.replace('/1280px-', '/1920px-') : p.immense
 /** Recettes composées par Kifrigo : un aliment, une façon de le cuisiner, des proportions classiques. */
 export const COMPOSEES: Recette[] = (platsJson as unknown as (Omit<Recette, 'ingredients'> & { ingredients: [string, number, Unite][] })[]).map(r => ({ ...r, etapes: [], ingredients: r.ingredients.map(([id, q, u]): LigneIngredient => ({ id, q, u })), teinte: teinteDe(r.id, r.principal[0]), photo: PHOTOS_PLATS[r.id] }))
-const enPlat = (r: Recette): Plat => ({ id: r.id, nom: r.nom, type: r.type, teinte: r.teinte, principal: r.principal, ingredients: r.ingredients, equipement: r.equipement, photo: r.photo, recette: r, tiktok: r.tiktok })
+/** Des plats du soir qui font aussi de bonnes entrées, en demi-portion. */
+const AUSSI_ENTREE = /^(velouteg|gaspacho|salade|saladea|souffle|houmous|caviar|brick|tempura|croquettes)-|^(toast-avocats|mimosa-oeuf|cocotte-o-oeuf|tomates-froides-|rillettes-|bruschetta|pan-con-tomate|rouleaux-de-printemps|briouates|accras|gougeres|coleslaw|soupe-a-loignon|soupe-de-lentilles|soupe-miso|minestrone|houmous-maison|camembert-roti|falafels)/
+const PAS_ENTREE = /^salade-(cesar|thai|riz|nicoise|piemontaise)|-(poulet|saumon)$/
+export const estType = (p: Pick<Plat, 'type' | 'entree'>, t?: string) => !t || p.type === t || (t === 'entree' && !!p.entree)
+const enPlat = (r: Recette): Plat => ({ entree: r.type === 'plat' && AUSSI_ENTREE.test(r.id) && !PAS_ENTREE.test(r.id), id: r.id, nom: r.nom, type: r.type, teinte: r.teinte, principal: r.principal, ingredients: r.ingredients, equipement: r.equipement, photo: r.photo, recette: r, tiktok: r.tiktok })
 export const PLATS: Plat[] = [
   ...RECETTES.map(enPlat),
   ...VIDEOS.map(v => {
@@ -109,8 +113,8 @@ export const chargerEtapes = () => etapes ??= import('../data/leger/etapes.json'
 }).catch(x => { etapes = undefined; throw x })
 /** Remplace les recettes écrites par l'utilisateur, en tête de liste. */
 export function poserPerso(l: Recette[]) {
-  for (const p of PLATS.filter(p => p.recette?.perso)) { PLATS.splice(PLATS.indexOf(p), 1); PLATS_PAR_ID.delete(p.id); cacheAll.delete(p.id) }
-  for (const r of l) { const p = enPlat(r); PLATS.unshift(p); PLATS_PAR_ID.set(p.id, p); cacheAll.delete(p.id) }
+  for (const p of PLATS.filter(p => p.recette?.perso)) { PLATS.splice(PLATS.indexOf(p), 1); PLATS_PAR_ID.delete(p.id) }
+  for (const r of l) { const p = enPlat(r); PLATS.unshift(p); PLATS_PAR_ID.set(p.id, p) }
 }
 export const platParId = (id: string) => PLATS_PAR_ID.get(id)
 export const lienPlat = (p: Plat) => p.recette ? `/recette/${p.id}` : `/video/${p.id}`

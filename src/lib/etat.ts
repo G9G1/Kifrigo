@@ -1,6 +1,7 @@
 import { useSyncExternalStore } from 'react'
 import { BASIQUES_DEFAUT, FAMILLES, INGREDIENTS, baseDe } from './donnees'
 import { enregistrerPerso, type RecettePerso } from './perso'
+import type { Echanges } from './remplacer'
 import type { Equipement, LigneIngredient, Unite } from './types'
 
 export interface Stock { q?: number; u?: Unite; date?: string }
@@ -15,11 +16,14 @@ export interface Etat {
   courses: { id: string; personnes: number }[]; deja: Record<string, boolean>; pris: string[]; ajouts: string[]
   /** Dîners prévus : jour → plat. */ semaine: Record<string, string>
   /** Notre avis sur les plats cuisinés. */ carnet: Record<string, Carnet>
+  /** Soir → plat cuisiné en double pour le lendemain midi. */ doubles: Record<string, string>
+  /** Plat → ingrédients remplacés. */ echanges: Record<string, Echanges>
+  /** Le menu en préparation. */ menu: { entree?: string; plat?: string; dessert?: string; heure: string }
   /** Recettes ajoutées par l'utilisateur. */ perso: RecettePerso[]
 }
 export interface Carnet { note?: number; texte?: string; fois?: number; dernier?: string }
 const CLE = 'kifrigo'
-const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, perso: [] }
+const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, doubles: {}, echanges: {}, menu: { heure: '19:30' }, perso: [] }
 const objet = (x: unknown) => !!x && typeof x === 'object' && !Array.isArray(x)
 /** Remet d'aplomb un état ancien, abîmé ou venu d'une sauvegarde : un aliment disparu du catalogue ne doit jamais bloquer l'app. */
 export function assainir(x: Partial<Etat>): Etat {
@@ -30,6 +34,8 @@ export function assainir(x: Partial<Etat>): Etat {
   e.stock = Object.fromEntries(Object.entries(e.stock).filter(([k, s]) => connu(k) && objet(s)))
   e.basiques = e.basiques.filter(connu); e.jamais = e.jamais.filter(id => connu(id) || !!FAMILLES[id])
   e.courses = e.courses.filter(c => objet(c) && typeof c.id === 'string' && c.personnes >= 1)
+  e.echanges = Object.fromEntries(Object.entries(e.echanges).map(([p, x]) => [p, objet(x) ? Object.fromEntries(Object.entries(x).filter(([, o]) => o === 'sans' || (objet(o) && connu(o.id) && typeof o.q === 'number'))) : {}]))
+  if (!/^\d\d:\d\d$/.test(e.menu.heure ?? '')) e.menu = { ...e.menu, heure: '19:30' }
   e.personnes = Math.min(12, Math.max(1, Math.round(e.personnes) || 2))
   return e
 }

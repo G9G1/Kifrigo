@@ -13,16 +13,22 @@ import type { Technique } from '../lib/techniques'
 import { Icone } from '../ui/Icones'
 import { aller, mouvementActif, retour } from '../ui/route'
 import { Emo } from '../ui/Emo'
+import { Remplacer } from '../ui/Remplacer'
+import { EnDouble } from '../ui/Restes'
+import { aNotreFacon, platANotreFacon } from '../lib/choisi'
+import { pourCombien } from '../lib/restes'
 import { useEtapes } from '../ui/etapes'
 
 export const nomEquip = (id: string) => EQUIPEMENTS.find(x => x.id === id)!.nom.toLowerCase()
 const Etiquette = ({ a }: { a: boolean }) => <span className={`flex shrink-0 items-center gap-1 whitespace-nowrap text-sm font-semibold ${a ? 'text-basilic' : 'text-alerte'}`}>{a && <Icone nom="coche" t={16} />}{a ? 'j’ai' : 'il manque'}</span>
 const titreTaille = (n: number) => n < 18 ? 'text-[clamp(46px,12vw,84px)]' : n < 30 ? 'text-[clamp(38px,9.6vw,68px)]' : 'text-[clamp(32px,8.2vw,56px)]'
 
-export function Fiche({ r }: { r: Recette }) {
-  const e = useEtat(), p = platParId(r.id)!, c = calculer(r, e.personnes), m = manquants(r, disponibles(e)), all = allergenesDe(r)
-  const avant = useRef(e.personnes)
-  const sens = e.personnes >= avant.current ? 1 : -1, [tech, setTech] = useState<Technique>(); avant.current = e.personnes
+export function Fiche({ r: origine }: { r: Recette }) {
+  const e = useEtat(), r = aNotreFacon(origine, e), p = platANotreFacon(platParId(origine.id)!, e), n = pourCombien(e, r.id), c = calculer(r, n), m = manquants(r, disponibles(e)), all = allergenesDe(r)
+  const avant = useRef(n), [change, setChange] = useState<string>(), echanges = Object.entries(e.echanges[r.id] ?? {})
+  const sens = n >= avant.current ? 1 : -1, [tech, setTech] = useState<Technique>(); avant.current = n
+  /** L'ingrédient d'origine derrière la ligne affichée. */
+  const source = (id: string) => echanges.find(([, o]) => o !== 'sans' && o.id === id)?.[0] ?? id
   const [pretes, reessayer] = useEtapes()
   const temps = r.perso ? [['Temps total', r.temps.preparation]].filter(t => t[1]) as [string, number][] : [['Préparation', r.temps.preparation], ['Cuisson', r.temps.cuisson], ['Repos', r.temps.repos]].filter(t => t[1]) as [string, number][]
   return <article>
@@ -34,7 +40,10 @@ export function Fiche({ r }: { r: Recette }) {
           <h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2>
           <div className="mt-4"><Compteur n={e.personnes} changer={n => modifier(() => ({ personnes: n }))} unite="personne" /></div>
           <div className="mt-5"><Actions p={p} /></div>
-          <ul className="mt-4 divide-y divide-trait">{c.ingredients.map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none"><Emo c={INGREDIENTS[i.id].emoji} /></span><span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}</span><Etiquette a={!m.includes(i.id)} /></li>)}</ul>
+          <EnDouble p={p} />
+          <p className="mt-6 flex items-center gap-2 text-doux"><Icone nom="echange" t={20} className="shrink-0" />Il t’en manque un ? Touche-le pour le remplacer.</p>
+          <ul className="mt-4 divide-y divide-trait">{c.ingredients.map(i => { const s = source(i.id); return <li key={i.id}><button data-ingredient={i.id} aria-label={`Remplacer ${court(s)}`} aria-haspopup="dialog" onClick={() => setChange(s)} className="flex min-h-14 w-full items-center gap-3 py-2 text-left"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none"><Emo c={INGREDIENTS[i.id].emoji} /></span><span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}{s !== i.id && <span className="block text-sm text-doux">à la place : {court(s).toLowerCase()}</span>}</span><Etiquette a={!m.includes(i.id)} /></button></li> })}
+            {echanges.filter(([, o]) => o === 'sans').map(([id]) => <li key={id}><button onClick={() => setChange(id)} className="flex min-h-14 w-full items-center gap-3 py-2 text-left text-doux"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none opacity-50"><Emo c={INGREDIENTS[id].emoji} /></span><span className="flex-1 text-[17px] line-through">{court(id)}</span><span className="text-sm font-semibold">sans</span></button></li>)}</ul>
           {c.moule && <p className="mt-5"><strong>Moule :</strong> {c.moule}.</p>}
           {c.notes.map(n => <p key={n} className="mt-2 text-doux">{n}</p>)}
           <p className="mt-5"><strong>Allergènes :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : r.perso ? 'aucun repéré' : 'aucun parmi les 14 principaux'}. <span className="text-doux">{r.perso ? 'Kifrigo ne lit que les ingrédients reconnus : en cas d’allergie, vérifie toi-même.' : 'Vérifie les étiquettes.'}</span></p>
@@ -47,6 +56,7 @@ export function Fiche({ r }: { r: Recette }) {
           <ol className="mt-5 space-y-7">{r.etapes.map((s, k) => <li key={k} className="grid grid-cols-[46px_1fr]"><span className="chiffre text-[40px] leading-[.9] text-tomate">{k + 1}</span><div><h3 className={r.perso ? 'hidden' : 'text-[21px]'}>{s.titre}{s.minuteur && <span className="ml-2 whitespace-nowrap font-sans text-sm font-semibold tracking-normal text-doux">{duree(Math.round(s.minuteur / 60 * 10) / 10)}</span>}</h3><p className="mt-1.5 text-[17px] leading-relaxed"><Phrase morceaux={composer(s.texte, c.ingredients)} ouvrir={setTech} /></p>{s.autrement && <p className="mt-2 text-doux"><strong className="text-encre">Ou {s.autrement.nom.toLowerCase()}.</strong> <Phrase morceaux={composer(s.autrement.texte, c.ingredients)} ouvrir={setTech} /></p>}</div></li>)}</ol>
           {videoDe(p) && !r.perso && <p className="mt-8 text-doux">Les quantités de la vidéo peuvent être différentes : suis celles de Kifrigo.</p>}
           {r.securite && <p className="mt-8 rounded-[20px] bg-alerte-clair p-5"><strong className="text-alerte">Sécurité.</strong> {r.securite}</p>}
+          {!r.perso && r.type !== 'gouter' && <button onClick={() => { modifier(s => ({ menu: { ...s.menu, [r.type]: r.id } })); aller('/menu') }} className="mt-3 flex w-full items-center gap-4 rounded-[20px] bg-heros p-5 text-left text-white transition-transform active:scale-[.98]"><Icone nom="menu" t={28} className="shrink-0" /><span className="flex-1"><strong className="block text-lg">En faire un menu complet</strong><span className="block text-white/85">Entrée, plat, dessert, tout prêt à la même heure</span></span><Icone nom="suivant" t={22} /></button>}
           {r.conseil && <p className="mt-3 rounded-[20px] bg-surface p-5"><strong>Bon à savoir.</strong> {r.conseil}</p>}
         </section>
       </div>
@@ -54,7 +64,8 @@ export function Fiche({ r }: { r: Recette }) {
       <MemeEsprit p={p} />
       {!r.perso && <footer className="mt-14 text-sm leading-relaxed text-doux">{r.photo && <p>{r.photo.semblable ? 'Photo d’un plat du même genre' : r.sources ? 'Photo' : 'Photo d’illustration'} : <a className="underline" target="_blank" rel="noreferrer" href={r.photo.page}>{r.photo.auteur}</a>, {r.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={r.photo.licenceUrl}>{r.photo.licence}</a>, recadrée.</p>}{r.sources ? <p className="mt-1">Proportions comparées avec : {r.sources.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}.</p> : <p className="mt-1">Recette composée par Kifrigo{r.reperes ? <>, quantités et temps comparés avec des plats du même genre : {r.reperes.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}. Ce plat précis n’a pas été testé en cuisine : goûte et ajuste.</> : ' avec des proportions de cuisine courantes. Goûte et ajuste.'}</p>}</footer>}
     </div>
-    {r.etapes.length > 0 && <div className="pointer-events-none fixed inset-x-0 bottom-[calc(var(--nav)+8px)] z-20 flex justify-center px-5 min-[1200px]:bottom-3 min-[1200px]:justify-end"><Bouton onClick={() => aller(`/cuisiner/${r.id}`)} className="pointer-events-auto !min-h-15 w-full max-w-md text-lg min-[1200px]:max-w-[300px] shadow-[0_12px_30px_-10px_rgb(30_0_0/.6)]">Cuisiner pour {e.personnes}</Bouton></div>}
+    {r.etapes.length > 0 && <div className="pointer-events-none fixed inset-x-0 bottom-[calc(var(--nav)+8px)] z-20 flex justify-center px-5 min-[1200px]:bottom-3 min-[1200px]:justify-end"><Bouton onClick={() => aller(`/cuisiner/${r.id}`)} className="pointer-events-auto !min-h-15 w-full max-w-md text-lg min-[1200px]:max-w-[300px] shadow-[0_12px_30px_-10px_rgb(30_0_0/.6)]">{n > e.personnes ? `Cuisiner pour ${n}, midi compris` : `Cuisiner pour ${n}`}</Bouton></div>}
+    <Remplacer r={origine} ligne={origine.ingredients.find(i => i.id === change)} facteur={n / r.portions} fermer={() => setChange(undefined)} />
     <Feuille titre={tech?.nom ?? ''} ouvert={!!tech} fermer={() => setTech(undefined)}>{tech && <Explication t={tech} titre={false} />}</Feuille>
   </article>
 }
@@ -99,7 +110,7 @@ function Lecteur({ p, v, direct }: { p: Plat; v: ReturnType<typeof videoDe>; dir
 export function PageVideo({ p }: { p: Plat }) {
   const e = useEtat(), m = manquants(p, disponibles(e)), all = allergenesDe(p), c = pour(p, e.personnes), avant = useRef(e.personnes)
   const sens = e.personnes >= avant.current ? 1 : -1; avant.current = e.personnes
-  const libre = p.type === 'plat' ? 'selon ton goût' : 'selon la vidéo'
+  const libre = p.type === 'plat' || p.type === 'entree' ? 'selon ton goût' : 'selon la vidéo'
   return <article>
     <Entete p={p}><p className="text-lg">La recette de <a className="font-bold underline" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/@${p.tiktok!.auteur}/video/${p.id}`}>@{p.tiktok!.auteur}</a></p></Entete>
     <div className="mx-auto max-w-[1600px] px-[var(--marge)]">

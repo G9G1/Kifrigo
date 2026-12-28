@@ -239,12 +239,16 @@ for v in lignes('fruits.txt'):
         if k: OUT.append(reperes(k, 'crumble_acide' if (f, id) == ('crumble', 'rhubarbe') else f + '-sucre' if f in ('crumble', 'clafoutis') else 'fruits-' + f if f in ('roti', 'gratin') else f, id))
         else: print('doublon ingrédient', f, id)
 # --- plats du monde
-for b in R('monde.txt').split('\n@')[1:]:
+CRU = 'Poisson cru : prends-le très frais et congèle-le d’abord 7 jours au congélateur, à cause des parasites. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
+for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:]:
     L = b.strip().split('\n'); h = L[0].split('|')
     if len(h) != 7: err.append('monde ' + L[0]); continue
     I = ings(L[1]); I2 = [list(i) for i in I]
     k = fabriquer(sl(h[0]), h[0], h[1], int(h[2]), int(h[4]), int(h[5]), I, L[2:], [], {}, {}, h[6])
     ids = [i['id'] for i in k['ingredients']]
+    if re.match('Tartare de saumon|Ceviche', h[0]): k['securite'] = CRU
+    if 'carpaccio-de-boeuf' in ids: k['securite'] = 'Viande crue : garde-la au frigo jusqu’au dernier moment et mange-la le jour même. Déconseillée aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
+    if 'saumon-fume' in ids and h[1] == 'entree': k['securite'] = 'Saumon fumé : déconseillé aux femmes enceintes et aux personnes fragiles.'
     for p in h[3].split():
         x = p if p in ids else next((i for i in ids if ING[i].get('vaut') == p), None)
         if x: k['principal'].append(x)

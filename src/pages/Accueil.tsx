@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react'
-import { INGREDIENTS, PLATS, TYPES, lienPlat, platParId, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
+import { INGREDIENTS, PLATS, TYPES, estType, lienPlat, platParId, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
 import { bascule, datesParBase, disponibles, ecarter, ecartes, jourDe, modifier, reprendrePlat, useEtat } from '../lib/etat'
 import { manquants, melanger, perime, proposables } from '../lib/filtres'
 import { nettoyer } from '../lib/semaine'
@@ -9,6 +9,8 @@ import { envieDuMoment, saisonFroide } from '../lib/saison'
 import { lignes } from '../lib/courses'
 import type { Plat, TypeRecette } from '../lib/types'
 import { Bouton, Carte, Feuille, PastilleVideo, Visuel, noms, useAvis } from '../ui/Commun'
+import { CarteRestes } from '../ui/Restes'
+import { voirType } from './Recettes'
 import { Defile } from '../ui/Defile'
 import { TECHNIQUES, type Technique } from '../lib/techniques'
 import { Explication } from '../ui/Technique'
@@ -28,6 +30,8 @@ const memoire = { type: MOMENT.type, i: 0 }
 /** Photos et vidéos alternées, pour qu'on ne voie pas deux affiches de suite tant qu'il reste des photos. */
 function alterner(l: Plat[]) { const a = l.filter(p => p.recette), b = l.filter(p => !p.recette), r: Plat[] = []; while (a.length || b.length) { if (a.length) r.push(a.shift()!); if (b.length) r.push(b.shift()!) } return r }
 
+/** Les vraies entrées d'abord, puis une sur deux avec les veloutés et salades. */
+function melerEntrees(l: Plat[], t: TypeRecette) { const a = l.filter(p => p.type === t), b = l.filter(p => p.type !== t), r: Plat[] = []; while (a.length || b.length) { r.push(...a.splice(0, 2), ...b.splice(0, 1)) } return r }
 const jolis = (a: { p: Plat }, b: { p: Plat }) => Number(bellePhoto(b.p)) - Number(bellePhoto(a.p))
 export function Accueil() {
   const e = useEtat(), [tech, setTech] = useState<Technique>()
@@ -39,16 +43,18 @@ export function Accueil() {
   const vite = ok.map(p => ({ p, d: perime(p, dates) })).filter(x => x.d.length).sort((a, b) => b.d.length - a.d.length || Number(bellePhoto(b.p)) - Number(bellePhoto(a.p))).slice(0, 12)
   const faisables = mq.filter(x => !x.m.length).sort(jolis).slice(0, 16)
   const presque = mq.filter(x => x.m.length > 0 && x.m.length <= 2).sort((a, b) => a.m.length - b.m.length || jolis(a, b)).slice(0, 16)
-  const de = (t: TypeRecette, n = 14) => alterner(beaux.filter(p => p.type === t)).slice(0, n)
+  const de = (t: TypeRecette, n = 14) => melerEntrees(alterner(beaux.filter(p => estType(p, t))), t).slice(0, n)
   const soirs = Object.keys(nettoyer(e.semaine)).length
   const surprise = () => { const l = beaux.filter(p => p.type === memoire.type && p.recette); if (l.length) aller(lienPlat(l[Math.floor(Math.random() * l.length)])) }
   const express = useMemo(() => beaux.filter(p => p.type === 'plat' && p.recette && tempsTotal(p.recette) <= 30).slice(0, 16), [beaux]), saison = useMemo(() => alterner(beaux.filter(p => p.type === 'plat' && envieDuMoment(p.nom))).slice(0, 18), [beaux])
   const cePlat = platParId(nettoyer(e.semaine)[jourDe()] ?? ''), acheter = useMemo(() => e.courses.length || e.ajouts.length ? lignes(e).filter(l => !l.deja && !l.pris).length : 0, [e])
+  const nbMenu = (['entree', 'plat', 'dessert'] as const).filter(r => e.menu[r] && platParId(e.menu[r]!)).length
   const aimes = ok.filter(p => e.aimes.includes(p.id))
   return <>
     <Vedette ok={beaux} />
     <div className="space-y-14 pt-10 min-[900px]:space-y-20 min-[900px]:pt-16">
       <section className="px-[var(--marge)]">
+        <CarteRestes />
         {cePlat && <div className="mb-3 flex items-stretch gap-4 rounded-[28px] bg-menthe p-3 text-[#12211b] min-[900px]:p-5">
           <button onClick={() => aller(lienPlat(cePlat))} aria-label={`Ouvrir ${cePlat.nom}`} className="relative w-[112px] shrink-0 overflow-hidden rounded-[20px] min-[900px]:w-[200px]"><Visuel p={cePlat} className="absolute inset-0 h-full w-full" /></button>
           <div className="min-w-0 flex-1 py-1"><p className="font-semibold">Prévu ce soir{cePlat.recette && tempsTotal(cePlat.recette) > 0 && `, ${environ(tempsTotal(cePlat.recette))}`}</p><h2 className="mt-1 text-[25px] !leading-none min-[900px]:text-5xl">{cePlat.nom}</h2>
@@ -58,7 +64,7 @@ export function Accueil() {
           <span className="min-w-0 flex-1"><span className="block font-titre text-[28px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-5xl">{stocke ? 'Il reste quoi chez vous ?' : 'Dis-moi ce que tu as'}</span><span className="mt-2 block">{stocke ? `${Object.keys(e.stock).length} aliments notés. Touche pour les mettre à jour.` : 'Touche tes aliments, je te montre ce que vous pouvez cuisiner tout de suite.'}</span></span>
           <span className="flex shrink-0 text-[34px] leading-none min-[900px]:text-6xl" aria-hidden="true">{(stocke ? Object.keys(e.stock).slice(0, 3).map(i => INGREDIENTS[i].emoji) : ['🥚', '🥔', '🧀']).map((x, i) => <span key={i} className="flotte -ml-2" style={{ animationDelay: `${-i * 1.4}s` }}><Emo c={x} /></span>)}</span>
         </button>
-        <div className="mt-3 grid grid-cols-2 gap-3">{([['de', 'Surprends-moi', 'Un plat au hasard, pour vous', surprise], ['semaine', 'La semaine', soirs ? `${soirs} dîner${soirs > 1 ? 's' : ''} prévu${soirs > 1 ? 's' : ''}` : '7 dîners, une seule liste', () => aller('/semaine')]] as [string, string, string, () => void][]).map(([i, t, d, f]) => <button key={t} onClick={f} className="group flex flex-col items-start gap-3 rounded-[28px] bg-surface p-4 text-left transition-transform active:scale-[.97] min-[900px]:flex-row min-[900px]:items-center min-[900px]:p-6"><span className="grid size-13 place-items-center rounded-full bg-menthe text-[#12211b] transition-transform duration-300 group-hover:rotate-12"><Icone nom={i} t={26} /></span><span><span className="block font-titre text-[21px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-3xl">{t}</span><span className="mt-1.5 block text-sm text-doux">{d}</span></span></button>)}</div>
+        <div className="mt-3 grid grid-cols-2 gap-3 min-[900px]:grid-cols-3">{([['de', 'Surprends-moi', 'Un plat au hasard, pour vous', surprise], ['semaine', 'La semaine', soirs ? `${soirs} dîner${soirs > 1 ? 's' : ''} prévu${soirs > 1 ? 's' : ''}` : '7 dîners, une seule liste', () => aller('/semaine')], ['menu', 'Un menu complet', nbMenu ? `${nbMenu} choisi${nbMenu > 1 ? 's' : ''} sur 3, on continue ?` : 'Entrée, plat, dessert, prêts à l’heure', () => aller('/menu')]] as [string, string, string, () => void][]).map(([i, t, d, f]) => <button key={t} onClick={f} className="group last:col-span-2 last:flex-row last:items-center min-[900px]:last:col-span-1 flex flex-col items-start gap-3 rounded-[28px] bg-surface p-4 text-left transition-transform active:scale-[.97] min-[900px]:flex-row min-[900px]:items-center min-[900px]:p-6"><span className="grid size-13 place-items-center rounded-full bg-menthe text-[#12211b] transition-transform duration-300 group-hover:rotate-12"><Icone nom={i} t={26} /></span><span><span className="block font-titre text-[21px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-3xl">{t}</span><span className="mt-1.5 block text-sm text-doux">{d}</span></span></button>)}</div>
       </section>
       {vite.length > 0 && <Rangee titre="À utiliser vite">{vite.map(({ p, d }) => <Haute key={p.id} p={p} detail={`${noms(d)} : ${textePeremption(dates[d[0]])}`} />)}</Rangee>}
       {stocke && faisables.length > 0 && <Rangee titre="Vous avez tout pour" vers="/recettes/stock">{faisables.map(({ p }) => <Haute key={p.id} p={p} detail="Tout est là" bon />)}</Rangee>}
@@ -66,7 +72,8 @@ export function Accueil() {
       {aimes.length > 0 && <Rangee titre="Vos favoris" vers="/aimes" sens={-1}>{aimes.slice(0, 16).map(p => <Haute key={p.id} p={p} />)}</Rangee>}
       <Rangee titre="Prêt en 30 minutes" sens={-1}>{express.map(p => <Haute key={p.id} p={p} />)}</Rangee>
       <Rangee titre={saisonFroide() ? 'Des plats qui tiennent chaud' : 'Du frais et du grillé'}>{saison.map(p => <Haute key={p.id} p={p} />)}</Rangee>
-      <Rangee titre="Une envie de sucré" sens={-1}>{de('dessert', 16).map(p => <Assiette key={p.id} p={p} />)}</Rangee>
+      <Rangee titre="Pour commencer" tout={() => voirType('entree')}>{de('entree', 16).map(p => <Assiette key={p.id} p={p} />)}</Rangee>
+      <Rangee titre="Une envie de sucré" tout={() => voirType('dessert')} sens={-1}>{de('dessert', 16).map(p => <Assiette key={p.id} p={p} />)}</Rangee>
       <Rangee titre="Pour le goûter">{de('gouter', 16).map(p => <Haute key={p.id} p={p} large />)}</Rangee>
       <Rangee titre="Les gestes à connaître" sens={-1}>{TECHNIQUES.map(t => <button key={t.id} onClick={() => setTech(t)} className="w-[230px] shrink-0 rounded-[26px] bg-surface p-3 text-left"><span className="block h-[130px] rounded-[18px] bg-menthe p-2"><Scene scene={t.scene} e={t.aliments} /></span><span className="mt-3 block min-h-[2.2em] px-1 font-titre text-[18px] font-bold leading-[1.1] [font-stretch:84%]">{t.nom}</span></button>)}</Rangee>
       <section className="px-[var(--marge)] pb-6"><Bouton className="w-full min-[600px]:w-auto" onClick={() => aller('/recettes')}>Chercher dans toutes les recettes</Bouton></section>
@@ -81,9 +88,9 @@ function Assiette({ p }: { p: Plat }) {
     <div ref={ref} className="relative aspect-square overflow-hidden rounded-full"><Visuel p={p} className="absolute inset-0 h-full w-full" /></div>
     <span className="mt-3 block font-titre text-[17px] font-bold leading-[1.08] [font-stretch:84%]">{p.nom}</span></a>
 }
-function Rangee({ titre, vers, sens = 1, children }: { titre: string; vers?: string; sens?: number; children: ReactNode[] }) {
+function Rangee({ titre, vers, tout = vers ? () => aller(vers) : undefined, sens = 1, children }: { titre: string; vers?: string; tout?: () => void; sens?: number; children: ReactNode[] }) {
   return <section>
-    <div className="mb-4 flex items-end justify-between gap-3 px-[var(--marge)]"><h2 className="text-[30px] min-[900px]:text-5xl">{titre}</h2>{vers && <button onClick={() => aller(vers)} className="min-h-11 shrink-0 font-semibold underline decoration-2 underline-offset-4">Tout voir</button>}</div>
+    <div className="mb-4 flex items-end justify-between gap-3 px-[var(--marge)]"><h2 className="text-[30px] min-[900px]:text-5xl">{titre}</h2>{tout && <button onClick={tout} className="min-h-11 shrink-0 font-semibold underline decoration-2 underline-offset-4">Tout voir</button>}</div>
     <Defile label={titre} vitesse={22 * sens}>{children}</Defile></section>
 }
 
@@ -96,7 +103,7 @@ function Vedette({ ok }: { ok: Plat[] }) {
   const e = useEtat(), avis = useAvis()
   const [type, setType] = useState<TypeRecette>(memoire.type), [i, setI] = useState(memoire.i), [sens, setSens] = useState('suite'), [arret, setArret] = useState(false), [coeur, setCoeur] = useState(0)
   const [visible, setVisible] = useState(true), [tire, setTire] = useState(false)
-  const file = useMemo(() => { const vues = new Set<string>(); return ok.filter(p => p.type === type && p.photo?.vedette && !vues.has(p.photo.page) && vues.add(p.photo.page)) }, [ok, type])
+  const file = useMemo(() => { const vues = new Set<string>(); return ok.filter(p => estType(p, type) && p.photo?.vedette && !vues.has(p.photo.page) && vues.add(p.photo.page)) }, [ok, type])
   const p = file[i % Math.max(1, file.length)], ref = useRef<HTMLElement>(null), img = useRef<HTMLDivElement>(null)
   const aime = !!p && e.aimes.includes(p.id), auto = e.mouvement && mouvementActif()
   const marche = auto && !arret && visible && !tire && !coeur
@@ -123,7 +130,7 @@ function Vedette({ ok }: { ok: Plat[] }) {
         </motion.div>}
       </AnimatePresence>
       <header className="absolute inset-x-0 top-0 z-10 pt-[calc(14px+env(safe-area-inset-top))]"><div className="mx-auto flex max-w-[1500px] items-center px-[var(--marge)] justify-between gap-2">
-        <div role="group" aria-label="Type de plat" className="flex rounded-full bg-black/40 p-1">{Object.entries(TYPES).map(([k, t]) => <button key={k} aria-pressed={type === k} onClick={() => { memoire.type = k as TypeRecette; setType(k as TypeRecette); va(0) }} className="relative min-h-11 rounded-full px-3.5 font-semibold">{type === k && <motion.span layoutId="type" className="absolute inset-0 rounded-full bg-white" transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}<span className={`relative ${type === k ? 'text-[#12211b]' : ''}`}>{k === MOMENT.type ? MOMENT.mots : t}</span></button>)}</div>
+        <div role="group" aria-label="Type de plat" className="onglets-type flex min-w-0 rounded-full bg-black/40 p-1">{Object.entries(TYPES).map(([k, t]) => <button key={k} aria-pressed={type === k} onClick={() => { memoire.type = k as TypeRecette; setType(k as TypeRecette); va(0) }} className="relative min-h-11 whitespace-nowrap rounded-full px-3.5 font-semibold max-[430px]:px-2.5 max-[430px]:text-[14.5px] max-[350px]:px-2 max-[350px]:text-[13px]">{type === k && <motion.span layoutId="type" className="absolute inset-0 rounded-full bg-white" transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}<span className={`relative ${type === k ? 'text-[#12211b]' : ''}`}>{k === MOMENT.type ? MOMENT.mots : t}</span></button>)}</div>
         {auto && file.length > 1 && <button aria-label={arret ? 'Relancer le défilement' : 'Arrêter le défilement'} onClick={() => setArret(!arret)} className="grid size-12 place-items-center rounded-full bg-black/40"><Icone nom={arret ? 'lecture' : 'pause'} t={20} /></button>}
       </div></header>
       {p ? <div className="absolute inset-x-0 bottom-[calc(54px+env(safe-area-inset-bottom))] z-10 min-[900px]:bottom-[76px]"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
@@ -132,7 +139,7 @@ function Vedette({ ok }: { ok: Plat[] }) {
           <button onClick={non} className="inline-flex min-h-14 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-black/40 px-4 font-semibold transition-transform active:scale-90"><Icone nom="croix" t={20} />Non<span className="-ml-1.5 max-[359px]:hidden">, pas ça</span></button>
           <button onClick={oui} aria-pressed={aime} aria-label={aime ? 'Retirer des favoris' : 'J’aime, mettre en favori'} className={`relative grid size-14 shrink-0 place-items-center rounded-full transition-transform active:scale-90 ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/40'}`}><Icone nom="coeur" t={26} plein={aime} />
             {auto && coeur > 0 && [...Array(9)].map((_, k) => <motion.span key={k} aria-hidden="true" className="absolute text-[#ff5a43]" initial={{ x: 0, y: 0, scale: .4, opacity: 1 }} animate={{ x: Math.cos(k * 2.4) * (50 + k * 9), y: -60 - k * 22, scale: [0.4, 1.4, .9], rotate: (k % 2 ? 1 : -1) * 30, opacity: [1, 1, 0] }} transition={{ duration: .75, ease: 'easeOut', delay: k * .015 }}><Icone nom="coeur" t={26} plein /></motion.span>)}</button>
-          <button onClick={ouvrir} className="min-h-14 min-w-0 flex-1 whitespace-nowrap rounded-full bg-white px-3 font-bold text-[#12211b] transition-transform active:scale-95">{p.recette ? 'Voir la recette' : 'Voir la vidéo'}</button>
+          <button onClick={ouvrir} className="min-h-14 min-w-0 flex-1 whitespace-nowrap rounded-full bg-white px-3 font-bold max-[350px]:px-1 max-[350px]:text-[14px] text-[#12211b] transition-transform active:scale-95">{p.recette ? 'Voir la recette' : 'Voir la vidéo'}</button>
         </div></div></div>
         : <div className="absolute inset-0 grid place-content-center justify-items-start gap-5 px-[var(--marge)]"><h1 className="text-5xl">Plus rien à proposer ici</h1><p className="max-w-md text-lg">Tu as écarté tous ces plats pour aujourd’hui, ou tes réglages les cachent.</p><button onClick={() => aller('/reglages')} className="min-h-14 rounded-full bg-white px-6 font-bold text-[#12211b]">Revoir les réglages</button></div>}
     </section>

@@ -63,7 +63,7 @@ export function compter(liste: Plat[], quoi: 'principal' | 'ingredients') {
 /** Les façons de cuisiner, pour s'y retrouver quand un aliment donne des dizaines de plats. */
 /** Façons réservées au sucré : pas de « Frais et crémeux » pour une carbonara à la crème. */
 export const SUCREES = new Set(['Tartes et crumbles', 'Gâteaux', 'Crêpes et pains perdus', 'Frais et crémeux', 'À boire', 'Fruits cuits'])
-export const estFacon = (nom: string, r: RegExp, p: Plat) => (p.type === 'plat') !== SUCREES.has(nom) && r.test(p.nom)
+export const estFacon = (nom: string, r: RegExp, p: Plat) => (p.type === 'plat' || p.type === 'entree') !== SUCREES.has(nom) && r.test(p.nom)
 export const FACONS: [string, RegExp][] = [
   ['Soupes', /velouté|soupe|minestrone|harira|gaspacho|ramen|pho /i], ['Gratins', /gratin|parmentier|lasagne|tartiflette|cannelloni|moussaka/i], ['Pâtes', /pâtes|spaghetti|lasagne|linguine|penne|tagliatelle|carbonara|coquillettes|gnocchi|cannelloni|mac and/i],
   ['Riz', /\briz\b|risotto|paella|biryani|jambalaya|bibimbap|bowl/i], ['Currys et dahls', /curry|dahl|tikka|masala|colombo|massaman|keema|indienne/i], ['Quiches, tartes, cakes salés', /quiche|tarte fine|cake salé|cake au thon|crumble salé|clafoutis salé|flan de|flammekueche/i], ['Pizzas', /pizza/i],

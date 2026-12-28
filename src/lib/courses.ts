@@ -1,5 +1,6 @@
-import { INGREDIENTS, RAYONS, platParId, baseDe, court } from './donnees'
+import { INGREDIENTS, RAYONS, baseDe, court } from './donnees'
 import { disponibles, type Etat } from './etat'
+import { platChoisi } from './choisi'
 import { pour } from './portions'
 import { quantite } from './quantites'
 import type { Plat, Unite } from './types'
@@ -11,7 +12,7 @@ const seau = (q: number, u: Unite): [number, Unite] => u === 'cc' ? [q / 3, 'cs'
 export function lignes(e: Etat): LigneCourse[] {
   const dispo = disponibles(e), m = new Map<string, { q: Map<Unite, number>; pour: string[]; flou: boolean }>()
   for (const { id, personnes } of e.courses) {
-    const p = platParId(id)
+    const p = platChoisi(id, e)
     if (!p) continue
     const c = pour(p, personnes), avec: { id: string; q?: number; u?: Unite }[] = [...c.ingredients, ...c.libres.map(id => ({ id }))]
     for (const i of avec) {

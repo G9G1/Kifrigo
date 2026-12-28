@@ -21,7 +21,7 @@ const vus = new Set(), photos = new Set()
 for (const r of [...recettes, ...plats]) {
   const compose = composes.has(r.id)
   if (vus.has(r.id)) err(r, 'identifiant en double'); vus.add(r.id)
-  if (!['plat','dessert','gouter'].includes(r.type)) err(r, 'type inconnu')
+  if (!['entree','plat','dessert','gouter'].includes(r.type)) err(r, 'type inconnu')
   if (!compose && !/^#[0-9a-f]{6}$/.test(r.teinte ?? '')) err(r, 'teinte absente')
   if (!(r.portions > 0)) err(r, 'portions absentes')
   const ids = r.ingredients.map(i => i.id)

@@ -1,6 +1,7 @@
 import { PLATS, baseDe, bellePhoto, sansViande, tempsTotal } from './donnees'
 import { datesParBase, disponibles, ecartes, jourDe, type Etat } from './etat'
 import { manquants, perime, proposables } from './filtres'
+import { estDouble, nettoyerDoubles, pourCombien } from './restes'
 import { deSaison } from './saison'
 import type { Plat } from './types'
 
@@ -29,4 +30,19 @@ export function remplir(e: Etat, hasard = Math.random): Etat['semaine'] {
   let s = nettoyer(e.semaine)
   for (const j of sept()) if (!s[j.cle]) { const p = choisirPour(e, j, s, hasard); if (p) s = { ...s, [j.cle]: p.id } }
   return s
+}
+/** Prévoit ou enlève un dîner ; le double de l'ancien plat part avec lui. */
+export function prevoir(e: Pick<Etat, 'semaine' | 'doubles'>, cle: string, id?: string): Pick<Etat, 'semaine' | 'doubles'> {
+  const semaine = nettoyer(e.semaine), doubles = nettoyerDoubles(e.doubles)
+  if (id) semaine[cle] = id; else delete semaine[cle]
+  if (doubles[cle] && doubles[cle] !== id) delete doubles[cle]
+  return { semaine, doubles }
+}
+/** Double ou non un plat, le soir où il est prévu, sinon ce soir. La liste de courses suit. */
+export function mettreDouble(e: Etat, id: string, cle?: string): Partial<Etat> {
+  const doubles = nettoyerDoubles(e.doubles), oui = cle ? doubles[cle] === id : estDouble(e, id)
+  if (oui) { for (const [j, x] of Object.entries(doubles)) if (x === id && j >= jourDe() && (!cle || j === cle)) delete doubles[j] }
+  else doubles[cle ?? Object.entries(nettoyer(e.semaine)).find(([, x]) => x === id)?.[0] ?? jourDe()] = id
+  const avant = pourCombien(e, id), n = pourCombien({ doubles, personnes: e.personnes }, id)
+  return { doubles, courses: e.courses.map(c => c.id === id && c.personnes === avant ? { ...c, personnes: n } : c) }
 }

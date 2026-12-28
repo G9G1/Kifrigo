@@ -4,7 +4,8 @@ import { INGREDIENTS, court, lienPlat, platParId, tempsTotal, tresGrande } from 
 import { bascule, modifier, useEtat } from '../lib/etat'
 import { copier, texteIngredients } from '../lib/courses'
 import { environ } from '../lib/quantites'
-import { nettoyer, sept } from '../lib/semaine'
+import { pourCombien } from '../lib/restes'
+import { nettoyer, prevoir, sept } from '../lib/semaine'
 import type { Plat, Recette } from '../lib/types'
 import { aller } from './route'
 import { Icone } from './Icones'
@@ -34,7 +35,7 @@ export function CoeurBouton({ id, nom, className = '' }: { id: string; nom: stri
   return <motion.button whileTap={{ scale: .8 }} aria-pressed={aime} aria-label={aime ? `Retirer ${nom} des favoris` : `Mettre ${nom} en favori`} onClick={e => { e.stopPropagation(); modifier(s => ({ aimes: bascule(s.aimes, id) })) }} className={`grid size-11 place-items-center rounded-full ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/45 text-white'} ${className}`}>
     <motion.span key={String(aime)} initial={aime ? { scale: .3, rotate: -25 } : false} animate={{ scale: 1, rotate: 0 }} transition={{ type: 'spring', stiffness: 520, damping: 14 }}><Icone nom="coeur" t={22} plein={aime} /></motion.span></motion.button>
 }
-export const basculerCourse = (id: string) => modifier(s => ({ courses: s.courses.some(c => c.id === id) ? s.courses.filter(c => c.id !== id) : [...s.courses, { id, personnes: s.personnes }] }))
+export const basculerCourse = (id: string) => modifier(s => ({ courses: s.courses.some(c => c.id === id) ? s.courses.filter(c => c.id !== id) : [...s.courses, { id, personnes: pourCombien(s, id) }] }))
 function PanierBouton({ p }: { p: Plat }) {
   const a = useEtat().courses.some(c => c.id === p.id)
   return <motion.button whileTap={{ scale: .8 }} aria-pressed={a} aria-label={a ? `Enlever ${p.nom} des courses` : `Mettre ${p.nom} dans les courses`} onClick={() => basculerCourse(p.id)} className={`absolute left-2 top-2 grid size-11 place-items-center rounded-full ${a ? 'bg-menthe text-[#12211b]' : 'bg-black/45 text-white'}`}><Icone nom={a ? 'coche' : 'panier'} t={22} /></motion.button>
@@ -43,11 +44,11 @@ function PanierBouton({ p }: { p: Plat }) {
 export function Actions({ p }: { p: Plat }) {
   const e = useEtat(), avis = useAvis(), dans = e.courses.some(c => c.id === p.id), [jour, setJour] = useState(false), jours = sept(), s = nettoyer(e.semaine, jours), prevu = jours.find(j => s[j.cle] === p.id)
   const b = 'flex min-h-[74px] flex-col items-center justify-center gap-1.5 rounded-[20px] px-1 text-center text-[13.5px] font-semibold leading-tight transition active:scale-95'
-  const mettre = (cle: string, nom: string) => { const avant = e.semaine, enlever = s[cle] === p.id; modifier(x => { const y = nettoyer(x.semaine, jours); if (enlever) delete y[cle]; else y[cle] = p.id; return { semaine: y } }); setJour(false); avis(enlever ? 'Enlevé de la semaine' : `Prévu : ${nom.toLowerCase()}`, () => modifier(() => ({ semaine: avant }))) }
+  const mettre = (cle: string, nom: string) => { const avant = e.semaine, enlever = s[cle] === p.id; const d = e.doubles; modifier(x => prevoir(x, cle, enlever ? undefined : p.id)); setJour(false); avis(enlever ? 'Enlevé de la semaine' : `Prévu : ${nom.toLowerCase()}`, () => modifier(() => ({ semaine: avant, doubles: d }))) }
   return <div className="grid grid-cols-4 gap-2 min-[500px]:max-w-lg">
     <button aria-pressed={dans} onClick={() => { basculerCourse(p.id); if (!dans) avis('Ajouté aux courses', () => modifier(s => ({ courses: s.courses.filter(c => c.id !== p.id) }))) }} className={`${b} ${dans ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><Icone nom={dans ? 'coche' : 'panier'} t={25} />{dans ? 'Dans la liste' : 'Courses'}</button>
     <button aria-pressed={!!prevu} onClick={() => setJour(true)} className={`${b} ${prevu ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><Icone nom="semaine" t={25} />{prevu ? prevu.nom : 'Prévoir'}</button>
-    <button onClick={async () => avis(await copier(texteIngredients(p, e.personnes)) ? 'Ingrédients copiés' : 'La copie n’a pas marché')} className={`${b} bg-surface`}><Icone nom="copier" t={25} />Copier</button>
+    <button onClick={async () => avis(await copier(texteIngredients(p, pourCombien(e, p.id))) ? 'Ingrédients copiés' : 'La copie n’a pas marché')} className={`${b} bg-surface`}><Icone nom="copier" t={25} />Copier</button>
     <button onClick={async () => { const perso = p.recette?.perso, url = `${location.origin}${location.pathname}#${lienPlat(p)}`, texte = perso ? texteIngredients(p, e.personnes) + '\n\n' + p.recette!.etapes.map((x, k) => `${k + 1}. ${x.texte}`).join('\n') : p.nom; try { if (navigator.share) { await navigator.share(perso ? { title: p.nom, text: texte } : { title: p.nom, text: p.nom, url }); return } } catch (x) { if ((x as Error).name === 'AbortError') return } avis(await copier(perso ? texte : url) ? perso ? 'Recette copiée' : 'Lien copié' : 'La copie n’a pas marché') }} className={`${b} bg-surface`}><Icone nom="partage" t={25} />Partager</button>
     <Feuille titre="Quel soir ?" ouvert={jour} fermer={() => setJour(false)}><ul className="space-y-2">{jours.map(j => { const q = s[j.cle] ? platParId(s[j.cle]) : undefined, ici = q?.id === p.id; return <li key={j.cle}><button aria-pressed={ici} onClick={() => mettre(j.cle, j.nom)} className={`flex min-h-16 w-full items-center gap-3 rounded-[20px] px-5 py-2 text-left ${ici ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><span className="flex-1"><strong className="text-lg">{j.nom}</strong><span className="ml-2 text-doux">{j.date}</span><span className="block text-sm text-doux">{ici ? 'Touche pour l’enlever' : q ? `Remplace : ${q.nom}` : 'Rien de prévu'}</span></span><Icone nom={ici ? 'coche' : 'plus'} /></button></li> })}</ul></Feuille>
   </div>

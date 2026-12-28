@@ -1,12 +1,14 @@
 export type Unite = 'g' | 'ml' | 'piece' | 'cs' | 'cc' | 'pincee'
 export type Geste = 'couper' | 'melanger' | 'bouillir' | 'poele' | 'four' | 'repos'
 export type Equipement = 'plaques' | 'four' | 'micro-ondes' | 'airfryer' | 'batteur' | 'robot-patissier' | 'robot-multifonction' | 'mixeur-plongeant' | 'blender' | 'balance'
-export type TypeRecette = 'plat' | 'dessert' | 'gouter'
+export type TypeRecette = 'entree' | 'plat' | 'dessert' | 'gouter'
 export interface Ingredient { nom: string; pluriel: string; court?: string; emoji: string; rayon: string; allergenes: string[]; synonymes: string[]; viande?: boolean; vaut?: string; porc?: boolean }
 export interface Famille { nom: string; emoji: string; rayon: string; membres: string[] }
 export interface LigneIngredient { id: string; q: number; u: Unite }
 export interface Vignette { scene: string; mot: string; aliments: string[] }
-export interface Etape { titre: string; geste: Geste; scenes: Vignette[]; texte: string; minuteur?: number; nomMinuteur?: string; four?: number; astuces?: Partial<Record<Equipement, string>>; methode?: string; autrement?: { nom: string; texte: string; scenes: Vignette[]; minuteur?: number; nomMinuteur?: string } }
+export interface Etape { titre: string; geste: Geste; scenes: Vignette[]; texte: string; minuteur?: number; nomMinuteur?: string; four?: number; astuces?: Partial<Record<Equipement, string>>; methode?: string; 
+  /** Dans un menu : quantités, plat et heure propres à cette étape. */ ings?: LigneIngredient[]; plat?: string; role?: string; heure?: string; moule?: string; prevu?: number
+  autrement?: { nom: string; texte: string; scenes: Vignette[]; minuteur?: number; nomMinuteur?: string } }
 export interface Recette {
   id: string; nom: string; teinte: string; principal: string[]; type: TypeRecette; portions: number
   temps: { preparation: number; cuisson: number; repos: number }
@@ -30,6 +32,6 @@ export interface PhotoCreditee { petite: string; grande: string; immense: string
 /** Recette d'un créateur : la vidéo donne les quantités et les gestes. */
 export interface Video { id: string; nom: string; type: TypeRecette; auteur: string; principal: string[]; ingredients: string[] }
 /** Ce que l'app propose, recette écrite ou vidéo. */
-export interface Plat { id: string; nom: string; type: TypeRecette; teinte: string; principal: string[]; ingredients: { id: string }[]; equipement: Equipement[][]; photo?: PhotoCreditee; recette?: Recette; video?: QuantitesVideo; tiktok?: { auteur: string; id: string } }
+export interface Plat { id: string; nom: string; type: TypeRecette; teinte: string; principal: string[]; ingredients: { id: string }[]; equipement: Equipement[][]; /** Un plat léger qui se sert aussi en entrée. */ entree?: boolean; photo?: PhotoCreditee; recette?: Recette; video?: QuantitesVideo; tiktok?: { auteur: string; id: string } }
 /** Quantités relevées dans la description du créateur. */
 export interface QuantitesVideo { portions: number; estime?: boolean; rendement?: string; ingredients: LigneIngredient[] }

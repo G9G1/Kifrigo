@@ -17,7 +17,7 @@ export function BarreMinuteurs({ decalage, sauf }: { decalage: string; sauf?: st
           {montres.map(m => (
             <motion.div key={m.id} initial={{ height: 0 }} animate={{ height: 'auto' }} exit={{ height: 0 }} className={`overflow-hidden ${m.sonne ? 'sonne' : ''}`}>
               <div className="flex items-center gap-2 py-2 pl-4 pr-2" role={m.sonne ? 'alert' : undefined}>
-                <button className="min-w-0 flex-1 text-left" onClick={() => aller(`/cuisiner/${m.recette}`)}>
+                <button className="min-w-0 flex-1 text-left" onClick={() => aller(`/cuisiner/${m.recette}/${parseInt(m.id.slice(m.recette.length + 1)) || 0}`)}>
                   <span className="block truncate text-sm">{m.sonne ? 'C’est prêt : ' : ''}{m.nom}</span>
                   <span className="block chiffre text-2xl tabular-nums leading-tight" data-minuteur={m.nom}>{horloge(resteDe(m))}{enPause(m) && <span className="ml-2 text-sm font-medium">en pause</span>}</span>
                 </button>

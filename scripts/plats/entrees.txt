@@ -1,0 +1,107 @@
+# @nom|type|parts|principal|préparation|difficulté|anglais — de vraies entrées, pour 4
+@Poireaux vinaigrette|entree|4|poireaux|10|1|leeks vinaigrette
+poireaux 800 g, moutarde 1 cs, vinaigre-de-vin 2 cs, huile-olive 4 cs, echalotes 1 piece
+Cuis les poireaux > couper:Coupe / bouillir:Fais cuire > bouillir 15 Poireaux > Fends {poireaux}, lave-les bien et cuis-les dans l’eau bouillante salée jusqu’à ce qu’un couteau entre sans effort. Égoutte-les longtemps.
+Fais la vinaigrette > fouetter:Fouette / verser:Verse > melanger > Fouette {moutarde}, {vinaigre-de-vin}, {huile-olive}, {echalotes} hachée et ~. Verse sur les poireaux tièdes.
+@Céleri rémoulade|entree|4|celeri-rave|15|1|celeriac remoulade
+celeri-rave 500 g, mayonnaise 5 cs, moutarde 1 cs, jus-de-citron 2 cs, persil 1 cs
+Râpe le céleri > eplucher:Épluche / couper:Râpe > couper > Épluche {celeri-rave} et râpe-le. Arrose aussitôt de {jus-de-citron} pour qu’il reste blanc.
+Assaisonne > melanger:Mélange / frigo:Au frais > repos 30 Au frais > Mélange avec {mayonnaise}, {moutarde}, {persil} et ~. Laisse au frigo : il s’attendrit.
+@Asperges vinaigrette et œuf mimosa|entree|4|asperges oeuf|15|1|asparagus vinaigrette egg
+asperges 800 g, oeuf 2 piece, moutarde 1 cc, vinaigre-de-vin 2 cs, huile-olive 4 cs, ciboulette 2 cs
+Cuis les œufs > bouillir:Fais cuire / refroidir:Refroidis > bouillir 10 Œufs durs > Cuis {oeuf} dans l’eau bouillante, puis passe-les sous l’eau froide et écale-les.
+Cuis les asperges > couper:Coupe le bout / bouillir:Fais cuire > bouillir 8 Asperges > Coupe le bout dur de {asperges}, épluche-les si elles sont blanches et cuis-les dans l’eau bouillante salée. Égoutte.
+Dresse > fouetter:Fouette / parsemer:Parsème > melanger > Fouette {moutarde}, {vinaigre-de-vin}, {huile-olive} et ~. Verse sur les asperges, râpe les œufs par-dessus et parsème de {ciboulette}.
+@Tomates mozzarella basilic|entree|4|tomate mozzarella|10|1|caprese salad
+tomate 600 g, mozzarella 250 g, basilic 3 cs, huile-olive 3 cs, vinaigre-balsamique 1 cs
+Coupe et dresse > couper:Coupe / parsemer:Parsème > couper > Coupe {tomate} et {mozzarella} en tranches et alterne-les sur un plat. Ajoute {basilic}.
+Assaisonne > verserplat:Arrose / servir:Sers > melanger > Arrose de {huile-olive} et {vinaigre-balsamique}, puis ajoute ~ juste avant de servir.
+@Melon et jambon cru|entree|4|melon jambon-cru|10|1|prosciutto melon
+melon 1000 g, jambon-cru 8 piece, menthe 1 cs, poivre 1 pincee
+Prépare le melon > couper:Coupe > couper > Coupe {melon} en deux, retire les graines, puis détaille-le en tranches et enlève la peau.
+Dresse > parsemer:Parsème / servir:Sers > melanger > Enroule {jambon-cru} autour, ajoute {menthe} et {poivre}. Sers bien frais.
+@Avocats aux crevettes|entree|4|avocats crevettes|15|1|avocado shrimp
+avocats 2 piece, crevettes 200 g, mayonnaise 3 cs, ketchup 1 cc, jus-de-citron 1 cs, ciboulette 1 cs
+Cuis les crevettes > poele:Saisis / refroidir:Laisse refroidir > poele 5 Crevettes > Décortique {crevettes} et saisis-les à la poêle jusqu’à ce qu’elles soient opaques. Laisse refroidir.
+Garnis > couper:Coupe / parsemer:Garnis > melanger > Mélange {mayonnaise}, {ketchup}, la moitié de {jus-de-citron} et ~, puis ajoute les crevettes. Coupe {avocats} en deux, arrose-les du reste de citron, remplis-les et parsème de {ciboulette}.
+@Concombre à la crème|entree|4|concombre|10|1|cucumber cream salad
+concombre 600 g, creme-fraiche-epaisse 4 cs, jus-de-citron 1 cs, ciboulette 2 cs, sel 1 cc, poivre 1 pincee
+Dégorge le concombre > couper:Tranche / egoutter:Égoutte > repos 20 Dégorger > Coupe {concombre} en fines rondelles, mélange avec {sel} et laisse rendre l’eau. Rince et presse bien.
+Assaisonne > melanger:Mélange / servir:Sers > melanger > Mélange avec {creme-fraiche-epaisse}, {jus-de-citron}, {ciboulette} et {poivre}.
+@Betteraves vinaigrette|entree|4|betterave|10|1|beetroot salad
+betterave 600 g, echalotes 1 piece, moutarde 1 cc, vinaigre-de-cidre 2 cs, huile-neutre 3 cs, persil 2 cs
+Prépare > couper:Coupe > couper > Prends {betterave} déjà cuite, épluche-la et coupe-la en dés. Hache {echalotes}.
+Assaisonne > fouetter:Fouette / melanger:Mélange > melanger > Fouette {moutarde}, {vinaigre-de-cidre}, {huile-neutre} et ~. Mélange avec les betteraves et {persil}.
+@Macédoine de légumes mayonnaise|entree|4|carotte petits-pois|20|1|russian salad
+carotte 200 g, navets 150 g, haricots-verts 150 g, petits-pois 150 g, mayonnaise 5 cs, moutarde 1 cc, persil 1 cs
+Cuis les légumes > couper:En petits dés / bouillir:Fais cuire > bouillir 10 Légumes > Coupe {carotte}, {navets} et {haricots-verts} en petits dés. Cuis-les dans l’eau bouillante salée avec {petits-pois}, puis rince à l’eau froide et égoutte très bien.
+Assaisonne > melanger:Mélange / frigo:Au frais > repos 30 Au frais > Mélange avec {mayonnaise}, {moutarde}, {persil} et ~, puis laisse au frigo.
+@Carpaccio de betterave au chèvre|entree|4|betterave chevre-frais|15|1|beet carpaccio goat cheese
+betterave 500 g, chevre-frais 120 g, noix 40 g, miel 1 cs, vinaigre-balsamique 1 cs, huile-olive 3 cs, roquette 40 g
+Tranche > couper:Tranche > couper > Prends {betterave} déjà cuite, épluche-la et coupe-la en tranches très fines. Étale-les sur un plat.
+Garnis > parsemer:Parsème / verserplat:Arrose > melanger > Ajoute {roquette}, {chevre-frais} émietté et {noix} concassées. Arrose de {miel}, {vinaigre-balsamique} et {huile-olive}, puis ajoute ~.
+@Carpaccio de bœuf au parmesan|entree|4|carpaccio-de-boeuf|10|1|beef carpaccio
+carpaccio-de-boeuf 300 g, roquette 50 g, parmesan 40 g, jus-de-citron 2 cs, huile-olive 4 cs, capres 1 cs
+Dresse > etaler:Étale > melanger > Sors {carpaccio-de-boeuf} du frigo au dernier moment et étale-le sur des assiettes froides.
+Assaisonne > verserplat:Arrose / parsemer:Parsème > melanger > Arrose de {jus-de-citron} et {huile-olive}, ajoute ~, puis {roquette}, {parmesan} en copeaux et {capres}. Sers aussitôt.
+@Tartare de saumon à l’aneth|entree|4|saumon|15|1|salmon tartare
+saumon 400 g, echalotes 1 piece, jus-de-citron 2 cs, huile-olive 2 cs, aneth 2 cs, capres 1 cs
+Coupe le saumon > couper:En petits dés > couper > Retire la peau et les arêtes de {saumon} décongelé au frigo, puis coupe-le en tout petits dés.
+Assaisonne > couper:Hache / melanger:Mélange > melanger > Mélange avec {echalotes} et {capres} hachées, {huile-olive}, {aneth} et ~. Ajoute {jus-de-citron} au moment de servir, bien froid.
+@Ceviche de cabillaud|entree|4|cabillaud|20|2|ceviche
+cabillaud 400 g, citrons-verts 4 piece, oignons-rouges 1 piece, coriandre-fraiche 3 cs, piment 1 pincee, avocats 1 piece
+Marine > couper:En dés / verser:Arrose > repos 20 Marinade > Coupe {cabillaud} décongelé au frigo en dés de 1,5 cm. Couvre du jus de {citrons-verts} avec ~ et laisse au frigo : la chair devient blanche, mais elle reste crue.
+Termine > couper:Émince / melanger:Mélange > melanger > Ajoute {oignons-rouges} émincé très fin, {coriandre-fraiche}, {piment} et {avocats} en dés. Sers tout de suite.
+@Taboulé libanais|entree|4|persil boulgour|20|1|tabbouleh
+boulgour 60 g, persil 16 cs, menthe 4 cs, tomate 300 g, oignons-nouveaux 2 piece, jus-de-citron 4 cs, huile-olive 4 cs
+Gonfle le boulgour > verser:Verse / repos:Laisse gonfler > repos 15 Boulgour > Couvre {boulgour} fin d’eau bouillante, laisse gonfler, puis égoutte et presse.
+Mélange > couper:Hache / melanger:Mélange > couper > Hache {persil} et {menthe} au couteau, coupe {tomate} et {oignons-nouveaux} en tout petits dés. Mélange avec le boulgour, {jus-de-citron}, {huile-olive} et ~.
+@Tzatziki|entree|4|concombre yaourt-grec|10|1|tzatziki
+concombre 300 g, yaourt-grec 400 g, ail 1 piece, huile-olive 2 cs, jus-de-citron 1 cs, menthe 2 cs, sel 1 pincee
+Prépare le concombre > couper:Râpe / egoutter:Presse > repos 10 Dégorger > Râpe {concombre}, ajoute {sel}, laisse rendre l’eau, puis presse-le fort dans tes mains.
+Mélange > ecraser:Écrase l’ail / melanger:Mélange > melanger > Mélange avec {yaourt-grec}, {ail} écrasé, {huile-olive}, {jus-de-citron} et {menthe}. Sers bien frais avec du pain.
+@Guacamole maison|entree|4|avocats|10|1|guacamole
+avocats 3 piece, citrons-verts 1 piece, oignons-rouges 1 piece, tomate 100 g, coriandre-fraiche 2 cs, piment 1 pincee
+Écrase > couper:Ouvre-les / ecraser:Écrase > melanger > Écrase {avocats} à la fourchette avec le jus de {citrons-verts}, en laissant quelques morceaux.
+Termine > couper:Coupe / melanger:Mélange > couper > Ajoute {oignons-rouges} et {tomate} en tout petits dés, {coriandre-fraiche}, {piment} et ~. Sers aussitôt.
+@Samoussas aux légumes|entree|4|pomme-de-terre petits-pois|30|2|vegetable samosa
+feuilles-de-brick 6 piece, pomme-de-terre 300 g, petits-pois 100 g, carotte 100 g, oignon 1 piece, curry 1 cs, huile-neutre 3 cs
+Cuis les légumes > couper:En petits dés / bouillir:Fais cuire > bouillir 10 Légumes > Coupe {pomme-de-terre} et {carotte} en petits dés. Cuis-les dans l’eau bouillante salée avec {petits-pois}, puis égoutte.
+Fais la farce > couper:Émince / poele:Fais revenir > poele 6 Farce > Fais revenir {oignon} haché dans un peu de {huile-neutre}. Ajoute {curry}, les légumes et ~, puis écrase un peu.
+%FOUR 200
+Plie et enfourne > couches:Plie / enfourner:Enfourne > four 12 Samoussas @200 > Coupe {feuilles-de-brick} en deux bandes, pose un peu de farce au bout et plie en triangles. Huile-les avec le reste d’huile et enfourne jusqu’à ce qu’ils soient dorés.
+@Œufs durs mayonnaise|entree|4|oeuf|10|1|egg mayonnaise
+oeuf 6 piece, mayonnaise 6 cs, moutarde 1 cc, salade-verte 80 g, ciboulette 1 cs
+Cuis les œufs > bouillir:Fais cuire / refroidir:Refroidis > bouillir 10 Œufs durs > Plonge {oeuf} dans l’eau bouillante, puis passe-les sous l’eau froide et écale-les.
+Dresse > couper:Coupe en deux / servir:Sers > melanger > Pose les œufs coupés en deux sur {salade-verte}. Mélange {mayonnaise}, {moutarde} et ~, nappe-les et parsème de {ciboulette}.
+@Salade lyonnaise|entree|4|salade-verte lardons oeuf|15|2|salade lyonnaise
+salade-verte 200 g, lardons 150 g, oeuf 4 piece, pain 0.5 piece, moutarde 1 cs, vinaigre-de-vin 3 cs, huile-olive 2 cs
+Fais dorer > couper:Coupe / poele:Fais dorer > poele 10 Lardons et croûtons > Fais dorer {lardons} à sec dans une poêle. Retire-les, puis fais dorer {pain} en dés dans leur gras.
+Poche les œufs > casser:Casse / pocher:Poche > bouillir 3 Œufs pochés > Porte une casserole d’eau à frémissement avec un tiers de {vinaigre-de-vin}. Casse {oeuf} un par un dans un bol, glisse-les dans l’eau et retire-les quand le blanc est bien pris.
+Assemble > fouetter:Fouette / melanger:Mélange > melanger > Fouette {moutarde}, le reste de vinaigre, {huile-olive} et ~. Mélange avec {salade-verte}, les lardons et les croûtons, puis pose un œuf par assiette.
+@Verrines avocat et saumon fumé|entree|4|avocats saumon-fume|15|1|avocado smoked salmon verrine
+avocats 2 piece, saumon-fume 120 g, ricotta 150 g, jus-de-citron 2 cs, aneth 1 cs
+Écrase l’avocat > ecraser:Écrase > melanger > Écrase {avocats} avec la moitié de {jus-de-citron} et ~.
+Monte les verrines > ramequins:Répartis / couches:Alterne > melanger > Mélange {ricotta} avec le reste de citron et {aneth}. Alterne dans des verres l’avocat, la ricotta et {saumon-fume} en lanières. Garde au frais jusqu’au service.
+@Toasts au saumon fumé|entree|4|saumon-fume|10|1|smoked salmon toast
+pain-de-mie 4 piece, saumon-fume 150 g, creme-fraiche-epaisse 4 cs, citrons 1 piece, aneth 1 cs, poivre 1 pincee
+Grille > poele:Fais griller > poele 4 Toasts > Fais griller {pain-de-mie}, puis coupe-les en triangles.
+Garnis > etaler:Tartine / parsemer:Parsème > melanger > Mélange {creme-fraiche-epaisse}, {aneth} et {poivre}. Tartine, pose {saumon-fume} et sers avec {citrons} en quartiers.
+@Toasts de chèvre au miel|entree|4|buche-de-chevre|5|1|goat cheese toast honey
+pain 0.5 piece, buche-de-chevre 150 g, miel 1 cs, thym 1 cc, noix 20 g, salade-verte 80 g, huile-olive 1 cs
+%FOUR 200
+Enfourne > couper:Coupe / enfourner:Enfourne > four 8 Toasts @200 > Coupe {pain} en 8 tranches et pose dessus {buche-de-chevre} en rondelles, {miel} et {thym}. Enfourne jusqu’à ce que le fromage fonde.
+Sers > verserplat:Arrose / servir:Sers > melanger > Assaisonne {salade-verte} avec {huile-olive} et ~. Pose les toasts dessus et parsème de {noix} concassées.
+@Carottes râpées à l’orange et au cumin|entree|4|carotte oranges|15|1|moroccan carrot salad
+carotte 500 g, oranges 1 piece, jus-de-citron 1 cs, huile-olive 2 cs, cumin 1 cc, coriandre-fraiche 2 cs, raisins-secs 30 g
+Râpe > eplucher:Épluche / couper:Râpe > couper > Épluche {carotte} et râpe-les.
+Assaisonne > verser:Verse / melanger:Mélange > repos 15 Au frais > Mélange avec le jus de {oranges}, {jus-de-citron}, {huile-olive}, {cumin}, {raisins-secs}, {coriandre-fraiche} et ~. Laisse reposer au frais.
+@Soupe à la tomate|entree|4|tomate|10|1|tomato soup
+tomate 1000 g, oignon 1 piece, ail 2 piece, huile-olive 2 cs, bouillon-de-legumes 300 ml, creme 50 ml, basilic 2 cs
+Fais revenir > couper:Coupe / cocotte:Fais revenir > poele 6 Oignon > Fais revenir {oignon} et {ail} hachés dans {huile-olive}. Coupe {tomate} en morceaux.
+Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 20 Soupe > Ajoute les tomates et {bouillon-de-legumes}, puis laisse mijoter à couvert.
+Mixe > ecraser:Mixe / servir:Sers > melanger > Mixe finement, ajoute {creme}, {basilic} et ~.
+@Lentilles vinaigrette aux échalotes|entree|4|lentilles-vertes|10|1|lentil salad
+lentilles-vertes 200 g, echalotes 2 piece, moutarde 1 cs, vinaigre-de-vin 2 cs, huile-olive 4 cs, persil 2 cs
+Cuis les lentilles > verser:Verse / mijoter:Fais cuire > bouillir 25 Lentilles > Mets {lentilles-vertes} sèches dans trois fois leur volume d’eau froide, porte à frémissement et cuis jusqu’à ce qu’elles soient tendres. Égoutte.
+Assaisonne > fouetter:Fouette / melanger:Mélange > melanger > Fouette {moutarde}, {vinaigre-de-vin}, {huile-olive} et ~. Mélange avec les lentilles tièdes, {echalotes} hachées et {persil}.
