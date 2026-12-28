@@ -18,7 +18,7 @@ function taches(r: Recette): Tache[] {
     if (s.four) four = s.four
     const prep = Math.max(1, Math.round(r.temps.preparation * poids[k] / total)), m = Math.ceil((s.minuteur ?? 0) / 60)
     // À la poêle on surveille ; au four, au frigo ou dans une casserole, on est libre.
-    const garde = s.geste === 'poele' ? (m <= 12 ? m : 4) : s.geste === 'bouillir' ? Math.min(m, 2) : m ? 1 : 0
+    const garde = s.geste === 'poele' ? (m <= 12 || /crêpe|pancake|galette|beignet|blini|frire|frit|risotto|louche|par fournée/i.test(s.titre + s.texte) ? m : 4) : s.geste === 'bouillir' ? /louche par louche|sans arrêter de remuer/i.test(s.texte) ? m : Math.min(m, 2) : m ? 1 : 0
     return { etape: s, mains: prep + garde, attente: m - garde, four: s.geste === 'four' && m ? four : undefined, lance: allume }
   })
 }
