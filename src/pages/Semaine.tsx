@@ -8,6 +8,7 @@ import { environ } from '../lib/quantites'
 import { conservation, pourCombien } from '../lib/restes'
 import { choisirPour, mettreDouble, nettoyer, prevoir, remplir, sept } from '../lib/semaine'
 import { Bouton, Chercher, Compteur, Feuille, Rond, Visuel, useAvis } from '../ui/Commun'
+import { Astuce } from '../ui/Aide'
 import { Icone } from '../ui/Icones'
 import { aller } from '../ui/route'
 
@@ -27,6 +28,7 @@ export function Semaine() {
       {n > 0 && <Bouton genre={n < 7 ? 'contour' : 'plein'} onClick={courses}><Icone nom="panier" t={22} />Tout mettre dans les courses</Bouton>}
       <Compteur n={e.personnes} changer={p => modifier(() => ({ personnes: p }))} unite="personne" />
     </div>
+    {n > 0 && <Astuce id="semaine" className="mt-6">« Aussi pour le midi » double les quantités : les restes font le repas du lendemain.</Astuce>}
     <ol className="mt-8 grid gap-3 min-[900px]:grid-cols-2">{jours.map(j => { const p = s[j.cle] ? platParId(s[j.cle]) : undefined; return <li key={j.cle} className="flex min-h-[116px] items-stretch gap-3 rounded-[26px] bg-surface p-2.5">
       <button onClick={() => p ? aller(lienPlat(p)) : autre(j)} aria-label={p ? `Ouvrir ${p.nom}` : `Proposer un plat pour ${j.nom}`} className="relative w-[104px] shrink-0 overflow-hidden rounded-[18px] bg-fond">
         <AnimatePresence initial={false} mode="popLayout">{p ? <motion.span key={p.id} initial={{ opacity: 0, scale: 1.2 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0 }} transition={{ duration: .35 }} className="absolute inset-0"><Visuel p={p} className="h-full w-full" /></motion.span> : <span className="absolute inset-0 grid place-items-center text-doux"><Icone nom="plus" t={30} /></span>}</AnimatePresence></button>

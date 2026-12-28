@@ -7,6 +7,7 @@ import { lireListe, normaliser, type Detecte } from '../lib/liste-libre'
 import { quantite } from '../lib/quantites'
 import type { Unite } from '../lib/types'
 import { Aliment, Bouton, Chercher, Feuille, Puce, Roule, noms } from '../ui/Commun'
+import { Roue } from '../ui/Aide'
 import { Icone } from '../ui/Icones'
 import { aller } from '../ui/route'
 import { Emo } from '../ui/Emo'
@@ -26,7 +27,7 @@ export function Cuisine() {
   const [prets, presque] = useMemo(() => { const l = nb ? proposables(PLATS, e).map(p => manquants(p, dispo).length) : []; return [l.filter(x => !x).length, l.filter(x => x && x <= 2).length] }, [e])
   return (
     <>
-      <header className="mx-auto max-w-[1300px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14"><h1 className="text-[clamp(44px,12vw,96px)]">Il vous reste quoi ?</h1></header>
+      <header className="mx-auto max-w-[1300px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14"><Roue /><h1 className="text-[clamp(44px,12vw,96px)]">Il vous reste quoi ?</h1></header>
       <div className="mx-auto max-w-[1300px] px-[var(--marge)] pt-6"><AnimatePresence initial={false}>
         {nb > 0 && !q && <motion.section key="chez" initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden"><div className="pb-6">
           <h2 className="text-2xl">Chez vous <span className="chiffre text-tomate" aria-live="polite">{nb}</span></h2><p className="mb-3 mt-1 text-sm text-doux">Touche un aliment pour noter une quantité ou une date limite.</p>

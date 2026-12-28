@@ -4,7 +4,10 @@ import { bascule, ecartes, modifier, reprendrePlat, restaurer, sauvegarde, useEt
 import { nomIngredient, proposables } from '../lib/filtres'
 import { normaliser } from '../lib/liste-libre'
 import { ChoixAlarme } from '../ui/Alarme'
-import { Bouton, Chercher, Compteur, Puce, useAvis } from '../ui/Commun'
+import { Bouton, Chercher, Compteur, Puce, Rond, useAvis } from '../ui/Commun'
+import { Icone } from '../ui/Icones'
+import { aller, retour } from '../ui/route'
+import { Decouvrir } from './Aide'
 
 function Equip() { const e = useEtat(); return <div className="flex flex-wrap gap-2">{EQUIPEMENTS.map(x => <Puce key={x.id} actif={e.equipement.includes(x.id)} onClick={() => modifier(s => ({ equipement: bascule(s.equipement, x.id) }))}><span aria-hidden="true">{x.emoji}</span>{x.nom}</Puce>)}</div> }
 function Allergies() { const e = useEtat(); return <><div className="flex flex-wrap gap-2">{Object.entries(ALLERGENES).map(([k, n]) => <Puce danger key={k} actif={e.allergies.includes(k)} onClick={() => modifier(s => ({ allergies: bascule(s.allergies, k) }))}>{n}</Puce>)}</div><p className="mt-3 text-sm text-doux">Une recette qui contient un allergène coché n’apparaît nulle part. La composition varie selon les marques : vérifie toujours les étiquettes, surtout pour les traces.</p></> }
@@ -19,8 +22,10 @@ const Bloc = ({ titre, aide, children }: { titre: string; aide?: string; childre
 export function Reglages() {
   const e = useEtat(), avis = useAvis(), n = proposables(PLATS, e).length
   return <div className="mx-auto max-w-3xl px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
+    <Rond nom="retour" label="Retour" onClick={() => retour('/')} className="mb-4 bg-surface" />
     <h1 className="text-[clamp(44px,12vw,96px)]">Réglages</h1>
     <p className="mt-2 font-semibold" aria-live="polite">{n} recette{n > 1 ? 's' : ''} sur {PLATS.length} {n > 1 ? 'conviennent' : 'convient'} à ces réglages.</p>
+    <button onClick={() => aller('/aide')} className="mt-6 flex w-full items-center gap-4 rounded-[24px] bg-heros p-4 pr-5 text-left text-white transition-transform active:scale-[.98]"><span className="grid size-12 shrink-0 place-items-center rounded-full bg-menthe text-[#12211b]"><Icone nom="ampoule" t={26} /></span><span className="flex-1"><span className="block text-lg font-bold">Comment ça marche</span><span className="block text-white/85">Tout ce que Kifrigo sait faire, et les gestes de cuisine</span></span><Icone nom="suivant" t={22} /></button>
     <div className="mt-9 space-y-12">
       <Bloc titre="Vous êtes combien ?"><Compteur n={e.personnes} changer={p => modifier(() => ({ personnes: p }))} unite="personne" /></Bloc>
       <Bloc titre="Votre équipement" aide="Kifrigo cache ce que vous ne pouvez pas cuire et adapte les conseils à vos appareils."><Equip /></Bloc>
@@ -38,13 +43,13 @@ export function Reglages() {
   </div>
 }
 export function Bienvenue({ finir }: { finir: () => void }) {
-  const e = useEtat(), [k, setK] = useState(0)
+  const e = useEtat(), [k, setK] = useState(0), [vu, setVu] = useState(false)
   const ecrans = [
     { t: 'Qu’est-ce qu’il y a dans votre cuisine ?', a: 'Coche vos appareils. Tu pourras les changer dans les réglages.', c: <Equip /> },
-    { t: 'Des allergies ?', a: 'Laisse vide si vous n’en avez pas.', c: <Allergies /> },
-    { t: 'Des aliments que vous ne mangez jamais ?', a: 'Cherche-les pour qu’ils disparaissent des propositions.', c: <Jamais /> },
+    { t: 'Qu’est-ce que vous ne mangez pas ?', a: 'Laisse vide si vous mangez de tout.', c: <><h2 className="mb-3 text-2xl">Allergies</h2><Allergies /><h2 className="mb-3 mt-8 text-2xl">Jamais dans l’assiette</h2><Jamais /></> },
     { t: 'Vous êtes combien à table ?', a: 'Les quantités seront prêtes pour ce nombre. Tu pourras le changer à chaque recette.', c: <Compteur n={e.personnes} changer={p => modifier(() => ({ personnes: p }))} unite="personne" /> },
   ]
+  if (!vu) return <Decouvrir finir={() => { setVu(true); scrollTo(0, 0) }} mot="Régler ma cuisine" />
   const s = ecrans[k]
   return <main className="flex min-h-dvh flex-col bg-heros text-white"><div className="mx-auto w-full max-w-2xl px-5 pb-6 pt-[calc(24px+env(safe-area-inset-top))]"><img src="./logo.svg" alt="" className="size-14 rounded-2xl" /><h1 className="mt-5 text-[clamp(36px,9.5vw,60px)]">{s.t}</h1><p className="mt-2 text-lg">{s.a}</p></div>
     <div className="flex flex-1 flex-col rounded-t-[30px] bg-fond text-encre"><div className="mx-auto w-full max-w-2xl flex-1 px-5 py-6">{s.c}</div>

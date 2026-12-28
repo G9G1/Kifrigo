@@ -7,6 +7,7 @@ import { pour } from '../lib/portions'
 import { bascule, modifier, useEtat } from '../lib/etat'
 import { Bouton, Feuille, PastilleVideo, Rond, Visuel, basculerCourse, useAvis } from '../ui/Commun'
 import type { Plat } from '../lib/types'
+import { Astuce, Roue } from '../ui/Aide'
 import { Icone } from '../ui/Icones'
 import { aller } from '../ui/route'
 import { Emo } from '../ui/Emo'
@@ -20,7 +21,7 @@ export function Courses() {
   const ajouter = () => { const t = ajout.trim(); if (t && !e.ajouts.includes(t)) modifier(s => ({ ajouts: [...s.ajouts, t] })); setAjout('') }
   const vide = !l.length, prevus = Object.keys(nettoyer(e.semaine)).length
   return <div className="mx-auto max-w-[900px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
-    <h1 className="text-[clamp(44px,12vw,96px)]">Les courses</h1>
+    <Roue /><h1 className="text-[clamp(44px,12vw,96px)]">Les courses</h1>
     <button onClick={() => aller('/semaine')} className="mt-5 flex w-full items-center gap-3 rounded-[22px] bg-heros p-4 text-left text-white transition-transform active:scale-[.98]"><Icone nom="semaine" t={28} /><span className="flex-1 font-semibold">{prevus ? `${prevus} dîner${prevus > 1 ? 's' : ''} prévu${prevus > 1 ? 's' : ''} cette semaine` : 'Prévoir les dîners de la semaine'}</span><Icone nom="suivant" t={22} /></button>
     {vide ? <><p className="mb-6 mt-4 max-w-prose text-lg text-doux">Choisis les plats de la semaine : Kifrigo réunit tous les ingrédients dans une seule liste.</p><Bouton onClick={() => setChoisir(true)}><Icone nom="plus" t={20} />Choisir des plats</Bouton></> : <>
       <section className="mt-6"><ul className="space-y-2.5"><AnimatePresence initial={false}>{e.courses.map(c => { const p = platParId(c.id); return p && <motion.li layout key={c.id} exit={{ opacity: 0, x: -60 }} className="flex items-center gap-3 rounded-[22px] bg-surface p-2 pr-1">
@@ -34,7 +35,7 @@ export function Courses() {
         {onglet === 'magasin' && acheter.length > 0 && <div className="mt-3 h-2 overflow-hidden rounded-full bg-surface" role="progressbar" aria-label="Courses faites" aria-valuemin={0} aria-valuemax={acheter.length} aria-valuenow={pris.length}><motion.div className="h-full origin-left rounded-full bg-basilic" initial={false} animate={{ scaleX: pris.length / acheter.length }} /></div>}
       </div>
       {onglet === 'maison' ? <>
-        <p className="mb-5 text-lg">Avant de partir, coche ce que vous avez déjà. Le reste ira dans la liste du magasin.</p>
+        <Astuce id="courses" className="mb-4">Les quantités de tous les plats sont déjà additionnées.</Astuce><p className="mb-5 text-lg">Avant de partir, coche ce que vous avez déjà. Le reste ira dans la liste du magasin.</p>
         {parRayon(l.filter(x => x.rayon !== 'Ajouts')).map(([r, x]) => <Rayon key={r} nom={r}>{x.map(i => <Case key={i.id} i={i} coche={i.deja} note={i.deja ? 'on a' : undefined} onClick={() => modifier(s => ({ deja: { ...s.deja, [i.id]: !i.deja } }))} />)}</Rayon>)}
         <Bouton className="w-full !min-h-15 text-lg" onClick={() => setOnglet('magasin')}>{reste.length ? `${reste.length} chose${reste.length > 1 ? 's' : ''} à acheter` : 'Vous avez déjà tout'}</Bouton>
       </> : <>

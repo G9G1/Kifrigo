@@ -41,3 +41,20 @@ export function ranger(l: Plat[], t: TypeRecette): [string, Plat[]][] {
   for (const p of l) if (estType(p, t)) m.get(rubriqueDe(p, t))!.push(p)
   return [...m].filter(x => x[1].length)
 }
+/** Les plats sont trop nombreux pour vingt lignes : six familles, dont le détail s'ouvre au toucher. */
+export const FAMILLES_PLATS = ['Viandes et volailles', 'Poissons', 'Pâtes et riz', 'Plats au four', 'Soupes, salades et légumes', 'Sur le pouce'] as const
+const FAMILLE_DE: Record<string, string> = {
+  'Soupes et veloutés': 'Soupes, salades et légumes', Salades: 'Soupes, salades et légumes', 'Purées, frites et pommes de terre': 'Soupes, salades et légumes', 'Légumes et plats végétariens': 'Soupes, salades et légumes',
+  Pizzas: 'Plats au four', 'Quiches et tartes salées': 'Plats au four', 'Cakes, crumbles et flans salés': 'Plats au four', 'Gratins et lasagnes': 'Plats au four',
+  'Pâtes et gnocchis': 'Pâtes et riz', 'Nouilles et woks': 'Pâtes et riz', 'Riz, risottos et bowls': 'Pâtes et riz',
+  'Burgers, tacos et sandwichs': 'Sur le pouce', 'Œufs et omelettes': 'Sur le pouce', 'À partager': 'Sur le pouce',
+  'Poulet et volaille': 'Viandes et volailles', Viandes: 'Viandes et volailles', 'Poissons et fruits de mer': 'Poissons',
+}
+/** Un curry, un mijoté ou une poêlée va avec sa viande ou son poisson, sinon avec les légumes. */
+export function familleDe(p: Plat): string {
+  const f = FAMILLE_DE[rubriqueDe(p, 'plat')]
+  if (f) return f
+  const r = new Set(p.ingredients.map(i => INGREDIENTS[i.id].rayon))
+  return r.has('Poissons') ? 'Poissons' : p.ingredients.some(i => INGREDIENTS[i.id].viande) ? 'Viandes et volailles' : 'Soupes, salades et légumes'
+}
+export const parFamille = (l: Plat[]) => FAMILLES_PLATS.map(f => [f, l.filter(p => p.type === 'plat' && familleDe(p) === f)] as const).filter(x => x[1].length)

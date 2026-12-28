@@ -13,6 +13,7 @@ import type { Technique } from '../lib/techniques'
 import { Icone } from '../ui/Icones'
 import { aller, mouvementActif, retour } from '../ui/route'
 import { Emo } from '../ui/Emo'
+import { Astuce } from '../ui/Aide'
 import { Remplacer } from '../ui/Remplacer'
 import { EnDouble } from '../ui/Restes'
 import { aNotreFacon, platANotreFacon } from '../lib/choisi'
@@ -40,10 +41,10 @@ export function Fiche({ r: origine }: { r: Recette }) {
           <h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2>
           <div className="mt-4"><Compteur n={e.personnes} changer={n => modifier(() => ({ personnes: n }))} unite="personne" /></div>
           <div className="mt-5"><Actions p={p} /></div>
-          <EnDouble p={p} />
-          <p className="mt-6 flex items-center gap-2 text-doux"><Icone nom="echange" t={20} className="shrink-0" />Il t’en manque un ? Touche-le pour le remplacer.</p>
+          <Astuce id="remplacer" className="mt-5">Il t’en manque un ? Touche un ingrédient pour le remplacer.</Astuce>
           <ul className="mt-4 divide-y divide-trait">{c.ingredients.map(i => { const s = source(i.id); return <li key={i.id}><button data-ingredient={i.id} aria-label={`Remplacer ${court(s)}`} aria-haspopup="dialog" onClick={() => setChange(s)} className="flex min-h-14 w-full items-center gap-3 py-2 text-left"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none"><Emo c={INGREDIENTS[i.id].emoji} /></span><span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}{s !== i.id && <span className="block text-sm text-doux">à la place : {court(s).toLowerCase()}</span>}</span><Etiquette a={!m.includes(i.id)} /></button></li> })}
             {echanges.filter(([, o]) => o === 'sans').map(([id]) => <li key={id}><button onClick={() => setChange(id)} className="flex min-h-14 w-full items-center gap-3 py-2 text-left text-doux"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none opacity-50"><Emo c={INGREDIENTS[id].emoji} /></span><span className="flex-1 text-[17px] line-through">{court(id)}</span><span className="text-sm font-semibold">sans</span></button></li>)}</ul>
+          <EnDouble p={p} />
           {c.moule && <p className="mt-5"><strong>Moule :</strong> {c.moule}.</p>}
           {c.notes.map(n => <p key={n} className="mt-2 text-doux">{n}</p>)}
           <p className="mt-5"><strong>Allergènes :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : r.perso ? 'aucun repéré' : 'aucun parmi les 14 principaux'}. <span className="text-doux">{r.perso ? 'Kifrigo ne lit que les ingrédients reconnus : en cas d’allergie, vérifie toi-même.' : 'Vérifie les étiquettes.'}</span></p>
@@ -56,7 +57,6 @@ export function Fiche({ r: origine }: { r: Recette }) {
           <ol className="mt-5 space-y-7">{r.etapes.map((s, k) => <li key={k} className="grid grid-cols-[46px_1fr]"><span className="chiffre text-[40px] leading-[.9] text-tomate">{k + 1}</span><div><h3 className={r.perso ? 'hidden' : 'text-[21px]'}>{s.titre}{s.minuteur && <span className="ml-2 whitespace-nowrap font-sans text-sm font-semibold tracking-normal text-doux">{duree(Math.round(s.minuteur / 60 * 10) / 10)}</span>}</h3><p className="mt-1.5 text-[17px] leading-relaxed"><Phrase morceaux={composer(s.texte, c.ingredients)} ouvrir={setTech} /></p>{s.autrement && <p className="mt-2 text-doux"><strong className="text-encre">Ou {s.autrement.nom.toLowerCase()}.</strong> <Phrase morceaux={composer(s.autrement.texte, c.ingredients)} ouvrir={setTech} /></p>}</div></li>)}</ol>
           {videoDe(p) && !r.perso && <p className="mt-8 text-doux">Les quantités de la vidéo peuvent être différentes : suis celles de Kifrigo.</p>}
           {r.securite && <p className="mt-8 rounded-[20px] bg-alerte-clair p-5"><strong className="text-alerte">Sécurité.</strong> {r.securite}</p>}
-          {!r.perso && r.type !== 'gouter' && <button onClick={() => { modifier(s => ({ menu: { ...s.menu, [r.type]: r.id } })); aller('/menu') }} className="mt-3 flex w-full items-center gap-4 rounded-[20px] bg-heros p-5 text-left text-white transition-transform active:scale-[.98]"><Icone nom="menu" t={28} className="shrink-0" /><span className="flex-1"><strong className="block text-lg">En faire un menu complet</strong><span className="block text-white/85">Entrée, plat, dessert, tout prêt à la même heure</span></span><Icone nom="suivant" t={22} /></button>}
           {r.conseil && <p className="mt-3 rounded-[20px] bg-surface p-5"><strong>Bon à savoir.</strong> {r.conseil}</p>}
         </section>
       </div>

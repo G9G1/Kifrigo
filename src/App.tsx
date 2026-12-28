@@ -7,7 +7,7 @@ import { useEcranAllume } from './lib/alarme'
 import { Avis } from './ui/Commun'
 import { Icone } from './ui/Icones'
 import { BarreMinuteurs } from './ui/Minuteurs'
-import { aller, enArriere, positionDe, useRoute } from './ui/route'
+import { aller, enArriere, positionDe, retour, useRoute } from './ui/route'
 import { Accueil } from './pages/Accueil'
 import { Cuisine } from './pages/Cuisine'
 import { Courses } from './pages/Courses'
@@ -17,9 +17,10 @@ import { Semaine } from './pages/Semaine'
 import { Ajouter } from './pages/Ajouter'
 import { Menu } from './pages/Menu'
 import { Cuisiner, CuisinerMenu } from './pages/Cuisiner'
+import { Aide, Decouvrir } from './pages/Aide'
 import { Bienvenue, Reglages } from './pages/Reglages'
 
-const ONGLETS = [{ r: '/', nom: 'Accueil', i: 'maison' }, { r: '/recettes', nom: 'Recettes', i: 'livre' }, { r: '/courses', nom: 'Courses', i: 'panier' }, { r: '/cuisine', nom: 'Cuisine', i: 'frigo' }, { r: '/aimes', nom: 'Favoris', i: 'coeur' }, { r: '/reglages', nom: 'Réglages', i: 'reglages' }]
+const ONGLETS = [{ r: '/', nom: 'Accueil', i: 'maison' }, { r: '/recettes', nom: 'Recettes', i: 'livre' }, { r: '/courses', nom: 'Courses', i: 'panier' }, { r: '/cuisine', nom: 'Cuisine', i: 'frigo' }, { r: '/aimes', nom: 'Favoris', i: 'coeur' }]
 
 export function App() {
   const route = useRoute(), etat = useEtat()
@@ -43,12 +44,13 @@ export function App() {
   const recette = id ? recetteParId(id) : undefined, plat = id ? platParId(id) : undefined
   const contenu = () => {
     if (!etat.pret) return <Bienvenue finir={() => modifier(() => ({ pret: true }))} />
+    if (page === 'decouvrir') return <Decouvrir finir={() => retour('/')} mot="C’est compris" />
     if (page === 'cuisiner' && id === 'menu') return <><CuisinerMenu etape={Number(n) || 0} /><BarreMinuteurs sauf={`menu-${Number(n) || 0}`} decalage="calc(92px + env(safe-area-inset-bottom))" /></>
     if (page === 'cuisiner' && recette) return <><Cuisiner key={recette.id} r={recette} etape={Number(n) || 0} /><BarreMinuteurs sauf={`${recette.id}-${Number(n) || 0}`} decalage="calc(92px + env(safe-area-inset-bottom))" /></>
-    const actif = page === 'recette' || page === 'video' ? '/recettes' : page === 'semaine' ? '/courses' : page === 'ajouter' ? '/aimes' : page === 'menu' ? '/recettes' : '/' + page
+    const actif = page === 'recette' || page === 'video' ? '/recettes' : page === 'semaine' ? '/courses' : page === 'ajouter' ? '/aimes' : page === 'menu' ? '/recettes' : ONGLETS.some(o => o.r === '/' + page) ? '/' + page : page === 'reglages' || page === 'aide' ? '' : '/'
     return <>
       <main className="pb-[calc(var(--nav)+96px)]">
-        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'menu' ? <Menu /> : page === 'aimes' ? <Aimes /> : page === 'ajouter' ? <Ajouter key={route} id={id} lien={n && decodeURIComponent(n)} /> : page === 'reglages' ? <Reglages /> : <Accueil />}
+        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'menu' ? <Menu /> : page === 'aimes' ? <Aimes /> : page === 'ajouter' ? <Ajouter key={route} id={id} lien={n && decodeURIComponent(n)} /> : page === 'reglages' ? <Reglages /> : page === 'aide' ? <Aide /> : <Accueil />}
       </main>
       <BarreMinuteurs decalage={page === 'recette' ? 'calc(var(--nav) + 72px)' : 'var(--nav)'} />
       <nav aria-label="Navigation" className="fixed inset-x-3 bottom-[calc(10px+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-[520px] rounded-[26px] bg-[#12211b] p-1.5 text-white shadow-[0_14px_34px_-12px_rgb(20_0_20/.7)] [view-transition-name:nav] dark:ring-1 dark:ring-white/15">

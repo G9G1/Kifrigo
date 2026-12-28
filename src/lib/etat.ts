@@ -19,11 +19,12 @@ export interface Etat {
   /** Soir → plat cuisiné en double pour le lendemain midi. */ doubles: Record<string, string>
   /** Plat → ingrédients remplacés. */ echanges: Record<string, Echanges>
   /** Le menu en préparation. */ menu: { entree?: string; plat?: string; dessert?: string; heure: string }
+  /** Conseils déjà montrés. */ astuces: string[]
   /** Recettes ajoutées par l'utilisateur. */ perso: RecettePerso[]
 }
 export interface Carnet { note?: number; texte?: string; fois?: number; dernier?: string }
 const CLE = 'kifrigo'
-const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, doubles: {}, echanges: {}, menu: { heure: '19:30' }, perso: [] }
+const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, doubles: {}, echanges: {}, menu: { heure: '19:30' }, astuces: [], perso: [] }
 const objet = (x: unknown) => !!x && typeof x === 'object' && !Array.isArray(x)
 /** Remet d'aplomb un état ancien, abîmé ou venu d'une sauvegarde : un aliment disparu du catalogue ne doit jamais bloquer l'app. */
 export function assainir(x: Partial<Etat>): Etat {

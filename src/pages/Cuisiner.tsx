@@ -9,6 +9,7 @@ import { Bouton, Feuille, Photo, Rond } from '../ui/Commun'
 import { techniquesDe, type Technique } from '../lib/techniques'
 import { Explication, Phrase } from '../ui/Technique'
 import { Vignettes } from '../ui/Scene'
+import { Astuce } from '../ui/Aide'
 import { Icone } from '../ui/Icones'
 import { remplacer } from '../ui/route'
 import { nomEquip } from './Fiche'
@@ -61,6 +62,7 @@ function EnCuisine({ r, etape, personnes, menu }: { r: Recette; etape: number; p
           {s.scenes.length > 0 && <Vignettes key={autre === k ? "b" : "a"} l={s.scenes} />}
           {s.plat && <p className="mt-5 text-lg"><strong className="mr-2 inline-block rounded-full bg-white px-3 py-0.5 text-[#12211b]">{s.role}</strong>{s.plat}</p>}<p className={`${s.plat ? 'mt-3' : 'mt-5'} font-semibold text-doux`}>Étape {k} sur {N}{s.heure && `, vers ${s.heure.replace(':', ' h ')}`}</p>{!r.perso && <h1 className="mt-1 text-[clamp(38px,10vw,72px)]">{s.titre}</h1>}
           {brut!.autrement && <div role="group" aria-label="Méthode" className="mt-4 grid w-full max-w-md grid-cols-2 rounded-full bg-surface p-1">{[brut!.methode!, brut!.autrement.nom].map((x, j) => { const a = (autre === k) === !!j; return <button key={x} aria-pressed={a} onClick={() => setAutre(j ? k : undefined)} className={`min-h-12 rounded-full px-2 text-[15.5px] font-semibold min-[420px]:text-lg ${a ? 'bg-white text-[#12211b]' : ''}`}>{j ? `ou ${x.toLowerCase()}` : x}</button> })}</div>}
+          {techs.length > 0 ? <Astuce key="geste" id="geste" className="mt-4">Touche un mot souligné pour voir comment faire le geste.</Astuce> : parle && k > 1 && <Astuce key="voix" id="voix" className="mt-4">Mains prises ? Le haut-parleur, en haut, lit les étapes.</Astuce>}
           <p className="mt-4 text-[22px] leading-[1.45] min-[700px]:text-[28px]"><Phrase fort="font-bold text-menthe" morceaux={composer(s.texte, ings)} ouvrir={setTech} /></p>
           {Object.entries(s.astuces ?? {}).filter(([a]) => e.equipement.includes(a as never)).map(([a, t]) => <p key={a} className="mt-4 rounded-xl bg-surface p-4 text-lg"><strong >Avec {nomEquip(a)}.</strong> {t}</p>)}
           {s.geste === 'four' && s.minuteur && (s.moule ?? c.moule) && <p className="mt-4 text-lg"><strong>Moule :</strong> {s.moule ?? c.moule}.</p>}
