@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react'
-import { INGREDIENTS, PLATS, TYPES, estType, lienPlat, platParId, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
+import { INGREDIENTS, PLATS, estType, lienPlat, platParId, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
 import { bascule, datesParBase, disponibles, ecarter, ecartes, jourDe, modifier, reprendrePlat, useEtat } from '../lib/etat'
 import { manquants, melanger, perime, proposables } from '../lib/filtres'
 import { nettoyer } from '../lib/semaine'
@@ -8,7 +8,8 @@ import { environ } from '../lib/quantites'
 import { envieDuMoment, saisonFroide } from '../lib/saison'
 import { lignes } from '../lib/courses'
 import type { Plat, TypeRecette } from '../lib/types'
-import { Bouton, Carte, Feuille, PastilleVideo, Visuel, noms, useAvis } from '../ui/Commun'
+import { Bouton, Carte, Feuille, PastilleVideo, Puce, Visuel, noms, useAvis } from '../ui/Commun'
+import { ranger } from '../lib/rubriques'
 import { CarteRestes } from '../ui/Restes'
 import { voirType } from './Recettes'
 import { Defile } from '../ui/Defile'
@@ -22,10 +23,13 @@ import { Emo } from '../ui/Emo'
 
 const PAUSE_ENTRE = 7000
 const heure = new Date().getHours()
-const MOMENT: { type: TypeRecette; mots: string } = heure >= 14 && heure < 18 ? { type: 'gouter', mots: 'Au goûter' } : { type: 'plat', mots: heure < 14 ? 'Ce midi' : 'Ce soir' }
+/** Sur l'onglet Accueil, la grande photo suit l'heure. */
+const MOMENT: TypeRecette = heure >= 14 && heure < 18 ? 'gouter' : 'plat'
 const jour = () => new Date().toDateString()
 // Retient où on en est quand on revient d'une recette.
-const memoire = { type: MOMENT.type, i: 0 }
+type Onglet = 'tout' | TypeRecette
+const memoire: { onglet: Onglet; i: number } = { onglet: 'tout', i: 0 }
+const ONGLETS: [Onglet, string][] = [['tout', 'Accueil'], ['entree', 'Entrées'], ['plat', heure < 14 ? 'Ce midi' : 'Ce soir'], ['dessert', 'Desserts'], ['gouter', 'Goûters']]
 
 /** Photos et vidéos alternées, pour qu'on ne voie pas deux affiches de suite tant qu'il reste des photos. */
 function alterner(l: Plat[]) { const a = l.filter(p => p.recette), b = l.filter(p => !p.recette), r: Plat[] = []; while (a.length || b.length) { if (a.length) r.push(a.shift()!); if (b.length) r.push(b.shift()!) } return r }
@@ -34,7 +38,8 @@ function alterner(l: Plat[]) { const a = l.filter(p => p.recette), b = l.filter(
 function melerEntrees(l: Plat[], t: TypeRecette) { const a = l.filter(p => p.type === t), b = l.filter(p => p.type !== t), r: Plat[] = []; while (a.length || b.length) { r.push(...a.splice(0, 2), ...b.splice(0, 1)) } return r }
 const jolis = (a: { p: Plat }, b: { p: Plat }) => Number(bellePhoto(b.p)) - Number(bellePhoto(a.p))
 export function Accueil() {
-  const e = useEtat(), [tech, setTech] = useState<Technique>()
+  const e = useEtat(), [tech, setTech] = useState<Technique>(), [onglet, setOnglet] = useState<Onglet>(memoire.onglet)
+  const changer = (o: Onglet) => { memoire.onglet = o; memoire.i = 0; setOnglet(o) }
   const tous = useMemo(() => melanger(PLATS, jour()), [])
   const ok = useMemo(() => proposables(tous, e, ecartes(e)), [tous, e.refus, e.allergies, e.jamais, e.equipement])
   const beaux = useMemo(() => ok.filter(bellePhoto), [ok])
@@ -45,14 +50,14 @@ export function Accueil() {
   const presque = mq.filter(x => x.m.length > 0 && x.m.length <= 2).sort((a, b) => a.m.length - b.m.length || jolis(a, b)).slice(0, 16)
   const de = (t: TypeRecette, n = 14) => melerEntrees(alterner(beaux.filter(p => estType(p, t))), t).slice(0, n)
   const soirs = Object.keys(nettoyer(e.semaine)).length
-  const surprise = () => { const l = beaux.filter(p => p.type === memoire.type && p.recette); if (l.length) aller(lienPlat(l[Math.floor(Math.random() * l.length)])) }
+  const surprise = () => { const l = beaux.filter(p => p.type === MOMENT && p.recette); if (l.length) aller(lienPlat(l[Math.floor(Math.random() * l.length)])) }
   const express = useMemo(() => beaux.filter(p => p.type === 'plat' && p.recette && tempsTotal(p.recette) <= 30).slice(0, 16), [beaux]), saison = useMemo(() => alterner(beaux.filter(p => p.type === 'plat' && envieDuMoment(p.nom))).slice(0, 18), [beaux])
   const cePlat = platParId(nettoyer(e.semaine)[jourDe()] ?? ''), acheter = useMemo(() => e.courses.length || e.ajouts.length ? lignes(e).filter(l => !l.deja && !l.pris).length : 0, [e])
   const nbMenu = (['entree', 'plat', 'dessert'] as const).filter(r => e.menu[r] && platParId(e.menu[r]!)).length
   const aimes = ok.filter(p => e.aimes.includes(p.id))
   return <>
-    <Vedette ok={beaux} />
-    <div className="space-y-14 pt-10 min-[900px]:space-y-20 min-[900px]:pt-16">
+    <Vedette key={'photo-' + onglet} ok={beaux} onglet={onglet} changer={changer} />
+    {onglet !== 'tout' ? <Rubriques key={'liste-' + onglet} l={ok} t={onglet} /> : <div className="space-y-14 pt-10 min-[900px]:space-y-20 min-[900px]:pt-16">
       <section className="px-[var(--marge)]">
         <CarteRestes />
         {cePlat && <div className="mb-3 flex items-stretch gap-4 rounded-[28px] bg-menthe p-3 text-[#12211b] min-[900px]:p-5">
@@ -77,7 +82,7 @@ export function Accueil() {
       <Rangee titre="Pour le goûter">{de('gouter', 16).map(p => <Haute key={p.id} p={p} large />)}</Rangee>
       <Rangee titre="Les gestes à connaître" sens={-1}>{TECHNIQUES.map(t => <button key={t.id} onClick={() => setTech(t)} className="w-[230px] shrink-0 rounded-[26px] bg-surface p-3 text-left"><span className="block h-[130px] rounded-[18px] bg-menthe p-2"><Scene scene={t.scene} e={t.aliments} /></span><span className="mt-3 block min-h-[2.2em] px-1 font-titre text-[18px] font-bold leading-[1.1] [font-stretch:84%]">{t.nom}</span></button>)}</Rangee>
       <section className="px-[var(--marge)] pb-6"><Bouton className="w-full min-[600px]:w-auto" onClick={() => aller('/recettes')}>Chercher dans toutes les recettes</Bouton></section>
-    </div>
+    </div>}
     <Feuille titre={tech?.nom ?? ''} ouvert={!!tech} fermer={() => setTech(undefined)}>{tech && <Explication t={tech} titre={false} />}</Feuille>
   </>
 }
@@ -99,11 +104,22 @@ const sorties = {
   la: { clipPath: 'inset(0% 0% 0% 0%)', x: 0, y: 0, rotate: 0, scale: 1, opacity: 1 },
   sort: (d: string) => d === 'non' ? { x: '-115%', rotate: -14, transition: { duration: .42, ease: [.5, 0, .75, .3] as const } } : d === 'oui' ? { x: '115%', rotate: 12, transition: { duration: .42, ease: [.5, 0, .75, .3] as const } } : { scale: 1.04, transition: { duration: .8 } },
 }
-function Vedette({ ok }: { ok: Plat[] }) {
+/** Un onglet ne montre que son type, rangé par spécialité, avec toutes ses recettes. */
+function Rubriques({ l, t }: { l: Plat[]; t: TypeRecette }) {
+  const r = useMemo(() => ranger([...l].sort((a, b) => Number(b.type === t) - Number(a.type === t) || Number(bellePhoto(b)) - Number(bellePhoto(a))), t), [l, t]), n = r.reduce((s, x) => s + x[1].length, 0)
+  return <div className="space-y-12 pb-6 pt-8 min-[900px]:space-y-16 min-[900px]:pt-14" data-rubriques={t}>
+    <section className="px-[var(--marge)]"><h2 className="text-[38px] !leading-none min-[900px]:text-6xl">{TOUS[t]}</h2><p className="mt-2 text-lg text-doux">{n} recettes, rangées par genre.</p></section>
+    <div className="onglets !-mt-8 min-[900px]:flex-wrap min-[900px]:!-mt-10" role="group" aria-label="Aller à un genre">{r.map(([nom, x]) => <Puce key={nom} actif={false} onClick={() => voirType(t, nom)}>{nom} <span className="text-doux">{x.length}</span></Puce>)}</div>
+    {r.map(([nom, x], k) => <Rangee key={nom} titre={nom} sens={k % 2 ? -1 : 1} tout={() => voirType(t, nom)}>{x.slice(0, 12).map(p => <Haute key={p.id} p={p} />)}</Rangee>)}
+    <section className="px-[var(--marge)]"><Bouton className="w-full min-[600px]:w-auto" onClick={() => voirType(t)}>Voir les {n} recettes</Bouton></section>
+  </div>
+}
+const TOUS: Record<TypeRecette, string> = { entree: 'Toutes les entrées', plat: 'Tous les plats', dessert: 'Tous les desserts', gouter: 'Tous les goûters' }
+function Vedette({ ok, onglet, changer }: { ok: Plat[]; onglet: Onglet; changer: (o: Onglet) => void }) {
   const e = useEtat(), avis = useAvis()
-  const [type, setType] = useState<TypeRecette>(memoire.type), [i, setI] = useState(memoire.i), [sens, setSens] = useState('suite'), [arret, setArret] = useState(false), [coeur, setCoeur] = useState(0)
+  const type: TypeRecette = onglet === 'tout' ? MOMENT : onglet, [i, setI] = useState(memoire.i), [sens, setSens] = useState('suite'), [arret, setArret] = useState(false), [coeur, setCoeur] = useState(0)
   const [visible, setVisible] = useState(true), [tire, setTire] = useState(false)
-  const file = useMemo(() => { const vues = new Set<string>(); return ok.filter(p => estType(p, type) && p.photo?.vedette && !vues.has(p.photo.page) && vues.add(p.photo.page)) }, [ok, type])
+  const file = useMemo(() => { const vues = new Set<string>(); return [...ok].sort((a, b) => Number(b.type === type) - Number(a.type === type)).filter(p => estType(p, type) && (p.photo?.vedette || (p.type === 'entree' && p.photo && !p.photo.semblable)) && !vues.has(p.photo.page) && vues.add(p.photo.page)) }, [ok, type])
   const p = file[i % Math.max(1, file.length)], ref = useRef<HTMLElement>(null), img = useRef<HTMLDivElement>(null)
   const aime = !!p && e.aimes.includes(p.id), auto = e.mouvement && mouvementActif()
   const marche = auto && !arret && visible && !tire && !coeur
@@ -118,7 +134,7 @@ function Vedette({ ok }: { ok: Plat[] }) {
   const lache = (_: unknown, d: PanInfo) => { setTire(false); if (d.offset.x < -90 || d.velocity.x < -600) non(); else if ((d.offset.x > 90 || d.velocity.x > 600) && !aime) oui() }
   const ouvrir = () => aller(lienPlat(p), img.current)
   return (
-    <section ref={ref} aria-label="Une idée à la fois" className="relative h-[calc(100svh-52px)] max-h-[1100px] min-h-[540px] overflow-hidden text-white" style={{ background: p?.teinte ?? '#12211b' }}>
+    <section ref={ref} aria-label="Une idée à la fois" className={`relative ${onglet === 'tout' ? 'h-[calc(100svh-52px)] max-h-[1100px]' : 'h-[78svh] max-h-[860px]'} min-h-[540px] overflow-hidden text-white`} style={{ background: p?.teinte ?? '#12211b' }}>
       <AnimatePresence custom={sens} initial={false}>
         {p && <motion.div key={p.id + type} custom={sens} variants={sorties} initial="entre" animate="la" exit="sort" transition={{ duration: .85, ease: [.7, 0, .15, 1] }} className={`absolute inset-0 origin-bottom overflow-hidden ${marche ? '' : 'fige'}`} style={{ background: p.teinte }}
           drag="x" dragSnapToOrigin dragElastic={.9} dragConstraints={{ left: 0, right: 0 }} dragMomentum={false} onDragStart={() => setTire(true)} onDragEnd={lache} onUpdate={v => { if (typeof v.x === 'number') x.set(v.x) }}>
@@ -129,12 +145,11 @@ function Vedette({ ok }: { ok: Plat[] }) {
           <motion.span aria-hidden="true" style={{ opacity: opOui }} className="absolute left-8 top-1/3 grid size-24 place-items-center rounded-full bg-white text-[#db2b17]"><Icone nom="coeur" t={50} plein /></motion.span>
         </motion.div>}
       </AnimatePresence>
-      <header className="absolute inset-x-0 top-0 z-10 pt-[calc(14px+env(safe-area-inset-top))]"><div className="mx-auto flex max-w-[1500px] items-center px-[var(--marge)] justify-between gap-2">
-        <div role="group" aria-label="Type de plat" className="onglets-type flex min-w-0 rounded-full bg-black/40 p-1">{Object.entries(TYPES).map(([k, t]) => <button key={k} aria-pressed={type === k} onClick={() => { memoire.type = k as TypeRecette; setType(k as TypeRecette); va(0) }} className="relative min-h-11 whitespace-nowrap rounded-full px-3.5 font-semibold max-[430px]:px-2.5 max-[430px]:text-[14.5px] max-[350px]:px-1 max-[350px]:text-[11.5px]">{type === k && <motion.span layoutId="type" className="absolute inset-0 rounded-full bg-white" transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}<span className={`relative ${type === k ? 'text-[#12211b]' : ''}`}>{k === MOMENT.type ? MOMENT.mots : t}</span></button>)}</div>
-        {auto && file.length > 1 && <button aria-label={arret ? 'Relancer le défilement' : 'Arrêter le défilement'} onClick={() => setArret(!arret)} className="grid size-12 place-items-center rounded-full bg-black/40"><Icone nom={arret ? 'lecture' : 'pause'} t={20} /></button>}
+      <header className="absolute inset-x-0 top-0 z-10 pt-[calc(14px+env(safe-area-inset-top))]"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
+        <div role="group" aria-label="Que montrer" className="onglets-type flex rounded-full bg-black/45 p-1 min-[600px]:w-max">{ONGLETS.map(([k, t]) => <button key={k} aria-pressed={onglet === k} onClick={() => changer(k)} className={`min-h-11 flex-1 whitespace-nowrap rounded-full px-1.5 text-[14px] font-semibold max-[375px]:px-1 max-[375px]:text-[13px] max-[350px]:text-[11.5px] min-[600px]:px-4 min-[600px]:text-base ${onglet === k ? 'bg-white text-[#12211b]' : ''}`}>{t}</button>)}</div>
       </div></header>
       {p ? <div className="absolute inset-x-0 bottom-[calc(54px+env(safe-area-inset-bottom))] z-10 min-[900px]:bottom-[76px]"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
-        <div className="mb-4 h-[3px] max-w-md overflow-hidden rounded-full bg-white/25">{auto && <div key={p.id} className={`jauge h-full bg-white ${marche ? '' : 'fige'}`} style={{ animationDuration: PAUSE_ENTRE + 'ms', animationPlayState: marche ? 'running' : 'paused' }} />}</div>
+        <div className="mb-2.5 flex max-w-xl items-center gap-2"><div className="h-[3px] flex-1 overflow-hidden rounded-full bg-white/25">{auto && <div key={p.id} className={`jauge h-full bg-white ${marche ? '' : 'fige'}`} style={{ animationDuration: PAUSE_ENTRE + 'ms', animationPlayState: marche ? 'running' : 'paused' }} />}</div>{auto && file.length > 1 && <button aria-label={arret ? 'Relancer le défilement' : 'Arrêter le défilement'} onClick={() => setArret(!arret)} className="grid size-11 shrink-0 place-items-center rounded-full bg-black/40"><Icone nom={arret ? 'lecture' : 'pause'} t={18} /></button>}</div>
         <div className="flex max-w-xl gap-2.5">
           <button onClick={non} className="inline-flex min-h-14 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-black/40 px-4 font-semibold transition-transform active:scale-90"><Icone nom="croix" t={20} />Non<span className="-ml-1.5 max-[359px]:hidden">, pas ça</span></button>
           <button onClick={oui} aria-pressed={aime} aria-label={aime ? 'Retirer des favoris' : 'J’aime, mettre en favori'} className={`relative grid size-14 shrink-0 place-items-center rounded-full transition-transform active:scale-90 ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/40'}`}><Icone nom="coeur" t={26} plein={aime} />

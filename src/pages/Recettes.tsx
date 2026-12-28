@@ -5,6 +5,7 @@ import { bascule, disponibles, modifier, useEtat } from '../lib/etat'
 import { autourDe, contient, manquants, parIngredients, plusProches, proposables } from '../lib/filtres'
 import { FACONS, chercher, chercherDedans, compter, estFacon } from '../lib/chercher'
 import { pourCombien } from '../lib/restes'
+import { ranger, rubriqueDe } from '../lib/rubriques'
 import { deSaison, nomMois } from '../lib/saison'
 import { normaliser } from '../lib/liste-libre'
 import type { Plat, TypeRecette } from '../lib/types'
@@ -25,7 +26,7 @@ const grille = 'grid grid-cols-2 gap-x-3.5 gap-y-7 min-[640px]:grid-cols-3 min-[
 const ENVIES = [...new Set([...deSaison().slice(0, 8), 'poulet', 'saumon', 'pates', 'crevettes', 'boeuf', 'pomme-de-terre', 'thon-en-boite', 'chocolat', 'courgette', 'bananes', 'oeuf', 'fraises', 'nouilles', 'pois-chiches', 'epinards'])]
 
 /** Ouvre la page Recettes déjà réglée sur un type. */
-export const voirType = (type: TypeRecette) => { memoire = { ...VIDE, type }; aller('/recettes') }
+export const voirType = (type: TypeRecette, facon?: string) => { memoire = { ...VIDE, type, facon }; aller('/recettes') }
 export function Recettes() {
   const e = useEtat(), stock = useRoute() === '/recettes/stock', change = useRef<HTMLDivElement>(null)
   const [v, setV] = useState(memoire), [choix, setChoix] = useState<'type' | 'autour' | 'avec'>()
@@ -39,9 +40,10 @@ export function Recettes() {
     const avecTout = chercher(parIngredients(base, v.avec), texte)
     return { avant: tri(v.autour ? avecTout.filter(p => autourDe(p, v.autour!)) : avecTout), aussi: !v.autour ? tri(chercherDedans(parIngredients(base, v.avec), texte, avecTout)) : tri(avecTout.filter(p => !autourDe(p, v.autour!) && contient(p, v.autour!))) }
   }, [base, v.avec, v.autour, texte, stock, e.stock, e.basiques])
-  const facons = useMemo(() => FACONS.map(([n, r]) => [n, avant.filter(p => estFacon(n, r, p)).length] as const).filter(x => x[1] > 0), [avant])
-  const facon = facons.some(f => f[0] === v.facon) ? v.facon : undefined, motif = FACONS.find(f => f[0] === facon)?.[1]
-  const coeur = motif ? avant.filter(p => estFacon(facon!, motif, p)) : avant
+  // Un type choisi : ses rubriques, les mêmes qu'à l'accueil. Sinon, les façons de cuisiner.
+  const facons = useMemo(() => v.type ? ranger(avant, v.type).map(([n, l]) => [n, l.length] as const) : FACONS.map(([n, r]) => [n, avant.filter(p => estFacon(n, r, p)).length] as const).filter(x => x[1] > 0), [avant, v.type])
+  const facon = facons.some(f => f[0] === v.facon) ? v.facon : undefined, rangees = facon ? [...facons.filter(f => f[0] === facon), ...facons.filter(f => f[0] !== facon)] : facons, motif = FACONS.find(f => f[0] === facon)?.[1]
+  const coeur = !facon ? avant : v.type ? avant.filter(p => rubriqueDe(p, v.type!) === facon) : avant.filter(p => estFacon(facon, motif!, p))
   const voulus = [...(v.autour ? [v.autour] : []), ...v.avec]
   const proches = !coeur.length && !aussi.length && voulus.length > 1 ? plusProches(base, voulus, 8) : []
   const n = coeur.length + (facon ? 0 : aussi.length)
@@ -64,7 +66,7 @@ export function Recettes() {
       <Puce actif={!!v.porc} onClick={() => poser({ porc: !v.porc })}>Sans porc</Puce>
       {(voulus.length > 0 || v.texte || v.type || v.minutes || v.vege || v.porc) && <button onClick={() => poser(VIDE)} className="min-h-11 px-3 font-semibold underline underline-offset-4">Tout effacer</button>}
     </div>
-    {(voulus.length > 0 || v.texte || v.type) && facons.length > 1 && <div ref={change} className="onglets pb-1 pt-1" role="group" aria-label="Façon de cuisiner">{facons.map(([f, k]) => <Puce key={f} actif={facon === f} onClick={() => poser({ facon: facon === f ? undefined : f })}>{f} <span className="opacity-70">{k}</span></Puce>)}</div>}
+    {(voulus.length > 0 || v.texte || v.type) && facons.length > 1 && <div ref={change} className="onglets pb-1 pt-1" role="group" aria-label="Façon de cuisiner">{rangees.map(([f, k]) => <Puce key={f} actif={facon === f} onClick={() => poser({ facon: facon === f ? undefined : f })}>{f} <span className="opacity-70">{k}</span></Puce>)}</div>}
     <div className="mx-auto max-w-[1500px] px-[var(--marge)] pt-3">
       <p className="mb-5 text-lg" aria-live="polite" data-compteur={n}><strong className="chiffre text-2xl">{n}</strong> recette{n > 1 ? 's' : ''}{stock && ', les plus faciles à faire avec votre cuisine d’abord'}</p>
       {v.minutes && <p className="-mt-3 mb-5 text-doux">La durée des vidéos n’est pas connue : elles sont mises de côté.</p>}
@@ -76,7 +78,7 @@ export function Recettes() {
       {(voulus.length > 0 || v.texte) && <section className="mt-14 rounded-[28px] bg-surface p-6"><h2 className="text-[26px]">Encore plus d’idées</h2><p className="mt-2 text-doux">Cette recherche s’ouvre hors de Kifrigo. Vos allergies n’y sont pas prises en compte.</p>
         <div className="mt-4 flex flex-wrap gap-3">{[['Chercher sur TikTok', `https://www.tiktok.com/search?q=${recherche}`], ['Chercher sur Google', `https://www.google.com/search?q=${recherche}`]].map(([t, u]) => <a key={t} href={u} target="_blank" rel="noreferrer" className="inline-flex min-h-13 items-center gap-2 rounded-full bg-encre px-5 font-bold text-fond">{t}<Icone nom="lien" t={18} /></a>)}</div></section>}
     </div>
-    <Feuille titre="Tu as envie de" ouvert={choix === 'type'} fermer={() => setChoix(undefined)}><div className="grid gap-2.5">{([undefined, 'entree', 'plat', 'dessert', 'gouter'] as (TypeRecette | undefined)[]).map(t => <button key={t ?? 'tout'} aria-pressed={v.type === t} onClick={() => { poser({ type: t }); setChoix(undefined) }} className={`min-h-16 rounded-[20px] px-5 text-left font-titre text-2xl font-bold ${v.type === t ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}>{t ? UN[t] : 'n’importe quoi'}</button>)}</div></Feuille>
+    <Feuille titre="Tu as envie de" ouvert={choix === 'type'} fermer={() => setChoix(undefined)}><div className="grid gap-2.5">{([undefined, 'entree', 'plat', 'dessert', 'gouter'] as (TypeRecette | undefined)[]).map(t => <button key={t ?? 'tout'} aria-pressed={v.type === t} onClick={() => { poser({ type: t, facon: undefined }); setChoix(undefined) }} className={`min-h-16 rounded-[20px] px-5 text-left font-titre text-2xl font-bold ${v.type === t ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}>{t ? UN[t] : 'n’importe quoi'}</button>)}</div></Feuille>
     <Feuille titre="Aliment principal" ouvert={choix === 'autour'} fermer={() => setChoix(undefined)}><Choisir base={base} quoi="principal" actifs={v.autour ? [v.autour] : []} choisir={id => { poser({ autour: v.autour === id ? undefined : id, avec: v.avec.filter(x => x !== id) }); setChoix(undefined) }} /></Feuille>
     <Feuille titre="Avec aussi" ouvert={choix === 'avec'} fermer={() => setChoix(undefined)}><Choisir base={parIngredients(v.autour ? base.filter(p => contient(p, v.autour!)) : base, v.avec)} quoi="ingredients" actifs={v.avec} choisir={id => poser({ avec: bascule(v.avec, id) })} />
       <div className="sticky bottom-0 -mx-5 bg-fond px-5 pt-3"><Bouton className="w-full" onClick={() => setChoix(undefined)}>Voir {n} recette{n > 1 ? 's' : ''}</Bouton></div></Feuille>

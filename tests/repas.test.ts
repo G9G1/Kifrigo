@@ -87,3 +87,7 @@ describe('menu', () => {
   const x4 = (c: Choix[], role: string) => { const f = c.find(x => x.role === role)!.r.etapes.filter(e => e.four); return f.length === 1 ? f[0].four : undefined }
   it('calcule les heures', () => { expect(heureA('19:30', -95)).toBe('17:55'); expect(heureA('00:10', -20)).toBe('23:50'); const d = new Date(2026, 0, 1, 19, 0); expect(tropTard('19:30', 60, d)).toBe(true); expect(tropTard('20:30', 60, d)).toBe(false); expect(tropTard('12:30', 90, d)).toBe(false) })
 })
+import { ranger } from '../src/lib/rubriques'
+describe('onglets', () => { for (const t of ['entree', 'plat', 'dessert', 'gouter'] as const) it(`${t} : chaque recette dans une seule rubrique, rien d’un autre type`, () => {
+  const r = ranger(PLATS, t), l = r.flatMap(x => x[1]); expect(new Set(l.map(p => p.id)).size).toBe(l.length); expect(l.length).toBe(PLATS.filter(p => estType(p, t)).length); expect(l.every(p => estType(p, t))).toBe(true); expect(r.length).toBeGreaterThan(5)
+}) })
