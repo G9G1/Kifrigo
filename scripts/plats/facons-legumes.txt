@@ -1,0 +1,310 @@
+@velouteG|Velouté {de}|1|15|1|hlcbfnswj|soup
+X, oignon 1 piece, bouillon-de-legumes 900 ml, creme 100 ml, huile-olive 1 cs
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon}.
+Fais revenir > cocotte:Fais revenir > poele 5 Oignon > Chauffe {huile-olive} dans une grande casserole. Fais revenir l’oignon, puis ajoute [X] et remue.
+Laisse cuire > bouillir:Fais cuire > bouillir [B] Cuisson > Verse {bouillon-de-legumes}. Couvre et laisse mijoter jusqu’à ce que [X] §soit§ bien tendre§s§.
+Mixe et sers > ecraser:Mixe / servir:Sers > melanger > Hors du feu, ajoute {creme} et mixe jusqu’à ce que ce soit lisse. Sans mixeur, écrase longuement. [A] Goûte, puis ajoute ~.
+@gratin|Gratin {de}|1|20|1|hlbfrsjpmocw|gratin
+X, creme 300 ml, lait 100 ml, ail 1 piece, fromage-rape 100 g, muscade 1 pincee
+Allume le four > prechauffer:Allume le four > four @190 > Préchauffe le four à 190 °C.
+Prépare > couper:Coupe > couper > [PREP].
+Précuis > bouillir:Précuis / egoutter:Égoutte > bouillir [B] Précuisson > Plonge [X] dans l’eau bouillante salée, puis égoutte bien.
+Remplis le plat > verserplat:Dans le plat > melanger > Frotte un plat avec {ail}, puis étale [X] dedans. [A]
+Ajoute la crème > verser:Mélange / parsemer:Parsème > melanger > Mélange {creme}, {lait}, {muscade}, ~. Verse sur le plat et parsème de {fromage-rape}.
+Fais dorer > enfourner:Enfourne > four 25 Gratin @190 > Enfourne jusqu’à ce que le dessus soit bien doré.
+@gratinC|Gratin de courge spaghetti|1|20|1|hm|spaghetti squash
+X, creme 200 ml, ail 1 piece, fromage-rape 120 g, muscade 1 pincee
+Allume le four > prechauffer:Allume le four > four @190 > Préchauffe le four à 190 °C.
+Cuis la courge > couper:Coupe en deux / enfourner:Enfourne > four 45 Courge @190 > [PREP]. Pose les moitiés face coupée vers le bas sur une plaque et enfourne.
+Détache les fils > ecraser:Gratte la chair > melanger > Gratte la chair à la fourchette : elle se détache en fils. Mélange-la avec {creme}, {ail} haché, {muscade}, ~. [A]
+Fais gratiner > parsemer:Parsème / enfourner:Enfourne > four 15 Gratin @190 > Verse dans un plat, parsème de {fromage-rape} et enfourne pour faire dorer.
+@puree|Purée {de}|1|15|1|hmcbn|mash puree
+X, beurre 40 g, lait 100 ml, muscade 1 pincee
+Prépare > couper:Coupe > couper > [PREP].
+Fais cuire > bouillir:Fais cuire / egoutter:Égoutte > bouillir [B2] Cuisson > Plonge [X] dans l’eau salée et cuis jusqu’à ce qu’une lame s’enfonce sans forcer. Égoutte.
+Écrase > ecraser:Écrase > melanger > Écrase avec {beurre} et {lait} chaud. Ajoute {muscade}, ~. [A]
+@roti|{X} au four|1|15|1|fhn|roasted
+X, huile-olive 3 cs, ail 2 piece, thym 1 cc, miel 1 cs
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Prépare > couper:Coupe > couper > [PREP]. Hache {ail}.
+Assaisonne > parsemerbol:Assaisonne > melanger > Mélange [X] avec l’ail, {huile-olive}, {miel}, {thym}, ~. Étale sur une plaque, sans superposer.
+Fais rôtir > enfourner:Enfourne > four [R] Rôtir @200 > Enfourne et remue à mi-cuisson, jusqu’à ce que les bords soient dorés. [A]
+@curry|Curry {de} au lait de coco|1|20|1|pw|curry
+X, oignon 1 piece, ail 2 piece, gingembre-en-poudre 1 cc, curry 2 cs, lait-coco 400 ml, coriandre-fraiche 1 cs, huile-neutre 1 cs, riz-basmati 280 g
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et hache {ail}.
+Réveille les épices > cocotte:Fais revenir > poele 6 Oignon > Chauffe {huile-neutre} dans une cocotte et fais revenir l’oignon et l’ail. Ajoute {curry} et {gingembre-en-poudre}, puis remue une minute.
+Laisse mijoter > verser:Ajoute le coco / mijoter:Laisse mijoter > bouillir [B5] Curry > Ajoute [X], {lait-coco} et un petit verre d’eau. [A] Couvre et laisse mijoter à feu doux.
+Cuis le riz > bouillir:Cuis le riz > bouillir 11 Riz > Pendant ce temps, cuis {riz-basmati} dans l’eau bouillante salée, puis égoutte.
+Sers > servir:Sers > melanger > Goûte le curry, ajoute ~. Sers sur le riz avec {coriandre-fraiche}.
+@risotto|Risotto {aux}|.6|15|2|hbpswnolm|risotto
+X, riz-risotto 300 g, oignon 1 piece, bouillon-de-legumes 1100 ml, vin-blanc 100 ml, parmesan 60 g, beurre 30 g, huile-olive 1 cs
+Prépare > couper:Coupe > couper > [PREP]. Hache {oignon}. Garde {bouillon-de-legumes} chaud à côté.
+Cuis le légume > poele:Fais revenir > poele [S] Légume > Chauffe {huile-olive} et fais revenir [X] jusqu’à ce que ce soit tendre. Réserve.
+Nacre le riz > cocotte:Fais revenir > poele 5 Riz > Dans la même sauteuse, fais fondre l’oignon, ajoute {riz-risotto} et remue jusqu’à ce que les grains soient translucides. Verse {vin-blanc} et laisse évaporer.
+Ajoute le bouillon > louche:Louche par louche / melanger:Remue > bouillir 18 Risotto > Ajoute le bouillon chaud louche par louche, en remuant. Attends qu’il soit absorbé avant la suivante. [A]
+Lie et sers > ecraser:Ajoute le beurre / servir:Sers > melanger > Hors du feu, mélange avec [X], {beurre} et {parmesan}. Goûte, ajoute ~ et sers tout de suite.
+@quiche|Quiche {aux}|.6|20|1|hlbfsjpmnow|quiche
+X, pate-brisee 1 piece, oeuf 3 piece, creme 200 ml, lait 100 ml, fromage-rape 80 g, huile-olive 1 cs, muscade 1 pincee
+Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C.
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir dans {huile-olive} pour bien enlever l’eau.
+Fonce le moule > foncer:Pose la pâte / piquer:Pique > melanger > Étale {pate-brisee} dans un moule de 28 cm et pique le fond à la fourchette. Répartis [X] dessus. [A]
+Prépare l’appareil > casser:Casse les œufs / fouetter:Fouette > melanger > Fouette {oeuf}, {creme}, {lait}, {muscade}, ~. Verse sur le fond et parsème de {fromage-rape}.
+Enfourne > enfourner:Enfourne > four 38 Quiche @180 > Enfourne jusqu’à ce que le centre soit pris et le dessus doré.
+@tarte|Tarte fine {aux}|.6|20|1|hbmnl|tart
+X, pate-feuilletee 1 piece, creme-fraiche-epaisse 3 cs, moutarde 1 cs, huile-olive 1 cs, thym 1 cc
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir dans {huile-olive} jusqu’à ce que ce soit tendre.
+Garnis > piquer:Pique / etaler:Étale > melanger > Déroule {pate-feuilletee} sur une plaque et pique-la à la fourchette. Étale {creme-fraiche-epaisse} mélangée à {moutarde}, puis répartis [X]. [A] Ajoute {thym}, ~.
+Enfourne > enfourner:Enfourne > four 25 Tarte @200 > Enfourne jusqu’à ce que la pâte soit bien dorée dessous aussi.
+@poelee|Poêlée {de}|1|15|1|lpfwno|sauteed
+X, oignon 1 piece, ail 2 piece, huile-olive 2 cs, persil 2 cs
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon}, hache {ail} et {persil}.
+Fais revenir > poele:Fais revenir > poele 5 Oignon > Chauffe {huile-olive} dans une grande poêle et fais revenir l’oignon.
+Ajoute le légume > poele:Remue de temps en temps > poele [S] Poêlée > Ajoute [X] et cuis à feu moyen en remuant. Si ça accroche, verse un fond d’eau et couvre.
+Termine > parsemer:Ail et persil / servir:Sers > melanger > Ajoute l’ail pour la dernière minute, puis le persil. [A] Goûte et ajoute ~.
+@omelette|Omelette {aux}|.45|10|1|hfljmbso|omelette
+X, oeuf 8 piece, lait 3 cs, beurre 20 g, ciboulette 1 cs
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais fondre {beurre} dans une poêle et cuis [X]. [A]
+Bats les œufs > casser:Casse les œufs / fouetter:Bats > melanger > Bats {oeuf} avec {lait}, {ciboulette} ciselée, ~.
+Cuis l’omelette > verser:Verse / mijoterpoele:Couvre > poele 7 Omelette > Verse les œufs sur [X]. Cuis à feu moyen-doux, puis couvre jusqu’à ce que le dessus soit pris.
+Sers > servir:Sers > melanger > Plie l’omelette en deux et sers-la aussitôt.
+@pates|Pâtes {aux}|.6|10|1|hlbfspwjno|pasta
+X, pates 350 g, creme 200 ml, ail 2 piece, huile-olive 1 cs, parmesan 50 g
+Prépare > couper:Coupe > couper > [PREP]. Hache {ail}.
+Cuis le légume > poele:Fais revenir > poele [S] Légume > Chauffe {huile-olive} dans une grande poêle, fais revenir [X], puis ajoute l’ail à la fin.
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Garde un verre d’eau > bouillir 10 Pâtes > Cuis {pates} dans l’eau bouillante salée, selon le temps du paquet. Garde un verre d’eau de cuisson.
+Fais la sauce > verser:Verse la crème > poele 5 Sauce > Verse {creme} sur [X]. [A] Laisse frémir doucement.
+Mélange et sers > melanger:Mélange / servir:Sers > melanger > Ajoute les pâtes, {parmesan} et un peu d’eau de cuisson. Goûte et ajoute ~.
+@lasagnes|Lasagnes {aux}|1|30|2|hfspbm|lasagna
+X, lasagnes 250 g, coulis-de-tomates 500 ml, ricotta 250 g, mozzarella 250 g, parmesan 40 g, ail 2 piece, huile-olive 2 cs
+Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C.
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Hache {ail}. Fais revenir le tout dans {huile-olive}.
+Mélange la garniture > melanger:Mélange > melanger > Mélange [X] avec {ricotta}, ~. [A]
+Monte les couches > couches:Pâte, sauce, garniture > melanger > Dans un plat, alterne {coulis-de-tomates}, {lasagnes} et garniture. Termine par de la sauce, {mozzarella} en tranches et {parmesan}.
+Enfourne > enfourner:Enfourne > four 40 Lasagnes @180 > Enfourne. La pâte doit être tendre et le dessus doré. Laisse reposer 10 min avant de couper.
+@galettes|Galettes {de}|.75|20|1|hfmcl|fritters
+X, oeuf 2 piece, farine 80 g, fromage-rape 60 g, oignon 1 piece, persil 2 cs, huile-neutre 3 cs
+Cuis ou râpe > couper:Coupe / bouillir:Précuis > bouillir [B1] Précuisson > [PREP]. Cuis dans l’eau bouillante salée, égoutte très bien, puis écrase grossièrement.
+Prépare la pâte > casser:Ajoute les œufs / melanger:Mélange > melanger > Mélange [X] avec {oeuf}, {farine}, {fromage-rape}, {oignon} haché, {persil}, ~. [A]
+Fais dorer > poele:Fais dorer > poele 10 Galettes > Chauffe {huile-neutre} dans une poêle. Dépose des petits tas, aplatis-les et cuis environ 5 min de chaque côté. Travaille en plusieurs fois.
+@wok|Nouilles sautées {aux}|.6|15|1|pwn|stir fry noodles
+X, nouilles-chinoises 250 g, carotte 1 piece, ail 2 piece, sauce-soja 4 cs, miel 1 cs, huile-de-sesame 1 cs, huile-neutre 1 cs, graines-de-sesame 1 cs
+Prépare > couper:Coupe > couper > [PREP]. Coupe {carotte} en bâtonnets et hache {ail}.
+Cuis les nouilles > bouillir:Cuis les nouilles / egoutter:Égoutte > bouillir 4 Nouilles > Cuis {nouilles-chinoises} selon le paquet, égoutte et rince à l’eau froide.
+Saute > poele:Remue sans arrêt > poele [S] Légumes > Chauffe {huile-neutre} dans un wok à feu vif. Fais sauter [X], la carotte et l’ail. [A]
+Ajoute la sauce > verser:Verse la sauce / servir:Sers > melanger > Ajoute les nouilles, {sauce-soja}, {miel} et {huile-de-sesame}. Mélange 2 min sur le feu, puis parsème de {graines-de-sesame}.
+@rizsaute|Riz sauté {aux}|.6|15|1|pwn|fried rice
+X, riz 280 g, oeuf 3 piece, oignon 1 piece, ail 1 piece, sauce-soja 3 cs, huile-neutre 2 cs
+Cuis le riz > bouillir:Cuis le riz / egoutter:Égoutte > bouillir 11 Riz > Cuis {riz}, égoutte et étale-le pour qu’il refroidisse vite. Du riz cuit la veille et gardé au frigo marche encore mieux.
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et hache {ail}.
+Saute le légume > poele:Remue > poele [S] Légumes > Chauffe {huile-neutre} dans un wok et fais sauter l’oignon, l’ail et [X]. [A]
+Ajoute œufs et riz > casser:Bats les œufs / poele:Saute > poele 5 Riz sauté > Pousse les légumes sur le côté, verse {oeuf} battus et brouille-les jusqu’à ce qu’ils soient bien pris. Ajoute le riz et {sauce-soja}, puis mélange à feu vif.
+@farci|{X} farci§a§ à la viande|1|25|2||stuffed
+X, boeuf-hache 400 g, oignon 1 piece, ail 2 piece, chapelure 40 g, oeuf 1 piece, coulis-de-tomates 300 ml, persil 2 cs, huile-olive 1 cs
+Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C.
+Prépare > couper:Coupe et creuse > couper > Lave {X}, coupe-les en deux ou enlève le haut, puis creuse-les à la cuillère. Hache {oignon}, {ail} et {persil}.
+Fais la farce > casser:Ajoute l’œuf / melanger:Mélange > melanger > Mélange {boeuf-hache}, l’oignon, l’ail, le persil, {chapelure}, {oeuf}, ~.
+Farcis > verserplat:Dans le plat > melanger > Verse {coulis-de-tomates} dans un plat. Remplis [X] de farce, pose-les dans la sauce et arrose de {huile-olive}.
+Enfourne > enfourner:Enfourne / piquerviande:Vérifie à cœur > four 45 Farcis @180 > Enfourne. La farce doit être bien cuite au centre, sans rose, et le légume tendre.
+@cake|Cake salé {aux}|.35|20|1|hfjbnlom|savory loaf
+X, farine 180 g, levure-chimique 11 g, oeuf 3 piece, lait 100 ml, huile-olive 6 cs, fromage-rape 100 g
+Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C. Beurre un moule à cake de 26 cm.
+Cuis le légume > couper:Coupe / bouillir:Précuis > bouillir [B1] Précuisson > [PREP]. Cuis dans l’eau bouillante salée et égoutte très bien.
+Fais la pâte > casser:Casse les œufs / fouetter:Fouette > melanger > Fouette {oeuf}, {lait} et {huile-olive}. Ajoute {farine}, {levure-chimique}, ~, puis mélange sans insister.
+Garnis > spatule:Mélange / moule:Dans le moule > melanger > Incorpore [X] et {fromage-rape}. [A] Verse dans le moule.
+Enfourne > enfourner:Enfourne > four 45 Cake @180 > Enfourne : une lame plantée au centre doit ressortir sèche.
+@crumble|Crumble salé {aux}|1|20|1|hbnf|savory crumble
+X, farine 100 g, beurre 70 g, parmesan 60 g, ail 1 piece, huile-olive 1 cs, thym 1 cc
+Allume le four > prechauffer:Allume le four > four @190 > Préchauffe le four à 190 °C.
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Hache {ail}. Fais revenir le tout dans {huile-olive}, avec {thym}, ~.
+Fais la pâte > melanger:Du bout des doigts > melanger > Mélange {farine}, {beurre} froid en dés et {parmesan} du bout des doigts pour former du sable.
+Assemble > verserplat:Dans le plat / parsemer:Parsème > melanger > Mets [X] dans un plat. [A] Recouvre de pâte à crumble.
+Enfourne > enfourner:Enfourne > four 28 Crumble @190 > Enfourne jusqu’à ce que le dessus soit doré et croustillant.
+@dahl|Dahl de lentilles corail {aux}|.5|15|1||lentil dal
+X, lentilles-corail 250 g, lait-coco 400 ml, oignon 1 piece, ail 2 piece, curry 2 cs, curcuma 1 cc, concentre-tomate 1 cs, huile-neutre 1 cs
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et hache {ail}. Rince {lentilles-corail}.
+Réveille les épices > cocotte:Fais revenir > poele 6 Oignon > Chauffe {huile-neutre} et fais revenir l’oignon et l’ail. Ajoute {curry}, {curcuma} et {concentre-tomate}.
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 22 Dahl > Ajoute [X], les lentilles, {lait-coco} et 600 ml d’eau. Laisse mijoter en remuant : les lentilles doivent s’écraser et le légume être tendre.
+Sers > gouter:Goûte / servir:Sers > melanger > Goûte et ajoute ~.
+@parmentier|Parmentier {de} au bœuf|1|25|2||shepherd's pie
+X, boeuf-hache 500 g, oignon 1 piece, ail 2 piece, concentre-tomate 1 cs, beurre 30 g, creme 100 ml, fromage-rape 80 g, huile-olive 1 cs
+Cuis le légume > couper:Coupe / bouillir:Fais cuire > bouillir [B2] Légume > [PREP]. Cuis dans l’eau salée jusqu’à ce que ce soit très tendre.
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Cuis la viande > poele:Cuis la viande > poele 10 Viande > Émince {oignon} et {ail}. Fais-les revenir dans {huile-olive}, ajoute {boeuf-hache} et {concentre-tomate}. Cuis jusqu’à ce qu’il n’y ait plus de rose.
+Écrase > egoutter:Égoutte / ecraser:Écrase > melanger > Égoutte bien [X], puis écrase avec {beurre}, {creme}, ~.
+Assemble et enfourne > verserplat:Viande, puis purée / enfourner:Enfourne > four 20 Parmentier @200 > Étale la viande dans un plat, couvre de purée et parsème de {fromage-rape}. Enfourne pour faire dorer.
+@frites|Frites {de} au four|1|15|1||fries
+X, huile-olive 3 cs, paprika 1 cc, maizena 1 cs
+Allume le four > prechauffer:Allume le four > four @210 > Préchauffe le four à 210 °C.
+Taille > couper:En bâtonnets > couper > Lave ou épluche {X}, puis taille en bâtonnets de 1 cm. Sèche bien dans un torchon.
+Assaisonne > parsemerbol:Assaisonne > melanger > Mélange avec {maizena}, puis {huile-olive}, {paprika}, ~. Étale sur une plaque en une seule couche.
+Enfourne > enfourner:Enfourne > four 30 Frites @210 > Enfourne et retourne à mi-cuisson. Sale à la sortie.
+@brick|Bricks {aux} et feta|.5|25|2||samosa borek
+X, feuilles-de-brick 8 piece, feta 200 g, oeuf 1 piece, cumin 1 cc, huile-olive 3 cs
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir dans une cuillère de {huile-olive} jusqu’à ce qu’il n’y ait plus d’eau.
+Prépare la farce > ecraser:Écrase / casser:Ajoute l’œuf > melanger > Mélange [X] avec {feta} émiettée, {oeuf}, {cumin}, ~.
+Plie > etaler:Garnis > melanger > Pose de la farce sur chaque feuille ({feuilles-de-brick}) et plie en triangle. Badigeonne avec le reste de l’huile.
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Enfourne > enfourner:Enfourne > four 15 Bricks @200 > Enfourne jusqu’à ce que les bricks soient bien dorées et croustillantes.
+@couscous|Couscous {aux} et pois chiches|.9|20|1||vegetable couscous
+X, pois-chiches 400 g, semoule 300 g, oignon 1 piece, carotte 2 piece, tomates-concassees 400 g, ras-el-hanout 1 cs, bouillon-de-legumes 700 ml, huile-olive 2 cs
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et coupe {carotte} en rondelles.
+Fais revenir > cocotte:Fais revenir > poele 6 Oignon > Chauffe {huile-olive} dans une cocotte. Fais revenir l’oignon et la carotte avec {ras-el-hanout}.
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 30 Couscous > Ajoute [X], {tomates-concassees} et {bouillon-de-legumes}. Laisse mijoter, puis ajoute {pois-chiches} égouttés pour les dix dernières minutes.
+Gonfle la semoule > verser:Eau chaude / repos:Laisse gonfler > repos 5 Semoule > Couvre {semoule} d’autant d’eau bouillante, laisse gonfler, puis égraine à la fourchette. Goûte et ajoute ~.
+@gnocchi|Gnocchis poêlés {au}|.6|15|1|hblpn|gnocchi
+X, gnocchis 600 g, sauge 1 cs, beurre 40 g, ail 1 piece, parmesan 50 g
+Cuis le légume > couper:Coupe / bouillir:Précuis > bouillir [B1] Précuisson > [PREP]. Cuis dans l’eau bouillante salée et égoutte.
+Dore les gnocchis > poele:Fais dorer > poele 10 Gnocchis > Fais fondre {beurre} dans une grande poêle avec {sauge} et {ail} haché. Ajoute {gnocchis} et fais dorer.
+Mélange et sers > melanger:Mélange / servir:Sers > melanger > Ajoute [X]. [A] Mélange, parsème de {parmesan}, goûte et ajoute ~.
+@salade|Salade {de} tiède|.8|15|1|hfnbpslj|salad
+X, salade-verte 100 g, echalotes 1 piece, moutarde 1 cc, vinaigre-de-cidre 1 cs, huile-olive 3 cs, graines-de-courge 2 cs
+Cuis le légume > couper:Coupe / bouillir:Fais cuire > bouillir [B] Cuisson > [PREP]. Cuis dans l’eau bouillante salée jusqu’à ce que ce soit juste tendre, puis égoutte.
+Fais la vinaigrette > fouetter:Fouette > melanger > Hache {echalotes}. Fouette avec {moutarde}, {vinaigre-de-cidre}, {huile-olive}, ~.
+Assemble > verser:Mélange / servir:Sers > melanger > Mélange [X] tiède§s§ et {salade-verte} avec la vinaigrette. [A] Parsème de {graines-de-courge}.
+@salade_r|Salade {de} râpé§a§|.7|15|1|fn|slaw
+X, pomme 1 piece, yaourt 125 g, mayonnaise 2 cs, jus-de-citron 1 cs, moutarde 1 cc, ciboulette 1 cs
+Râpe > couper:Râpe finement > couper > Lave, épluche si besoin et râpe {X}. Râpe aussi {pomme}.
+Fais la sauce > fouetter:Fouette > melanger > Mélange {yaourt}, {mayonnaise}, {jus-de-citron}, {moutarde}, ~.
+Assemble > melanger:Mélange / frigo:Au frais > repos 30 Au frais > Mélange tout avec {ciboulette}. [A] Laisse au frais avant de servir.
+@salade_c|Salade de tomates|.8|10|1|fhm|tomato salad
+X, oignons-rouges 1 piece, basilic 2 cs, huile-olive 3 cs, vinaigre-balsamique 1 cs
+Coupe > couper:Coupe > couper > [PREP]. Émince très finement {oignons-rouges}.
+Assaisonne > parsemerbol:Assaisonne / servir:Sers > melanger > Arrose de {huile-olive} et {vinaigre-balsamique}. [A] Ajoute {basilic}, ~, puis sers à température ambiante.
+@pizza|Pizza {aux}|.5|20|1|hbfljo|pizza
+X, pate-a-pizza 1 piece, sauce-pizza 150 g, mozzarella 200 g, huile-olive 2 cs, origan 1 cc
+Allume le four > prechauffer:Allume le four > four @230 > Préchauffe le four à 230 °C, avec la plaque dedans.
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir dans la moitié de {huile-olive}.
+Garnis > etaler:Étale la sauce / parsemer:Garnis > melanger > Étale {pate-a-pizza}, puis {sauce-pizza}. Ajoute [X] et {mozzarella} bien égouttée, en morceaux. [A] Parsème de {origan}, ~.
+Enfourne > enfourner:Enfourne > four 13 Pizza @230 > Glisse la pizza sur la plaque chaude et cuis jusqu’à ce que les bords soient dorés. Arrose du reste d’huile.
+@soufflé|Soufflé {au}|.45|25|3|hbm|souffle
+X, beurre 50 g, farine 50 g, lait 300 ml, oeuf 4 piece, comte 80 g, muscade 1 pincee
+Cuis le légume > couper:Coupe / bouillir:Fais cuire / ecraser:Écrase > bouillir [B2] Légume > [PREP]. Cuis dans l’eau salée, égoutte très bien, puis écrase finement.
+Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C. Beurre et farine un moule à soufflé de 20 cm.
+Fais la béchamel > fondre:Fais fondre / fouetter:Fouette > poele 6 Béchamel > Fais fondre {beurre}, ajoute {farine}, puis verse {lait} petit à petit en fouettant jusqu’à épaississement. Ajoute {muscade}, ~.
+Mélange > separer:Sépare les œufs / neige:Monte les blancs / blancs:Ajoute-les > melanger > Sépare les blancs des jaunes ({oeuf}). Ajoute les jaunes, {comte} râpé et [X] à la béchamel. [A] Monte les blancs en neige ferme, puis incorpore délicatement à la spatule.
+Enfourne > enfourner:Enfourne sans ouvrir > four 35 Soufflé @180 > Enfourne sans ouvrir la porte et sers aussitôt.
+@houmous|Houmous {de}|.4|15|1||hummus dip
+X, pois-chiches 250 g, tahini 2 cs, ail 1 piece, jus-de-citron 2 cs, cumin 1 cc, huile-olive 3 cs
+Cuis le légume > couper:Coupe / bouillir:Fais cuire > bouillir [B2] Cuisson > [PREP]. Cuis dans l’eau salée jusqu’à ce que ce soit très tendre, puis égoutte.
+Mixe > ecraser:Mixe > melanger > Mixe [X] avec {pois-chiches} égouttés, {tahini}, {ail}, {jus-de-citron}, {cumin}, {huile-olive}, ~.
+Sers > frigo:Au frais / servir:Sers > repos 30 Au frais > Laisse refroidir au frigo et sers avec du pain ou des crudités.
+@tempura|Beignets {de}|.7|20|2||tempura fritters
+X, farine 150 g, maizena 50 g, eau-gazeuse 220 ml, levure-chimique 5 g, sauce-soja 3 cs, huile-neutre 500 ml
+Prépare > couper:Coupe > couper > [PREP]. Sèche soigneusement les morceaux.
+Fais la pâte > fouetter:Mélange vite > melanger > Mélange {farine}, {maizena}, {levure-chimique}, ~. Verse {eau-gazeuse} bien froide et mélange à peine : il peut rester des grumeaux.
+Fais frire > tremper:Trempe / cocotte:Fais frire > poele 12 Beignets > Chauffe {huile-neutre} à 170 °C dans une casserole haute, remplie au tiers au plus. Trempe [X] dans la pâte et fais frire en petites quantités. Ne quitte jamais l’huile chaude.
+Sers > egoutter:Égoutte / servir:Sers > melanger > Égoutte sur du papier absorbant et sers avec {sauce-soja}.
+@flan|Flan {de}|.75|20|1|hfsmj|vegetable flan
+X, oeuf 4 piece, creme 200 ml, lait 200 ml, maizena 2 cs, fromage-rape 80 g
+Allume le four > prechauffer:Allume le four > four @170 > Préchauffe le four à 170 °C. Beurre un plat.
+Cuis le légume > couper:Coupe / bouillir:Précuis > bouillir [B] Précuisson > [PREP]. Cuis dans l’eau bouillante salée et égoutte très bien.
+Prépare l’appareil > casser:Casse les œufs / fouetter:Fouette > melanger > Délaye {maizena} dans {lait}. Fouette avec {oeuf}, {creme}, {fromage-rape}, ~.
+Assemble > verserplat:Dans le plat > melanger > Répartis [X] dans le plat. [A] Verse l’appareil dessus.
+Enfourne > enfourner:Enfourne > four 40 Flan @170 > Enfourne jusqu’à ce que le centre soit pris. Laisse tiédir avant de couper.
+@croque|Croque-monsieur {aux}|.4|10|1|hjbm|grilled sandwich
+X, pain-de-mie 8 piece, creme-fraiche-epaisse 4 cs, emmental 160 g, beurre 20 g
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Fais revenir dans {beurre} jusqu’à ce qu’il n’y ait plus d’eau.
+Monte > etaler:Étale / couches:Superpose > melanger > Tartine {pain-de-mie} de {creme-fraiche-epaisse}. Répartis [X] et la moitié de {emmental} râpé sur 4 tranches. [A] Ajoute ~, ferme et couvre du reste de fromage.
+Enfourne > enfourner:Enfourne > four 12 Croques @200 > Enfourne jusqu’à ce que le fromage soit doré.
+@wrap|Wraps {aux} et feta|.6|15|1||veggie wrap
+X, tortillas-de-ble 4 piece, feta 150 g, houmous 4 cs, salade-verte 80 g, huile-olive 1 cs, cumin 1 cc
+Cuis le légume > couper:Coupe / poele:Fais dorer > poele [S] Légume > [PREP]. Fais dorer dans {huile-olive} avec {cumin}, ~.
+Garnis et roule > etaler:Tartine / servir:Roule > melanger > Tartine {tortillas-de-ble} de {houmous}. Ajoute [X], {feta} émiettée et {salade-verte}, puis roule bien serré.
+@clafoutis|Clafoutis salé {aux}|.6|15|1|hfmj|savory clafoutis
+X, oeuf 4 piece, farine 80 g, lait 250 ml, creme 150 ml, parmesan 50 g, basilic 1 cs
+Allume le four > prechauffer:Allume le four > four @180 > Préchauffe le four à 180 °C. Beurre un plat.
+Prépare > couper:Coupe / verserplat:Dans le plat > couper > [PREP]. Répartis dans le plat. [A]
+Fais la pâte > casser:Casse les œufs / fouetter:Fouette > melanger > Fouette {oeuf} et {farine}, puis ajoute {lait}, {creme}, {parmesan}, {basilic}, ~. Verse sur le plat.
+Enfourne > enfourner:Enfourne > four 40 Clafoutis @180 > Enfourne jusqu’à ce que le centre soit pris et le dessus doré.
+@quesadilla|Quesadillas {aux}|.5|15|1|pf|quesadilla
+X, tortillas-de-ble 8 piece, cheddar 200 g, oignons-rouges 1 piece, cumin 1 cc, huile-olive 1 cs
+Cuis le légume > couper:Coupe / poele:Fais revenir > poele [S] Légume > [PREP]. Émince {oignons-rouges}. Fais revenir le tout dans {huile-olive} avec {cumin}, ~.
+Garnis > parsemer:Garnis > melanger > Répartis [X] et {cheddar} râpé sur la moitié de {tortillas-de-ble}. [A] Referme avec les autres.
+Fais dorer > crepe:Retourne > poele 12 Quesadillas > Fais dorer à la poêle sèche, 2 à 3 min de chaque côté, jusqu’à ce que le fromage fonde. Coupe en parts.
+@tajine|Tajine {de} aux pois chiches|1|20|1||vegetable tagine
+X, pois-chiches 400 g, oignon 2 piece, ail 2 piece, abricots-secs 80 g, ras-el-hanout 1 cs, coulis-de-tomates 200 ml, bouillon-de-legumes 300 ml, huile-olive 2 cs, coriandre-fraiche 2 cs
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et hache {ail}.
+Fais revenir > cocotte:Fais revenir > poele 7 Oignons > Chauffe {huile-olive} et fais fondre l’oignon et l’ail avec {ras-el-hanout}.
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 35 Tajine > Ajoute [X], {pois-chiches} égouttés, {abricots-secs}, {coulis-de-tomates} et {bouillon-de-legumes}. Couvre et laisse mijoter à feu doux.
+Sers > gouter:Goûte / servir:Sers > melanger > Goûte, ajoute ~ et parsème de {coriandre-fraiche}. Sers avec de la semoule.
+@chili|Chili végétarien {aux}|.7|20|1||vegetarian chili
+X, haricots-rouges 400 g, tomates-concassees 400 g, mais-en-boite 150 g, oignon 1 piece, ail 2 piece, epices-mexicaines 1 cs, cumin 1 cc, huile-olive 2 cs
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et hache {ail}.
+Fais revenir > cocotte:Fais revenir > poele 10 Légumes > Chauffe {huile-olive} et fais revenir l’oignon, l’ail et [X] avec {epices-mexicaines} et {cumin}.
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 25 Chili > Ajoute {tomates-concassees}, {haricots-rouges} en boîte rincés et un petit verre d’eau. Couvre et laisse mijoter.
+Termine > verser:Ajoute le maïs / servir:Sers > melanger > Ajoute {mais-en-boite}, goûte et ajoute ~. Sers avec du riz.
+@chakchouka|Chakchouka {aux}|.8|15|1|f|shakshuka
+X, tomates-concassees 400 g, oeuf 6 piece, oignon 1 piece, ail 2 piece, paprika 1 cc, cumin 1 cc, huile-olive 2 cs
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et hache {ail}.
+Fais revenir > poele:Fais revenir > poele [S] Légumes > Chauffe {huile-olive} dans une grande poêle. Fais revenir l’oignon, l’ail et [X] avec {paprika} et {cumin}.
+Fais la sauce > verser:Ajoute la tomate / mijoterpoele:Laisse épaissir > bouillir 10 Sauce > Ajoute {tomates-concassees}, ~, puis laisse épaissir. [A]
+Cuis les œufs > pocher:Casse les œufs dedans / mijoterpoele:Couvre > poele 8 Œufs > Creuse des puits et casse {oeuf} dedans. Couvre jusqu’à ce que les blancs soient bien pris.
+@steak_l|Steak {de} rôti|1|10|1|hn|cauliflower steak
+X, huile-olive 3 cs, paprika-fume 1 cc, ail-en-poudre 1 cc, yaourt-grec 150 g, jus-de-citron 1 cs, persil 1 cs
+Allume le four > prechauffer:Allume le four > four @210 > Préchauffe le four à 210 °C.
+Taille > couper:Tranches épaisses > couper > Lave ou épluche {X} et coupe en tranches de 2 cm.
+Assaisonne > parsemer:Assaisonne > melanger > Badigeonne de {huile-olive} mélangée à {paprika-fume}, {ail-en-poudre}, ~.
+Enfourne > enfourner:Enfourne > four 35 Steaks @210 > Enfourne sur une plaque et retourne à mi-cuisson. [A]
+Fais la sauce > melanger:Mélange / servir:Sers > melanger > Mélange {yaourt-grec}, {jus-de-citron} et {persil}. Sers à côté.
+@stroganoff|{X} façon stroganoff|1|15|1||mushroom stroganoff
+X, oignon 1 piece, ail 2 piece, paprika 1 cs, moutarde 1 cc, creme-fraiche-epaisse 200 g, bouillon-de-legumes 150 ml, beurre 30 g, riz 280 g
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon} et hache {ail}.
+Cuis le riz > bouillir:Cuis le riz > bouillir 11 Riz > Cuis {riz} dans l’eau bouillante salée et égoutte.
+Fais revenir > poele:Fais dorer > poele 12 Poêle > Fais fondre {beurre}. Fais revenir l’oignon, puis [X] jusqu’à ce que l’eau soit partie. Ajoute l’ail et {paprika}.
+Fais la sauce > verser:Ajoute la crème / servir:Sers > poele 5 Sauce > Ajoute {bouillon-de-legumes}, {moutarde} et {creme-fraiche-epaisse}. Laisse épaissir, ajoute ~ et sers sur le riz.
+@braise|{X} braisé§a§ aux pommes|1|15|1||braised
+X, pomme 2 piece, oignon 1 piece, vinaigre-de-cidre 2 cs, miel 1 cs, bouillon-de-legumes 200 ml, beurre 30 g
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignon}. Épluche {pomme} et coupe en dés.
+Fais revenir > cocotte:Fais revenir > poele 6 Oignon > Fais fondre {beurre} dans une cocotte et fais revenir l’oignon.
+Braise > verser:Ajoute tout / mijoter:Laisse braiser > bouillir 35 Braiser > Ajoute [X], les pommes, {vinaigre-de-cidre}, {miel} et {bouillon-de-legumes}. Couvre et laisse mijoter à feu doux en remuant parfois.
+Sers > gouter:Goûte / servir:Sers > melanger > Goûte et ajoute ~.
+@fajitas|Fajitas {aux} et haricots rouges|1|15|1||veggie fajitas
+X, haricots-rouges 250 g, tortillas-de-ble 8 piece, oignons-rouges 1 piece, epices-mexicaines 1 cs, creme-fraiche-epaisse 100 g, huile-olive 2 cs, citrons-verts 1 piece
+Prépare > couper:Coupe > couper > [PREP]. Émince {oignons-rouges}.
+Saute > poele:Saute à feu vif > poele [S] Légumes > Chauffe {huile-olive} à feu vif. Saute [X] et l’oignon avec {epices-mexicaines}. Ajoute {haricots-rouges} en boîte, rincés, à la fin.
+Garnis > etaler:Garnis / servir:Roule > melanger > Réchauffe {tortillas-de-ble}, garnis-les, ajoute {creme-fraiche-epaisse}, le jus de {citrons-verts} et ~.
+@croquettes|Croquettes {de}|.8|30|2|hjm|potato croquettes
+X, oeuf 2 piece, fromage-rape 80 g, farine 60 g, chapelure 100 g, huile-neutre 5 cs, muscade 1 pincee
+Cuis et écrase > bouillir:Fais cuire / ecraser:Écrase > bouillir 18 Cuisson > Épluche {X}, coupe en morceaux et cuis dans l’eau salée. Égoutte, écrase et laisse sécher un peu.
+Forme > melanger:Mélange / boules:Forme des boules > melanger > Ajoute {fromage-rape}, {muscade}, ~. [A] Forme des petits bouchons.
+Pane > tremper:Farine, œuf, chapelure > melanger > Passe-les dans {farine}, puis dans {oeuf} battus, puis dans {chapelure}.
+Fais dorer > poele:Fais dorer > poele 12 Croquettes > Chauffe {huile-neutre} dans une poêle et fais dorer de tous les côtés, en plusieurs fois.
+@caviar|Caviar d’aubergine|1|10|1|f|baba ganoush
+X, ail 1 piece, jus-de-citron 2 cs, tahini 1 cs, cumin 1 cc, huile-olive 3 cs, persil 1 cs
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Rôtis > couper:Coupe en deux / enfourner:Enfourne > four 40 Aubergines @200 > Coupe {X} en deux dans la longueur et enfourne sur une plaque, face coupée vers le haut, jusqu’à ce que la chair soit fondante.
+Écrase > ecraser:Écrase > melanger > Récupère la chair et écrase-la avec {ail} haché, {jus-de-citron}, {tahini}, {cumin}, {huile-olive}, ~. [A]
+Sers frais > frigo:Au frais / servir:Sers > repos 60 Au frais > Laisse au frais, parsème de {persil} et sers avec du pain.
+@moussaka|Moussaka|1|35|3||moussaka
+X, agneau-hache 500 g, oignon 1 piece, ail 2 piece, tomates-concassees 400 g, cannelle 1 pincee, beurre 40 g, farine 40 g, lait 500 ml, parmesan 60 g, huile-olive 3 cs
+Allume le four > prechauffer:Allume le four > four @190 > Préchauffe le four à 190 °C.
+Rôtis les aubergines > couper:Coupe / enfourner:Enfourne > four 25 Aubergines @190 > Coupe {X} en rondelles, badigeonne de {huile-olive} et enfourne sur une plaque.
+Cuis la viande > poele:Cuis la viande > poele 20 Sauce > Hache {oignon} et {ail}. Fais-les revenir avec {agneau-hache} jusqu’à ce qu’il n’y ait plus de rose. Ajoute {tomates-concassees} et {cannelle}, puis laisse réduire.
+Fais la béchamel > fondre:Fais fondre / fouetter:Fouette > poele 8 Béchamel > Fais fondre {beurre}, ajoute {farine}, puis {lait} petit à petit en fouettant. Ajoute ~.
+Monte et enfourne > couches:Superpose / enfourner:Enfourne > four 35 Moussaka @190 > Alterne aubergines et viande dans un plat. Couvre de béchamel et de {parmesan}, puis enfourne. Laisse reposer avant de couper.
+@parmi|Aubergines à la parmesane|1|25|2||eggplant parmigiana
+X, coulis-de-tomates 600 ml, mozzarella 250 g, parmesan 80 g, ail 2 piece, basilic 2 cs, huile-olive 4 cs
+Allume le four > prechauffer:Allume le four > four @200 > Préchauffe le four à 200 °C.
+Rôtis > couper:Tranche / enfourner:Enfourne > four 25 Aubergines @200 > Coupe {X} en tranches, badigeonne de {huile-olive} et enfourne sur une plaque.
+Fais la sauce > cocotte:Laisse mijoter > bouillir 15 Sauce > Fais mijoter {coulis-de-tomates} avec {ail} haché, {basilic}, ~.
+Monte et enfourne > couches:Superpose / enfourner:Enfourne > four 25 Gratin @200 > Alterne aubergines, sauce, {mozzarella} et {parmesan} dans un plat, puis enfourne pour faire dorer.
+@toast|Toasts à l’avocat et œuf|.8|10|1|fs|avocado toast
+X, pain 8 piece, oeuf 4 piece, jus-de-citron 1 cs, piment-d-espelette 1 pincee
+Cuis les œufs > bouillir:Cuis les œufs > bouillir 9 Œufs > Plonge {oeuf} dans l’eau bouillante. Refroidis-les sous l’eau, puis écale-les.
+Écrase > ecraser:Écrase > melanger > Ouvre {X}, retire le noyau et écrase la chair avec {jus-de-citron}, ~.
+Monte > etaler:Tartine / servir:Sers > melanger > Fais griller {pain} et tartine d’avocat. [A] Ajoute les œufs coupés et {piment-d-espelette}.
+@saladeA|Salade {de} fraîche|1|10|1|fswn|fresh salad
+X, tomates-cerises 200 g, oignons-rouges 1 piece, menthe 1 cs, huile-olive 3 cs, jus-de-citron 2 cs
+Coupe > couper:Coupe > couper > [PREP]. Coupe {tomates-cerises} en deux et émince {oignons-rouges}.
+Assaisonne > parsemerbol:Assaisonne / servir:Sers > melanger > Mélange avec {huile-olive}, {jus-de-citron}, {menthe}, ~. [A] Sers bien frais.
+@wrapA|Wraps à l’avocat|.8|10|1|sp|avocado wrap
+X, tortillas-de-ble 4 piece, fromage-a-tartiner 100 g, tomate 2 piece, salade-verte 80 g, jus-de-citron 1 cs
+Prépare > couper:Coupe > couper > [PREP]. Arrose de {jus-de-citron}. Coupe {tomate} en dés.
+Garnis et roule > etaler:Tartine / servir:Roule > melanger > Tartine {tortillas-de-ble} de {fromage-a-tartiner}. Ajoute tout, avec {salade-verte} et ~. [A] Roule bien serré.
+@gaspacho|Soupe froide {de}|1.2|10|1|f|cucumber cold soup
+X, yaourt-grec 300 g, ail 1 piece, menthe 1 cs, jus-de-citron 1 cs, huile-olive 2 cs
+Prépare > couper:Coupe > couper > Lave {X}, épluche à moitié et coupe en morceaux.
+Mixe > ecraser:Mixe > melanger > Mixe avec {yaourt-grec}, {ail}, {menthe}, {jus-de-citron}, {huile-olive}, ~.
+Sers frais > frigo:Au frais / servir:Sers > repos 60 Au frais > Laisse au frais avant de servir. [A]

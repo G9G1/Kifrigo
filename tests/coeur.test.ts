@@ -42,15 +42,15 @@ describe('grand catalogue', () => {
   })
   it('reconnaît des aliments très divers', () => expect(lireListe('mangue, 3 bananes, spaghettis, thon, lait de soja, nutella, tofu, 1 avocat, gruyère').map(x => x.id)).toEqual(['mangue', 'bananes', 'spaghetti', 'thon-en-boite', 'boisson-au-soja', 'pate-a-tartiner', 'tofu', 'avocats', 'gruyere']))
 })
-import { PLATS, VIDEOS } from '../src/lib/donnees'
+import { COMPOSEES, PLATS, VIDEOS, platParId } from '../src/lib/donnees'
 import { autourDe, proposables } from '../src/lib/filtres'
 import { TECHNIQUES, annoter } from '../src/lib/techniques'
 describe('plats, vidéos et techniques', () => {
-  const p = { ...lireEtat(), equipement: ['plaques', 'four'] as never[], allergies: [] as string[], jamais: [] as string[], refus: [] as string[] }
-  it('réunit recettes écrites et vidéos sans doublon', () => { expect(PLATS.length).toBe(RECETTES.length + VIDEOS.length); expect(new Set(PLATS.map(x => x.id)).size).toBe(PLATS.length) })
+  const p = { ...lireEtat(), equipement: ['plaques', 'four'] as never[], allergies: [] as string[], jamais: [] as string[] }
+  it('réunit recettes écrites et vidéos sans doublon', () => { expect(PLATS.length).toBe(RECETTES.length + VIDEOS.length + COMPOSEES.length); expect(new Set(PLATS.map(x => x.id)).size).toBe(PLATS.length) })
   it('construit autour de l’aliment principal', () => { const l = PLATS.filter(x => autourDe(x, 'poulet')); expect(l.length).toBeGreaterThan(8); expect(l.every(x => contient(x, 'poulet'))).toBe(true) })
   it('écarte refus, allergies et « jamais », vidéos comprises', () => {
-    expect(proposables(PLATS, { ...p, refus: ['crepes'] }).some(x => x.id === 'crepes')).toBe(false)
+    expect(proposables(PLATS, p, ['crepes']).some(x => x.id === 'crepes')).toBe(false)
     expect(proposables(PLATS, { ...p, allergies: ['crustaces'] }).some(x => contient(x, 'crevettes') || contient(x, 'gambas'))).toBe(false)
     expect(proposables(PLATS, { ...p, jamais: ['porc'] }).some(x => contient(x, 'filet-mignon-de-porc'))).toBe(false)
   })
@@ -75,4 +75,36 @@ describe('liste de courses', () => {
   })
   it('range les achats dans la cuisine à la fin', () => { const f = terminer({ ...e, pris: ['farine', '+Lessive'] }); expect(Object.keys(f.stock!)).toEqual(['lait', 'farine']); expect(f.courses).toEqual([]) })
   it('écrit une liste lisible', () => { expect(texteListe(lignes(e))).toContain('- Farine : ') })
+})
+
+import { chercher, compter } from '../src/lib/chercher'
+import { ecartes } from '../src/lib/etat'
+import { pour } from '../src/lib/portions'
+describe('recettes composées', () => {
+  it('beaucoup de plats pour un même aliment', () => { for (const [id, n] of [['butternut', 50], ['courgette', 60], ['poulet', 80], ['saumon', 40], ['pomme', 15], ['chocolat', 15]] as const) expect(PLATS.filter(x => autourDe(x, id)).length, id).toBeGreaterThan(n) })
+  it('chaque étape se lit bien de 1 à 12 personnes, chaque ingrédient sert une fois', () => {
+    for (const r of COMPOSEES) {
+      const cites = r.etapes.flatMap(e => [...e.texte.matchAll(/\{([a-z-]+)\}/g)].map(m => m[1]))
+      expect(cites.slice().sort(), r.id).toEqual(r.ingredients.map(i => i.id).sort())
+      for (const n of [1, 2, 5, 12]) { const c = calculer(r, n); for (const i of c.ingredients) expect(i.q > 0, r.id).toBe(true); for (const e of r.etapes) expect(composer(e.texte, c.ingredients).map(m => m.texte).join('')).not.toMatch(/[{}~§\[\]]|undefined|NaN/) }
+    }
+  })
+  it('viande et poisson ont leur consigne de cuisson', () => { for (const r of COMPOSEES) if (['blanc-poulet', 'boeuf-hache', 'porc-hache', 'saumon', 'cabillaud', 'crevettes', 'saucisses-de-toulouse'].some(i => r.ingredients.some(x => x.id === i))) expect(r.securite, r.id).toBeTruthy() })
+  it('trouve une idée tapée', () => {
+    expect(chercher(PLATS, 'gratin butternut')[0].nom).toBe('Gratin de butternut')
+    expect(chercher(PLATS, 'tartes aux figues')[0].nom).toBe('Tarte aux figues')
+    expect(chercher(PLATS, 'tikka')[0].nom).toMatch(/tikka/i); expect(chercher(PLATS, 'zzzz')).toHaveLength(0)
+    expect(compter(PLATS, 'principal')('butternut')).toBe(PLATS.filter(x => autourDe(x, 'butternut')).length)
+    expect(compter(PLATS, 'principal')('poulet')).toBe(PLATS.filter(x => autourDe(x, 'poulet')).length)
+  })
+})
+describe('« pas aujourd’hui » et quantités des vidéos', () => {
+  it('un plat écarté revient le lendemain', () => { const s = { refus: { crepes: '2026-12-28' } }; expect(ecartes(s, '2026-12-28')).toEqual(['crepes']); expect(ecartes(s, '2026-12-29')).toEqual([]) })
+  it('ajuste les quantités du créateur', () => {
+    const p = platParId('7191804178027597062')!, q = (n: number, id: string) => pour(p, n).ingredients.find(i => i.id === id)!.q
+    expect(q(4, 'crevettes')).toBe(400); expect(q(2, 'crevettes')).toBe(200); expect(q(6, 'crevettes')).toBe(600)
+  })
+  it('reste raisonnable pour tous les plats salés en vidéo', () => {
+    for (const p of PLATS.filter(x => !x.recette && x.type === 'plat')) for (const n of [1, 2, 4]) { const c = pour(p, n); expect(c.ingredients.length, p.nom).toBeGreaterThan(0); for (const i of c.ingredients) { expect(i.q, p.nom).toBeGreaterThan(0); if (i.u === 'g' && !/^moules/.test(i.id)) expect(i.q / Math.max(n, 2), `${p.nom} ${i.id}`).toBeLessThanOrEqual(400) } }
+  })
 })

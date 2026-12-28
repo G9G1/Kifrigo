@@ -1,0 +1,375 @@
+@oignons|{X} aux oignons à la chinoise|10|1|beef onions stir fry
+X, oignon 3 piece, sauce-soja 4 cs, sauce-d-huitre 2 cs, maizena 1 cs, ail 2 piece, huile-neutre 3 cs
+Fais mariner > couper:Coupe / verser:Mélange > repos 15 Marinade > [CUT]. Mélange avec {sauce-soja} et {maizena}.
+%RIZ riz
+Fais fondre les oignons > couper:Émince / poele:Fais revenir > poele 8 Oignons > Émince {oignon} et {ail}. Fais-les revenir dans {huile-neutre}, puis réserve.
+Saisis > poele:À feu vif / servir:Sers > poele 4 Bœuf > Chauffe la poêle très fort et saisis [X]. Ajoute les oignons et {sauce-d-huitre}.
+@loc_lac|{X} loc lac|15|1|lok lak beef
+X, sauce-soja 3 cs, sauce-d-huitre 2 cs, ail 3 piece, sucre 1 cc, tomate 2 piece, salade-verte 100 g, oignons-rouges 1 piece, citrons-verts 1 piece, huile-neutre 2 cs
+Fais mariner > couper:Coupe / verser:Mélange > repos 20 Marinade > Coupe {X} en dés de 2 cm. Mélange avec {sauce-soja}, {sauce-d-huitre}, {ail} haché et {sucre}.
+%RIZ riz-thai
+Saisis > couper:Coupe / poele:À feu très vif > poele 4 Bœuf > Coupe {tomate} et {oignons-rouges} en rondelles et pose-les sur {salade-verte}. Saisis [X] dans {huile-neutre} très chaude. Sers avec le jus de {citrons-verts} et ~.
+@stroganoff|{X} stroganoff|15|1|beef stroganoff
+X, champignon 300 g, oignon 1 piece, paprika 1 cs, moutarde 1 cc, creme-fraiche-epaisse 200 g, bouillon-de-boeuf 150 ml, beurre 40 g
+Saisis > couper:Coupe / reserver:Mets de côté > poele [S] Bœuf > [CUT]. Saisis rapidement dans {beurre} bien chaud, puis réserve.
+Cuis les champignons > couper:Coupe / poele:Fais revenir > poele 10 Champignons > Émince {oignon} et {champignon}. Fais-les revenir, puis ajoute {paprika}.
+%PATES tagliatelles
+Fais la sauce > verser:Ajoute la crème / servir:Sers > poele 6 Sauce > Ajoute {bouillon-de-boeuf}, {moutarde}, {creme-fraiche-epaisse} et ~. Remets la viande juste pour la réchauffer et sers sur les pâtes.
+@salade_thai|Salade thaïe {de}|20|1|thai beef salad
+X, salade-verte 150 g, concombre 200 g, tomates-cerises 200 g, oignons-rouges 1 piece, menthe 2 cs, citrons-verts 2 piece, nuoc-mam 3 cs, sucre 1 cs, cacahuetes 40 g, huile-neutre 1 cs
+Prépare > couper:Coupe / verser:Mélange la sauce > couper > Émince {oignons-rouges} et {concombre}, et coupe {tomates-cerises} en deux. Mélange le jus de {citrons-verts}, {nuoc-mam} et {sucre}.
+Saisis > couper:Coupe / poele:À feu vif > poele [S] Bœuf > [CUT]. Saisis à feu vif dans {huile-neutre}.
+Assemble > verser:Mélange / parsemerbol:Parsème > melanger > Mélange {salade-verte}, les légumes, {menthe} et [X] avec la sauce. Parsème de {cacahuetes}.
+@bibimbap|Bibimbap {au}|30|2|bibimbap
+X, riz-rond 300 g, carotte 2 piece, epinards 200 g, champignon 200 g, germes-de-soja 150 g, oeuf 4 piece, sauce-soja 4 cs, gochujang 2 cs, huile-de-sesame 3 cs, graines-de-sesame 1 cs
+Cuis le riz > bouillir:Cuis le riz > bouillir 15 Riz > Cuis {riz-rond} et garde-le au chaud.
+Cuis les légumes > couper:Coupe / poele:Un par un > poele 15 Légumes > Coupe {carotte} en bâtonnets et {champignon} en lamelles. Fais-les sauter séparément dans {huile-de-sesame}, puis {epinards}, puis {germes-de-soja}.
+Saisis la viande > couper:Coupe / poele:À feu vif > poele 5 Bœuf > [CUT]. Saisis avec {sauce-soja}.
+Monte les bols > poele:Cuis les œufs / servir:Sers > poele 4 Œufs > Cuis {oeuf} au plat, blancs bien pris. Range tout sur le riz avec {gochujang} et {graines-de-sesame}.
+@boulettes|Boulettes {de} à la sauce tomate|20|1|meatballs tomato sauce
+X, coulis-de-tomates 600 ml, chapelure 50 g, oeuf 1 piece, oignon 1 piece, ail 2 piece, parmesan 40 g, persil 2 cs, huile-olive 2 cs
+Forme les boulettes > melanger:Mélange / boules:Forme des boules > melanger > Hache {oignon}, {ail} et {persil}. Mélange avec {X}, {chapelure}, {oeuf}, {parmesan} et ~. Forme des boulettes de la taille d’une noix.
+Fais dorer > - > poele 8 Dorer > Chauffe {huile-olive} et fais dorer les boulettes sur toutes les faces.
+Laisse mijoter > verser:Verse la sauce / mijoterpoele:Laisse mijoter > bouillir 20 Mijoter > Verse {coulis-de-tomates}, couvre et laisse mijoter. Le centre des boulettes ne doit plus être rose.
+%PATES spaghetti
+@boulettes_suede|Boulettes à la suédoise|20|1|swedish meatballs
+X, chapelure 60 g, lait 80 ml, oeuf 1 piece, oignon 1 piece, quatre-epices 1 cc, beurre 40 g, farine 2 cs, bouillon-de-boeuf 400 ml, creme 150 ml
+Forme les boulettes > melanger:Mélange / boules:Forme des boules > melanger > Mouille {chapelure} avec {lait}. Mélange avec {X}, {oeuf}, {oignon} haché, {quatre-epices} et ~. Forme des petites boulettes.
+Fais dorer > poele:Fais dorer / reserver:Mets de côté > poele 13 Boulettes > Fais fondre {beurre} et cuis les boulettes jusqu’à ce que le centre ne soit plus rose. Réserve.
+Fais la sauce > fouetter:Fouette / servir:Sers > poele 8 Sauce > Dans le beurre de cuisson, ajoute {farine}, puis {bouillon-de-boeuf} en fouettant. Ajoute {creme} et remets les boulettes.
+@chili|Chili con carne|15|1|chili con carne
+X, haricots-rouges 500 g, tomates-concassees 400 g, oignon 1 piece, ail 2 piece, poivron-rouge 1 piece, concentre-tomate 2 cs, epices-mexicaines 2 cs, cumin 1 cc, huile-olive 1 cs
+%HACHE huile-olive {oignon}, {ail} et {poivron-rouge}
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 35 Chili > Ajoute {epices-mexicaines}, {cumin}, {tomates-concassees}, {concentre-tomate}, {haricots-rouges} en boîte rincés et un verre d’eau. Couvre et laisse mijoter, puis ajoute ~.
+%RIZ riz
+@tacos_h|Tacos {au}|15|1|ground beef tacos
+X, tacos 8 piece, epices-mexicaines 2 cs, tomate 2 piece, salade-verte 80 g, cheddar 100 g, creme-fraiche-epaisse 100 g, oignon 1 piece, huile-neutre 1 cs
+%HACHE huile-neutre {oignon} et {epices-mexicaines}
+Garnis > couper:Coupe / etaler:Garnis > melanger > Coupe {tomate} en dés et {salade-verte} en lanières. Réchauffe {tacos}, garnis de viande, de légumes, de {cheddar} râpé, de {creme-fraiche-epaisse} et de ~.
+@kefta|Kefta {de} aux herbes|20|1|kofta
+X, oignon 1 piece, ail 2 piece, persil 3 cs, coriandre-fraiche 2 cs, cumin 1 cc, paprika 1 cc, huile-olive 1 cs, yaourt-grec 150 g, menthe 1 cs, pain-pita 4 piece
+Forme les kefta > couper:Hache / boules:Forme des boudins > melanger > Hache très finement {oignon}, {ail}, {persil} et {coriandre-fraiche}. Mélange avec {X}, {cumin}, {paprika} et ~, puis forme des boudins.
+Fais griller > poele:Fais griller / servir:Sers > poele 12 Kefta > Cuis dans {huile-olive} en tournant, jusqu’à ce que le centre ne soit plus rose. Sers dans {pain-pita} avec {yaourt-grec} mélangé à {menthe}.
+@burger_h|Cheeseburger maison|15|1|cheeseburger
+X, pain-burger 4 piece, cheddar 80 g, tomate 1 piece, oignons-rouges 1 piece, salade-verte 60 g, cornichons 40 g, ketchup 3 cs, moutarde 1 cs, huile-neutre 1 cs
+Forme les steaks > boules:Forme les steaks > melanger > Partage {X} en 4 et aplatis en steaks un peu plus larges que le pain. Ajoute ~.
+Cuis > - > poele 9 Steaks > Chauffe {huile-neutre} et cuis des deux côtés jusqu’à ce que le centre ne soit plus rose. Pose {cheddar} à la fin.
+Monte > couper:Coupe / etaler:Tartine > melanger > Fais griller {pain-burger}. Tartine de {ketchup} et {moutarde}, puis empile {salade-verte}, le steak, {tomate}, {oignons-rouges} et {cornichons} en rondelles.
+@smash|Smash burger aux oignons|15|1|smash burger
+X, pain-burger 4 piece, oignon 2 piece, fromage-a-burger 8 piece, mayonnaise 3 cs, ketchup 1 cs, cornichons 40 g, beurre 20 g
+Prépare > boules:8 boules / melanger:Mélange la sauce > couper > Forme 8 boules avec {X}. Émince {oignon} le plus finement possible. Mélange {mayonnaise}, {ketchup} et {cornichons} hachés.
+Écrase et cuis > ecraser:Écrase dans la poêle / poele:Fais croûter > poele 12 Burgers > Dans une poêle très chaude, écrase les boules très fin avec les oignons. Ajoute ~, retourne, puis pose {fromage-a-burger}. Cuis jusqu’à ce qu’il n’y ait plus de rose.
+Monte > etaler:Tartine / servir:Monte > melanger > Dore {pain-burger} dans {beurre}, tartine de sauce et empile deux steaks par burger.
+@keema|Keema {de} aux petits pois|10|1|keema peas
+X, petits-pois 250 g, oignon 1 piece, ail 3 piece, garam-masala 1 cs, curcuma 1 cc, tomates-concassees 400 g, yaourt 80 g, huile-neutre 1 cs
+%HACHE huile-neutre {oignon}, {ail}, {garam-masala} et {curcuma}
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 20 Keema > Ajoute {tomates-concassees} et laisse mijoter. Ajoute {petits-pois} pour les 8 dernières minutes, puis {yaourt} et ~ hors du feu.
+%RIZ riz-basmati
+@riz_h|Riz sauté {au}|15|1|ground beef fried rice
+X, riz 280 g, oeuf 3 piece, petits-pois 150 g, carotte 1 piece, oignon 1 piece, sauce-soja 4 cs, huile-neutre 1 cs
+Cuis le riz > bouillir:Cuis le riz / egoutter:Égoutte > bouillir 11 Riz > Cuis {riz}, égoutte et étale-le pour qu’il refroidisse vite.
+%HACHE huile-neutre {oignon} et {carotte}
+Termine > casser:Bats les œufs / poele:Saute > poele 7 Riz sauté > Ajoute {petits-pois}, pousse sur le côté et brouille {oeuf} jusqu’à ce qu’ils soient bien pris. Ajoute le riz et {sauce-soja}.
+@pates_h|Pâtes {au}, tomate et crème|10|1|creamy beef pasta
+X, coulis-de-tomates 300 ml, creme 150 ml, oignon 1 piece, ail 2 piece, paprika 1 cc, parmesan 50 g, huile-olive 1 cs
+%HACHE huile-olive {oignon}, {ail} et {paprika}
+Fais la sauce > verser:Verse / mijoterpoele:Laisse mijoter > bouillir 10 Sauce > Ajoute {coulis-de-tomates} et {creme}. Laisse mijoter, puis ajoute {parmesan} et ~.
+%PATES pates
+@poivrons_h|Riz {au} et aux poivrons|15|1|unstuffed pepper skillet
+X, poivron-rouge 2 piece, riz 280 g, tomates-concassees 400 g, bouillon 500 ml, oignon 1 piece, paprika 1 cs, cheddar 80 g, huile-olive 1 cs
+%HACHE huile-olive {oignon}, {poivron-rouge} et {paprika}
+Cuis le riz dedans > verser:Ajoute tout / mijoterpoele:Couvre > bouillir 20 Riz > Ajoute {riz}, {tomates-concassees}, {bouillon} et ~. Couvre et cuis à feu doux jusqu’à absorption. Parsème de {cheddar} et laisse fondre hors du feu.
+@lasagnes_h|Lasagnes à la bolognaise|30|2|lasagna bolognese
+X, lasagnes 250 g, coulis-de-tomates 700 ml, oignon 1 piece, carotte 1 piece, ail 2 piece, beurre 40 g, farine 40 g, lait 500 ml, muscade 1 pincee, parmesan 80 g, huile-olive 2 cs
+%HACHE huile-olive {oignon}, {carotte} et {ail}
+Laisse mijoter > verser:Ajoute la tomate / mijoter:Laisse mijoter > bouillir 30 Sauce > Ajoute {coulis-de-tomates}, puis laisse mijoter.
+%BECHAMEL
+%FOUR 180
+Monte et enfourne > couches:Superpose / enfourner:Enfourne > four 40 Lasagnes @180 > Alterne sauce, {lasagnes} et béchamel. Termine par la béchamel et {parmesan}, puis enfourne. Laisse reposer avant de couper.
+@empanadas|Empanadas {au}|30|2|empanadas
+X, pate-brisee 2 piece, oignon 1 piece, poivron-rouge 1 piece, cumin 1 cc, olives-vertes 60 g, oeuf 1 piece, huile-olive 1 cs
+%HACHE huile-olive {oignon}, {poivron-rouge} et {cumin}
+%FOUR 200
+Garnis > etaler:Garnis / parsemer:Dore à l’œuf > melanger > Ajoute {olives-vertes} hachées et ~ à la viande. Découpe des disques de 12 cm dans {pate-brisee}, garnis, replie et soude les bords. Badigeonne de {oeuf} battu.
+Enfourne > - > four 25 Empanadas @200 > Enfourne jusqu’à ce que ce soit bien doré.
+@boulettes_coco|Boulettes {de} au curry coco|20|1|meatballs coconut curry
+X, lait-coco 400 ml, pate-de-curry-rouge 2 cs, chapelure 40 g, oeuf 1 piece, coriandre-fraiche 2 cs, ail 2 piece, nuoc-mam 1 cs, citrons-verts 1 piece, huile-neutre 1 cs
+Forme les boulettes > melanger:Mélange / boules:Forme des boules > melanger > Mélange {X}, {chapelure}, {oeuf}, {ail} haché, {coriandre-fraiche} et ~. Forme des boulettes.
+Fais dorer > - > poele 8 Dorer > Chauffe {huile-neutre} et fais dorer les boulettes.
+%RIZ riz-thai
+Laisse mijoter > verser:Verse le coco / mijoterpoele:Laisse mijoter > bouillir 18 Mijoter > Ajoute {pate-de-curry-rouge}, {lait-coco} et {nuoc-mam}. Laisse mijoter : le centre ne doit plus être rose. Ajoute le jus de {citrons-verts}.
+@cannelloni|Cannellonis {au}|30|2|cannelloni beef
+X, cannellonis 250 g, coulis-de-tomates 700 ml, oignon 1 piece, ail 2 piece, ricotta 150 g, mozzarella-rapee 120 g, huile-olive 1 cs
+%HACHE huile-olive {oignon} et {ail}
+%FOUR 190
+Garnis et enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 35 Cannellonis @190 > Mélange la viande avec {ricotta} et ~. Remplis {cannellonis}, range-les dans un plat, couvre de {coulis-de-tomates} et de {mozzarella-rapee}, puis enfourne. La pâte doit être tendre.
+@nouilles_h|Nouilles sautées {au}|15|1|ground pork noodles
+X, nouilles-chinoises 280 g, chou-chinois 300 g, carotte 1 piece, ail 3 piece, sauce-soja 4 cs, sauce-d-huitre 2 cs, sucre 1 cc, huile-neutre 1 cs, oignons-nouveaux 3 piece
+Cuis les nouilles > bouillir:Cuis les nouilles / egoutter:Égoutte > bouillir 4 Nouilles > Cuis {nouilles-chinoises}, égoutte et rince.
+%HACHE huile-neutre {ail}
+Termine > couper:Coupe / poele:Saute > poele 8 Légumes > Ajoute {chou-chinois} et {carotte} en lanières, à feu vif. Ajoute les nouilles, {sauce-soja}, {sauce-d-huitre}, {sucre} et {oignons-nouveaux} émincés.
+@pitas|Pitas {au} façon grecque|20|1|greek pita ground beef
+X, pain-pita 4 piece, yaourt-grec 200 g, concombre 150 g, tomate 2 piece, oignons-rouges 1 piece, feta 80 g, origan 1 cs, ail 2 piece, huile-olive 1 cs
+%HACHE huile-olive {ail} et {origan}
+Garnis > couper:Râpe et coupe / etaler:Garnis > melanger > Râpe {concombre}, presse-le et mélange avec {yaourt-grec} et ~. Coupe {tomate} et {oignons-rouges}. Garnis {pain-pita} de sauce, de viande, de légumes et de {feta}.
+@lentilles|{X} aux lentilles|15|1|sausage lentils
+X, lentilles-vertes 300 g, carotte 2 piece, oignon 1 piece, ail 2 piece, laurier 1 piece, moutarde 1 cs, bouillon 900 ml, huile-olive 1 cs
+Fais dorer > cocotte:Fais dorer / reserver:Mets de côté > poele 8 Dorer > [CUT]. Fais dorer dans {huile-olive}, puis réserve.
+Lance les lentilles > couper:Coupe / verser:Ajoute tout > bouillir 20 Lentilles > Coupe {carotte}, {oignon} et {ail}. Mets dans la cocotte avec {lentilles-vertes} sèches rincées, {laurier} et {bouillon}. Laisse mijoter.
+Termine > mijoter:Laisse mijoter / servir:Sers > bouillir 15 Mijoter > Remets [X] et poursuis jusqu’à cuisson à cœur. Ajoute {moutarde} et ~.
+@saucisse_puree|{X} aux oignons et à la purée|15|1|sausage mash onion gravy
+X, pomme-de-terre 1000 g, oignon 3 piece, beurre 50 g, lait 150 ml, moutarde-a-l-ancienne 1 cs, bouillon-de-boeuf 300 ml, farine 1 cs, huile-neutre 1 cs
+Fais la purée > eplucher:Épluche / ecraser:Écrase > bouillir 20 Pommes de terre > Épluche {pomme-de-terre}, cuis-les dans l’eau salée, puis écrase avec {lait}, {beurre} et ~.
+Cuis les saucisses > poele:Fais dorer / reserver:Mets de côté > poele [S] Saucisses > [CUT]. Cuis dans {huile-neutre} en les tournant, jusqu’à cuisson à cœur. Réserve.
+Fais la sauce > couper:Émince / poele:Fais fondre > poele 18 Oignons > Émince {oignon} et fais-les fondre dans la même poêle. Ajoute {farine}, {bouillon-de-boeuf} et {moutarde-a-l-ancienne}, puis laisse épaissir.
+@rougail|Rougail saucisse|15|1|rougail saucisse
+X, tomates-concassees 400 g, oignon 3 piece, ail 3 piece, gingembre-en-poudre 1 cc, curcuma 1 cc, piment-frais 1 piece, thym 1 cc, huile-neutre 1 cs
+Fais dorer > couper:Coupe / cocotte:Fais dorer > poele 12 Saucisses > Coupe {X} en rondelles épaisses et fais-les dorer dans {huile-neutre}.
+Ajoute les oignons > couper:Émince / cocotte:Fais revenir > poele 7 Oignons > Émince {oignon}, {ail} et {piment-frais}. Ajoute-les avec {curcuma}, {gingembre-en-poudre} et {thym}.
+Laisse mijoter > verser:Ajoute la tomate / mijoter:Laisse mijoter > bouillir 25 Rougail > Ajoute {tomates-concassees}, couvre et laisse mijoter. Ajoute ~.
+%RIZ riz
+@chakchouka|Chakchouka {au}|15|1|shakshuka merguez
+X, oeuf 4 piece, poivron-rouge 2 piece, tomates-concassees 400 g, oignon 1 piece, ail 2 piece, cumin 1 cc, huile-olive 1 cs
+Fais dorer > couper:Coupe / poele:Fais dorer > poele 10 Dorer > [CUT]. Fais dorer dans {huile-olive}, jusqu’à cuisson à cœur.
+Fais la sauce > couper:Coupe / mijoterpoele:Laisse mijoter > bouillir 22 Sauce > Ajoute {poivron-rouge}, {oignon} et {ail} émincés avec {cumin}. Au bout de 10 min, ajoute {tomates-concassees} et ~.
+Cuis les œufs > pocher:Casse les œufs dedans / mijoterpoele:Couvre > poele 8 Œufs > Creuse des puits et casse {oeuf} dedans. Couvre jusqu’à ce que les blancs soient bien pris.
+@couscous_v|Couscous {au}|25|1|couscous meat vegetables
+X, pois-chiches 250 g, courgette 2 piece, carotte 3 piece, navets 300 g, oignon 1 piece, concentre-tomate 2 cs, ras-el-hanout 1 cs, bouillon-de-legumes 1000 ml, huile-olive 2 cs, semoule 300 g
+Cuis la viande > couper:Prépare / poele:Fais dorer > poele [S5] Viande > [CUT]. Cuis dans {huile-olive}, jusqu’à cuisson à cœur, puis réserve.
+Lance les légumes > couper:Coupe / cocotte:Fais revenir > poele 8 Légumes > Coupe {oignon}, {carotte} et {navets} en morceaux. Fais revenir avec {ras-el-hanout} et {concentre-tomate}.
+Laisse mijoter > verser:Verse le bouillon / mijoter:Laisse mijoter > bouillir 35 Bouillon > Verse {bouillon-de-legumes} et laisse mijoter. Ajoute {courgette} en tronçons et {pois-chiches} égouttés à mi-cuisson, puis ~.
+Sers > repos:Laisse gonfler / servir:Sers > repos 5 Semoule > Couvre {semoule} d’autant d’eau bouillante, laisse gonfler, puis égraine. Sers avec [X].
+@pates_tomate|Pâtes {au} et à la tomate|10|1|tomato pasta
+X, coulis-de-tomates 400 ml, oignon 1 piece, ail 2 piece, creme 80 ml, parmesan 50 g, basilic 1 cs, huile-olive 1 cs
+Fais revenir > couper:Coupe / poele:Fais revenir > poele 8 Garniture > [CUT]. Émince {oignon} et {ail}. Fais tout revenir dans {huile-olive}.
+Fais la sauce > verser:Ajoute la tomate / mijoterpoele:Laisse mijoter > bouillir 12 Sauce > Ajoute {coulis-de-tomates}, laisse mijoter, puis ajoute {creme}, {basilic} et ~.
+%PATES pates
+Sers > parsemer:Parmesan / servir:Sers > melanger > Mélange les pâtes et la sauce, puis parsème de {parmesan}.
+@omelette|Omelette {au} et aux pommes de terre|15|1|spanish omelette
+X, oeuf 8 piece, pomme-de-terre 500 g, oignon 1 piece, huile-olive 2 cs
+Cuis les pommes de terre > eplucher:Épluche / poele:Fais dorer > poele 20 Pommes de terre > Épluche {pomme-de-terre} et coupe en petits dés. Émince {oignon}. Fais dorer dans {huile-olive} à feu moyen.
+Ajoute la garniture > couper:Prépare / poele:Fais revenir > poele [S] Garniture > [CUT]. Ajoute dans la poêle et fais revenir.
+Cuis l’omelette > casser:Bats les œufs / mijoterpoele:Couvre > poele 9 Omelette > Verse {oeuf} battus avec ~. Cuis à feu doux, puis couvre jusqu’à ce que le dessus soit bien pris.
+@pates_oignon|Pâtes {au}, oignons et crème|10|1|bacon onion pasta
+X, oignon 2 piece, creme 200 ml, fromage-rape 80 g, muscade 1 pincee
+Fais revenir > couper:Émince / poele:Fais revenir > poele 14 Garniture > Fais dorer {X} à la poêle, à sec, puis ajoute {oignon} émincés.
+%PATES pates
+Mélange > verser:Ajoute la crème / servir:Sers > poele 3 Sauce > Ajoute {creme}, {muscade}, {fromage-rape} et ~, puis mélange avec les pâtes.
+@flammekueche|Flammekueche|15|1|tarte flambee
+X, pate-a-pizza 2 piece, creme-fraiche-epaisse 200 g, fromage-blanc 100 g, oignon 3 piece, muscade 1 pincee
+%FOUR 240
+Garnis > couper:Émince / etaler:Étale > melanger > Émince très finement {oignon}. Mélange {creme-fraiche-epaisse}, {fromage-blanc}, {muscade} et ~. Étale {pate-a-pizza} très fine, puis couvre de crème, d’oignons et de {X}.
+Enfourne > - > four 13 Flammekueche @240 > Enfourne une tarte à la fois, jusqu’à ce que les bords soient presque bruns.
+@potee|Potée de chou {au}|20|1|cabbage stew bacon
+X, chou-vert 800 g, pomme-de-terre 600 g, carotte 3 piece, oignon 1 piece, bouillon 1000 ml, laurier 1 piece
+Fais dorer > cocotte:Fais dorer > poele 10 Dorer > Fais dorer {X} dans une cocotte avec {oignon} émincé.
+Laisse mijoter > couper:Coupe / mijoter:Laisse mijoter > bouillir 40 Potée > Coupe {chou-vert} en lanières, {carotte} en rondelles et {pomme-de-terre} en morceaux. Verse {bouillon}, ajoute {laurier}, couvre et laisse mijoter. Ajoute ~.
+@croque|Croque-monsieur classique|10|1|croque monsieur
+X, pain-de-mie 8 piece, emmental 200 g, beurre 30 g, farine 25 g, lait 250 ml, muscade 1 pincee
+%BECHAMEL
+%FOUR 200
+Monte et enfourne > couches:Superpose / enfourner:Enfourne > four 12 Croques @200 > Tartine {pain-de-mie} de béchamel. Pose {X} et une partie de {emmental} râpé, ferme, couvre du reste de sauce et de fromage, puis enfourne.
+@coquillettes|Coquillettes {au} façon risotto|10|1|macaroni ham
+X, coquillettes 350 g, bouillon 900 ml, comte 100 g, creme-fraiche-epaisse 2 cs, echalotes 1 piece, beurre 25 g
+Lance > couper:Hache / cocotte:Fais revenir > poele 4 Échalote > Hache {echalotes} et fais-la fondre dans {beurre}. Ajoute {coquillettes} et remue une minute.
+Ajoute le bouillon > louche:Louche par louche / melanger:Remue > bouillir 12 Coquillettes > Verse {bouillon} chaud petit à petit, en remuant, jusqu’à ce que les pâtes soient tendres et crémeuses.
+Termine > couper:Coupe / verser:Ajoute tout > melanger > [CUT]. Ajoute avec {comte} râpé, {creme-fraiche-epaisse} et ~.
+@endives|Endives {au} gratinées|20|1|endive ham gratin
+X, endives 6 piece, beurre 40 g, farine 40 g, lait 500 ml, fromage-rape 120 g, muscade 1 pincee
+Cuis les endives > couper:Prépare / bouillir:Fais cuire > bouillir 25 Endives > Retire le cône dur de {endives}. Cuis-les dans l’eau salée, puis égoutte-les très longtemps.
+%BECHAMEL
+%FOUR 200
+Enfourne > verserplat:Roule et range / enfourner:Enfourne > four 20 Gratin @200 > Roule chaque endive dans {X}, range dans un plat, couvre de béchamel et de {fromage-rape}, puis enfourne.
+@mapo|Mapo tofu végétarien|15|2|mapo tofu
+X, champignon 200 g, ail 3 piece, gingembre-en-poudre 1 cc, miso 2 cs, sauce-piquante 1 cs, sauce-soja 2 cs, bouillon-de-legumes 300 ml, maizena 1 cs, huile-neutre 2 cs, oignons-nouveaux 3 piece
+%RIZ riz
+Fais revenir > couper:Hache / poele:Fais dorer > poele 8 Champignons > Hache finement {champignon} et {ail}. Fais-les dorer dans {huile-neutre} avec {gingembre-en-poudre}.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse mijoter > bouillir 12 Sauce > Ajoute {miso}, {sauce-piquante}, {sauce-soja} et {bouillon-de-legumes}. [CUT] et ajoute-le. Laisse mijoter, puis épaissis avec {maizena} délayée dans un peu d’eau. Parsème de {oignons-nouveaux}.
+@papillote|Papillotes {de} aux petits légumes|15|1|fish en papillote
+X, courgette 1 piece, carotte 2 piece, tomates-cerises 200 g, citrons 1 piece, huile-olive 2 cs, aneth 1 cs
+%FOUR 200
+Ferme les papillotes > couper:Coupe / verserplat:Légumes, puis poisson > melanger > Coupe {courgette} et {carotte} en très fins bâtonnets, {tomates-cerises} en deux et {citrons} en rondelles. Répartis sur 4 feuilles de papier cuisson avec {X}, {huile-olive}, {aneth} et ~. Ferme bien.
+Enfourne > - > four 18 Papillotes @200 > Enfourne : la chair doit être opaque et se défaire à la fourchette.
+@creme_citron|{X} à la crème et au citron|10|1|fish lemon cream sauce
+X, creme 200 ml, citrons 1 piece, echalotes 1 piece, beurre 20 g, aneth 1 cs
+%RIZ riz
+Fais la sauce > couper:Hache / poele:Fais revenir > poele 5 Échalote > Hache {echalotes} et fais-la fondre dans {beurre}. Ajoute {creme} et le jus de {citrons}.
+Cuis le poisson > couper:Prépare / mijoterpoele:Couvre > poele 10 Poisson > [CUT]. Pose dans la sauce, couvre et cuis à feu doux jusqu’à ce que la chair soit opaque. Ajoute {aneth} et ~.
+@tomates_four|{X} au four, tomates et olives|10|1|baked fish tomatoes olives
+X, tomates-cerises 400 g, olives-noires 80 g, oignons-rouges 1 piece, ail 2 piece, huile-olive 3 cs, basilic 1 cs
+%FOUR 200
+Lance les légumes > couper:Coupe / enfourner:Enfourne > four 15 Légumes @200 > Coupe {tomates-cerises} en deux, émince {oignons-rouges} et {ail}. Mets dans un plat avec {olives-noires} et {huile-olive}, puis enfourne.
+Ajoute le poisson > verserplat:Pose le poisson / enfourner:Enfourne > four 14 Poisson @200 > Pose {X} sur les légumes, ajoute ~ et enfourne jusqu’à ce que la chair soit opaque. Parsème de {basilic}.
+@croute|{X} en croûte de parmesan|10|1|parmesan crusted fish
+X, chapelure 50 g, parmesan 40 g, persil 2 cs, ail 1 piece, beurre 40 g, moutarde 1 cs
+%FOUR 200
+Enfourne > melanger:Mélange la croûte / enfourner:Enfourne > four 16 Poisson @200 > Mélange {chapelure}, {parmesan}, {persil}, {ail} haché, {beurre} fondu et ~. Pose {X} en pavés dans un plat, tartine de {moutarde}, couvre de croûte et enfourne jusqu’à ce que la chair soit opaque.
+@tacos_p|Tacos {de}, chou et citron vert|15|1|fish tacos
+X, tortillas-de-ble 8 piece, chou-rouge 200 g, avocats 1 piece, yaourt-grec 150 g, citrons-verts 2 piece, paprika-fume 1 cs, cumin 1 cc, huile-olive 2 cs
+Prépare > couper:Coupe / melanger:Mélange la sauce > couper > Émince {chou-rouge} et coupe {avocats} en lamelles. Mélange {yaourt-grec} avec le jus de {citrons-verts} et ~.
+Cuis > couper:Prépare / poele:Fais dorer > poele [S] Cuisson > [CUT]. Cuis dans {huile-olive} avec {paprika-fume} et {cumin}, jusqu’à ce que ce soit opaque.
+Garnis > etaler:Garnis / servir:Sers > melanger > Réchauffe {tortillas-de-ble}, puis garnis de chou, d’avocat, de sauce et de [X].
+@pates_p|Linguine {au}, ail et citron|10|1|seafood linguine garlic
+X, ail 3 piece, citrons 1 piece, vin-blanc 100 ml, beurre 30 g, huile-olive 1 cs, persil 2 cs, piment-d-espelette 1 pincee
+%PATES linguine
+Saisis > couper:Prépare / poele:Saisis > poele [S] Cuisson > [CUT]. Cuis dans {huile-olive} avec {ail} haché, jusqu’à ce que ce soit opaque.
+Fais la sauce > verser:Verse le vin / servir:Sers > poele 4 Sauce > Verse {vin-blanc} et laisse réduire. Ajoute {beurre}, le jus de {citrons}, les pâtes, {persil}, {piment-d-espelette} et ~.
+@risotto_p|Risotto {au} et au citron|15|2|seafood risotto
+X, riz-risotto 300 g, echalotes 2 piece, bouillon 1100 ml, vin-blanc 100 ml, citrons 1 piece, parmesan 40 g, beurre 30 g, huile-olive 2 cs
+Saisis > couper:Prépare / reserver:Mets de côté > poele [S] Cuisson > [CUT]. Cuis dans {huile-olive}, jusqu’à ce que ce soit opaque. Réserve.
+Nacre le riz > couper:Hache / cocotte:Fais revenir > poele 5 Riz > Hache {echalotes} et fais-les fondre. Ajoute {riz-risotto} jusqu’à ce que les grains soient translucides, puis {vin-blanc}.
+Ajoute le bouillon > louche:Louche par louche / melanger:Remue > bouillir 18 Risotto > Ajoute {bouillon} chaud louche par louche, en remuant.
+Lie et sers > ecraser:Beurre et parmesan / servir:Sers > melanger > Hors du feu, ajoute {beurre}, {parmesan}, le zeste et le jus de {citrons}, [X] et ~.
+@parmentier_p|Parmentier {de} aux poireaux|20|1|fish pie
+X, pomme-de-terre 1000 g, poireaux 300 g, creme 200 ml, lait 100 ml, beurre 40 g, moutarde 1 cs, fromage-rape 60 g, huile-olive 1 cs
+Fais la purée > eplucher:Épluche / ecraser:Écrase > bouillir 20 Pommes de terre > Épluche {pomme-de-terre}, coupe en morceaux et cuis dans l’eau salée. Écrase avec {lait}, {beurre} et ~.
+%FOUR 200
+Cuis la garniture > couper:Coupe / poele:Fais revenir > poele 15 Garniture > Émince {poireaux} et fais-les fondre dans {huile-olive}. Ajoute {creme}, {moutarde} et {X} en morceaux, sans arêtes, pour les 6 dernières minutes.
+Enfourne > verserplat:Poisson, puis purée / enfourner:Enfourne > four 20 Parmentier @200 > Verse dans un plat, couvre de purée et de {fromage-rape}, puis enfourne.
+@brochettes_p|Brochettes {de} au citron|15|1|seafood skewers
+X, citrons 1 piece, courgette 1 piece, poivron-rouge 1 piece, ail 2 piece, huile-olive 3 cs, paprika 1 cc, thym 1 cc
+Fais mariner > couper:Coupe / frigo:Au frais > repos 20 Marinade > [CUT]. Mélange avec le jus de {citrons}, {ail} haché, {huile-olive}, {paprika}, {thym} et ~.
+Fais griller > piquerviande:Enfile les morceaux / poele:Fais griller > poele 9 Brochettes > Coupe {courgette} et {poivron-rouge} en morceaux et alterne sur des piques. Cuis à la poêle ou au barbecue en tournant, jusqu’à ce que ce soit bien opaque.
+@quiche_p|Quiche {au} et aux poireaux|20|1|fish leek quiche
+X, pate-brisee 1 piece, poireaux 300 g, oeuf 3 piece, creme 250 ml, fromage-rape 60 g, beurre 20 g, aneth 1 cs
+%FOUR 180
+Cuis les poireaux > couper:Coupe / poele:Fais fondre > poele 12 Poireaux > Lave et émince {poireaux}, puis fais-les fondre dans {beurre}.
+Garnis > foncer:Pose la pâte / casser:Casse les œufs > melanger > Étale {pate-brisee} dans un moule de 28 cm et pique le fond à la fourchette. Ajoute les poireaux et {X} en petits morceaux, sans arêtes. Fouette {oeuf}, {creme}, {aneth} et ~, verse, puis parsème de {fromage-rape}.
+Enfourne > - > four 38 Quiche @180 > Enfourne jusqu’à ce que le centre soit pris et le dessus doré.
+@galettes_p|Galettes {de}|20|1|fish cakes
+X, pomme-de-terre 500 g, oeuf 1 piece, oignons-nouveaux 3 piece, chapelure 80 g, jus-de-citron 1 cs, huile-neutre 4 cs, persil 2 cs
+Cuis > eplucher:Épluche / bouillir:Fais cuire > bouillir 20 Cuisson > Épluche {pomme-de-terre} et cuis dans l’eau salée. Ajoute {X} sans arêtes pour les 8 dernières minutes. Égoutte bien.
+Forme les galettes > ecraser:Écrase / boules:Forme > melanger > Écrase le tout, puis ajoute {oeuf}, {oignons-nouveaux} et {persil} hachés, {jus-de-citron} et ~. Forme des galettes et passe-les dans {chapelure}.
+Fais dorer > - > poele 10 Galettes > Chauffe {huile-neutre} et fais dorer des deux côtés.
+@epinards_p|{X} aux épinards et à la crème|10|1|fish spinach cream
+X, epinards 600 g, creme 200 ml, ail 2 piece, echalotes 1 piece, parmesan 30 g, huile-olive 2 cs
+Cuis le poisson > poele:Fais dorer / reserver:Mets de côté > poele [S] Poisson > [CUT]. Fais dorer dans {huile-olive}, jusqu’à ce que ce soit opaque. Réserve.
+Termine > couper:Hache / verser:Ajoute la crème > poele 9 Épinards > Hache {ail} et {echalotes}, fais-les revenir, puis fais tomber {epinards} lavés. Ajoute {creme}, {parmesan} et ~, puis remets [X] pour réchauffer.
+@poireaux_p|{X} sur fondue de poireaux|15|1|fish leek fondue
+X, poireaux 800 g, creme-fraiche-epaisse 150 g, vin-blanc 80 ml, beurre 40 g, huile-olive 1 cs, citrons 1 piece
+Fais fondre les poireaux > couper:Émince / mijoterpoele:Couvre > poele 20 Poireaux > Lave et émince {poireaux}. Fais-les fondre dans {beurre}, à couvert. Ajoute {vin-blanc}, laisse évaporer, puis {creme-fraiche-epaisse} et ~.
+Saisis > poele:Fais dorer / servir:Sers > poele [S] Cuisson > [CUT]. Fais dorer dans {huile-olive} jusqu’à ce que ce soit opaque. Pose sur les poireaux avec le jus de {citrons}.
+@riz_ananas|Riz sauté {au} et à l’ananas|15|1|pineapple fried rice shrimp
+X, riz-thai 280 g, ananas 300 g, oeuf 2 piece, noix-de-cajou 50 g, oignon 1 piece, curry 1 cs, nuoc-mam 2 cs, sauce-soja 1 cs, huile-neutre 2 cs
+Cuis le riz > bouillir:Cuis le riz / egoutter:Égoutte > bouillir 11 Riz > Cuis {riz-thai}, égoutte et étale-le pour qu’il refroidisse vite.
+Saisis > poele:À feu vif / reserver:Mets de côté > poele [S] Cuisson > [CUT]. Cuis dans {huile-neutre} jusqu’à cuisson complète, puis réserve.
+Termine > couper:Coupe / poele:Saute > poele 8 Riz sauté > Fais revenir {oignon} émincé et {ananas} en dés avec {curry}. Brouille {oeuf} jusqu’à ce qu’ils soient bien pris, puis ajoute le riz, {nuoc-mam}, {sauce-soja}, [X] et {noix-de-cajou}.
+@soupe_p|Soupe thaïe {au} et au coco|15|1|tom kha soup
+X, lait-coco 400 ml, bouillon 700 ml, pate-de-curry-rouge 2 cs, champignon 200 g, citronnelle 1 piece, nuoc-mam 2 cs, citrons-verts 1 piece, coriandre-fraiche 2 cs, vermicelles-de-riz 150 g
+Fais le bouillon > verser:Verse / mijoter:Laisse infuser > bouillir 12 Bouillon > Chauffe {pate-de-curry-rouge} une minute, puis ajoute {lait-coco}, {bouillon}, {citronnelle} écrasée et {champignon} en lamelles.
+Termine > bouillir:Fais pocher / servir:Sers > bouillir 7 Cuisson > [CUT]. Ajoute au bouillon et cuis jusqu’à ce que ce soit opaque. Ajoute {vermicelles-de-riz} pour les 3 dernières minutes, puis {nuoc-mam}, le jus de {citrons-verts} et {coriandre-fraiche}.
+@plancha|{X} à la plancha, sauce vierge|10|1|grilled fish sauce vierge
+X, tomate 2 piece, basilic 2 cs, citrons 1 piece, huile-olive 5 cs, echalotes 1 piece, capres 1 cs
+Fais la sauce > couper:Coupe / melanger:Mélange > melanger > Coupe {tomate} en tout petits dés et hache {echalotes}. Mélange avec {basilic}, {capres}, le jus de {citrons}, {huile-olive} et ~.
+Fais griller > poele:Fais griller / servir:Sers > poele [S] Cuisson > [CUT]. Huile légèrement la plancha ou la poêle et cuis à feu assez vif, jusqu’à ce que la chair soit opaque. Nappe de sauce.
+@fishchips|Fish and chips {de} au four|20|1|fish and chips
+X, pomme-de-terre 900 g, chapelure 120 g, oeuf 1 piece, farine 50 g, huile-olive 4 cs, mayonnaise 4 cs, cornichons 40 g, citrons 1 piece
+%FOUR 210
+Lance les frites > couper:En bâtonnets / enfourner:Enfourne > four 20 Frites @210 > Coupe {pomme-de-terre} en bâtonnets, mélange avec {huile-olive} et enfourne sur une plaque.
+Ajoute le poisson > tremper:Farine, œuf, chapelure / enfourner:Enfourne > four 18 Poisson @210 > Passe {X} dans {farine}, puis {oeuf} battu, puis {chapelure} mélangée à ~. Ajoute sur la plaque et enfourne. Sers avec {mayonnaise} mélangée à {cornichons} hachés, et {citrons}.
+@chorizo_p|{X} au chorizo et aux pois chiches|10|1|cod chorizo
+X, chorizo 80 g, tomates-cerises 300 g, pois-chiches 250 g, oignon 1 piece, ail 2 piece, huile-olive 1 cs, persil 1 cs
+Fais revenir > couper:Coupe / poele:Fais revenir > poele 14 Légumes > Coupe {chorizo} en rondelles, émince {oignon} et {ail}. Fais revenir dans {huile-olive}, puis ajoute {tomates-cerises}, {pois-chiches} égouttés et ~.
+Cuis le poisson > couper:Prépare / mijoterpoele:Couvre > poele 10 Poisson > [CUT]. Pose sur les légumes, couvre et cuis jusqu’à ce que la chair soit opaque. Parsème de {persil}.
+@amandes|{X} aux amandes|10|1|trout almonds
+X, amandes-effilees 60 g, farine 40 g, beurre 60 g, citrons 1 piece, persil 1 cs
+Fais dorer > parsemer:Farine / poele:Fais dorer > poele 8 Poisson > [CUT]. Passe dans {farine} mélangée à ~, puis cuis des deux côtés dans {beurre} mousseux, jusqu’à ce que la chair soit opaque.
+Dore les amandes > parsemer:Amandes / servir:Sers > poele 3 Amandes > Retire le poisson et dore {amandes-effilees} dans le beurre. Ajoute le jus de {citrons} et {persil}, puis nappe.
+@armoricaine|{X} à l’armoricaine|15|2|armoricaine sauce
+X, tomates-concassees 400 g, echalotes 3 piece, ail 2 piece, cognac 2 cs, vin-blanc 200 ml, concentre-tomate 1 cs, piment-de-cayenne 1 pincee, creme-fraiche-epaisse 2 cs, huile-olive 2 cs
+Saisis > cocotte:Fais dorer / reserver:Mets de côté > poele [S] Saisir > [CUT]. Fais dorer dans {huile-olive}, puis réserve.
+%RIZ riz
+Fais la sauce > couper:Hache / mijoter:Laisse mijoter > bouillir 20 Sauce > Hache {echalotes} et {ail}, puis fais-les fondre. Hors du feu, ajoute {cognac}, puis {vin-blanc}, {tomates-concassees}, {concentre-tomate} et {piment-de-cayenne}. Laisse mijoter.
+Termine > verser:Remets tout / servir:Sers > bouillir 6 Mijoter > Remets [X] dans la sauce et laisse finir de cuire. Ajoute {creme-fraiche-epaisse} et ~.
+@salade_riz|Salade de riz {au}|15|1|tuna rice salad
+X, riz 250 g, tomate 2 piece, mais-en-boite 150 g, oeuf 3 piece, olives-noires 60 g, moutarde 1 cc, vinaigre-de-vin 2 cs, huile-olive 4 cs
+Cuis riz et œufs > bouillir:Cuis le riz / egoutter:Égoutte > bouillir 11 Riz > Cuis {riz} et, dans une autre casserole, {oeuf} pendant 10 min. Rince le tout à l’eau froide.
+Assemble > couper:Coupe / frigo:Au frais > repos 30 Au frais > Coupe {tomate} en dés et les œufs écalés en quartiers. Ajoute {X} et {mais-en-boite} égouttés, {olives-noires}, puis la vinaigrette : {moutarde}, {vinaigre-de-vin}, {huile-olive} et ~. Garde au frigo.
+@tomates_froides|Tomates farcies {au}, sans cuisson|15|1|tuna stuffed tomatoes
+X, tomate 8 piece, fromage-a-tartiner 100 g, mayonnaise 2 cs, ciboulette 2 cs, jus-de-citron 1 cs
+Prépare > couper:Creuse / ecraser:Écrase > melanger > Coupe un chapeau à {tomate}, vide-les et égoutte-les. Écrase {X} égoutté avec {fromage-a-tartiner}, {mayonnaise}, {ciboulette}, {jus-de-citron} et ~.
+Garnis > verser:Remplis / frigo:Au frais > repos 30 Au frais > Remplis les tomates et garde-les au frigo jusqu’au repas.
+@rillettes|Rillettes {de}|10|1|tuna rillettes
+X, fromage-a-tartiner 150 g, jus-de-citron 2 cs, ciboulette 2 cs, moutarde 1 cc, pain 4 piece
+Écrase > ecraser:Écrase > melanger > Écrase {X} égoutté avec {fromage-a-tartiner}, {jus-de-citron}, {ciboulette}, {moutarde} et ~.
+Laisse au frais > frigo:Au frais / servir:Sers > repos 30 Au frais > Garde au frigo, puis sers avec {pain} grillé.
+@gratin_thon|Gratin de pâtes {au}|10|1|tuna pasta bake
+X, pates 320 g, coulis-de-tomates 300 ml, creme 150 ml, mozzarella-rapee 120 g, mais-en-boite 150 g, origan 1 cc
+%FOUR 200
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Égoutte > bouillir 8 Pâtes > Cuis {pates} deux minutes de moins que sur le paquet.
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 18 Gratin @200 > Mélange les pâtes, {X} égoutté, {coulis-de-tomates}, {creme}, {mais-en-boite}, {origan} et ~. Couvre de {mozzarella-rapee} et enfourne.
+@melt|Croques {au} fondants|10|1|tuna melt
+X, pain-de-mie 8 piece, cheddar 120 g, mayonnaise 3 cs, oignons-rouges 1 piece, beurre 25 g
+Garnis > ecraser:Mélange / couches:Superpose > melanger > Mélange {X} égoutté avec {mayonnaise}, {oignons-rouges} finement haché et ~. Garnis la moitié de {pain-de-mie}, ajoute {cheddar} et referme.
+Fais dorer > - > poele 8 Croques > Fais fondre {beurre} et fais dorer à feu doux, 3 à 4 min de chaque côté, jusqu’à ce que le fromage fonde.
+@pdt_farcies|Pommes de terre farcies {au}|10|1|tuna baked potato
+X, pomme-de-terre 1000 g, creme-fraiche-epaisse 100 g, fromage-rape 100 g, ciboulette 2 cs, moutarde 1 cc
+%FOUR 200
+Cuis les pommes de terre > piquerviande:Pique la peau / enfourner:Enfourne > four 55 Pommes de terre @200 > Lave {pomme-de-terre}, si possible de belle taille, pique la peau et enfourne-les entières.
+Garnis et gratine > ecraser:Écrase la chair / enfourner:Enfourne > four 12 Gratin @200 > Coupe-les en deux, creuse et écrase la chair avec {X}, {creme-fraiche-epaisse}, {ciboulette}, {moutarde} et ~. Remplis les peaux, couvre de {fromage-rape} et enfourne.
+@cake|Cake {au} et aux olives|15|1|tuna savory loaf
+X, farine 180 g, levure-chimique 11 g, oeuf 3 piece, lait 100 ml, huile-olive 6 cs, olives-vertes 80 g, fromage-rape 80 g
+%FOUR 180
+Fais la pâte > fouetter:Fouette / moule:Dans le moule > melanger > Fouette {oeuf}, {lait} et {huile-olive}. Ajoute {farine}, {levure-chimique} et ~. Incorpore {X}, {olives-vertes} et {fromage-rape}, puis verse dans un moule à cake beurré de 26 cm.
+Enfourne > - > four 45 Cake @180 > Enfourne : une lame plantée au centre doit ressortir sèche.
+@padthai|Pad thaï {au}|20|2|pad thai
+X, nouilles-de-riz 250 g, oeuf 2 piece, tamarin 2 cs, nuoc-mam 3 cs, sucre-roux 2 cs, germes-de-soja 150 g, cacahuetes 50 g, oignons-nouveaux 4 piece, ail 2 piece, citrons-verts 1 piece, huile-neutre 2 cs
+Prépare > repos:Trempe les nouilles / verser:Mélange la sauce > repos 10 Nouilles > Couvre {nouilles-de-riz} d’eau très chaude, puis égoutte quand elles sont souples. Mélange {tamarin}, {nuoc-mam} et {sucre-roux} avec 3 cuillères d’eau.
+Saisis > couper:Prépare / poele:À feu vif > poele [S] Cuisson > [CUT]. Cuis avec {ail} haché dans {huile-neutre}, jusqu’à cuisson complète.
+Termine > casser:Brouille les œufs / parsemer:Parsème > poele 6 Pad thaï > Pousse sur le côté et brouille {oeuf} jusqu’à ce qu’ils soient bien pris. Ajoute les nouilles, la sauce, {germes-de-soja} et {oignons-nouveaux} émincés. Sers avec {cacahuetes} concassées et {citrons-verts}.
+@paella|Paella {au}|20|2|paella
+X, riz-rond 320 g, chorizo 80 g, poivron-rouge 1 piece, petits-pois 150 g, tomates-concassees 200 g, oignon 1 piece, ail 2 piece, bouillon-de-poulet 900 ml, safran 1 pincee, paprika-fume 1 cc, citrons 1 piece, huile-olive 3 cs
+Saisis > couper:Prépare / reserver:Mets de côté > poele [S] Cuisson > [CUT]. Cuis complètement dans {huile-olive}, puis réserve.
+Fais le fond > couper:Coupe / poele:Fais revenir > poele 12 Légumes > Coupe {chorizo}, {poivron-rouge}, {oignon} et {ail}. Fais revenir, puis ajoute {tomates-concassees} et {paprika-fume}.
+Cuis le riz > verser:Riz et bouillon / mijoterpoele:Ne remue plus > bouillir 20 Riz > Ajoute {riz-rond} et {safran}, verse {bouillon-de-poulet} chaud et ne remue plus. Ajoute {petits-pois} à mi-cuisson.
+Termine > verser:Remets tout / repos:Laisse reposer > repos 5 Repos > Pose [X] sur le riz, couvre d’un torchon et laisse reposer. Sers avec {citrons} et ~.
+@tomate_feta|{X} à la tomate et à la feta|10|1|shrimp saganaki
+X, tomates-concassees 400 g, feta 150 g, oignon 1 piece, ail 2 piece, origan 1 cc, huile-olive 2 cs, persil 1 cs
+Fais la sauce > couper:Émince / mijoterpoele:Laisse mijoter > bouillir 18 Sauce > Émince {oignon} et {ail}, puis fais-les revenir dans {huile-olive}. Ajoute {tomates-concassees} et {origan}, puis laisse épaissir.
+Termine > couper:Prépare / parsemer:Feta > poele [S5] Cuisson > [CUT]. Ajoute à la sauce et cuis complètement. Parsème de {feta} émiettée, de {persil} et de ~.
+@marinieres|Moules marinières|20|1|moules marinieres
+X, vin-blanc 250 ml, echalotes 3 piece, persil 4 cs, beurre 40 g, poivre 1 pincee
+%MOULES beurre {echalotes} hachées ; {vin-blanc} ; {persil} et {poivre}
+@moules_creme|Moules à la crème|20|1|mussels cream
+X, creme-fraiche-epaisse 200 g, vin-blanc 200 ml, echalotes 3 piece, ail 2 piece, persil 3 cs, beurre 30 g, poivre 1 pincee
+%MOULES beurre {echalotes} et {ail} hachés ; {vin-blanc} ; {creme-fraiche-epaisse}, {persil} et {poivre}
+@moules_curry|Moules au curry et au lait de coco|20|1|mussels curry
+X, lait-coco 300 ml, curry 1 cs, echalotes 3 piece, ail 2 piece, coriandre-fraiche 3 cs, huile-neutre 1 cs
+%MOULES huile-neutre {echalotes} et {ail} hachés, puis {curry} ; {lait-coco} ; {coriandre-fraiche}
+@moules_tomate|Moules à la provençale|20|1|mussels tomato
+X, tomates-concassees 400 g, oignon 1 piece, ail 3 piece, herbes-de-provence 1 cc, huile-olive 2 cs, persil 2 cs
+%MOULES huile-olive {oignon} et {ail} hachés, puis {herbes-de-provence} ; {tomates-concassees} ; {persil}
+@calamars_tomate|{X} à la tomate mijotés|15|1|squid tomato stew
+X, tomates-concassees 400 g, oignon 1 piece, ail 3 piece, vin-blanc 150 ml, piment-d-espelette 1 cc, huile-olive 2 cs, persil 1 cs
+Fais revenir > couper:Prépare / cocotte:Fais revenir > poele 8 Calamars > [CUT]. Émince {oignon} et {ail}. Fais revenir dans {huile-olive}, puis verse {vin-blanc}.
+%RIZ riz
+Laisse mijoter > verser:Ajoute la tomate / mijoter:Laisse mijoter > bouillir 40 Mijoter > Ajoute {tomates-concassees} et {piment-d-espelette}. Couvre et laisse mijoter jusqu’à ce que ce soit tendre. Ajoute {persil} et ~.
+@calamars_frits|Calamars frits|15|2|fried calamari
+X, farine 120 g, maizena 40 g, paprika 1 cc, huile-neutre 500 ml, citrons 1 piece, mayonnaise 4 cs, ail 1 piece
+Enrobe > couper:En anneaux / parsemerbol:Enrobe > couper > [CUT]. Sèche très bien, puis enrobe de {farine} mélangée à {maizena}, {paprika} et ~.
+Fais frire > cocotte:Fais frire / egoutter:Égoutte > poele 9 Friture > Chauffe {huile-neutre} à 180 °C dans une casserole haute, remplie au tiers au plus. Fais frire en plusieurs fois, 2 à 3 min. Ne quitte jamais l’huile chaude. Sers avec {citrons} et {mayonnaise} mélangée à {ail} haché.
+@curry_oeufs|Curry d’œufs|10|1|egg curry
+X, lait-coco 300 ml, tomates-concassees 400 g, oignon 1 piece, ail 2 piece, curry 2 cs, huile-neutre 1 cs, coriandre-fraiche 1 cs
+Cuis les œufs > bouillir:Cuis les œufs > bouillir 10 Œufs > Plonge {X} dans l’eau bouillante, refroidis-les, puis écale-les.
+%RIZ riz-basmati
+Fais la sauce > couper:Émince / mijoter:Laisse mijoter > bouillir 18 Sauce > Émince {oignon} et {ail}, fais-les revenir dans {huile-neutre} avec {curry}. Ajoute {tomates-concassees} et {lait-coco}, puis laisse mijoter. Réchauffe les œufs dedans avec ~ et {coriandre-fraiche}.
+@cocotte_o|Œufs cocotte à la crème et au jambon|5|1|oeufs cocotte
+X, jambon-blanc 2 piece, creme-fraiche-epaisse 150 g, fromage-rape 60 g, ciboulette 1 cs, beurre 10 g
+%FOUR 180
+Garnis > ramequins:Remplis / casser:Casse les œufs > melanger > Beurre 4 ramequins avec {beurre}. Répartis {jambon-blanc} en dés et {creme-fraiche-epaisse}. Casse {X} dessus, puis ajoute {fromage-rape} et ~.
+Cuis au bain-marie > enfourner:Enfourne / parsemer:Ciboulette > four 15 Œufs @180 > Pose les ramequins dans un plat, verse de l’eau chaude à mi-hauteur et enfourne jusqu’à ce que les blancs soient bien pris. Ajoute {ciboulette}.
+@mimosa|Œufs mimosa|20|1|deviled eggs
+X, mayonnaise 5 cs, moutarde 1 cc, ciboulette 2 cs, salade-verte 60 g
+Cuis les œufs > bouillir:Cuis les œufs > bouillir 10 Œufs > Plonge {X} dans l’eau bouillante, refroidis-les, puis écale-les.
+Garnis > ecraser:Écrase / servir:Sers > melanger > Coupe-les en deux et écrase les jaunes avec {mayonnaise}, {moutarde}, {ciboulette} et ~. Remplis les blancs et sers bien frais sur {salade-verte}.
+@brouilles|Œufs brouillés crémeux|5|1|scrambled eggs
+X, beurre 40 g, creme-fraiche-epaisse 2 cs, ciboulette 1 cs, pain 4 piece
+Bats les œufs > casser:Casse les œufs / fouetter:Bats > melanger > Casse {X} et bats-les juste pour les mélanger, avec ~.
+Cuis doucement > melanger:Remue sans arrêt / servir:Sers > poele 7 Œufs > Fais fondre {beurre} à feu doux, verse les œufs et remue sans arrêt, jusqu’à ce qu’ils soient pris et crémeux. Hors du feu, ajoute {creme-fraiche-epaisse} et {ciboulette}. Sers sur {pain} grillé.
+@florentine|Œufs à la florentine|15|1|eggs florentine
+X, epinards 800 g, beurre 50 g, farine 30 g, lait 400 ml, fromage-rape 80 g, muscade 1 pincee, huile-olive 1 cs
+Cuis les œufs > bouillir:Cuis les œufs > bouillir 9 Œufs > Plonge {X} dans l’eau bouillante, refroidis-les, puis écale-les.
+Fais tomber les épinards > poele:Fais revenir > poele 8 Épinards > Fais tomber {epinards} lavés dans {huile-olive}, puis presse-les pour enlever l’eau.
+%BECHAMEL
+%FOUR 210
+Fais gratiner > verserplat:Dans le plat / enfourner:Enfourne > four 10 Gratin @210 > Étale les épinards dans un plat, pose les œufs, couvre de béchamel et de {fromage-rape}, puis enfourne pour dorer.

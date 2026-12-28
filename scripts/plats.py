@@ -1,0 +1,250 @@
+"""Construit src/data/plats.json : chaque aliment croisé avec les façons de le cuisiner qui lui vont, plus les grands plats du monde.
+Sources : scripts/plats/*.txt. Une ligne d'étape = titre > dessins > geste minutes nom @four > texte."""
+import json, re, unicodedata, os, sys
+D = os.path.dirname(os.path.abspath(__file__)); R = lambda f: open(f'{D}/plats/{f}').read()
+ING = json.load(open(f'{D}/../src/data/ingredients.json'))
+err = []
+sl = lambda s: re.sub(r'[^a-z0-9]+', '-', unicodedata.normalize('NFD', s.lower().replace('œ', 'oe')).encode('ascii', 'ignore').decode()).strip('-')
+FEM = 'carottes courgettes aubergines blettes tomates pommes patates betteraves asperges fèves endives châtaignes pommes poires bananes fraises framboises myrtilles mûres cerises pêches nectarines prunes mirabelles quetsches figues mangues oranges escalopes côtes saucisses merguez crevettes gambas moules noix sardines'.split()
+class N:
+    def __init__(s, a):
+        m = re.match(r'(les |le |la |l’)(.*)', a); s.art, s.n = m[1], m[2]; s.a = a
+        s.pl = s.art == 'les '; s.fem = s.art == 'la ' or (s.pl and s.n.split()[0] in FEM) or a == 'l’échine de porc'
+    def de(s): return ('d’' if re.match('[aeiouyéèêœ]', s.n) else 'de ') + s.n
+    def au(s): return {'les ': 'aux ', 'le ': 'au ', 'la ': 'à la ', 'l’': 'à l’'}[s.art] + s.n
+def accord(t, n):
+    a = ('e' if n.fem else '') + ('s' if n.pl else '')
+    return t.replace('§soit§', 'soient' if n.pl else 'soit').replace('§s§', 's' if n.pl else '').replace('§a§', a)
+def nom(t, n): 
+    t = accord(t.replace('{X}', n.n).replace('{de}', n.de()).replace('{aux}', n.au()).replace('{au}', n.au()), n)
+    return t[0].upper() + t[1:]
+def ings(l):
+    r = []
+    for x in filter(None, (x.strip() for x in l.split(','))):
+        if x.startswith('X'): r.append(['X', float(x[2:]) if '*' in x else 1, '']); continue
+        i, q, u = x.split(' '); r.append([i, float(q), u])
+        if i not in ING: err.append(f'ingrédient inconnu : {i}')
+    return r
+SANS = {'enfourner','prechauffer','mijoter','mijoterpoele','servir','frigo','repos','refroidir','ramequins','couches','boules','etaler','foncer','piquer','rosace','louche','crepe','casser','separer','neige','pointe','blancs','spatule','jaune','pocher','gouter','cafe','tremper','moule','versechoco'}
+SCENES = set(re.findall(r'^    ([a-z]+): \(\) =>', open(f'{D}/../src/ui/Scene.tsx').read(), re.M))
+DEF = {'couper': 'couper:Coupe', 'poele': 'poele:Fais dorer', 'bouillir': 'mijoter:Laisse mijoter', 'four': 'enfourner:Enfourne', 'melanger': 'melanger:Mélange', 'repos': 'repos:Laisse reposer'}
+COUPABLES = {'Légumes', 'Fruits', 'Viandes', 'Poissons', 'Fromages', 'Noix et graines'}
+def macro(l, I):
+    c, _, a = l[1:].partition(' ')
+    def add(i, q, u='g'):
+        if not any(x[0] == i for x in I): I.append([i, q, u])
+    if c == 'RIZ': add(a, 280); return [f'Cuis le riz > bouillir:Cuis le riz / egoutter:Égoutte > bouillir 11 Riz > Cuis {{{a}}} dans l’eau bouillante salée, puis égoutte. Sers-le à côté.']
+    if c == 'PATES': add(a, 350); return [f'Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Garde un verre d’eau > bouillir 10 Pâtes > Cuis {{{a}}} dans l’eau bouillante salée, selon le temps du paquet. Garde un verre d’eau de cuisson.']
+    if c == 'FOUR': return [f'Allume le four > prechauffer:Allume le four > four @{a} > Préchauffe le four à {a} °C.']
+    if c == 'SEMOULE': add('semoule', 280); return ['Prépare la semoule > repos:Laisse gonfler / servir:Sers > repos 5 Semoule > Couvre {semoule} d’autant d’eau bouillante, laisse gonfler, puis égraine. Sers avec {coriandre-fraiche} et ~.']
+    if c == 'SEMOULE_S': add('semoule', 280); return ['Prépare la semoule > repos:Laisse gonfler / servir:Sers > repos 5 Semoule > Couvre {semoule} d’autant d’eau bouillante, laisse gonfler, puis égraine.']
+    if c == 'BECHAMEL': return ['Fais la béchamel > fondre:Fais fondre / fouetter:Fouette > poele 8 Béchamel > Fais fondre {beurre}, ajoute {farine}, puis verse {lait} petit à petit en fouettant jusqu’à épaississement. Ajoute {muscade} et ~.']
+    if c == 'MAGRET': return ['Cuis côté peau > couper:Quadrille la peau / poele:Côté peau > poele 10 Côté peau > [CUT]. Pose-le côté peau dans une poêle froide, puis chauffe à feu moyen. Retire la graisse au fur et à mesure.', 'Cuis côté chair > poele:Côté chair / repos:Laisse reposer > poele 6 Côté chair > Retourne et poursuis la cuisson. Laisse ensuite reposer 5 min sous un papier alu.']
+    if c == 'DORER': f, _, x = a.partition(' '); return [f'Fais dorer > couper:Coupe / cocotte:Fais dorer > poele 15 Dorer > [CUT]. Coupe aussi les légumes. Chauffe {{{f}}} dans une cocotte et fais dorer la viande de tous les côtés, puis ajoute {x}.']
+    if c == 'HACHE': f, _, x = a.partition(' '); return [f'Cuis la viande > couper:Hache / poele:Cuis la viande > poele 13 Viande > Hache les légumes et fais revenir {x} dans {{{f}}}. Ajoute {{X}} et cuis en l’émiettant, jusqu’à ce qu’il n’y ait plus de rose.']
+    if c == 'MOULES':
+        f, _, x = a.partition(' '); A, B, C = x.split(' ; ')
+        return ['Nettoie > egoutter:Rince > couper > [CUT].', f'Fais le fond > couper:Hache / cocotte:Fais fondre > poele 5 Fond > Fais fondre {A} dans {{{f}}}, dans une grande marmite. Verse {B}.', f'Ouvre les moules > verser:Ajoute-les / mijoter:Couvre > bouillir 6 Moules > Ajoute les moules, couvre et secoue de temps en temps. Elles sont cuites quand elles sont ouvertes. Jette celles qui restent fermées. Termine avec {C}.']
+    err.append('macro ' + c); return []
+VOL = {'blanc-poulet','cuisse-poulet','pilons-de-poulet','hauts-de-cuisse','poulet-entier','ailes-de-poulet','escalope-de-dinde','lapin'}
+HACH = {'boeuf-hache','porc-hache','agneau-hache'}
+SAUC = {'merguez','saucisses-de-toulouse'}
+CUITS = {'jambon-blanc','jambon-cru','chorizo','bacon','saucisses-de-strasbourg','saucisses-de-francfort','blanc-de-dinde-en-tranches','lardons','saucisses-de-morteau'}
+def securite(ids):
+    s = []
+    if ids & VOL: s.append('Volaille : cuis jusqu’à 74 °C à cœur. La chair ne doit plus être rose et le jus doit couler clair.')
+    if ids & HACH: s.append('Viande hachée : cuis-la à cœur, à 70 °C, sans partie rose.')
+    if ids & SAUC: s.append('Saucisses et merguez : cuis à cœur, à 70 °C, sans partie rose.')
+    r = {i for i in ids if ING[i].get('viande') and ING[i]['rayon'] == 'Viandes'} - VOL - HACH - CUITS - SAUC
+    if any(ING[i].get('porc') for i in r) : s.append('Porc : 63 °C à cœur, puis 3 min de repos.')
+    elif r: s.append('Viande : 63 °C à cœur, puis 3 min de repos. Les enfants, les femmes enceintes et les personnes fragiles la mangent bien cuite.')
+    p = {i for i in ids if ING[i]['rayon'] == 'Poissons'} - {'thon-en-boite','anchois','saumon-fume'}
+    if p: s.append('Poisson et fruits de mer : cuis jusqu’à ce que la chair soit opaque, à 63 °C à cœur.')
+    return ' '.join(s) or None
+def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, pre=None, texteA='', extra=None, equip=None):
+    I = [list(i) for i in I]
+    L = []
+    for l in lignes: L += macro(l, I) if l[0] == '%' else [l]
+    I += extra or []
+    ids = [i[0] for i in I]
+    if len(set(ids)) != len(ids): return None
+    if texteA and not any('[A]' in l for l in L): return None
+    if pre:
+        k = next((k for k, l in enumerate(L) if '[A]' in l), None)
+        if k is None: return None
+        L.insert(k, pre)
+    et = []; moule = None; four = None
+    for l in L:
+        try: t, sc, g, tx = [x.strip() for x in l.split(' > ', 3)]
+        except ValueError: err.append(f'{id} : {l[:70]}'); continue
+        tx = tx.replace('[A]', texteA).replace('[PREP]', sub.get('PREP', '')).replace('[CUT]', sub.get('CUT', ''))
+        tx = tx.replace('{X}', '{' + sub['X'] + '}').replace('[X]', sub['le']) if 'X' in sub else tx
+        tx = accord(tx, sub['n']) if 'n' in sub else tx
+        tx = re.sub(r'\bde le ', 'du ', tx).replace('de les ', 'des ').replace(' à le ', ' au ').replace(' à les ', ' aux ')
+        m = re.search(r'un (moule[^.,]*?|plat haut) de (\d+) cm|un moule de (\d+) cm', tx)
+        m2 = re.search(r'(moule(?: à (?:cake|soufflé|fond amovible)| carré| haut| qui va sur le feu)?(?: beurré)?(?: et fariné)?) de (\d+) cm', tx)
+        if m2:
+            f = m2[1].replace(' beurré', '').replace(' et fariné', ''); f = 'moule rond' if f in ('moule', 'moule haut', 'moule à fond amovible') else f
+            moule = {'cm': int(m2[2]), 'forme': f}; tx = tx.replace(f' de {m2[2]} cm', '', 1)
+        tx = re.sub(r'\s+', ' ', tx).replace(' .', '.').strip()
+        if '~' in tx:
+            v = [x for x in ('sel', 'poivre') if x not in ids]
+            for x in v: ids.append(x); I.append([x, 1, 'pincee'])
+            tx = tx.replace('~', ' et '.join('{' + x + '}' for x in v))
+            tx = re.sub(r'(?<!avec)(?<!ajoute) et \{sel\}', ', {sel}', tx); tx = re.sub(r'(\w|\}) et (\{[a-z-]+\}), \{sel\}', r'\1, \2, {sel}', tx) if len(v) > 1 else tx
+        gm = re.match(r'(\w+)(?: (\[\w+\]|[\d.]+) ([^@]+?))?(?: ?@(\d+))?$', g)
+        if not gm: err.append(f'{id} : geste {g}'); continue
+        e = {'titre': t, 'geste': gm[1], 'texte': tx}
+        if gm[2]:
+            mi = mins[gm[2][1:-1]] if gm[2][0] == '[' else float(gm[2]); e['minuteur'] = int(mi * 60); e['nomMinuteur'] = gm[3].strip()
+        if gm[4]: e['four'] = int(gm[4])
+        cites = re.findall(r'\{([a-z-]+)\}', tx); al = [c for c in cites if c not in ('sel', 'poivre')]
+        if 'X' in sub and sub['le'] in tx and sub['X'] not in al: al.insert(0, sub['X'])
+        sv = []
+        for s in (DEF[gm[1]] if sc == '-' else sc).split(' / '):
+            n, _, mot = s.partition(':')
+            if n not in SCENES: err.append(f'{id} : dessin {n}')
+            vus_ = [a for a in al if ING[a]['rayon'] in COUPABLES and a not in ('fromage-rape', 'mozzarella-rapee')] if n == 'couper' else [a for a in al if not a.startswith('huile')] or al
+            sv.append({'scene': n, 'mot': mot, 'aliments': [] if n in SANS else (vus_ or al)[:4]})
+        # un plat à deux dessins répartit les aliments quand il y en a beaucoup
+        pl = [s for s in sv if s['aliments']]
+        if len(pl) == 2 and len(al) > 3 and pl[0]['scene'] == 'couper': pl[1]['aliments'] = [a for a in al if a not in pl[0]['aliments'][:3]][:3] or pl[1]['aliments']; pl[0]['aliments'] = al[:3]
+        e['scenes'] = sv; et.append(e)
+    tous = [c for e in et for c in re.findall(r'\{([a-z-]+)\}', e['texte'])]
+    for i in ids:
+        if tous.count(i) != 1: err.append(f'{id} : {i} cité {tous.count(i)} fois')
+    for c in set(tous) - set(ids): err.append(f'{id} : {c} absent de la liste')
+    for e in et:
+        if re.search(r'[\[\]~§<>]', e['texte'] + e['titre']): err.append(f'{id} : texte {e["texte"][:80]}')
+    I = [{'id': i, 'q': (round(q) if q >= 3 else round(q * 4) / 4) or .25, 'u': u} for i, q, u in I]
+    for i in I:
+        if i['q'] == int(i['q']): i['q'] = int(i['q'])
+    cuis = sum(e.get('minuteur', 0) for e in et if e['geste'] != 'repos') / 60; rep = sum(e.get('minuteur', 0) for e in et if e['geste'] == 'repos') / 60
+    G = {e['geste'] for e in et if e.get('minuteur')}
+    cu = [c for g, c in (('poele', 'poele'), ('bouillir', 'casserole'), ('four', 'four')) if g in G] or ['sans-cuisson']
+    eq = ([['plaques']] if G & {'poele', 'bouillir'} else []) + ([['four']] if 'four' in G else [])
+    oe = next((i['q'] for i in I if i['id'] == 'oeuf'), 0); pate = any(i in ids for i in ('pate-brisee', 'pate-sablee', 'pate-feuilletee'))
+    un = next((i['q'] for i in I if i['id'] in ('pate-brisee', 'pate-sablee', 'pate-feuilletee')), 0)
+    if pate and un == 1 and type_ != 'gouter': ech = {'mode': 'entier', 'piece': 'quiche' if 'Quiche' in titre else 'tarte'}
+    elif 'four' in G and oe >= 2 and (moule or re.match('Cake|Flan|Clafoutis|Soufflé|Muffins|Gougères|Financiers|Madeleines|Pain d|Gâteau|Moelleux', titre)): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}
+    else: ech = {'mode': 'lineaire'}
+    r = {'id': id, 'nom': titre, 'type': type_, 'principal': princ, 'portions': p, 'temps': {'preparation': prep, 'cuisson': round(cuis), 'repos': round(rep)}, 'difficulte': diff, 'cuissons': cu, 'equipement': eq, 'echelle': ech, 'ingredients': I, 'etapes': et, 'en': en}
+    if moule: r['moule'] = moule
+    s = securite(set(ids))
+    if any(re.search('blancs? (?:soi(?:en)?t )?bien pris|blanc soit pris', e['texte']) for e in et): s = ' '.join(filter(None, [s, 'Œufs : pour les femmes enceintes, les jeunes enfants et les personnes fragiles, cuis aussi le jaune.']))
+    if s: r['securite'] = s
+    return r
+def facons(f, n):
+    F = {}
+    for b in R(f).split('\n@'):
+        b = b.lstrip('@').strip()
+        if not b or b[0] == '#' and '@' not in b: continue
+        L = b.split('\n'); h = L[0].split('|')
+        if len(h) != n: err.append(f'{f} : entête {L[0]}'); continue
+        F[h[0]] = (h, ings(L[1]), L[2:])
+    return F
+lignes = lambda f: [l.split('|') for l in R(f).split('\n') if l and l[0] != '#']
+G = lambda e: {'g': 1}.get(e, 1)
+OUT = []
+# --- légumes
+ACC = {'h': ('et chèvre', [['buche-de-chevre', 150, 'g']], 'Ajoute {buche-de-chevre} en rondelles.', None, 'chevre'),
+ 'l': ('et lardons', [['lardons', 150, 'g']], 'Ajoute les lardons.', 'Fais dorer les lardons > poele:Fais dorer > poele 7 Lardons > Fais dorer {lardons} à sec dans une poêle, puis égoutte-les.', 'lardons'),
+ 'b': ('et bleu', [['bleu', 100, 'g']], 'Émiette {bleu} dedans.', None, 'bleu'),
+ 'f': ('et feta', [['feta', 150, 'g']], 'Émiette {feta} dedans.', None, 'feta'),
+ 'n': ('et noix', [['noix', 50, 'g']], 'Ajoute {noix} concassées.', None, 'noix'),
+ 'r': ('et reblochon', [['reblochon', 225, 'g']], 'Ajoute {reblochon} en tranches.', None, 'reblochon'),
+ 's': ('et saumon', [['saumon', 300, 'g']], 'Ajoute le saumon.', 'Cuis le saumon > couper:Coupe / poele:Fais dorer > poele 7 Saumon > Retire la peau et les arêtes de {saumon} et coupe en dés. Cuis-les à la poêle jusqu’à ce que la chair soit opaque.', 'saumon'),
+ 'p': ('et poulet', [['blanc-poulet', 400, 'g']], 'Ajoute le poulet.', 'Cuis le poulet > couper:Coupe / poele:Fais dorer > poele 10 Poulet > Coupe {blanc-poulet} en petits dés et cuis-les à la poêle jusqu’à cuisson à cœur.', 'poulet'),
+ 'j': ('et jambon', [['jambon-blanc', 4, 'piece']], 'Ajoute {jambon-blanc} en lanières.', None, 'jambon'),
+ 'm': ('et comté', [['comte', 100, 'g']], 'Ajoute {comte} râpé.', None, 'comte'),
+ 'o': ('et chorizo', [['chorizo', 100, 'g']], 'Ajoute {chorizo} en petites rondelles.', None, 'chorizo'),
+ 'w': ('et crevettes', [['crevettes', 300, 'g']], 'Ajoute les crevettes.', 'Cuis les crevettes > poele:Saisis > poele 5 Crevettes > Décortique {crevettes} et saisis-les à la poêle jusqu’à ce qu’elles soient opaques.', 'crevettes'),
+ 'c': ('au curry', [['curry', 1, 'cs']], 'Ajoute {curry} et mélange.', None, 'curry')}
+PR = {'s': 'saumon', 'p': 'blanc-poulet', 'w': 'crevettes', 'l': 'lardons', 'h': 'buche-de-chevre', 'r': 'reblochon', 'o': 'chorizo', 'j': 'jambon-blanc', 'f': 'feta', 'b': 'bleu', 'm': 'comte', 'c': 'curry', 'n': 'noix'}
+FL = facons('facons-legumes.txt', 7); FL = {sl(k): v for k, v in FL.items()}
+RANG = {}
+def arr(q): return round(q / 50) * 50
+for v in lignes('legumes.txt'):
+    if len(v) != 9: err.append('légume ' + v[0]); continue
+    id, a, g, prep, b, r, s, fs, ac = v; n = N(a); b, r, s = int(b), int(r), int(s); ac = [c for c in ac if c.strip()]
+    if id not in ING: err.append('légume inconnu ' + id); continue
+    for f in fs.split():
+        f = sl(f)
+        if f not in FL: err.append(f'façon {f} inconnue ({id})'); continue
+        h, I, L = FL[f]; fac = float(h[2])
+        mins = {'B': b, 'B1': max(4, round(b * .6)), 'B2': b + 5, 'B5': b + 5, 'R': r, 'S': s}
+        X = [[id, arr(int(g) * fac * i[1]), 'g'] if i[0] == 'X' else i for i in I]
+        sub = {'X': id, 'le': a, 'PREP': prep, 'n': n}
+        kw = [fabriquer(f'{f}-{id}', nom(h[1], n), 'plat', 4 if f not in ('houmous', 'cake') else 6, int(h[3]), int(h[4]), X, L, [id], sub, mins, f'{h[6]}|{id}')]
+        tous = [c for c in ac if c in h[5]]; tour = RANG.get(id, 0); RANG[id] = tour + 2
+        possibles = [tous[(tour + j) % len(tous)] for j in range(min(2, len(tous)))] if tous else []  # deux accords par façon, à tour de rôle
+        for c in possibles:
+            sf, ei, ta, pre, cle = ACC[c]
+            kw.append(fabriquer(f'{f}-{id}-{cle}', nom(h[1], n) + ' ' + sf, 'plat', 4 if f != 'cake' else 6, int(h[3]) + 5, int(h[4]), X, L, [id, PR[c]], sub, mins, f'{h[6]}|{id}|{cle}', pre, ta, ei))
+        OUT += [k for k in kw if k]
+# --- viandes, poissons, œufs, tofu
+FP = {**facons('facons-proteines-1.txt', 5), **facons('facons-proteines-2.txt', 5)}; FP = {sl(k): v for k, v in FP.items()}
+for v in lignes('proteines.txt'):
+    if len(v) != 9: err.append('protéine ' + v[0] + ' ' + str(len(v))); continue
+    id, a, q, cut, s, m, fam, fs, en = v; n = N(a); s, m = int(s), int(m); qn, u = q.split()
+    if id not in ING: err.append('inconnu ' + id); continue
+    for f in fs.split():
+        f = sl(f)
+        if f not in FP: err.append(f'façon {f} inconnue ({id})'); continue
+        h, I, L = FP[f]
+        court = fam in ('poisson', 'crustace', 'mollusque')
+        mins = {'S': s, 'S5': s + (2 if court else 4), 'M': m, 'ML': max(m, 120) if id in ('boeuf-a-braiser', 'echine-de-porc') else m}
+        L2 = L
+        if court: L2 = [re.sub(r'bouillir (15|18|20|25|30) (Mijoter)', f'bouillir {m} \\2', l) for l in L]
+        X = [[id, float(qn), u] if i[0] == 'X' else i for i in I]
+        k = fabriquer(f'{f}-{id}', nom(h[1], n), 'plat', 4, int(h[2]), int(h[3]), X, L2, [id], {'X': id, 'le': a, 'CUT': cut, 'n': n}, mins, f'{h[4]}|{id}')
+        if k: OUT.append(k)
+        else: print('doublon ingrédient', f, id)
+# --- fruits et chocolat
+FF = facons('facons-fruits.txt', 7)
+for v in lignes('fruits.txt'):
+    id, a, q, cut, fs, en = v; n = N(a); qn, _, u = q.partition(' ')
+    for f in fs.split():
+        if f not in FF: err.append(f'façon {f} inconnue ({id})'); continue
+        h, I, L = FF[f]
+        def qx(c): x = float(qn) * c; return [id, x if u == 'piece' else arr(x), 'piece' if u == 'piece' else 'g']
+        X = [qx(i[1]) if i[0] == 'X' else i for i in I]
+        k = fabriquer(f'{sl(f)}-{id}', nom(h[1], n), h[2], int(h[3]), int(h[4]), int(h[5]), X, L, [id], {'X': id, 'le': a, 'CUT': cut, 'n': n}, {}, f'{h[6]}|{id}')
+        if k: OUT.append(k)
+        else: print('doublon ingrédient', f, id)
+# --- plats du monde
+for b in R('monde.txt').split('\n@')[1:]:
+    L = b.strip().split('\n'); h = L[0].split('|')
+    if len(h) != 7: err.append('monde ' + L[0]); continue
+    I = ings(L[1]); I2 = [list(i) for i in I]
+    k = fabriquer(sl(h[0]), h[0], h[1], int(h[2]), int(h[4]), int(h[5]), I, L[2:], [], {}, {}, h[6])
+    ids = [i['id'] for i in k['ingredients']]
+    for p in h[3].split():
+        x = p if p in ids else next((i for i in ids if ING[i].get('vaut') == p), None)
+        if x: k['principal'].append(x)
+        elif not k['principal']: err.append(f'{h[0]} : principal {p}')
+    OUT.append(k)
+vus = {}; F2 = []
+for r in OUT:
+    if r['id'] in vus: err.append('id en double ' + r['id'])
+    vus[r['id']] = 1
+DEJA = {sl(x['nom']) for x in json.load(open(f'{D}/../src/data/recettes.json'))}
+OUT = [r for r in OUT if sl(r['nom']) not in DEJA]
+FOND = {'pates','spaghetti','tagliatelles','linguine','penne','macaronis','coquillettes','cannellonis','lasagnes','riz-risotto','riz-rond','nouilles-chinoises','nouilles-de-riz','ramen','vermicelles-de-riz','gnocchis','semoule','boulgour','pois-chiches','haricots-rouges','haricots-noirs','haricots-blancs','lentilles-corail','lentilles-vertes','boeuf-hache','pomme-de-terre','pate-a-pizza','riz-basmati','riz','riz-thai'}
+for r in OUT:
+    q = {i['id']: i['q'] for i in r['ingredients'] if i['u'] == 'g' or i['id'] in ('pate-a-pizza',)}
+    for i in FOND & set(q):
+        cote = i in ('riz', 'riz-basmati', 'riz-thai', 'semoule') and not re.search('riz|Riz|Couscous|Paella|Taboulé|Biryani', r['nom'])
+        if i not in r['principal'] and not cote and r['type'] == 'plat': r['principal'].append(i)
+    if r['type'] == 'plat' and any(i['id'] == 'oeuf' and i['q'] >= 4 for i in r['ingredients']) and 'oeuf' not in r['principal']: r['principal'].append('oeuf')
+nv = {}
+for r in OUT: nv.setdefault(sl(r['nom']), []).append(r['id'])
+dbl = {k: v for k, v in nv.items() if len(v) > 1}
+if dbl: print('noms en double', dbl)
+if __name__ == '__main__':
+    from collections import Counter
+    for e, c in Counter(err).most_common(60): print('!', e)
+    json.dump({r['id']: [r.pop('en'), r['nom']] for r in OUT}, open('/tmp/en.json', 'w'), ensure_ascii=False)
+    json.dump(OUT, open(f'{D}/../src/data/plats.json', 'w'), ensure_ascii=False, separators=(',', ':'))
+    c = Counter(p for r in OUT for p in r['principal'])
+    print(len(OUT), 'plats,', len(err), 'erreurs', Counter(r['type'] for r in OUT)); print(c.most_common(70))

@@ -14,13 +14,17 @@ export interface Recette {
   echelle: { mode: 'lineaire' | 'pivot' | 'entier'; ingredient?: string; piece?: string; rendement?: number }
   moule?: { cm: number; forme: string }
   ingredients: LigneIngredient[]; etapes: Etape[]
-  photo: PhotoCreditee
+  photo?: PhotoCreditee
   tiktok?: { auteur: string; id: string }
-  sources: { nom: string; url: string }[]
+  sources?: { nom: string; url: string }[]
   securite?: string; conseil?: string
 }
-export interface PhotoCreditee { petite: string; grande: string; immense: string; auteur: string; licence: string; licenceUrl: string; page: string; source: string }
+export interface PhotoCreditee { petite: string; grande: string; immense: string; auteur: string; licence: string; licenceUrl: string; page: string; source: string;
+  /** Photo du plat de base (« Gratin de butternut » pour sa variante aux lardons). */ de?: string
+  /** Photo de l'aliment, faute de photo libre du plat. */ aliment?: boolean }
 /** Recette d'un créateur : la vidéo donne les quantités et les gestes. */
 export interface Video { id: string; nom: string; type: TypeRecette; auteur: string; principal: string[]; ingredients: string[] }
 /** Ce que l'app propose, recette écrite ou vidéo. */
-export interface Plat { id: string; nom: string; type: TypeRecette; teinte: string; principal: string[]; ingredients: { id: string }[]; equipement: Equipement[][]; photo: PhotoCreditee; recette?: Recette; tiktok?: { auteur: string; id: string } }
+export interface Plat { id: string; nom: string; type: TypeRecette; teinte: string; principal: string[]; ingredients: { id: string }[]; equipement: Equipement[][]; photo?: PhotoCreditee; recette?: Recette; video?: QuantitesVideo; tiktok?: { auteur: string; id: string } }
+/** Quantités relevées dans la description du créateur. */
+export interface QuantitesVideo { portions: number; estime?: boolean; rendement?: string; ingredients: LigneIngredient[] }

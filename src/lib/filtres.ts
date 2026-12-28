@@ -37,8 +37,8 @@ export function perime(r: Pick<Plat, 'ingredients'>, dates: Record<string, strin
 }
 /** Le plat est construit autour de cet aliment. */
 export const autourDe = (p: Plat, id: string) => { const m = FAMILLES[id]?.membres ?? [baseDe(id)]; return p.principal.some(x => m.includes(x) || m.includes(baseDe(x))) }
-/** Allergies, « jamais », matériel et plats refusés : ce qui reste est proposable. */
-export const proposables = <T extends Plat>(liste: T[], p: Profil & { refus: string[] }) => liste.filter(x => !p.refus.includes(x.id) && autorisee(x, p))
+/** Allergies, « jamais », matériel et plats écartés aujourd'hui (`sauf`) : ce qui reste est proposable. */
+export const proposables = <T extends Plat>(liste: T[], p: Profil, sauf: string[] = []) => liste.filter(x => !sauf.includes(x.id) && autorisee(x, p))
 /** Ordre du jour : stable toute la journée, différent le lendemain. */
 export function melanger<T extends { id: string }>(l: T[], graine: string): T[] {
   const h = (s: string) => { let n = 2166136261; for (let i = 0; i < s.length; i++) n = Math.imul(n ^ s.charCodeAt(i), 16777619); n ^= n >>> 15; n = Math.imul(n, 2246822507); return (n ^ n >>> 13) >>> 0 }

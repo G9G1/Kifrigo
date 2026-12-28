@@ -1,0 +1,174 @@
+@tarte|Tarte {aux}|dessert|6|20|1|tart
+X, pate-brisee 1 piece, sucre 60 g, poudre-d-amandes 40 g, beurre 20 g
+%FOUR 190
+Garnis > foncer:Pose la pâte / rosace:Range les fruits > melanger > [CUT]. Étale {pate-brisee} dans un moule de 28 cm et pique le fond à la fourchette. Saupoudre de {poudre-d-amandes}, puis range [X] dessus. Ajoute {sucre} et {beurre} en petits morceaux.
+Enfourne > - > four 38 Tarte @190 > Enfourne jusqu’à ce que la pâte soit bien dorée.
+@crumble|Crumble {aux}|dessert|6|15|1|crumble
+X, farine 150 g, beurre 110 g, sucre-roux 100 g, flocons-d-avoine 40 g, sel 1 pincee
+%FOUR 180
+Fais la pâte > melanger:Du bout des doigts > melanger > Mélange {farine}, {sucre-roux}, {flocons-d-avoine}, {sel} et {beurre} froid en dés, du bout des doigts, pour former du gros sable.
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 35 Crumble @180 > [CUT]. Mets dans un plat, couvre de pâte et enfourne jusqu’à ce que le dessus soit doré.
+@clafoutis|Clafoutis {aux}|dessert|6|15|1|clafoutis
+X, oeuf 4 piece, sucre 100 g, farine 100 g, lait 300 ml, creme 100 ml, sucre-vanille 1 piece, beurre 15 g
+%FOUR 180
+Fais la pâte > casser:Casse les œufs / fouetter:Fouette > melanger > Fouette {oeuf}, {sucre} et {sucre-vanille}. Ajoute {farine}, puis {lait} et {creme} petit à petit.
+Enfourne > verserplat:Fruits, puis pâte / enfourner:Enfourne > four 40 Clafoutis @180 > [CUT]. Range dans un plat beurré avec {beurre}, verse la pâte et enfourne jusqu’à ce que le centre soit pris.
+@compote|Compote {de}|dessert|4|10|1|compote
+X, sucre 40 g, vanille 1 piece, jus-de-citron 1 cs
+Fais cuire > couper:Coupe / mijoter:Laisse mijoter > bouillir 20 Compote > [CUT]. Mets dans une casserole avec {sucre}, {vanille}, {jus-de-citron} et un petit verre d’eau. Couvre et laisse mijoter à feu doux.
+Écrase > ecraser:Écrase / servir:Sers > melanger > Retire la vanille et écrase à la fourchette, ou mixe pour une texture lisse.
+@yaourt|Gâteau au yaourt {aux}|gouter|8|15|1|yogurt cake
+X*.5, yaourt 125 g, sucre 180 g, farine 220 g, oeuf 3 piece, huile-neutre 90 ml, levure-chimique 11 g
+%FOUR 180
+Fais la pâte > casser:Casse les œufs / fouetter:Fouette > melanger > Fouette {oeuf} et {sucre}. Ajoute {yaourt}, {huile-neutre}, puis {farine} et {levure-chimique}.
+Enfourne > spatule:Ajoute les fruits / enfourner:Enfourne > four 40 Gâteau @180 > [CUT]. Mélange à la pâte, verse dans un moule beurré de 24 cm et enfourne. Une lame plantée au centre doit ressortir sèche.
+@muffins|Muffins {aux}|gouter|12|15|1|muffins
+X*.45, farine 250 g, sucre 120 g, oeuf 2 piece, lait 150 ml, beurre 90 g, levure-chimique 11 g, sel 1 pincee
+%FOUR 190
+Fais la pâte > fondre:Fais fondre / fouetter:Fouette > melanger > Fais fondre {beurre}. Fouette avec {oeuf} et {lait}. Ajoute {farine}, {sucre}, {levure-chimique} et {sel} : mélange à peine, il peut rester des grumeaux.
+Enfourne > couper:Prépare / enfourner:Enfourne > four 22 Muffins @190 > [CUT], en petits morceaux. Ajoute à la pâte, remplis 12 moules à muffins et enfourne jusqu’à ce qu’ils soient gonflés et dorés.
+@smoothie|Smoothie {aux}|gouter|4|5|1|smoothie
+X*.8, yaourt 250 g, lait 200 ml, miel 1 cs
+Mixe > couper:Prépare / ecraser:Mixe > melanger > [CUT]. Mixe avec {yaourt}, {lait} et {miel} jusqu’à ce que ce soit lisse. Sers aussitôt, bien frais.
+@milkshake|Milk-shake {aux}|gouter|4|5|1|milkshake
+X*.6, glace-a-la-vanille 300 g, lait 400 ml
+Mixe > couper:Prépare / ecraser:Mixe > melanger > [CUT]. Mixe avec {glace-a-la-vanille} et {lait}, puis sers tout de suite.
+@glace|Glace minute {aux}|dessert|4|10|1|sorbet ice cream
+X*.8, yaourt-grec 150 g, miel 2 cs
+Congèle > couper:Coupe / frigo:Au congélateur > repos 240 Congélation > [CUT], en petits morceaux. Étale sur une plaque et mets au congélateur au moins 4 h.
+Mixe > ecraser:Mixe / servir:Sers > melanger > Mixe avec {yaourt-grec} et {miel} jusqu’à une texture de glace. Racle les bords et sers aussitôt.
+@verrine|Verrines {aux}, mascarpone et spéculoos|dessert|6|20|1|trifle verrine
+X*.7, mascarpone 250 g, creme 200 ml, sucre-glace 50 g, speculoos 120 g
+Fais la crème > fouetter:Fouette > melanger > Fouette {mascarpone}, {creme} bien froide et {sucre-glace} jusqu’à ce que la crème tienne.
+Monte > couches:Biscuit, crème, fruits / frigo:Au frais > repos 60 Au frais > [CUT]. Alterne dans des verres {speculoos} émiettés, crème et fruits. Garde au frigo.
+@tiramisu|Tiramisu {aux}|dessert|8|25|1|fruit tiramisu
+X*.8, mascarpone 500 g, creme 250 ml, sucre 90 g, biscuits-cuillere 24 piece, jus-d-orange 200 ml
+Fais la crème > fouetter:Fouette > melanger > Fouette {mascarpone}, {creme} bien froide et {sucre} jusqu’à ce que la crème tienne.
+Monte > tremper:Trempe vite / couches:Alterne > melanger > [CUT]. Trempe {biscuits-cuillere} dans {jus-d-orange}. Alterne biscuits, crème et fruits dans un plat.
+Laisse au frais > frigo:Au frais / servir:Sers > repos 240 Au frais > Garde au frigo au moins 4 h.
+@panna|Panna cotta {aux}|dessert|6|15|1|panna cotta
+X*.6, creme 500 ml, lait 100 ml, sucre 80 g, gelatine 3 piece, sucre-vanille 1 piece
+Fais la crème > bouillir:Chauffe / verser:Ajoute la gélatine > poele 6 Crème > Ramollis {gelatine} dans l’eau froide. Chauffe {creme}, {lait}, {sucre} et {sucre-vanille} sans faire bouillir. Hors du feu, ajoute la gélatine essorée.
+Fais prendre > ramequins:Remplis / frigo:Au frais > repos 240 Au frais > Verse dans 6 verres et laisse au frigo au moins 4 h.
+Ajoute les fruits > couper:Prépare / servir:Sers > melanger > [CUT]. Écrase la moitié des fruits, mélange avec le reste et dépose sur les panna cotta.
+@cheesecake|Cheesecake sans cuisson {aux}|dessert|8|25|1|no bake cheesecake
+X*.7, biscuits-sables 200 g, beurre 90 g, fromage-a-tartiner 400 g, creme 250 ml, sucre-glace 90 g, jus-de-citron 1 cs
+Fais la base > ecraser:Écrase / fondre:Fais fondre > melanger > Écrase {biscuits-sables} et mélange avec {beurre} fondu. Tasse dans un moule à fond amovible de 22 cm.
+Fais la crème > fouetter:Fouette > melanger > Fouette {creme} bien froide en chantilly. Fouette à part {fromage-a-tartiner}, {sucre-glace} et {jus-de-citron}, puis mélange les deux.
+Laisse prendre > frigo:Au frais > repos 300 Au frais > Étale sur la base et laisse au frigo au moins 5 h.
+Termine > couper:Prépare / servir:Sers > melanger > [CUT] et range sur le cheesecake au moment de servir.
+@poele|{X} poêlé§a§ au miel|dessert|4|10|1|caramelized
+X*.8, beurre 30 g, miel 2 cs, cannelle 1 pincee, amandes-effilees 30 g
+Fais dorer > couper:Coupe / poele:Fais dorer > poele 8 Fruits > [CUT]. Fais mousser {beurre} dans une poêle et fais dorer les fruits.
+Caramélise > verser:Ajoute le miel / servir:Sers > poele 3 Caramel > Ajoute {miel} et {cannelle}, laisse caraméliser, puis parsème de {amandes-effilees}.
+@roti|{X} rôti§a§ au four, miel et romarin|dessert|4|10|1|roasted fruit
+X, miel 3 cs, beurre 30 g, romarin 1 cc, jus-de-citron 1 cs
+%FOUR 190
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 25 Fruits @190 > [CUT], en gros morceaux. Range dans un plat avec {miel}, {beurre} en morceaux, {romarin} et {jus-de-citron}. Enfourne et arrose à mi-cuisson.
+@crepes|Crêpes {aux}|dessert|4|15|1|crepes with
+X*.6, farine 250 g, oeuf 3 piece, lait 500 ml, beurre 30 g, sucre 2 cs, sel 1 pincee, creme-chantilly 100 g
+Fais la pâte > casser:Casse les œufs / fouetter:Fouette > repos 30 Pâte > Fouette {farine}, {oeuf}, {sucre} et {sel}, puis ajoute {lait} petit à petit et {beurre} fondu. Laisse reposer.
+Cuis les crêpes > louche:Une louche / crepe:Retourne > poele 20 Crêpes > Cuis les crêpes dans une poêle bien chaude, une minute environ de chaque côté.
+Garnis > couper:Prépare / servir:Sers > melanger > [CUT]. Garnis les crêpes de fruits et de {creme-chantilly}.
+@pancakes|Pancakes {aux}|gouter|4|10|1|pancakes
+X*.4, farine 200 g, oeuf 2 piece, lait 250 ml, sucre 30 g, levure-chimique 8 g, beurre 30 g, sirop-d-erable 4 cs, sel 1 pincee
+Fais la pâte > casser:Casse les œufs / fouetter:Fouette > melanger > Fouette {farine}, {sucre}, {levure-chimique}, {sel}, {oeuf}, {lait} et {beurre} fondu.
+Cuis > louche:Une petite louche / crepe:Retourne > poele 14 Pancakes > [CUT], finement. Verse des petites louches de pâte, pose des fruits dessus et retourne quand des bulles apparaissent. Sers avec {sirop-d-erable}.
+@chaussons|Chaussons {aux}|gouter|6|20|1|turnovers
+X*.6, pate-feuilletee 2 piece, sucre 50 g, oeuf 1 piece, cannelle 1 cc
+Cuis les fruits > couper:Coupe / mijoter:Laisse compoter > bouillir 12 Fruits > [CUT], en petits dés. Cuis avec {sucre}, {cannelle} et 2 cuillères d’eau, puis laisse refroidir.
+%FOUR 190
+Garnis > etaler:Garnis / parsemer:Dore à l’œuf > melanger > Découpe 6 disques dans {pate-feuilletee}. Garnis, replie, soude les bords et badigeonne de {oeuf} battu.
+Enfourne > - > four 25 Chaussons @190 > Enfourne jusqu’à ce qu’ils soient bien dorés.
+@beignets|Beignets {aux}|gouter|6|20|2|fritters
+X*.6, farine 180 g, oeuf 2 piece, lait 180 ml, sucre 30 g, levure-chimique 5 g, huile-neutre 500 ml, sucre-glace 2 cs
+Fais la pâte > casser:Casse les œufs / fouetter:Fouette > melanger > Fouette {oeuf}, {sucre} et {lait}. Ajoute {farine} et {levure-chimique}.
+Fais frire > tremper:Trempe / cocotte:Fais frire > poele 15 Beignets > [CUT]. Chauffe {huile-neutre} à 170 °C dans une casserole haute, remplie au tiers au plus. Trempe les fruits dans la pâte et fais frire en petites quantités. Ne quitte jamais l’huile chaude.
+Sers > egoutter:Égoutte / parsemer:Sucre glace > melanger > Égoutte sur du papier absorbant et saupoudre de {sucre-glace}.
+@porridge|Porridge {aux}|gouter|2|5|1|porridge oatmeal
+X*.3, flocons-d-avoine 100 g, lait 400 ml, miel 1 cs, cannelle 1 pincee
+Cuis > bouillir:Remue / melanger:Mélange > bouillir 6 Porridge > Chauffe {flocons-d-avoine} et {lait} à feu doux en remuant, jusqu’à ce que ce soit crémeux.
+Garnis > couper:Prépare / servir:Sers > melanger > [CUT]. Ajoute sur le porridge avec {miel} et {cannelle}.
+@moelleux|Moelleux aux amandes et {aux}|gouter|8|20|1|almond cake
+X*.5, poudre-d-amandes 150 g, farine 80 g, sucre 120 g, beurre 110 g, oeuf 4 piece, levure-chimique 5 g
+%FOUR 180
+Fais la pâte > fondre:Fais fondre / fouetter:Fouette > melanger > Fouette {oeuf} et {sucre}. Ajoute {beurre} fondu, {poudre-d-amandes}, {farine} et {levure-chimique}.
+Enfourne > verser:Ajoute les fruits / enfourner:Enfourne > four 38 Moelleux @180 > Verse dans un moule beurré de 24 cm. [CUT] et répartis sur la pâte. Enfourne : une lame plantée au centre doit ressortir sèche.
+@gratin|Gratin {de} aux amandes|dessert|6|15|1|fruit gratin
+X, oeuf 3 piece, sucre 80 g, creme 200 ml, poudre-d-amandes 60 g, amandes-effilees 30 g
+%FOUR 180
+Prépare la crème > fouetter:Fouette > melanger > Fouette {oeuf}, {sucre}, {creme} et {poudre-d-amandes}.
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 30 Gratin @180 > [CUT]. Range dans un plat, verse la crème, parsème de {amandes-effilees} et enfourne jusqu’à ce que la crème soit bien prise.
+@perdu|Pain perdu {aux}|gouter|4|10|1|french toast
+X*.5, pain 8 piece, oeuf 3 piece, lait 300 ml, sucre 40 g, beurre 40 g, sucre-vanille 1 piece
+Trempe > fouetter:Fouette / tremper:Trempe > melanger > Fouette {oeuf}, {lait}, {sucre} et {sucre-vanille}. Trempe {pain} rassis en tranches des deux côtés.
+Fais dorer > poele:Fais dorer / servir:Sers > poele 12 Pain perdu > Fais dorer dans {beurre}, 3 min de chaque côté, jusqu’à ce que l’œuf soit cuit. [CUT] et sers dessus.
+@tatin|Tarte Tatin {aux}|dessert|8|25|2|tarte tatin
+X*1.3, pate-feuilletee 1 piece, sucre 130 g, beurre 80 g
+Fais le caramel > fondre:Fais fondre > poele 8 Caramel > Fais fondre {sucre} à sec dans un moule qui va sur le feu, jusqu’à une couleur ambrée. Hors du feu, ajoute {beurre}. Attention aux projections.
+Cuis les fruits > couper:En quartiers / rosace:Serre les fruits > poele 18 Fruits > Épluche {X}, retire le cœur et coupe en quartiers. Range-les bien serrés dans le caramel et cuis à feu doux.
+%FOUR 190
+Enfourne > foncer:Couvre de pâte / enfourner:Enfourne > four 30 Tatin @190 > Couvre de {pate-feuilletee}, rentre les bords et enfourne. Attends 10 min, puis retourne avec précaution.
+@salade|Salade {de} à la menthe|dessert|4|10|1|fruit salad mint
+X, menthe 1 cs, jus-de-citron 2 cs, sucre 1 cs
+Mélange > couper:Coupe / frigo:Au frais > repos 30 Au frais > [CUT]. Mélange avec {jus-de-citron}, {sucre} et {menthe} ciselée, puis laisse au frigo.
+@tarte_citron|Tarte au citron|dessert|8|25|2|lemon tart
+X, pate-sablee 1 piece, sucre 140 g, oeuf 4 piece, beurre 80 g, maizena 1 cs
+%FOUR 180
+Cuis le fond > foncer:Pose la pâte / enfourner:Enfourne > four 20 Fond @180 > Étale {pate-sablee} dans un moule de 26 cm, pique le fond à la fourchette et enfourne à blanc jusqu’à ce qu’il soit doré.
+Fais la crème > fouetter:Fouette sur le feu > poele 9 Crème > Mets le zeste et le jus de {X}, {sucre}, {oeuf} et {maizena} dans une casserole. Fouette sans arrêt à feu doux jusqu’à ce que la crème soit bien épaisse.
+Termine > verser:Verse / frigo:Au frais > repos 120 Au frais > Hors du feu, ajoute {beurre} en morceaux. Verse sur le fond et laisse au frigo.
+@yaourt_citron|Cake au citron|gouter|10|15|1|lemon cake
+X*.5, farine 200 g, sucre 180 g, oeuf 3 piece, beurre 130 g, levure-chimique 8 g, creme-fraiche-epaisse 80 g, sucre-glace 80 g
+%FOUR 170
+Fais la pâte > fondre:Fais fondre / fouetter:Fouette > melanger > Fouette {oeuf}, {sucre} et le zeste de {X}. Ajoute {creme-fraiche-epaisse}, {farine}, {levure-chimique}, {beurre} fondu et la moitié du jus.
+Enfourne > moule:Dans le moule / enfourner:Enfourne > four 48 Cake @170 > Verse dans un moule à cake beurré de 26 cm et enfourne. Une lame plantée au centre doit ressortir sèche.
+Glace > melanger:Mélange / verser:Nappe > melanger > Mélange {sucre-glace} avec un peu du jus restant et nappe le cake froid.
+@mousse_citron|Mousse au citron sans œufs|dessert|6|15|1|lemon mousse
+X*.5, creme 400 ml, lait-concentre-sucre 300 g
+Fais la mousse > fouetter:Fouette / spatule:Mélange > melanger > Fouette {creme} bien froide en chantilly. Mélange {lait-concentre-sucre} avec le zeste et le jus de {X}, puis incorpore la chantilly.
+Laisse prendre > ramequins:Remplis / frigo:Au frais > repos 180 Au frais > Verse dans 6 verres et laisse au frigo 3 h.
+@lemon_curd|Lemon curd|gouter|8|10|1|lemon curd
+X, sucre 150 g, oeuf 3 piece, beurre 80 g, maizena 1 cc
+Épaissis > fouetter:Fouette sur le feu > poele 10 Crème > Fouette le zeste et le jus de {X} avec {sucre}, {oeuf} et {maizena} dans une casserole. Remue sans arrêt à feu doux jusqu’à ce que ça épaississe franchement.
+Termine > verser:Ajoute le beurre / frigo:Au frais > repos 60 Au frais > Hors du feu, ajoute {beurre}. Verse dans un pot propre. Se garde une semaine au frigo.
+@mousse_c|Mousse au chocolat sans œufs|dessert|6|15|1|chocolate mousse
+X, creme 400 ml, sucre-glace 30 g
+Fais fondre > bain:Fais fondre > melanger > Fais fondre {X} au bain-marie avec un quart de la crème ({creme} au total), puis laisse tiédir.
+Monte > fouetter:Fouette / spatule:Mélange > melanger > Fouette le reste de crème bien froide avec {sucre-glace}, puis incorpore délicatement à la spatule.
+Laisse prendre > ramequins:Remplis / frigo:Au frais > repos 180 Au frais > Verse dans des verres et laisse au frigo 3 h.
+@fondant_c|Fondant au chocolat et à la compote|gouter|8|15|1|chocolate cake
+X, compote 150 g, oeuf 4 piece, sucre 80 g, farine 60 g, beurre 40 g
+%FOUR 180
+Fais la pâte > bain:Fais fondre / fouetter:Fouette > melanger > Fais fondre {X} avec {beurre}. Fouette {oeuf} et {sucre}, ajoute le chocolat, {compote}, puis {farine}.
+Enfourne > versechoco:Dans le moule / enfourner:Enfourne > four 25 Fondant @180 > Verse dans un moule beurré de 22 cm et enfourne. Le centre doit être pris mais encore humide.
+@brownie|Brownie aux noix|gouter|12|15|1|brownie walnuts
+X, beurre 150 g, sucre 180 g, oeuf 3 piece, farine 90 g, noix 100 g, sel 1 pincee
+%FOUR 180
+Fais la pâte > bain:Fais fondre / fouetter:Fouette > melanger > Fais fondre {X} et {beurre}. Ajoute {sucre}, {oeuf}, {farine}, {sel} et {noix} grossièrement hachées.
+Enfourne > versechoco:Dans le moule / enfourner:Enfourne > four 24 Brownie @180 > Verse dans un moule carré de 20 cm et enfourne. Laisse refroidir avant de couper.
+@tarte_c|Tarte au chocolat|dessert|8|20|1|chocolate tart
+X, pate-sablee 1 piece, creme 250 ml, lait 80 ml, oeuf 2 piece, sucre 40 g
+%FOUR 180
+Cuis le fond > foncer:Pose la pâte / enfourner:Enfourne > four 18 Fond @180 > Étale {pate-sablee} dans un moule de 26 cm, pique le fond à la fourchette et enfourne à blanc.
+Fais la crème > versechoco:Verse la crème chaude > melanger > Chauffe {creme} et {lait}, verse sur {X} en morceaux et mélange. Ajoute {oeuf} et {sucre}.
+Termine > verser:Verse / enfourner:Enfourne > four 20 Tarte @180 > Verse sur le fond et enfourne jusqu’à ce que la crème soit prise. Laisse refroidir.
+@pudding_c|Crème dessert au chocolat|dessert|6|5|1|chocolate pudding
+X, lait 800 ml, maizena 50 g, sucre 60 g
+Épaissis > fouetter:Délaye / melanger:Remue > poele 9 Crème > Délaye {maizena} et {sucre} dans {lait} froid. Ajoute {X} en morceaux et chauffe en remuant jusqu’à ce que ça épaississe.
+Laisse prendre > ramequins:Remplis / frigo:Au frais > repos 120 Au frais > Verse dans des pots et laisse au frigo.
+@chaud|Chocolat chaud épais|gouter|4|5|1|hot chocolate
+X*.75, lait 800 ml, maizena 1 cs, sucre 1 cs
+Chauffe > verser:Ajoute le chocolat / fouetter:Fouette > poele 8 Chocolat > Délaye {maizena} et {sucre} dans un peu de {lait}, puis chauffe avec le reste. Ajoute {X} en morceaux et fouette jusqu’à ce que ce soit épais.
+@truffes|Truffes au chocolat|gouter|20|25|1|chocolate truffles
+X, creme 120 ml, beurre 30 g, cacao 30 g
+Fais la ganache > versechoco:Verse la crème chaude / frigo:Au frais > repos 120 Au frais > Chauffe {creme} et verse sur {X} en morceaux. Ajoute {beurre}, mélange et laisse au frigo.
+Roule > boules:Forme des boules / parsemer:Cacao > melanger > Forme 20 boules et roule-les dans {cacao}.
+@ganache_c|Petits pots de ganache au caramel|dessert|6|10|1|chocolate pots
+X, creme 300 ml, caramel 80 g, fleur-de-sel 1 pincee
+Mélange > versechoco:Verse la crème chaude > melanger > Chauffe {creme} avec {caramel}, verse sur {X} en morceaux et mélange.
+Laisse prendre > ramequins:Remplis / frigo:Au frais > repos 180 Au frais > Verse dans des petits pots, ajoute {fleur-de-sel} et laisse au frigo.
+@sauciss|Saucisson au chocolat|gouter|12|20|1|chocolate salami
+X, petits-beurre 120 g, beurre 100 g, guimauves 80 g, sucre-glace 50 g
+Mélange > bain:Fais fondre / melanger:Mélange > melanger > Fais fondre {X} et {beurre}. Ajoute {petits-beurre} cassés et {guimauves} en morceaux, puis laisse tiédir.
+Roule > boules:Forme un boudin / frigo:Au frais > repos 180 Au frais > Forme un boudin dans du film, laisse au frigo 3 h, puis roule dans {sucre-glace} et coupe en tranches.

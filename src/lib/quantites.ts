@@ -1,6 +1,7 @@
 import { INGREDIENTS } from './donnees'
 import type { LigneIngredient, Recette, Unite } from './types'
 
+const ENTIERS = new Set(['oeuf', 'cuisse-poulet', 'pilons-de-poulet', 'poulet-entier', 'biscuits-cuillere', 'pate-brisee', 'pate-feuilletee', 'pate-sablee', 'pate-a-pizza', 'laurier', 'ail', 'sucre-vanille', 'bouquet-garni', 'gelatine', 'clous-de-girofle', 'camembert', 'feuilles-de-brick', 'pate-filo', 'jambon-blanc', 'jambon-cru', 'merguez', 'saucisses-de-strasbourg', 'saucisses-de-francfort', 'saucisses-de-morteau', 'pain-burger', 'tortillas-de-ble', 'tortillas-de-mais', 'pain-pita', 'pain-de-mie', 'fromage-fondu', 'fromage-a-burger', 'anis-etoile', 'algue-nori', 'galettes-de-sarrasin', 'crevettes', 'champignon'])
 const pas = (v: number, p: number) => Math.round(v / p) * p
 /** Arrondi utile en cuisine : jamais 1,37 œuf ni 143 g de farine. */
 export function arrondir(q: number, u: Unite, id: string): number {
@@ -8,8 +9,7 @@ export function arrondir(q: number, u: Unite, id: string): number {
   if (u === 'ml') return q < 250 ? Math.max(5, pas(q, 5)) : pas(q, 10)
   if (u === 'pincee') return Math.max(1, Math.round(q))
   if (u === 'cs' || u === 'cc') return q < 1 ? Math.max(0.25, pas(q, 0.25)) : pas(q, 0.5)
-  const entiers = ['oeuf', 'cuisse-poulet', 'biscuits-cuillere', 'pate-brisee', 'laurier', 'ail', 'sucre-vanille']
-  return entiers.includes(id) ? Math.max(1, Math.round(q)) : Math.max(0.5, pas(q, 0.5))
+  return ENTIERS.has(id) ? Math.max(1, Math.round(q)) : Math.max(0.5, pas(q, 0.5))
 }
 export interface Calcul { facteur: number; ingredients: LigneIngredient[]; notes: string[]; moule?: string; surveiller: boolean }
 const DIAMETRES = [16, 18, 20, 22, 24, 26, 28]

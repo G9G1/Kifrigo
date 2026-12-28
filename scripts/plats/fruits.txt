@@ -1,0 +1,27 @@
+# id|article|total en g pour 6|préparation|façons|anglais
+pomme|les pommes|900|Épluche {X}, retire le cœur et coupe en morceaux|tarte crumble clafoutis compote yaourt muffins poele crepes pancakes chaussons beignets porridge moelleux gratin perdu roti tatin verrine|apple
+poires|les poires|900|Épluche {X}, retire le cœur et coupe en morceaux|tarte crumble clafoutis compote yaourt muffins poele crepes chaussons moelleux gratin roti tatin verrine smoothie|pear
+bananes|les bananes|700|Épluche {X} et coupe en rondelles|crumble yaourt muffins smoothie glace poele crepes pancakes beignets porridge verrine milkshake perdu tiramisu|banana
+fraises|les fraises|600|Lave {X}, équeute et coupe en morceaux|tarte crumble yaourt muffins smoothie glace verrine crepes pancakes tiramisu milkshake panna perdu porridge cheesecake salade|strawberry
+framboises|les framboises|500|Rince délicatement {X}|tarte crumble clafoutis yaourt muffins smoothie glace verrine pancakes tiramisu panna porridge cheesecake moelleux gratin|raspberry
+myrtilles|les myrtilles|500|Rince {X}|tarte crumble clafoutis yaourt muffins smoothie glace pancakes porridge cheesecake moelleux compote panna|blueberry
+mures|les mûres|500|Rince {X}|crumble clafoutis yaourt muffins smoothie compote tarte panna|blackberry
+cerises|les cerises|700|Lave {X} et dénoyaute|clafoutis crumble tarte yaourt compote moelleux muffins gratin|cherry
+abricots|les abricots|800|Lave {X}, coupe en deux et dénoyaute|tarte crumble clafoutis compote yaourt moelleux roti gratin poele muffins|apricot
+peches|les pêches|800|Lave {X}, dénoyaute et coupe en quartiers|tarte crumble clafoutis compote yaourt smoothie roti poele salade verrine glace|peach
+nectarines|les nectarines|800|Lave {X}, dénoyaute et coupe en quartiers|tarte crumble roti poele salade yaourt|nectarine
+prunes|les prunes|800|Lave {X}, coupe en deux et dénoyaute|tarte crumble clafoutis compote yaourt moelleux|plum
+mirabelles|les mirabelles|800|Lave {X}, coupe en deux et dénoyaute|tarte crumble clafoutis compote gratin|mirabelle
+quetsches|les quetsches|800|Lave {X}, coupe en deux et dénoyaute|tarte crumble compote|damson plum
+rhubarbe|la rhubarbe|900|Lave {X}, retire les fils et les feuilles, puis coupe en tronçons|tarte crumble compote yaourt muffins moelleux|rhubarb
+figues|les figues|700|Lave {X} et coupe en quartiers|tarte crumble roti clafoutis moelleux poele|fig
+mangue|les mangues|800|Épluche {X} et coupe la chair en dés|smoothie glace verrine tiramisu panna salade crumble poele milkshake cheesecake|mango
+ananas|l’ananas|900|Épluche {X}, retire le cœur dur et coupe en morceaux|roti poele smoothie crumble glace yaourt salade beignets|pineapple
+kiwis|les kiwis|600|Épluche {X} et coupe en rondelles|smoothie salade verrine glace|kiwi
+oranges|les oranges|800|Épluche {X} à vif et coupe en rondelles|salade smoothie|orange
+melon|le melon|900|Retire les graines et la peau de {X}, puis coupe en dés|smoothie salade glace|melon
+pasteque|la pastèque|1000|Retire la peau et les pépins de {X}, puis coupe en dés|smoothie salade glace|watermelon
+raisin|le raisin|600|Lave {X} et égrène|clafoutis tarte salade|grape
+citrons|les citrons|4 piece|-|tarte_citron yaourt_citron mousse_citron lemon_curd|lemon
+noix-de-coco|la noix de coco|0|-||coconut
+chocolat-noir|le chocolat noir|200 g|-|mousse_c fondant_c brownie tarte_c pudding_c chaud truffes ganache_c sauciss|chocolate

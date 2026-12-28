@@ -1,0 +1,114 @@
+# Quantités relevées dans les descriptions des créateurs.
+# identifiant | parts (« ? » = non précisé par le créateur, estimé) | rendement éventuel | aliment quantité unité
+7296569875923750177|8?||beurre 150 g,sucre 150 g,œufs 2 piece,farine 300 g,levure chimique 5 g,lait 150 ml,pépites de chocolat 100 g,bananes 3 piece
+7335140910218415393|8?||bananes 3 piece,compote de pommes 100 g,œufs 1 piece,lait 50 ml,bicarbonate 1 cc,sucre 50 g,farine 150 g,poudre d’amandes 50 g
+7461555768043523350|8?||bananes 4 piece,œufs 2 piece,petits-suisses 1 piece,compote de pommes 100 g,boisson à l’amande 3 cs,farine 180 g,pépites de chocolat 200 g,noix de pécan 30 g
+7505713561600052485|8?||bananes 3 piece,œufs 2 piece,yaourt nature 120 g,farine 180 g,levure chimique 11 g,cannelle 1 pincee,lait 40 ml
+7261513204096830746|8?||bananes 3 piece,œufs 2 piece,compote de pommes 80 g,sirop d’érable 2 cs,boisson à l’avoine 40 ml,farine 200 g,levure chimique 11 g
+7338870684745059616|4||bananes 2 piece,pépites de chocolat 50 g,flocons d’avoine 100 g,noix de pécan 40 g,lait 100 ml
+7424171683486928161|8?||bananes 3 piece,œufs 3 piece,sucre 60 g,farine 90 g,levure chimique 5 g,beurre 55 g,chocolat noir 150 g
+7330320930188561696|10?|30 crêpes|farine 500 g,œufs 6 piece,lait 1000 ml,sucre 60 g,huile de tournesol 4 cs
+7193279265213811974|5?||farine 250 g,œufs 3 piece,lait 400 ml,beurre 40 g,sucre 2 cs
+7331076596855622945|5?||farine 250 g,lait 500 ml,œufs 4 piece,beurre 50 g,sucre 25 g,rhum 40 ml
+7331028462293011745|1|5 crêpes|œufs 1 piece,sucre 1 cs,farine 80 g,huile de tournesol 1 cs,lait 160 ml
+7543267094150778134|8?||yaourt nature 125 g,sucre 125 g,farine 210 g,huile de tournesol 110 ml,œufs 3 piece,levure chimique 11 g,sucre vanillé 1 piece,citrons 1 piece
+7359606685511519521|8?||yaourt nature 125 g,sucre 250 g,farine 210 g,huile de tournesol 55 ml,œufs 3 piece,levure chimique 11 g,fraises 200 g
+7389308981035961633|8?||beurre 80 g,yaourt nature 125 g,farine 180 g,œufs 3 piece,sucre 200 g,sucre vanillé 1 piece,levure chimique 1 cc
+7250824122861636890|8?||yaourt grec 355 g,beurre 75 g,sucre 130 g,œufs 3 piece,farine 110 g,levure chimique 11 g,sucre vanillé 2 piece
+7624608417642056982|8?||yaourt grec 150 g,œufs 2 piece,sucre 120 g,farine 170 g,levure chimique 4 g,huile de tournesol 65 g,citrons 1 piece
+7426828066590068000|6?||yaourt grec 400 g,sirop d’érable 30 ml,œufs 1 piece,maïzena 50 g,pépites de chocolat 75 g
+7289760376441294112|5?|9 cookies|chocolat noir 180 g,beurre 60 g,sucre 85 g,œufs 1 piece,farine 115 g,sucre vanillé 2 piece,levure chimique 5 g,pépites de chocolat 130 g
+7411245376235195680|6?||beurre 115 g,sucre 50 g,vergeoise 120 g,œufs 1 piece,farine 275 g,levure chimique 1 cc,pépites de chocolat 100 g
+7372100569881644320|5|5 cookies|beurre 100 g,sucre 60 g,vergeoise 60 g,œufs 1 piece,chocolat blanc 100 g,farine 200 g
+7357008898596900128|10?||œufs 5 piece,cassonade 70 g,farine 270 g,chocolat noir 120 g,beurre 235 g,vergeoise 160 g,pépites de chocolat 120 g
+7492117637715987734|7||œufs 5 piece,sucre 50 g,chocolat noir 175 g,beurre 50 g
+7418989362613947681|4||chocolat noir 180 g,crème liquide 145 ml,œufs 5 piece
+7356858887770967328|5?||œufs 4 piece,sucre 60 g,chocolat noir 140 g,huile d’olive 1 cs,fleur de sel 1 pincee
+7357013623476079905|4?||crème liquide 100 ml,lait 50 ml,chocolat noir 170 g,œufs 2 piece,sucre 1 cs
+7341402497459834144|8||œufs 4 piece,sucre 140 g,farine 70 g,chocolat noir 200 g,chocolat au lait 50 g,cacao en poudre 20 g,beurre 200 g
+7532895287715597590|8?||chocolat noir 200 g,beurre 150 g,sucre 150 g,farine 150 g,lait 150 ml
+7386711124722470176|6?||chocolat noir 135 g,crème liquide 150 ml,sucre 110 g,œufs 4 piece,farine 35 g
+7227934184281476379|2?||oignons 0.5 piece,ail 1 piece,crème liquide 200 ml
+7286421459348606241|2||saumon 280 g,huile d’olive 2 cs,ail 2 piece,tomates cerises 200 g,épinards 100 g,beurre 10 g,crème fraîche épaisse 200 ml,parmesan 10 g
+7299510708708953376|7|7 gros cookies|œufs 1 piece,farine 220 g,sucre vanillé 1 piece,beurre 115 g,sucre roux 130 g,levure chimique 0.5 cc,pépites de chocolat 85 g,chocolat au lait 5 piece
+7378536970676342049|4||café 4 piece,biscuits à la cuillère 12 piece,œufs 3 piece,sucre 100 g,mascarpone 360 g
+7281977883373980961|2||mascarpone 300 g,œufs 3 piece,sucre 4 cs
+7418148994452426016|4||pommes 4 piece,bananes 2 piece,sucre 30 g,miel 50 g,gingembre 12 g,citrons 0.5 piece,pâte feuilletée 1 piece,oranges 1 piece
+7459355987074452758|6?||camembert 1 piece,pommes 3 piece,farine 200 g,beurre 110 g,lait 60 ml,oignons 3 piece,vinaigre balsamique 50 ml,sucre 5 g,noix 50 g
+7356249668914777376|8?||pommes 5 piece,pâte brisée 1 piece,crème liquide 70 ml,œufs 4 piece,sucre 130 g
+7244985281131056411|4?||œufs 2 piece,sucre 40 g,lait 400 ml
+7355147612133002528|2?||brioche 5 piece,lait 100 ml,crème liquide 50 ml,œufs 1 piece
+7316969128105905440|6?||sucre 250 g,beurre demi-sel 70 g,mascarpone 50 g,lait 500 ml,œufs 1 piece
+7179319664449719558|2?||œufs 1 piece,lait 200 ml
+7651573038118489376|6?||farine 500 g,œufs 2 piece,sucre 100 g,beurre 100 g,lait 600 ml,levure de boulanger sèche 6 g
+7307944959636802849|3?|6 mini-gaufres|farine 125 g,levure chimique 1 cc,œufs 1 piece,lait 240 ml
+7427889085731097889|4||filet mignon de porc 1 piece,pâte feuilletée 1 piece,poitrine de porc 10 piece,œufs 2 piece,pignons de pin 1 cs,moutarde 1 cc,échalotes 1 piece,ail 1 piece,vin rouge 150 ml,bouillon de bœuf 200 ml,beurre 30 g
+7506083698375200022|4?||filet mignon de porc 1 piece,chorizo 6 piece,mozzarella 200 g,courgettes 1 piece,tomates 2 piece
+7436451882169584928|6||filet mignon de porc 650 g,champignons de Paris 8 piece,pâte feuilletée 1 piece,oignons 1 piece,moutarde 2 cs,comté 50 g,œufs 1 piece,fond de veau 1 cs
+7535506188281367830|6||filet mignon de porc 2 piece,chorizo 1 piece,poivron vert 2 piece,échalotes 2 piece,crème fraîche épaisse 100 ml,moutarde 2 cs,miel 1 cc
+7365173717808188705|2||udon 350 g,blanc de poulet 200 g,sauce soja 6 cs,sauce d’huître 1 cs,fécule de pomme de terre 0.5 cc,ail 1 piece
+7431290411966123296|2||nouilles chinoises 200 g,hauts de cuisse 2 piece,carottes 2 piece,chou chinois 0.5 piece,oignons rouges 1 piece,oignons nouveaux 4 piece,shiitakés 6 piece,germes de soja 30 g,sauce soja 4 cs,sauce d’huître 4 cs
+7253471656847379738|2?||blanc de poulet 1 piece,carottes 1 piece,oignons 0.5 piece,sauce soja 2 cs,miel 1 cc,gingembre en poudre 0.5 cc,ail en poudre 0.5 cc
+7617011238807063830|2?||nouilles de riz 300 g,cuisses de poulet 1 piece,brocoli 200 g,œufs 2 piece,sauce soja 2 cs,sauce d’huître 2 cs,sucre 1 cc,citrons verts 1 piece
+7437590665342618902|4?||blanc de poulet 500 g,carottes 2 piece,poivron rouge 1 piece,poivron jaune 1 piece
+7432726701462850848|2||nouilles chinoises 200 g,steak 250 g,oignons 1 piece,oignons nouveaux 1 piece,ail 1 piece,sauce soja 4 cs,sauce d’huître 1 cs,bicarbonate 0.5 cc,huile de tournesol 1 cs
+7224192067507850501|4?||crème liquide 400 ml,ail 5 piece,échalotes 2 piece,beurre 2 cs,parmesan 1 cs,huile d’olive 1 cs,bouillon de bœuf 1 piece
+7191804178027597062|4||crevettes 400 g,oignons 1 piece,ail 3 piece,carottes 3 piece,lait de coco 400 ml,riz basmati 250 g,curry 1 cs,curcuma 1 cc,concentré de tomates 1 cc,huile de sésame 1 cc,citrons verts 1 piece
+7243841811683314970|2||crevettes 14 piece,oignons 0.5 piece,ail 1 piece,concentré de tomates 1 cc,sauce soja 2 cs,huile de sésame 1 cc,fécule de pomme de terre 0.5 cc,sucre 1 cc
+7395617787806305568|2||riz à risotto 300 g,bouillon de poulet 1000 ml,beurre 50 g,huile d’olive 2 cs,oignons 0.5 piece,jambon cru 2 piece,champignons de Paris 5 piece,parmesan 30 g,ail 1 piece
+7478209945301749014|2?||riz à risotto 120 g,oignons 0.5 piece,bouillon 400 ml,champignons de Paris 250 g,chorizo 80 g
+7271932102445141280|2||riz basmati 140 g,oignons 1 piece,ail 3 piece,bouillon 1000 ml
+7233049133597199642|4?||oignons 1 piece,bouillon de légumes 2000 ml,beurre 15 g,parmesan 50 g
+7418244662302969120|4?||oignons 1 piece,tomates 3 piece,céleri 2 piece,pois chiches 150 g,lentilles vertes 100 g,steak 1 piece,gingembre en poudre 1 cc,curcuma 1 cc,maïzena 1 cs
+7508066805378731286|4||lentilles corail 250 g,huile d’olive 1 cs,oignons 1 piece,ail 3 piece,coulis de tomates 400 g,curry 1 cs,cumin 1 cc,lait de coco 400 ml,pois chiches 265 g,persil 2 cs,courgettes 1 piece
+7293924841726545184|2?|4 steaks|lentilles vertes 100 g,champignons de Paris 150 g,oignons 0.5 piece,ail 1 piece,farine 4 cs,sauce soja 1 cs,concentré de tomates 1 cs
+7343259812962012448|5?|9 steaks|haricots rouges 300 g,lentilles vertes 260 g,concentré de tomates 40 g,chapelure 80 g,farine 80 g,œufs 1 piece,sucre 1 cc,pois chiches 40 g,maïzena 3 cc,ail en poudre 1 cc,herbes de Provence 1 cc,semoule 40 g
+7433831718781537568|3?||patates douces 2 piece,crème liquide 150 ml,bœuf haché 350 g,oignons 1 piece,ail 2 piece,tomates 2 piece,farine 1 cs,parmesan 2 cs
+7604762745589746977|4?||pommes de terre 1000 g,beurre 200 g,lait 100 ml,crème fraîche épaisse 100 g,bœuf haché 500 g,oignons 1 piece,ail 1 piece,gruyère râpé 50 g,carottes 2 piece
+7326876486420401440|4?||bœuf à braiser 570 g,mozzarella râpée 150 g,concentré de tomates 1 cs,oignons 1 piece,ail 2 piece,carottes 0.5 piece,pommes de terre 4 piece,crème fraîche épaisse 1 cs
+7426044159561141536|6?||pommes de terre 1500 g,crème liquide 300 ml,crème fraîche épaisse 200 ml,beurre 1 cs,ail 2 piece
+7359838271838473505|3?||thon en boîte 1 piece,oignons 1 piece,lait 50 ml,yaourt nature 125 g,œufs 3 piece,farine 2 cs,gruyère râpé 50 g
+7280190917238197536|4?||pommes de terre 5 piece,thon en boîte 1 piece,échalotes 2 piece,ail 3 piece
+7434861927660047648|4?||pâte feuilletée 1 piece,thon en boîte 1 piece,œufs 1 piece
+7647190637212618016|4?||pâte brisée 1 piece,moutarde 1 cs,thon en boîte 250 g,œufs 2 piece,skyr 200 g,tomates 2 piece
+7295665443233107232|2?||thon en boîte 1 piece,œufs 1 piece,fromage à tartiner 2 cs
+7462686309111303446|4?||crème liquide 500 ml,beurre 60 g,oignons 1 piece,ail 2 piece,potimarron 700 g,huile d’olive 1 cs,bouillon 500 ml
+7323667956901121312|4||potimarron 1 piece,pommes de terre 2 piece,carottes 2 piece,oignons 2 piece,ail 3 piece,crème fraîche épaisse 100 ml,paprika 1 cc,muscade 1 pincee,laurier 1 piece
+7436349424567160096|8?||échalotes 2 piece,ail 3 piece,potimarron 3 piece,graines de moutarde 1 cc,huile d’olive 2 cs,curry 1.5 cc,margarine 50 g,lait de coco 400 ml
+7275048624474705185|4||lait de coco 400 ml,blanc de poulet 2 piece,oignons rouges 1 piece,ail 2 piece,curry 2 cs,cumin 1 cs,piment en poudre 1 cc,gingembre en poudre 1 cs,huile d’olive 2 cs,carottes 2 piece,courgettes 1 piece
+7401015310423199009|4?||hauts de cuisse 400 g,aubergines 1 piece,haricots verts 150 g,ail 2 piece,échalotes 1 piece,piment frais 3 piece,citronnelle 2 piece,cumin 1 cc
+7641985083116735766|6?||poulet entier 1 piece,poivron vert 3 piece,poivron rouge 2 piece,tomates 4 piece,oignons 3 piece,ail 4 piece
+7160603003077119237|6?||poivron rouge 1 piece,poivron jaune 1 piece,blanc de poulet 1000 g,échalotes 1 piece,ail 2 piece,coulis de tomates 400 g
+7611893664893390083|4||pilons de poulet 12 piece,oignons 2 piece,poivron rouge 3 piece,poivron jaune 1 piece,ail 4 piece,tomates concassées 1000 g,huile d’olive 2 cs
+7306498740431392032|4||spaghetti 400 g,coulis de tomates 200 g,bœuf haché 250 g,huile d’olive 3 cs,ail 1 piece,oignons 1 piece,parmesan 100 g,mozzarella râpée 100 g,lait 400 ml,beurre 20 g,farine 20 g,muscade 2 pincee
+7280784090977127712|6||tomates 1000 g,poivron rouge 1 piece,courgettes 4 piece,aubergines 2 piece,ail 1 piece,échalotes 1 piece,sucre 1 cs
+7659435145149173014|4?||courgettes 3 piece,oignons 1 piece,ail 1 piece,œufs 2 piece,crème liquide 250 ml,comté 100 g
+7357675167134387488|5?||pommes de terre 2 piece,patates douces 2 piece,épinards 500 g,chèvre frais 2 piece,œufs 2 piece,crème liquide 200 ml
+7331076621153160480|6||pâte feuilletée 1 piece,ail 1 piece,pommes de terre 1 piece,reblochon 0.5 piece,oignons rouges 3 piece,champignons de Paris 250 g
+7319554180408986912|3||épinards 350 g,pommes de terre 3 piece,beurre 50 g,lait 500 ml,farine 3 cs,muscade 1 pincee
+7361377954514963745|4?||pommes de terre 4 piece,carottes 1 piece,épinards 300 g,ail 2 piece,beurre 1 cs,huile de tournesol 2 cs,farine 2 cs,lait 300 ml,crème liquide 200 ml,blanc de dinde en tranches 4 piece
+7510894138221415702|6?||vinaigre balsamique 3 cs,lardons fumés 400 g,œufs 4 piece,crème liquide 250 ml,lait 200 ml,pâte brisée 1 piece,oignons 1 piece,échalotes 1 piece
+7466853471157783830|6?||bœuf à braiser 1000 g,oignons 2 piece,ail 3 piece,carottes 3 piece,champignons de Paris 200 g,concentré de tomates 1 cs,bouillon de bœuf 500 ml,olives vertes 150 g,cumin 1 cc,gingembre en poudre 1 cc,ail en poudre 1 cc,huile d’olive 4 cs
+7514323556818357526|4?||bœuf à braiser 600 g,oignons 1 piece,pommes de terre 2 piece,carottes 2 piece,olives vertes 100 g,curcuma 1 cs,gingembre en poudre 1 cs,ail en poudre 1 cs,cumin 0.5 cs,huile d’olive 4 cs
+7473945291176103190|5?||bœuf à braiser 750 g,laurier 3 piece,huile d’olive 150 ml,paprika 1 cs,coriandre en poudre 1 cs,ail 5 piece,harissa 1 cs,concentré de tomates 1 cc
+7516488650717236502|6?||courgettes 1 piece,aubergines 1 piece,ail 3 piece,concentré de tomates 1 cs,harissa 1 cc,coulis de tomates 700 g
+7376335813375692064|3?||aubergines 1 piece,courgettes 1 piece,œufs 3 piece,ricotta 2 cs,gruyère râpé 50 g
+7335879871131897120|12?||framboises 300 g,sucre 320 g,sirop de glucose 2 cs,jus de citron 25 ml
+7527329532718615830|8?||fraises 100 g,framboises 450 g,citrons verts 2 piece,crème liquide 525 ml,chocolat blanc 200 g
+7509907111703219478|3?||fraises 300 g,miel 1 cs,yaourt grec 1 cs,jus de citron 1 cc
+7370293272167583008|1?||flocons d’avoine 30 g,compote de pommes 30 g,fraises 80 g,chocolat noir 10 g
+7366347008417877281|8?||biscuits sablés 250 g,beurre 50 g,crème liquide 300 ml,sucre 40 g
+7490613419004022038|3?||saumon 300 g,crème fraîche épaisse 400 ml,échalotes 1 piece,ail 1 piece,vin blanc 50 ml
+7485341153642990870|3?||paprika 1 cc,oignons 1 piece,ail 2 piece,crème liquide 200 ml,maïzena 1 cs,concentré de tomates 1 cc,huile d’olive 6 cs
+7481340745929149718|8?|8 à 10 cookies|farine 155 g,maïzena 0.25 cc,sucre roux 75 g,sucre 25 g,œufs 1 piece,beurre 115 g,pépites de chocolat 190 g,levure chimique 0.25 cc
+7374447493783768353|7|6 à 8 cookies|beurre 125 g,farine 230 g,bicarbonate 1 cc,œufs 1 piece,sucre roux 170 g,pépites de chocolat 150 g
+7338103453673147681|7?|environ 8 cookies|beurre 125 g,farine 230 g,bicarbonate 1 cc,œufs 1 piece,sucre roux 170 g,pépites de chocolat 150 g
+7529561959826590998|6?||beurre 115 g,sucre roux 100 g,sucre 50 g,œufs 1 piece,farine 185 g,chocolat noir 100 g
+7191881858580221190|6||chocolat noir 200 g,lait 200 ml,lait de coco 200 ml,œufs 4 piece,sucre roux 40 g,farine 35 g
+7446076978278583574|8?||mascarpone 300 g,crème liquide 200 ml,sucre glace 50 g
+7301279092362480929|8?||chocolat noir 210 g,mascarpone 250 g,œufs 4 piece,sucre 65 g,sucre vanillé 2 piece,farine 1 cs
+7440879210446490913|8?||œufs 3 piece,sucre roux 50 g,lait 150 ml,mascarpone 250 g,maïzena 50 g,citrons 1 piece,pommes 2 piece
+7195875406833044742|4?|12 à 15 crêpes|farine 200 g,maïzena 50 g,œufs 3 piece,sucre 2 cs,lait 300 ml,huile de tournesol 2 cs
+7252349449844952346|5?|15 à 18 crêpes|lait 800 ml,œufs 3 piece,farine 270 g,sucre 2 cs,huile de tournesol 1 cs
+7330761929331330336|5?|15 à 18 crêpes|lait 800 ml,œufs 3 piece,farine 270 g,huile de tournesol 1 cs
+7322511131464043808|4?|environ 12 crêpes|farine 200 g,œufs 2 piece,lait 500 ml,huile de tournesol 2 cs,sucre vanillé 1 piece

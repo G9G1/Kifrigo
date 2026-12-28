@@ -29,7 +29,7 @@ export function App() {
     const t = setTimeout(async () => {
       await navigator.serviceWorker.ready
       const c = await caches.open('photos')
-      for (const r of RECETTES) try { if (!await c.match(r.photo.petite)) await fetch(r.photo.petite, { mode: 'cors' }) } catch { return }
+      for (const r of RECETTES) try { if (!await c.match(r.photo!.petite)) await fetch(r.photo!.petite, { mode: 'cors' }) } catch { return }
     }, 4000)
     return () => clearTimeout(t)
   }, [])

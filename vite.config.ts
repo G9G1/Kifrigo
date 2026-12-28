@@ -7,23 +7,24 @@ export default defineConfig({
   base: './',
   plugins: [react(), tailwindcss(), VitePWA({
     registerType: 'autoUpdate',
-    includeAssets: ['icone.svg', 'apple-touch-icon.png'],
+    includeAssets: ['logo.svg', 'logo-apple.png'],
     manifest: {
       name: 'Kifrigo', short_name: 'Kifrigo', lang: 'fr', dir: 'ltr',
       description: 'Des plats autour de ce que vous aimez, avec ce que vous avez.',
       start_url: './', scope: './', display: 'standalone',
       background_color: '#ffc61a', theme_color: '#ffc61a', categories: ['food', 'lifestyle'],
       icons: [
-        { src: 'icone-192.png', sizes: '192x192', type: 'image/png' },
-        { src: 'icone-512.png', sizes: '512x512', type: 'image/png' },
-        { src: 'icone-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        { src: 'logo-192.png', sizes: '192x192', type: 'image/png' },
+        { src: 'logo-512.png', sizes: '512x512', type: 'image/png' },
+        { src: 'logo-maskable.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
       ],
     },
     workbox: {
+      maximumFileSizeToCacheInBytes: 8_000_000,
       globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
       runtimeCaching: [{
         urlPattern: /^https:\/\/upload\.wikimedia\.org\//, handler: 'CacheFirst',
-        options: { cacheName: 'photos', cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 400, maxAgeSeconds: 60 * 60 * 24 * 180 } },
+        options: { cacheName: 'photos', cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 900, maxAgeSeconds: 60 * 60 * 24 * 180 } },
       }],
     },
   })],

@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react'
-import { INGREDIENTS, PLATS, TYPES, lienPlat, tempsTotal } from '../lib/donnees'
-import { bascule, datesParBase, disponibles, modifier, useEtat } from '../lib/etat'
+import { INGREDIENTS, PLATS, TYPES, lienPlat, tempsTotal, bellePhoto } from '../lib/donnees'
+import { bascule, datesParBase, disponibles, ecarter, ecartes, modifier, reprendrePlat, useEtat } from '../lib/etat'
 import { manquants, melanger, perime, proposables } from '../lib/filtres'
 import { duree } from '../lib/quantites'
 import type { Plat, TypeRecette } from '../lib/types'
@@ -24,19 +24,21 @@ const memoire = { type: MOMENT.type, i: 0 }
 /** Photos et vidéos alternées, pour qu'on ne voie pas deux affiches de suite tant qu'il reste des photos. */
 function alterner(l: Plat[]) { const a = l.filter(p => p.recette), b = l.filter(p => !p.recette), r: Plat[] = []; while (a.length || b.length) { if (a.length) r.push(a.shift()!); if (b.length) r.push(b.shift()!) } return r }
 
+const jolis = (a: { p: Plat }, b: { p: Plat }) => Number(bellePhoto(b.p)) - Number(bellePhoto(a.p))
 export function Accueil() {
   const e = useEtat(), [tech, setTech] = useState<Technique>()
   const tous = useMemo(() => melanger(PLATS, jour()), [])
-  const ok = useMemo(() => proposables(tous, e), [tous, e.refus, e.allergies, e.jamais, e.equipement])
+  const ok = useMemo(() => proposables(tous, e, ecartes(e)), [tous, e.refus, e.allergies, e.jamais, e.equipement])
+  const beaux = useMemo(() => ok.filter(bellePhoto), [ok])
   const dispo = disponibles(e), dates = datesParBase(e.stock), stocke = Object.keys(e.stock).length > 0
   const mq = useMemo(() => ok.map(p => ({ p, m: manquants(p, dispo) })), [ok, e.stock, e.basiques])
-  const vite = ok.map(p => ({ p, d: perime(p, dates) })).filter(x => x.d.length).sort((a, b) => b.d.length - a.d.length).slice(0, 12)
-  const faisables = mq.filter(x => !x.m.length).slice(0, 16)
-  const presque = mq.filter(x => x.m.length > 0 && x.m.length <= 2).sort((a, b) => a.m.length - b.m.length).slice(0, 16)
-  const de = (t: TypeRecette, n = 14) => alterner(ok.filter(p => p.type === t)).slice(0, n)
+  const vite = ok.map(p => ({ p, d: perime(p, dates) })).filter(x => x.d.length).sort((a, b) => b.d.length - a.d.length || Number(bellePhoto(b.p)) - Number(bellePhoto(a.p))).slice(0, 12)
+  const faisables = mq.filter(x => !x.m.length).sort(jolis).slice(0, 16)
+  const presque = mq.filter(x => x.m.length > 0 && x.m.length <= 2).sort((a, b) => a.m.length - b.m.length || jolis(a, b)).slice(0, 16)
+  const de = (t: TypeRecette, n = 14) => alterner(beaux.filter(p => p.type === t)).slice(0, n)
   const aimes = ok.filter(p => e.aimes.includes(p.id))
   return <>
-    <Vedette ok={ok} />
+    <Vedette ok={beaux} />
     <div className="space-y-14 pt-10 min-[900px]:space-y-20 min-[900px]:pt-16">
       <section className="px-[var(--marge)]">
         <button onClick={() => aller('/cuisine')} className="flex w-full items-center gap-4 rounded-[28px] bg-jaune p-5 text-left text-[#1d1420] transition-transform active:scale-[.98] min-[900px]:p-8">
@@ -87,8 +89,8 @@ function Vedette({ ok }: { ok: Plat[] }) {
   useEffect(() => { const io = new IntersectionObserver(([x]) => setVisible(x.intersectionRatio > .45 && !document.hidden), { threshold: [0, .45, .5] }); io.observe(ref.current!); const h = () => setVisible(!document.hidden); document.addEventListener('visibilitychange', h); return () => { io.disconnect(); document.removeEventListener('visibilitychange', h) } }, [])
   useEffect(() => { if (!marche || file.length < 2) return; const t = setTimeout(() => va((i + 1) % file.length), PAUSE_ENTRE); return () => clearTimeout(t) }, [marche, i, file.length])
   // La photo suivante est prête avant d'apparaître.
-  useEffect(() => { const s = file[(i + 1) % Math.max(1, file.length)]; if (s) { const im = new Image(); im.crossOrigin = 'anonymous'; im.src = s.photo[innerWidth > 700 ? 'immense' : 'grande'] } }, [i, file])
-  const non = () => { const q = p; setSens('non'); setTimeout(() => modifier(s => ({ refus: [...s.refus, q.id], aimes: s.aimes.filter(a => a !== q.id) })), 0); avis('D’accord, je ne le propose plus', () => modifier(s => ({ refus: s.refus.filter(a => a !== q.id) }))) }
+  useEffect(() => { const s = file[(i + 1) % Math.max(1, file.length)]; if (s) { const im = new Image(); im.crossOrigin = 'anonymous'; im.src = s.photo![innerWidth > 700 ? 'immense' : 'grande'] } }, [i, file])
+  const non = () => { const q = p; setSens('non'); setTimeout(() => ecarter(q.id), 0); avis('D’accord, il reviendra demain', () => reprendrePlat(q.id)) }
   const oui = () => { if (aime) { modifier(s => ({ aimes: bascule(s.aimes, p.id) })); return } modifier(s => ({ aimes: [...s.aimes, p.id] })); setCoeur(c => c + 1); avis('Ajouté aux favoris'); setTimeout(() => { setCoeur(0); va((i + 1) % file.length, 'oui') }, auto ? 750 : 300) }
   const x = useMotionValue(0), opNon = useTransform(x, [-110, -30], [1, 0]), opOui = useTransform(x, [30, 110], [0, 1])
   const lache = (_: unknown, d: PanInfo) => { setTire(false); if (d.offset.x < -90 || d.velocity.x < -600) non(); else if ((d.offset.x > 90 || d.velocity.x > 600) && !aime) oui() }
@@ -117,7 +119,7 @@ function Vedette({ ok }: { ok: Plat[] }) {
             {auto && coeur > 0 && [...Array(9)].map((_, k) => <motion.span key={k} aria-hidden="true" className="absolute text-[#ff5a43]" initial={{ x: 0, y: 0, scale: .4, opacity: 1 }} animate={{ x: Math.cos(k * 2.4) * (50 + k * 9), y: -60 - k * 22, scale: [0.4, 1.4, .9], rotate: (k % 2 ? 1 : -1) * 30, opacity: [1, 1, 0] }} transition={{ duration: .75, ease: 'easeOut', delay: k * .015 }}><Icone nom="coeur" t={26} plein /></motion.span>)}</button>
           <button onClick={ouvrir} className="min-h-14 min-w-0 flex-1 whitespace-nowrap rounded-full bg-white px-3 font-bold text-[#1d1420] transition-transform active:scale-95">{p.recette ? 'Voir la recette' : 'Voir la vidéo'}</button>
         </div></div></div>
-        : <div className="absolute inset-0 grid place-content-center justify-items-start gap-5 px-[var(--marge)]"><h1 className="text-5xl">Plus rien à proposer ici</h1><p className="max-w-md text-lg">Tu as écarté tous ces plats, ou tes réglages les cachent.</p><button onClick={() => aller('/reglages')} className="min-h-14 rounded-full bg-white px-6 font-bold text-[#1d1420]">Revoir les réglages</button></div>}
+        : <div className="absolute inset-0 grid place-content-center justify-items-start gap-5 px-[var(--marge)]"><h1 className="text-5xl">Plus rien à proposer ici</h1><p className="max-w-md text-lg">Tu as écarté tous ces plats pour aujourd’hui, ou tes réglages les cachent.</p><button onClick={() => aller('/reglages')} className="min-h-14 rounded-full bg-white px-6 font-bold text-[#1d1420]">Revoir les réglages</button></div>}
     </section>
   )
 }

@@ -1,8 +1,9 @@
 import { useRef, useState } from 'react'
 import { motion, useScroll, useTransform } from 'motion/react'
-import { ALLERGENES, CUISSONS, EQUIPEMENTS, INGREDIENTS, PLATS, allergenesDe, court, platParId, sansViande } from '../lib/donnees'
-import { bascule, disponibles, modifier, useEtat } from '../lib/etat'
+import { ALLERGENES, CUISSONS, EQUIPEMENTS, INGREDIENTS, PLATS, allergenesDe, court, platParId, sansViande, bellePhoto } from '../lib/donnees'
+import { disponibles, ecarter, ecartes, modifier, reprendrePlat, useEtat } from '../lib/etat'
 import { autorisee, manquants, proposables } from '../lib/filtres'
+import { pour } from '../lib/portions'
 import { calculer, composer, duree, quantite, reste } from '../lib/quantites'
 import type { Plat, Recette } from '../lib/types'
 import { Actions, Bouton, Carte, CoeurBouton, Compteur, Feuille, Rond, Roule, Visuel, useAvis } from '../ui/Commun'
@@ -50,18 +51,19 @@ export function Fiche({ r }: { r: Recette }) {
         </section>
       </div>
       {r.tiktok && <section className="mt-16 grid items-center gap-7 min-[900px]:grid-cols-[340px_1fr] min-[900px]:gap-16"><Lecteur p={p} /><div className="min-[900px]:order-last"><h2 className="text-[34px] min-[900px]:text-6xl">Regarde le geste en vidéo</h2><p className="mt-3 max-w-prose text-doux">Une version de @{r.tiktok.auteur} sur TikTok. Ses quantités peuvent être différentes : suis celles de Kifrigo.</p></div></section>}
+      {!r.tiktok && <a className="mt-14 flex items-center gap-4 rounded-[28px] bg-surface p-6" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/search?q=${encodeURIComponent('recette ' + r.nom)}`}><span className="grid size-14 shrink-0 place-items-center rounded-full bg-encre pl-1 text-fond"><Icone nom="lecture" t={26} plein /></span><span><span className="block font-titre text-[22px] font-bold leading-tight [font-stretch:84%]">Voir ce plat en vidéo</span><span className="text-doux">Ouvre TikTok sur « {r.nom} ». Vos allergies n’y sont pas prises en compte.</span></span></a>}
       <MemeEsprit p={p} />
-      <footer className="mt-14 text-sm leading-relaxed text-doux"><p>Photo : <a className="underline" target="_blank" rel="noreferrer" href={r.photo.page}>{r.photo.auteur}</a>, {r.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={r.photo.licenceUrl}>{r.photo.licence}</a>, recadrée.</p><p className="mt-1">Proportions comparées avec : {r.sources.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}.</p></footer>
+      <footer className="mt-14 text-sm leading-relaxed text-doux">{r.photo && <p>{r.photo.aliment ? 'Photo de l’aliment, pas du plat fini' : r.photo.de ? `Photo de la version simple (${r.photo.de})` : r.sources ? 'Photo' : 'Photo d’illustration'} : <a className="underline" target="_blank" rel="noreferrer" href={r.photo.page}>{r.photo.auteur}</a>, {r.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={r.photo.licenceUrl}>{r.photo.licence}</a>, recadrée.</p>}{r.sources ? <p className="mt-1">Proportions comparées avec : {r.sources.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}.</p> : <p className="mt-1">Recette composée par Kifrigo avec des proportions de cuisine courantes. Goûte et ajuste.</p>}</footer>
     </div>
     <div className="pointer-events-none fixed inset-x-0 bottom-[calc(var(--nav)+8px)] z-20 flex justify-center px-5 min-[1200px]:bottom-3 min-[1200px]:justify-end"><Bouton onClick={() => aller(`/cuisiner/${r.id}`)} className="pointer-events-auto !min-h-15 w-full max-w-md text-lg min-[1200px]:max-w-[300px] shadow-[0_12px_30px_-10px_rgb(30_0_0/.6)]">Cuisiner pour {e.personnes}</Bouton></div>
     <Feuille titre={tech?.nom ?? ''} ouvert={!!tech} fermer={() => setTech(undefined)}>{tech && <Explication t={tech} titre={false} />}</Feuille>
   </article>
 }
 function Haut({ p }: { p: Plat }) {
-  const avis = useAvis(), refuse = useEtat().refus.includes(p.id)
-  const non = () => { modifier(s => ({ refus: [...s.refus, p.id], aimes: s.aimes.filter(a => a !== p.id) })); avis('D’accord, je ne le propose plus', () => modifier(s => ({ refus: s.refus.filter(a => a !== p.id) }))); retour('/') }
+  const avis = useAvis(), refuse = ecartes(useEtat()).includes(p.id)
+  const non = () => { ecarter(p.id); avis('D’accord, il reviendra demain', () => reprendrePlat(p.id)); retour('/') }
   return <div className="absolute inset-x-0 top-0 z-10 flex items-center gap-2 px-[var(--marge)] pt-[calc(14px+env(safe-area-inset-top))]"><Rond nom="retour" label="Retour" onClick={() => retour('/recettes')} className="mr-auto bg-black/45 text-white" />
-    {refuse ? <button onClick={() => modifier(s => ({ refus: bascule(s.refus, p.id) }))} className="min-h-12 rounded-full bg-black/45 px-4 font-semibold text-white">Proposer à nouveau</button> : <button onClick={non} className="inline-flex min-h-12 items-center gap-1.5 rounded-full bg-black/45 px-4 font-semibold text-white"><Icone nom="croix" t={18} />Non, pas ça</button>}<CoeurBouton id={p.id} nom={p.nom} className="!size-12" /></div>
+    {refuse ? <button onClick={() => reprendrePlat(p.id)} className="min-h-12 rounded-full bg-black/45 px-4 font-semibold text-white">Proposer à nouveau</button> : <button onClick={non} className="inline-flex min-h-12 items-center gap-1.5 rounded-full bg-black/45 px-4 font-semibold text-white"><Icone nom="croix" t={18} />Pas aujourd’hui</button>}<CoeurBouton id={p.id} nom={p.nom} className="!size-12" /></div>
 }
 // Une première vidéo lancée vaut accord : les suivantes démarrent seules pendant la visite.
 let accord = false
@@ -76,7 +78,9 @@ function Lecteur({ p }: { p: Plat }) {
 }
 /** Recette d'un créateur : la vidéo d'abord, les ingrédients à côté. */
 export function PageVideo({ p }: { p: Plat }) {
-  const e = useEtat(), m = manquants(p, disponibles(e)), all = allergenesDe(p)
+  const e = useEtat(), m = manquants(p, disponibles(e)), all = allergenesDe(p), c = pour(p, e.personnes), avant = useRef(e.personnes)
+  const sens = e.personnes >= avant.current ? 1 : -1; avant.current = e.personnes
+  const libre = p.type === 'plat' ? 'selon ton goût' : 'selon la vidéo'
   return <article>
     <header className="relative overflow-hidden text-white" style={{ background: p.teinte }}>
       <Haut p={p} />
@@ -86,15 +90,16 @@ export function PageVideo({ p }: { p: Plat }) {
       </div></header>
     <div className="mx-auto max-w-[1300px] px-[var(--marge)]">
       {!autorisee(p, e) && <p className="mt-6 rounded-[20px] bg-alerte-clair p-4 font-semibold text-alerte">Attention : cette recette ne respecte pas tes réglages (allergie, aliment exclu ou équipement).</p>}
-      <section className="pt-9"><h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2><p className="mt-2 max-w-prose text-doux">Les quantités sont dans la vidéo ou sa description sur TikTok.</p><div className="mt-5"><Actions p={p} /></div>
-        <ul className="mt-4 grid gap-x-12 min-[700px]:grid-cols-2">{p.ingredients.map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 border-b border-trait py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none">{INGREDIENTS[i.id].emoji}</span><span className="block flex-1 text-[17px] first-letter:uppercase">{court(i.id)}</span><Etiquette a={!m.includes(i.id)} /></li>)}</ul>
+      <section className="pt-9"><h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2>{c.ingredients.length > 0 && <div className="mt-4"><Compteur n={e.personnes} changer={n => modifier(() => ({ personnes: n }))} unite="personne" /></div>}
+        {c.notes.map(n => <p key={n} className="mt-3 max-w-prose text-doux">{n}</p>)}<div className="mt-5"><Actions p={p} /></div>
+        <ul className="mt-4 grid gap-x-12 min-[700px]:grid-cols-2">{[...c.ingredients, ...c.libres.map(id => ({ id, q: 0, u: 'g' as const }))].map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 border-b border-trait py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none">{INGREDIENTS[i.id].emoji}</span>{i.q ? <span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}</span> : <span className="flex-1 text-[17px]"><span className="inline-block first-letter:uppercase">{court(i.id)}</span> <span className="text-sm text-doux">{libre}</span></span>}<Etiquette a={!m.includes(i.id)} /></li>)}</ul>
         <p className="mt-6 max-w-prose rounded-[20px] bg-surface p-5"><strong>Allergènes repérés :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : 'aucun'}. Cette liste vient de la description de la vidéo et peut être incomplète. En cas d’allergie, vérifie chaque ingrédient avant de cuisiner.</p></section>
       <MemeEsprit p={p} />
-      <footer className="mt-14 text-sm leading-relaxed text-doux">Photo d’illustration : <a className="underline" target="_blank" rel="noreferrer" href={p.photo.page}>{p.photo.auteur}</a>, {p.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={p.photo.licenceUrl}>{p.photo.licence}</a>, recadrée. Le résultat exact est celui de la vidéo.</footer>
+      <footer className="mt-14 text-sm leading-relaxed text-doux">Photo d’illustration : <a className="underline" target="_blank" rel="noreferrer" href={p.photo!.page}>{p.photo!.auteur}</a>, {p.photo!.source}, <a className="underline" target="_blank" rel="noreferrer" href={p.photo!.licenceUrl}>{p.photo!.licence}</a>, recadrée. Le résultat exact est celui de la vidéo.</footer>
     </div>
   </article>
 }
 function MemeEsprit({ p }: { p: Plat }) {
-  const e = useEtat(), l = proposables(PLATS, e).filter(x => x.id !== p.id && x.type === p.type).map(x => ({ x, n: x.principal.filter(i => p.principal.includes(i)).length })).filter(x => x.n).sort((a, b) => b.n - a.n || Number(!!b.x.recette) - Number(!!a.x.recette)).slice(0, 4)
+  const e = useEtat(), l = proposables(PLATS, e, ecartes(e)).filter(x => bellePhoto(x) && x.id !== p.id && x.type === p.type).map(x => ({ x, n: x.principal.filter(i => p.principal.includes(i)).length })).filter(x => x.n).sort((a, b) => b.n - a.n || Number(!!b.x.recette) - Number(!!a.x.recette)).slice(0, 4)
   return l.length ? <section className="mt-16"><h2 className="mb-5 text-[30px] min-[900px]:text-5xl">Dans le même esprit</h2><div className="grid grid-cols-2 gap-x-3.5 gap-y-7 min-[800px]:grid-cols-4 min-[900px]:gap-x-6">{l.map(({ x }) => <Carte key={x.id} p={x} />)}</div></section> : null
 }

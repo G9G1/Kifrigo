@@ -1,0 +1,39 @@
+# id|article|nom affiché avec de|quantité pour 4|découpe|poêle (min)|mijoté (min)|famille|façons|anglais
+blanc-poulet|le poulet|560 g|Coupe {X} en dés de 2 cm|10|30|volaille|champi curry_coco moutarde wok teriyaki citron_four milanaise brochettes fajitas tomate_olives sesame paprika rizsaute pates burger wrap salade_cesar risotto tikka cacahuete basquaise citronnelle quiche gratin_pates pesto boursin miel_moutarde tacos bowl aigre_doux noix_cajou butter ail_persil yassa mafe colombo enchiladas nuggets pizza quesadilla nouilles_soupe tajine_citron parmentier_v cordon paella couscous_v padthai|chicken
+escalope-de-dinde|la dinde|560 g|Coupe {X} en lanières|9|30|volaille|champi curry_coco moutarde wok paprika milanaise brochettes boursin tomate_olives sesame pates cordon rizsaute fajitas miel_moutarde wrap burger citron_four gratin_pates colombo|turkey
+magret-de-canard|le magret de canard|700 g|Quadrille la peau de {X} au couteau, sans toucher la chair|16|30|canard|magret_miel magret_orange magret_figues|duck
+filet-mignon-de-porc|le filet mignon de porc|600 g|Coupe {X} en médaillons de 2 cm|12|25|porc|champi moutarde miel_moutarde caramel aigre_doux curry_coco paprika boursin wok ail_persil tomate_olives brochettes|pork tenderloin
+cotes-de-porc|les côtes de porc|700 g|Sèche {X} avec du papier absorbant|12|30|porc|poele_entier moutarde_e pommes_cidre charcutiere|pork chops
+echine-de-porc|l’échine de porc|900 g|Coupe {X} en gros cubes|10|90|porc|goulash colombo caramel biere cidre pulled|pork
+steak|le bœuf|500 g|Coupe {X} en fines lanières|4|20|boeuf|wok oignons loc_lac fajitas stroganoff rizsaute salade_thai teriyaki bibimbap tacos nouilles_soupe|beef
+boeuf-a-braiser|le bœuf|1000 g|Coupe {X} en gros cubes|10|100|boeuf|goulash biere bourguignon tajine_pruneaux massaman daube carottes pot_au_feu ragu tajine_citron curry_mijote mafe|beef
+boeuf-hache|le bœuf haché|500 g|Émiette {X} à la fourchette|9|20|hache|boulettes boulettes_suede chili tacos_h kefta burger_h keema riz_h pates_h poivrons_h smash lasagnes_h empanadas boulettes_coco cannelloni nouilles_h pitas|ground beef
+porc-hache|le porc haché|500 g|Émiette {X} à la fourchette|9|20|hache|boulettes boulettes_coco nouilles_h riz_h|ground pork
+agneau-hache|l’agneau haché|500 g|Émiette {X} à la fourchette|9|20|hache|kefta keema boulettes pitas|ground lamb
+epaule-d-agneau|l’agneau|1000 g|Coupe {X} en gros cubes|10|100|agneau|tajine_pruneaux tajine_citron navarin curry_mijote daube|lamb
+cotes-d-agneau|les côtes d’agneau|900 g|Sèche {X} avec du papier absorbant|8|30|agneau|poele_entier|lamb chops
+blanquette-de-veau|le veau|900 g|Coupe {X} en gros cubes|10|90|veau|blanquette marengo goulash|veal
+escalope-de-veau|les escalopes de veau|560 g|Aplatis légèrement {X}|7|30|veau|milanaise champi saltimbocca citron_poele moutarde|veal escalope
+lapin|le lapin|1200 g|Demande {X} déjà coupé en morceaux|12|60|volaille|moutarde_mij chasseur biere cidre|rabbit
+saucisses-de-toulouse|les saucisses de Toulouse|600 g|Pique {X} à la fourchette|14|30|porc|lentilles saucisse_puree rougail|sausage
+merguez|les merguez|500 g|Coupe {X} en tronçons|10|30|boeuf|chakchouka couscous_v pates_tomate|merguez
+chorizo|le chorizo|200 g|Retire la peau et coupe {X} en fines rondelles|5|20|porc|pates_tomate omelette quiche rizsaute|chorizo
+lardons|les lardons|250 g|Sors {X} du frigo|8|20|porc|pates_oignon omelette flammekueche potee|bacon
+jambon-blanc|le jambon|6 piece|Coupe {X} en lanières|3|10|charcuterie|croque coquillettes endives omelette quiche|ham
+tofu|le tofu|400 g|Presse {X} dans un torchon, puis coupe-le en dés|10|20|vegetal|curry_coco wok teriyaki sesame cacahuete rizsaute aigre_doux bowl citronnelle brochettes noix_cajou nouilles_soupe mapo padthai fajitas|tofu
+seitan|le seitan|400 g|Coupe {X} en lanières|8|20|vegetal|champi wok fajitas curry_coco teriyaki basquaise|seitan
+saumon|le saumon|560 g|Retire la peau et les arêtes de {X}, puis coupe en gros dés|8|12|poisson|papillote creme_citron curry_coco tomates_four croute tacos_p pates_p risotto_p teriyaki parmentier_p brochettes_p quiche_p galettes_p bowl wok miel_moutarde epinards_p poireaux_p soupe_p plancha rizsaute pates pesto boursin wrap burger|salmon
+cabillaud|le cabillaud|600 g|Retire les arêtes de {X} et coupe en gros morceaux|7|12|poisson|papillote creme_citron curry_coco tomates_four croute tacos_p parmentier_p galettes_p epinards_p poireaux_p fishchips soupe_p chorizo_p plancha pates_p basquaise|cod
+colin|le colin|600 g|Retire les arêtes de {X} et coupe en gros morceaux|7|12|poisson|papillote creme_citron curry_coco tomates_four croute parmentier_p galettes_p epinards_p poireaux_p soupe_p fishchips|pollock fish
+truite|la truite|600 g|Retire les arêtes de {X}|7|12|poisson|papillote amandes creme_citron tomates_four plancha quiche_p epinards_p|trout
+dorade|la dorade|600 g|Retire les arêtes de {X}, en filets|6|12|poisson|papillote tomates_four plancha croute creme_citron|sea bream
+maquereau|le maquereau|600 g|Retire les arêtes de {X}, en filets|7|12|poisson|plancha tomates_four papillote|mackerel
+lotte|la lotte|700 g|Coupe {X} en médaillons|9|15|poisson|armoricaine curry_coco chorizo_p creme_citron brochettes_p|monkfish
+thon-frais|le thon frais|560 g|Coupe {X} en cubes|6|12|poisson|basquaise brochettes_p plancha pates_p|tuna steak
+thon-en-boite|le thon|280 g|Égoutte {X} et émiette-le|2|10|conserve|pates_tomate quiche_p salade_riz tomates_froides rillettes gratin_thon omelette melt pdt_farcies cake|tuna
+crevettes|les crevettes|500 g|Décortique {X}, crues ou décongelées|5|7|crustace|curry_coco wok tacos_p pates_p risotto_p rizsaute riz_ananas ail_persil brochettes_p bowl soupe_p padthai citronnelle sesame armoricaine paella tomate_feta aigre_doux teriyaki|shrimp
+gambas|les gambas|700 g|Décortique {X} en gardant la queue|6|8|crustace|ail_persil brochettes_p curry_coco plancha pates_p|prawns
+moules|les moules|2000 g|Gratte et rince {X}. Jette celles qui restent ouvertes quand on les tape|6|6|mollusque|marinieres moules_creme moules_curry moules_tomate|mussels
+coquilles-saint-jacques|les noix de Saint-Jacques|400 g|Sèche {X} avec du papier absorbant|4|6|mollusque|poireaux_p risotto_p ail_persil pates_p|scallops
+calamars|les calamars|600 g|Rince {X} et coupe en anneaux|3|40|mollusque|calamars_tomate ail_persil calamars_frits|squid
+oeuf|les œufs|8 piece|Sors {X} du frigo|8|10|oeuf|curry_oeufs cocotte_o mimosa brouilles florentine|eggs

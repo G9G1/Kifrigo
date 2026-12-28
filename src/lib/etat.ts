@@ -8,12 +8,14 @@ export interface Etat {
   stock: Record<string, Stock>; basiques: string[]
   equipement: Equipement[]; allergies: string[]; jamais: string[]
   personnes: number; theme: 'auto' | 'clair' | 'sombre'; mouvement: boolean
-  aimes: string[]; refus: string[]
+  aimes: string[]
+  /** « Pas aujourd'hui » : identifiant du plat et jour où il a été écarté. */
+  refus: Record<string, string>
   courses: { id: string; personnes: number }[]; deja: Record<string, boolean>; pris: string[]; ajouts: string[]
 }
 const CLE = 'kifrigo'
-const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: [], courses: [], deja: {}, pris: [], ajouts: [] }
-function charger(): Etat { try { const b = localStorage.getItem(CLE); return b ? { ...DEFAUT, ...JSON.parse(b) } : DEFAUT } catch { return DEFAUT } }
+const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [] }
+function charger(): Etat { try { const b = localStorage.getItem(CLE); if (!b) return DEFAUT; const e = { ...DEFAUT, ...JSON.parse(b) }; if (Array.isArray(e.refus)) e.refus = {}; return e } catch { return DEFAUT } }
 let etat = charger()
 const abonnes = new Set<() => void>()
 const avertir = () => abonnes.forEach(f => f())
@@ -26,6 +28,11 @@ if (typeof window !== 'undefined') window.addEventListener('storage', e => { if 
 const sabonner = (f: () => void) => { abonnes.add(f); return () => { abonnes.delete(f) } }
 export const useEtat = () => useSyncExternalStore(sabonner, () => etat)
 export const lireEtat = () => etat
+export const jourDe = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`
+/** Les plats écartés aujourd'hui. Demain, ils reviennent. */
+export const ecartes = (e: Pick<Etat, 'refus'>, jour = jourDe()) => Object.keys(e.refus).filter(id => e.refus[id] === jour)
+export const ecarter = (id: string) => modifier(s => ({ refus: { ...Object.fromEntries(ecartes(s).map(x => [x, jourDe()])), [id]: jourDe() } }))
+export const reprendrePlat = (id: string) => modifier(s => { const r = { ...s.refus }; delete r[id]; return { refus: r } })
 export const disponibles = (e: Etat) => new Set([...Object.keys(e.stock), ...e.basiques].flatMap(i => [i, baseDe(i)]))
 /** Ce qui, dans le stock, correspond à l'ingrédient d'une recette (lui-même ou une variante). */
 export const cleStock = (stock: Record<string, Stock>, id: string) => stock[id] ? id : Object.keys(stock).find(k => INGREDIENTS[k]?.vaut === id)

@@ -3,7 +3,10 @@ import ingredientsJson from '../data/ingredients.json'
 import famillesJson from '../data/familles.json'
 import videosJson from '../data/videos.json'
 import photosJson from '../data/photos-videos.json'
-import type { Equipement, Famille, Ingredient, PhotoCreditee, Plat, Recette, Video } from './types'
+import platsJson from '../data/plats.json'
+import photosPlatsJson from '../data/photos-plats.json'
+import quantitesJson from '../data/quantites-videos.json'
+import type { Equipement, Famille, Ingredient, PhotoCreditee, Plat, QuantitesVideo, Recette, Video } from './types'
 
 export const RECETTES = recettesJson as unknown as Recette[]
 export const INGREDIENTS = ingredientsJson as Record<string, Ingredient>
@@ -45,7 +48,7 @@ export function allergenesDe(r: AvecIngredients) {
 export const sansViande = (r: AvecIngredients) => !r.ingredients.some(i => INGREDIENTS[i.id].viande)
 export const sansPorc = (r: AvecIngredients) => !r.ingredients.some(i => INGREDIENTS[i.id].porc)
 export const tempsTotal = (r: Recette) => r.temps.preparation + r.temps.cuisson + r.temps.repos
-export const recetteParId = (id: string) => RECETTES.find(r => r.id === id)
+export const recetteParId = (id: string) => PLATS_PAR_ID.get(id)?.recette
 
 const TEINTES: Record<string, string[]> = {
   Viandes: ['#8f2413', '#7c1d2e', '#93370f'], Poissons: ['#0d5570', '#12456e', '#0b5f5f'], Légumes: ['#1b633a', '#3d5c16', '#0f5b4c'], Fruits: ['#a3214a', '#8c2566', '#a83416'],
@@ -61,12 +64,24 @@ function materiel(v: Video): Equipement[][] {
 }
 const PHOTOS = photosJson as Record<string, PhotoCreditee>
 export const VIDEOS = videosJson as Video[]
+const QUANTITES = quantitesJson as unknown as Record<string, QuantitesVideo>
+const teinteDe = (id: string, principal: string) => { const t = TEINTES[INGREDIENTS[principal].rayon] ?? TEINTES.Pâtisserie; let n = 0; for (const c of id) n = (n * 31 + c.charCodeAt(0)) % 9973; return t[n % t.length] }
+const pp = photosPlatsJson as unknown as { photos: Omit<PhotoCreditee, 'source'>[]; plats: Record<string, [number, (string | 1)?]> }
+const PHOTOS_PLATS: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.plats).map(([id, [n, x]]) => [id, { ...pp.photos[n], source: 'Wikimedia Commons', ...(x === 1 ? { aliment: true } : x ? { de: x } : {}) }]))
+/** Le plat a sa propre photo : ni celle du plat de base, ni celle de l'aliment. */
+export const bellePhoto = (p: { photo?: PhotoCreditee }) => !!p.photo && !p.photo.de && !p.photo.aliment
+/** Recettes composées par Kifrigo : un aliment, une façon de le cuisiner, des proportions classiques. */
+export const COMPOSEES: Recette[] = (platsJson as unknown as Recette[]).map(r => ({ ...r, teinte: teinteDe(r.id, r.principal[0]), photo: PHOTOS_PLATS[r.id] }))
+const enPlat = (r: Recette): Plat => ({ id: r.id, nom: r.nom, type: r.type, teinte: r.teinte, principal: r.principal, ingredients: r.ingredients, equipement: r.equipement, photo: r.photo, recette: r, tiktok: r.tiktok })
 export const PLATS: Plat[] = [
-  ...RECETTES.map(r => ({ id: r.id, nom: r.nom, type: r.type, teinte: r.teinte, principal: r.principal, ingredients: r.ingredients, equipement: r.equipement, photo: r.photo, recette: r, tiktok: r.tiktok })),
+  ...RECETTES.map(enPlat),
   ...VIDEOS.map(v => {
     const t = TEINTES[INGREDIENTS[v.principal[0]].rayon] ?? TEINTES.Pâtisserie
-    return { id: v.id, nom: v.nom, type: v.type, teinte: t[Number(v.id.slice(-3)) % t.length], principal: v.principal, ingredients: v.ingredients.map(id => ({ id })), equipement: materiel(v), photo: PHOTOS[v.id], tiktok: { auteur: v.auteur, id: v.id } }
+    const q = QUANTITES[v.id], ids = [...new Set([...v.ingredients, ...(q?.ingredients.map(i => i.id) ?? [])])]
+    return { id: v.id, nom: v.nom, type: v.type, teinte: t[Number(v.id.slice(-3)) % t.length], principal: v.principal, ingredients: ids.map(id => ({ id })), video: q, equipement: materiel(v), photo: PHOTOS[v.id], tiktok: { auteur: v.auteur, id: v.id } }
   }),
+  ...COMPOSEES.map(enPlat),
 ]
-export const platParId = (id: string) => PLATS.find(p => p.id === id)
+const PLATS_PAR_ID = new Map(PLATS.map(p => [p.id, p]))
+export const platParId = (id: string) => PLATS_PAR_ID.get(id)
 export const lienPlat = (p: Plat) => p.recette ? `/recette/${p.id}` : `/video/${p.id}`

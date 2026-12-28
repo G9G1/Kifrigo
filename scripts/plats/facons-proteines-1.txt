@@ -1,0 +1,368 @@
+@champi|{X} à la crème et aux champignons|15|1|mushroom cream
+X, champignon 300 g, creme 250 ml, echalotes 2 piece, moutarde 1 cc, beurre 25 g, persil 1 cs
+Prépare > - > couper > [CUT]. Coupe {champignon} en lamelles et hache {echalotes}.
+Fais dorer > poele:Fais dorer / reserver:Mets de côté > poele [S] Cuisson > Fais fondre {beurre} et fais dorer [X] à cœur. Réserve.
+Cuis les champignons > - > poele 8 Champignons > Dans la même poêle, fais revenir échalotes et champignons jusqu’à ce que l’eau soit partie.
+Fais la sauce > verser:Verse la crème / servir:Sers > poele 5 Sauce > Ajoute {creme}, {moutarde} et [X]. Laisse épaissir, puis ajoute ~ et {persil}.
+@curry_coco|Curry {de} au lait de coco|15|1|coconut curry
+X, lait-coco 400 ml, oignon 1 piece, ail 2 piece, curry 2 cs, concentre-tomate 1 cs, huile-neutre 1 cs, coriandre-fraiche 1 cs
+Prépare > - > couper > [CUT]. Émince {oignon} et hache {ail}.
+%RIZ riz-basmati
+Lance la sauce > cocotte:Fais revenir > poele 6 Oignon > Chauffe {huile-neutre} et fais revenir l’oignon et l’ail. Ajoute {curry} et {concentre-tomate}, puis remue une minute.
+Laisse mijoter > verser:Ajoute le coco / mijoter:Laisse mijoter > bouillir [S5] Curry > Verse {lait-coco}, ajoute [X] et laisse mijoter à feu doux jusqu’à cuisson complète. Ajoute ~ et {coriandre-fraiche}.
+@moutarde|{X} à la moutarde|10|1|mustard sauce
+X, moutarde 2 cs, creme-fraiche-epaisse 200 g, echalotes 2 piece, vin-blanc 80 ml, beurre 20 g
+Prépare > - > couper > [CUT]. Hache {echalotes}.
+Fais dorer > - > poele [S] Cuisson > Fais fondre {beurre} et fais dorer [X] avec les échalotes, jusqu’à cuisson à cœur.
+Fais la sauce > verser:Verse / servir:Sers > poele 6 Sauce > Verse {vin-blanc} et laisse évaporer. Ajoute {creme-fraiche-epaisse} et {moutarde}, laisse épaissir, puis ajoute ~.
+@miel_moutarde|{X} miel et moutarde|10|1|honey mustard
+X, miel 2 cs, moutarde-a-l-ancienne 2 cs, ail 2 piece, creme 100 ml, huile-olive 1 cs
+Prépare > - > couper > [CUT]. Hache {ail}.
+Fais dorer > - > poele [S] Cuisson > Chauffe {huile-olive} et fais dorer [X] jusqu’à cuisson à cœur. Ajoute l’ail à la fin.
+Fais la sauce > verser:Verse la sauce / servir:Sers > poele 4 Sauce > Ajoute {miel}, {moutarde-a-l-ancienne}, {creme} et ~. Remue pour bien enrober.
+@wok|Wok {de} aux légumes|15|1|stir fry vegetables
+X, poivron-rouge 1 piece, carotte 2 piece, brocoli 200 g, ail 2 piece, sauce-soja 4 cs, miel 1 cs, maizena 1 cc, huile-neutre 2 cs
+Prépare > - > couper > [CUT]. Coupe {poivron-rouge} et {carotte} en bâtonnets, {brocoli} en petits bouquets, et hache {ail}.
+%RIZ riz
+Saisis > poele:À feu vif / reserver:Mets de côté > poele [S] Cuisson > Chauffe {huile-neutre} à feu vif et cuis [X] complètement. Réserve.
+Saute les légumes > poele:Remue / verser:Verse la sauce > poele 8 Légumes > Saute les légumes et l’ail. Mélange {sauce-soja}, {miel} et {maizena} avec 3 cuillères d’eau, puis verse avec [X] et laisse napper.
+@teriyaki|{X} teriyaki|10|1|teriyaki
+X, sauce-soja 5 cs, miel 2 cs, vinaigre-de-riz 1 cs, ail 1 piece, gingembre-en-poudre 1 cc, huile-neutre 1 cs, graines-de-sesame 1 cs
+Prépare > couper:Coupe / verser:Mélange la sauce > couper > [CUT]. Mélange {sauce-soja}, {miel}, {vinaigre-de-riz}, {ail} haché et {gingembre-en-poudre}.
+%RIZ riz
+Fais dorer > - > poele [S] Cuisson > Chauffe {huile-neutre} et fais dorer [X] jusqu’à cuisson complète.
+Laque > verser:Verse la sauce / servir:Sers > poele 3 Sauce > Verse la sauce et laisse-la épaissir en enrobant. Parsème de {graines-de-sesame} et sers sur le riz.
+@milanaise|{X} à la milanaise|15|1|milanese breaded
+X, oeuf 2 piece, chapelure 120 g, parmesan 40 g, farine 50 g, huile-neutre 5 cs, citrons 1 piece
+Pane > couper:Tranches fines / tremper:Farine, œuf, chapelure > melanger > Coupe {X} en escalopes fines. Passe-les dans {farine}, puis dans {oeuf} battus, puis dans {chapelure} mélangée à {parmesan} et ~.
+Fais dorer > poele:Fais dorer / servir:Sers > poele 8 Escalopes > Chauffe {huile-neutre} et fais dorer 3 à 4 min de chaque côté, jusqu’à cuisson à cœur. Sers avec {citrons} en quartiers.
+@brochettes|Brochettes {de} marinées|15|1|skewers
+X, yaourt 125 g, paprika 1 cs, cumin 1 cc, ail 2 piece, jus-de-citron 2 cs, poivron-rouge 1 piece, oignons-rouges 1 piece, huile-olive 2 cs
+Fais mariner > couper:Coupe / frigo:Au frais > repos 60 Marinade > [CUT]. Mélange avec {yaourt}, {paprika}, {cumin}, {ail} haché, {jus-de-citron}, {huile-olive} et ~. Laisse au frigo.
+Monte les brochettes > piquerviande:Enfile les morceaux > melanger > Coupe {poivron-rouge} et {oignons-rouges} en morceaux. Alterne avec [X] sur des piques.
+Fais griller > poele:Fais griller > poele 14 Brochettes > Cuis à la poêle ou au barbecue en tournant, jusqu’à cuisson complète.
+@fajitas|Fajitas {de}|15|1|fajitas
+X, poivron-rouge 1 piece, poivron-jaune 1 piece, oignons-rouges 1 piece, tortillas-de-ble 8 piece, epices-mexicaines 2 cs, creme-fraiche-epaisse 100 g, guacamole 100 g, huile-olive 2 cs, citrons-verts 1 piece
+Prépare > - > couper > [CUT]. Coupe {poivron-rouge}, {poivron-jaune} et {oignons-rouges} en lanières.
+Saisis > poele:À feu vif > poele [S] Cuisson > Chauffe {huile-olive} et cuis [X] complètement avec {epices-mexicaines}.
+Ajoute les légumes > poele:Fais revenir > poele 9 Légumes > Ajoute les poivrons et l’oignon et fais revenir.
+Garnis > etaler:Garnis / servir:Roule > melanger > Réchauffe {tortillas-de-ble}. Garnis avec {creme-fraiche-epaisse}, {guacamole}, le jus de {citrons-verts} et ~.
+@tomate_olives|{X} aux tomates et aux olives|10|1|tomato olives
+X, tomates-concassees 400 g, olives-noires 80 g, oignon 1 piece, ail 2 piece, herbes-de-provence 1 cc, huile-olive 2 cs
+Prépare > - > couper > [CUT]. Émince {oignon} et hache {ail}.
+Fais dorer > - > poele [S] Cuisson > Chauffe {huile-olive} et fais dorer [X] avec l’oignon et l’ail.
+Laisse mijoter > verser:Ajoute la tomate / mijoterpoele:Couvre > bouillir 18 Mijoter > Ajoute {tomates-concassees}, {olives-noires} et {herbes-de-provence}. Couvre et laisse mijoter, puis ajoute ~.
+@sesame|{X} au sésame et au miel|15|1|sesame honey crispy
+X, maizena 4 cs, sauce-soja 3 cs, miel 3 cs, vinaigre-de-riz 1 cs, ail 2 piece, graines-de-sesame 2 cs, huile-neutre 4 cs
+Prépare > couper:Coupe / parsemerbol:Enrobe > couper > [CUT]. Sèche bien, puis enrobe de {maizena}.
+%RIZ riz
+Fais croustiller > - > poele [S] Cuisson > Chauffe {huile-neutre} et fais dorer [X] sur toutes les faces, jusqu’à cuisson complète.
+Laque > verser:Verse la sauce / servir:Sers > poele 3 Sauce > Ajoute {ail} haché, {sauce-soja}, {miel} et {vinaigre-de-riz}. Laisse napper, puis parsème de {graines-de-sesame}.
+@paprika|{X} au paprika|10|1|paprikash
+X, oignon 2 piece, poivron-rouge 1 piece, paprika 2 cs, concentre-tomate 1 cs, bouillon 200 ml, creme-fraiche-epaisse 150 g, huile-neutre 2 cs
+Prépare > - > couper > [CUT]. Émince {oignon} et {poivron-rouge}.
+Fais revenir > cocotte:Fais revenir > poele 10 Légumes > Chauffe {huile-neutre} et fais revenir l’oignon et le poivron. Hors du feu, ajoute {paprika}.
+Laisse mijoter > - > bouillir 20 Mijoter > Ajoute [X], {concentre-tomate} et {bouillon}. Couvre et laisse mijoter jusqu’à cuisson à cœur.
+Termine > verser:Ajoute la crème / servir:Sers > melanger > Hors du feu, ajoute {creme-fraiche-epaisse} et ~. Sers avec des pâtes ou du riz.
+@rizsaute|Riz sauté {au}|15|1|fried rice
+X, riz 280 g, oeuf 3 piece, petits-pois 150 g, carotte 1 piece, oignons-nouveaux 3 piece, sauce-soja 3 cs, huile-neutre 2 cs
+Cuis le riz > bouillir:Cuis le riz / egoutter:Égoutte > bouillir 11 Riz > Cuis {riz}, égoutte et étale-le pour qu’il refroidisse vite.
+Prépare > - > couper > [CUT]. Coupe {carotte} en petits dés et émince {oignons-nouveaux}.
+Saisis > poele:À feu vif > poele [S] Cuisson > Chauffe {huile-neutre} dans un wok et cuis [X] complètement.
+Saute le reste > casser:Bats les œufs / poele:Saute > poele 11 Riz sauté > Ajoute la carotte et {petits-pois}. Au bout de 6 min, brouille {oeuf} sur le côté jusqu’à ce qu’ils soient bien pris, puis ajoute le riz, {sauce-soja} et les oignons nouveaux.
+@pates|Pâtes {au} et à la crème|10|1|creamy pasta
+X, champignon 200 g, creme 250 ml, ail 2 piece, parmesan 50 g, huile-olive 2 cs
+Prépare > - > couper > [CUT]. Coupe {champignon} en lamelles et hache {ail}.
+Fais dorer > - > poele [S5] Cuisson > Chauffe {huile-olive} et fais dorer [X] et les champignons, jusqu’à cuisson à cœur.
+%PATES pates
+Fais la sauce > verser:Verse la crème / servir:Sers > poele 5 Sauce > Ajoute l’ail et {creme} dans la poêle. Mélange avec les pâtes, {parmesan} et ~.
+@pesto|Pâtes {au} et au pesto|10|1|pesto pasta
+X, pesto 120 g, tomates-cerises 250 g, parmesan 40 g, huile-olive 1 cs
+Prépare > - > couper > [CUT]. Coupe {tomates-cerises} en deux.
+Fais dorer > - > poele [S] Cuisson > Chauffe {huile-olive} et fais dorer [X] jusqu’à cuisson à cœur. Ajoute les tomates à la fin.
+%PATES pates
+Mélange > verser:Ajoute le pesto / servir:Sers > melanger > Hors du feu, mélange le tout avec {pesto}, un peu d’eau de cuisson, {parmesan} et ~.
+@boursin|{X} au fromage ail et fines herbes|10|1|garlic herb cheese
+X, fromage-ail-et-fines-herbes 150 g, creme 100 ml, echalotes 1 piece, champignon 200 g, huile-olive 1 cs
+Prépare > - > couper > [CUT]. Hache {echalotes} et coupe {champignon} en lamelles.
+Fais dorer > - > poele [S5] Cuisson > Chauffe {huile-olive} et fais dorer [X] à cœur, avec l’échalote et les champignons.
+Fais la sauce > verser:Ajoute le fromage / servir:Sers > poele 4 Sauce > Ajoute {fromage-ail-et-fines-herbes} et {creme}. Laisse fondre à feu doux, puis ajoute ~.
+@burger|Burger {au} croustillant|20|1|chicken burger
+X, pain-burger 4 piece, chapelure 100 g, oeuf 1 piece, cheddar 80 g, salade-verte 60 g, tomate 1 piece, mayonnaise 4 cs, huile-neutre 4 cs
+Pane > couper:Coupe en 4 / tremper:Œuf, chapelure > melanger > Coupe {X} en 4 escalopes. Trempe dans {oeuf} battu, puis dans {chapelure} mélangée à ~.
+Fais dorer > - > poele 10 Cuisson > Chauffe {huile-neutre} et fais dorer des deux côtés, jusqu’à cuisson à cœur. Pose {cheddar} dessus pour la dernière minute.
+Monte > etaler:Tartine / servir:Monte > melanger > Fais griller {pain-burger}, tartine de {mayonnaise}, puis ajoute {salade-verte}, {tomate} en tranches et [X].
+@wrap|Wraps {au} et crudités|15|1|chicken wrap
+X, tortillas-de-ble 4 piece, salade-verte 80 g, tomate 2 piece, carotte 1 piece, yaourt-grec 150 g, jus-de-citron 1 cs, paprika 1 cc, huile-olive 1 cs
+Cuis > couper:Coupe / poele:Fais dorer > poele [S] Cuisson > [CUT]. Fais dorer dans {huile-olive} avec {paprika}, jusqu’à cuisson à cœur.
+Garnis et roule > couper:Coupe / etaler:Tartine > melanger > Coupe {tomate} en dés et râpe {carotte}. Mélange {yaourt-grec}, {jus-de-citron} et ~. Garnis {tortillas-de-ble} de sauce, {salade-verte}, légumes et [X], puis roule.
+@salade_cesar|Salade César {au}|15|1|caesar salad
+X, salade-verte 300 g, croutons 80 g, parmesan 50 g, mayonnaise 4 cs, jus-de-citron 1 cs, moutarde 1 cc, huile-olive 1 cs
+Cuis > couper:Coupe / poele:Fais dorer > poele [S] Cuisson > [CUT]. Fais dorer dans {huile-olive} jusqu’à cuisson à cœur.
+Assemble > fouetter:Fouette la sauce / parsemer:Parsème > melanger > Mélange {mayonnaise}, {jus-de-citron}, {moutarde}, ~ et une cuillère d’eau. Verse sur {salade-verte}, puis ajoute [X], {croutons} et {parmesan} en copeaux.
+@risotto|Risotto {au} et aux champignons|15|2|chicken risotto
+X, riz-risotto 300 g, champignon 250 g, oignon 1 piece, bouillon-de-poulet 1100 ml, vin-blanc 100 ml, parmesan 60 g, beurre 30 g, huile-olive 2 cs
+Prépare > - > couper > [CUT]. Coupe {champignon} en lamelles et hache {oignon}.
+Fais dorer > poele:Fais dorer / reserver:Mets de côté > poele [S5] Cuisson > Chauffe {huile-olive} et fais dorer [X] et les champignons à cœur. Réserve.
+Nacre le riz > cocotte:Fais revenir > poele 5 Riz > Fais fondre l’oignon, ajoute {riz-risotto} et remue jusqu’à ce que les grains soient translucides. Verse {vin-blanc} et laisse évaporer.
+Ajoute le bouillon > louche:Louche par louche / melanger:Remue > bouillir 18 Risotto > Ajoute {bouillon-de-poulet} chaud, louche par louche, en remuant.
+Lie et sers > ecraser:Beurre et parmesan / servir:Sers > melanger > Hors du feu, ajoute {beurre}, {parmesan}, [X] et ~.
+@tikka|{X} tikka masala|15|2|tikka masala
+X, yaourt 125 g, pate-de-tikka-masala 3 cs, oignon 1 piece, ail 2 piece, coulis-de-tomates 400 ml, creme 150 ml, huile-neutre 2 cs, coriandre-fraiche 1 cs
+Fais mariner > couper:Coupe / frigo:Au frais > repos 30 Marinade > [CUT]. Mélange avec {yaourt} et {pate-de-tikka-masala}, puis laisse au frigo.
+Fais la sauce > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 15 Sauce > Émince {oignon} et {ail}, et fais-les revenir dans {huile-neutre}. Ajoute {coulis-de-tomates} et laisse mijoter.
+%RIZ riz-basmati
+Termine > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 15 Mijoter > Ajoute [X] avec sa marinade et {creme}. Laisse mijoter jusqu’à cuisson à cœur, puis ajoute ~ et {coriandre-fraiche}.
+@butter|{X} au beurre à l’indienne|15|2|butter chicken
+X, yaourt 125 g, garam-masala 1 cs, curcuma 1 cc, ail 2 piece, beurre 50 g, coulis-de-tomates 400 ml, creme 200 ml, miel 1 cc
+Fais mariner > couper:Coupe / frigo:Au frais > repos 30 Marinade > [CUT]. Mélange avec {yaourt}, {garam-masala}, {curcuma} et {ail} haché. Laisse au frigo.
+Fais dorer > - > poele 8 Dorer > Fais fondre {beurre} dans une grande poêle et fais dorer [X].
+%RIZ riz-basmati
+Laisse mijoter > verser:Ajoute la tomate / mijoterpoele:Laisse mijoter > bouillir 18 Mijoter > Ajoute {coulis-de-tomates} et laisse mijoter jusqu’à cuisson à cœur. Ajoute {creme}, {miel} et ~ à la fin.
+@cacahuete|{X} sauce cacahuète|10|1|peanut satay
+X, beurre-de-cacahuete 4 cs, lait-coco 300 ml, sauce-soja 2 cs, ail 2 piece, pate-de-curry-rouge 1 cs, citrons-verts 1 piece, huile-neutre 1 cs, cacahuetes 30 g
+Prépare > - > couper > [CUT]. Hache {ail}.
+%RIZ riz
+Fais dorer > - > poele [S] Cuisson > Chauffe {huile-neutre} et fais dorer [X] jusqu’à cuisson complète. Ajoute l’ail à la fin.
+Fais la sauce > verser:Ajoute la sauce / parsemer:Parsème > poele 5 Sauce > Ajoute {lait-coco}, {beurre-de-cacahuete}, {sauce-soja} et {pate-de-curry-rouge}. Laisse épaissir, puis ajoute le jus de {citrons-verts} et {cacahuetes} concassées.
+@basquaise|{X} à la basquaise|15|1|basque peppers
+X, poivron-rouge 2 piece, poivron-vert 1 piece, oignon 1 piece, ail 3 piece, tomates-concassees 400 g, piment-d-espelette 1 cc, huile-olive 2 cs
+Prépare > - > couper > [CUT]. Coupe {poivron-rouge}, {poivron-vert} et {oignon} en lanières. Hache {ail}.
+Fais revenir > cocotte:Fais revenir > poele 12 Légumes > Chauffe {huile-olive} et fais revenir poivrons, oignon et ail.
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 25 Mijoter > Ajoute {tomates-concassees}, {piment-d-espelette} et [X]. Couvre et laisse mijoter jusqu’à cuisson complète, puis ajoute ~.
+@citronnelle|{X} à la citronnelle|15|1|lemongrass
+X, citronnelle 2 piece, ail 3 piece, nuoc-mam 2 cs, sucre 1 cs, piment-frais 1 piece, huile-neutre 2 cs, coriandre-fraiche 1 cs
+Fais mariner > couper:Coupe / frigo:Au frais > repos 30 Marinade > [CUT]. Hache très finement {citronnelle}, {ail} et {piment-frais}. Mélange avec {nuoc-mam} et {sucre}, puis laisse au frigo.
+%RIZ riz-thai
+Saisis > poele:À feu vif / servir:Sers > poele [S] Cuisson > Chauffe {huile-neutre} à feu vif et cuis [X] avec sa marinade, jusqu’à cuisson complète. Sers avec {coriandre-fraiche}.
+@quiche|Quiche {au}|15|1|quiche
+X, pate-brisee 1 piece, oeuf 3 piece, creme 200 ml, lait 100 ml, fromage-rape 100 g, huile-olive 1 cs
+%FOUR 180
+Cuis la garniture > couper:Coupe / poele:Fais dorer > poele [S] Garniture > [CUT], en petits morceaux. Fais dorer dans {huile-olive} jusqu’à cuisson à cœur.
+Garnis > foncer:Pose la pâte / casser:Casse les œufs > melanger > Étale {pate-brisee} dans un moule de 28 cm, pique le fond à la fourchette et répartis [X]. Fouette {oeuf}, {creme}, {lait} et ~, verse, puis parsème de {fromage-rape}.
+Enfourne > - > four 38 Quiche @180 > Enfourne jusqu’à ce que le centre soit pris et le dessus doré.
+@gratin_pates|Gratin de pâtes {au}|15|1|pasta bake
+X, pates 320 g, creme 300 ml, fromage-rape 120 g, champignon 200 g, oignon 1 piece, muscade 1 pincee, huile-olive 1 cs
+%FOUR 200
+Cuis la garniture > couper:Coupe / poele:Fais dorer > poele [S5] Garniture > [CUT]. Émince {oignon} et {champignon}. Fais tout dorer dans {huile-olive} jusqu’à cuisson à cœur.
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Égoutte > bouillir 8 Pâtes > Cuis {pates} deux minutes de moins que sur le paquet, puis égoutte.
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 18 Gratin @200 > Mélange les pâtes, [X], {creme}, {muscade} et ~. Verse dans un plat, couvre de {fromage-rape} et enfourne.
+@tacos|Tacos {de}|15|1|tacos
+X, tortillas-de-mais 8 piece, epices-mexicaines 2 cs, tomate 2 piece, oignons-rouges 1 piece, avocats 1 piece, citrons-verts 1 piece, coriandre-fraiche 2 cs, huile-neutre 1 cs
+Prépare la garniture > - > couper > Coupe {tomate}, {oignons-rouges} et {avocats} en petits dés. Mélange avec le jus de {citrons-verts}, {coriandre-fraiche} et ~.
+Cuis > couper:Coupe / poele:Saisis > poele [S] Cuisson > [CUT]. Cuis dans {huile-neutre} avec {epices-mexicaines}, jusqu’à cuisson complète.
+Garnis > etaler:Garnis / servir:Sers > melanger > Réchauffe {tortillas-de-mais} à la poêle sèche. Garnis avec [X] et les légumes.
+@bowl|Bowl {au}|20|1|rice bowl avocado
+X, riz 280 g, avocats 1 piece, concombre 200 g, carotte 2 piece, sauce-soja 3 cs, miel 1 cs, huile-de-sesame 1 cs, graines-de-sesame 1 cs
+Cuis le riz > bouillir:Cuis le riz / egoutter:Égoutte > bouillir 11 Riz > Cuis {riz}, égoutte et laisse tiédir.
+Cuis > couper:Coupe / poele:Fais dorer > poele [S] Cuisson > [CUT]. Cuis à la poêle dans {huile-de-sesame}, jusqu’à cuisson complète. Ajoute {sauce-soja} et {miel} à la fin.
+Monte les bols > couper:Coupe / verser:Range dans le bol > melanger > Coupe {avocats} et {concombre}, râpe {carotte}. Range tout sur le riz et parsème de {graines-de-sesame}.
+@aigre_doux|{X} à l’aigre-doux|15|1|sweet and sour
+X, ananas-en-boite 200 g, poivron-rouge 1 piece, poivron-vert 1 piece, oignon 1 piece, ketchup 4 cs, vinaigre-de-riz 3 cs, sucre 2 cs, sauce-soja 2 cs, maizena 1 cs, huile-neutre 2 cs
+Prépare > - > couper > [CUT]. Coupe {poivron-rouge}, {poivron-vert} et {oignon} en carrés.
+%RIZ riz
+Saisis > poele:À feu vif > poele [S5] Cuisson > Chauffe {huile-neutre} et cuis [X] complètement. Ajoute les légumes pour les cinq dernières minutes.
+Ajoute la sauce > verser:Verse la sauce / servir:Sers > poele 4 Sauce > Mélange {ketchup}, {vinaigre-de-riz}, {sucre}, {sauce-soja} et {maizena} avec un demi-verre d’eau. Verse avec {ananas-en-boite} et laisse épaissir.
+@noix_cajou|{X} aux noix de cajou|10|1|cashew
+X, noix-de-cajou 100 g, oignon 1 piece, poivron-rouge 1 piece, ail 2 piece, sauce-soja 3 cs, sauce-d-huitre 2 cs, sucre 1 cc, huile-neutre 2 cs
+Prépare > - > couper > [CUT]. Coupe {oignon} et {poivron-rouge} en morceaux et hache {ail}.
+%RIZ riz-thai
+Saisis > poele:À feu vif / verser:Verse la sauce > poele [S5] Cuisson > Chauffe {huile-neutre} et cuis [X] complètement. Ajoute l’oignon, le poivron et l’ail à mi-cuisson, puis {sauce-soja}, {sauce-d-huitre}, {sucre} et {noix-de-cajou} à la fin.
+@ail_persil|{X} à l’ail et au persil|10|1|garlic parsley
+X, ail 4 piece, persil 3 cs, beurre 30 g, huile-olive 1 cs, jus-de-citron 1 cs
+Prépare > - > couper > [CUT]. Hache {ail} et {persil}.
+Saisis > poele:À feu vif / parsemer:Ail et persil > poele [S] Cuisson > Chauffe {huile-olive} et {beurre}. Cuis [X] à feu assez vif, jusqu’à cuisson complète. Ajoute l’ail et le persil pour la dernière minute, puis {jus-de-citron} et ~.
+@yassa|{X} yassa|15|1|yassa
+X, oignon 5 piece, citrons 2 piece, moutarde 2 cs, ail 2 piece, bouillon-de-poulet 250 ml, laurier 1 piece, huile-neutre 3 cs
+Fais mariner > couper:Coupe / frigo:Au frais > repos 60 Marinade > [CUT]. Émince {oignon} et hache {ail}. Mélange avec le jus de {citrons} et {moutarde}, puis laisse au frigo.
+Fais dorer > cocotte:Fais dorer / reserver:Mets de côté > poele 8 Dorer > Égoutte [X] et fais dorer dans {huile-neutre}. Réserve.
+Fais fondre les oignons > cocotte:Fais fondre > poele 15 Oignons > Dans la même cocotte, fais fondre les oignons à feu doux.
+%RIZ riz
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 25 Mijoter > Ajoute [X], la marinade, {bouillon-de-poulet}, {laurier} et ~. Porte à ébullition, puis couvre et laisse mijoter.
+@mafe|Mafé {de}|15|1|mafe peanut stew
+X, beurre-de-cacahuete 150 g, oignon 1 piece, ail 2 piece, concentre-tomate 2 cs, carotte 2 piece, patates-douces 300 g, bouillon 700 ml, huile-neutre 2 cs
+Prépare > - > couper > [CUT]. Émince {oignon}, hache {ail} et coupe {carotte} et {patates-douces} en morceaux.
+Fais dorer > cocotte:Fais dorer > poele 10 Dorer > Chauffe {huile-neutre} et fais dorer [X] avec l’oignon et l’ail. Ajoute {concentre-tomate}.
+%RIZ riz
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir 30 Mijoter > Délaye {beurre-de-cacahuete} dans {bouillon}. Verse avec les légumes, couvre et laisse mijoter en remuant. Ajoute ~.
+@colombo|Colombo {de}|15|1|colombo curry
+X, colombo 2 cs, oignon 1 piece, ail 2 piece, courgette 1 piece, pomme-de-terre 300 g, lait-coco 200 ml, citrons-verts 1 piece, huile-neutre 2 cs
+Prépare > - > couper > [CUT]. Émince {oignon}, hache {ail} et coupe {courgette} et {pomme-de-terre} en dés.
+Fais dorer > cocotte:Fais dorer > poele 10 Dorer > Chauffe {huile-neutre} et fais dorer [X] avec l’oignon et l’ail. Ajoute {colombo} et remue.
+%RIZ riz
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir [M] Mijoter > Verse {lait-coco} et de l’eau à hauteur. Couvre et laisse mijoter, avec les légumes pour les 30 dernières minutes. Ajoute le jus de {citrons-verts} et ~.
+@enchiladas|Enchiladas {au}|20|1|enchiladas
+X, tortillas-de-ble 8 piece, coulis-de-tomates 500 ml, epices-mexicaines 2 cs, haricots-noirs 250 g, cheddar 150 g, oignon 1 piece, huile-olive 1 cs
+%FOUR 190
+Cuis la garniture > couper:Coupe / poele:Fais dorer > poele [S5] Garniture > [CUT]. Émince {oignon}. Fais dorer dans {huile-olive} avec {epices-mexicaines}, jusqu’à cuisson à cœur, puis ajoute {haricots-noirs} en boîte rincés.
+Enfourne > etaler:Garnis et roule / enfourner:Enfourne > four 20 Enchiladas @190 > Garnis {tortillas-de-ble}, roule-les et range-les dans un plat. Couvre de {coulis-de-tomates} mélangé à ~, puis de {cheddar} râpé. Enfourne.
+@nuggets|Nuggets {de} au four|20|1|chicken nuggets
+X, oeuf 2 piece, chapelure 120 g, farine 50 g, paprika 1 cc, huile-olive 3 cs, yaourt-grec 150 g, moutarde 1 cc
+%FOUR 210
+Pane > couper:Coupe / tremper:Farine, œuf, chapelure > melanger > [CUT]. Passe dans {farine}, puis dans {oeuf} battus, puis dans {chapelure} mélangée à {paprika} et ~.
+Enfourne > enfourner:Enfourne / melanger:Mélange la sauce > four 18 Nuggets @210 > Pose sur une plaque, arrose de {huile-olive} et enfourne jusqu’à cuisson à cœur. Mélange {yaourt-grec} et {moutarde} pour la sauce.
+@pizza|Pizza {au} et aux champignons|20|1|chicken pizza
+X, pate-a-pizza 2 piece, sauce-pizza 250 g, mozzarella 250 g, champignon 200 g, huile-olive 2 cs, origan 1 cc
+%FOUR 230
+Cuis la garniture > couper:Coupe / poele:Fais dorer > poele [S5] Garniture > [CUT], en petits morceaux. Émince {champignon}. Fais dorer dans {huile-olive} jusqu’à cuisson à cœur.
+Garnis > etaler:Étale la sauce / parsemer:Garnis > melanger > Étale {pate-a-pizza}, puis {sauce-pizza}. Ajoute [X], {mozzarella} égouttée, {origan} et ~.
+Enfourne > - > four 13 Pizza @230 > Cuis une pizza à la fois sur la plaque chaude, jusqu’à ce que les bords soient dorés.
+@quesadilla|Quesadillas {au}|15|1|chicken quesadilla
+X, tortillas-de-ble 8 piece, cheddar 200 g, poivron-rouge 1 piece, epices-mexicaines 1 cs, huile-olive 1 cs
+Cuis la garniture > couper:Coupe / poele:Fais dorer > poele [S5] Garniture > [CUT], en petits morceaux. Coupe {poivron-rouge} en dés. Fais dorer dans {huile-olive} avec {epices-mexicaines}, jusqu’à cuisson à cœur.
+Fais dorer > parsemer:Garnis / crepe:Retourne > poele 12 Quesadillas > Répartis [X], {cheddar} râpé et ~ sur la moitié de {tortillas-de-ble}, puis referme avec les autres. Fais dorer à la poêle sèche, 2 à 3 min de chaque côté.
+@nouilles_soupe|Soupe de nouilles {au}|15|1|noodle soup
+X, nouilles-chinoises 250 g, bouillon 1300 ml, champignon 150 g, carotte 1 piece, sauce-soja 3 cs, gingembre-en-poudre 1 cc, oignons-nouveaux 3 piece, huile-de-sesame 1 cc
+Prépare > - > couper > [CUT], finement. Coupe {champignon} et {carotte} en fines lamelles, émince {oignons-nouveaux}.
+Fais le bouillon > verser:Verse / mijoter:Laisse mijoter > bouillir 14 Bouillon > Chauffe {bouillon} avec {sauce-soja} et {gingembre-en-poudre}. Ajoute [X], les champignons et la carotte, et laisse mijoter jusqu’à cuisson complète.
+Ajoute les nouilles > bouillir:Cuis les nouilles / servir:Sers > bouillir 4 Nouilles > Ajoute {nouilles-chinoises}. Sers avec les oignons nouveaux et {huile-de-sesame}.
+@tajine_citron|Tajine {de} au citron et aux olives|15|1|tagine lemon olives
+X, oignon 2 piece, ail 2 piece, citrons 1 piece, olives-vertes 120 g, ras-el-hanout 1 cs, curcuma 1 cc, bouillon 400 ml, huile-olive 2 cs, coriandre-fraiche 2 cs
+Prépare > - > couper > [CUT]. Émince {oignon} et hache {ail}. Coupe {citrons} bien lavé en fines rondelles.
+Fais dorer > cocotte:Fais dorer > poele 10 Dorer > Chauffe {huile-olive} et fais dorer [X] avec l’oignon, l’ail, {ras-el-hanout} et {curcuma}.
+Laisse mijoter > verser:Ajoute tout / mijoter:Laisse mijoter > bouillir [M] Tajine > Verse {bouillon}, couvre et laisse mijoter jusqu’à ce que la viande soit tendre. Ajoute le citron et {olives-vertes} pour la dernière demi-heure.
+%SEMOULE
+@parmentier_v|Parmentier {de}|20|1|chicken shepherd's pie
+X, pomme-de-terre 1000 g, oignon 1 piece, champignon 200 g, creme 150 ml, beurre 40 g, lait 100 ml, fromage-rape 80 g, huile-olive 1 cs
+Fais la purée > eplucher:Épluche / ecraser:Écrase > bouillir 20 Pommes de terre > Épluche {pomme-de-terre}, coupe en morceaux et cuis dans l’eau salée. Égoutte et écrase avec {beurre}, {lait} et ~.
+%FOUR 200
+Cuis la garniture > couper:Coupe / poele:Fais dorer > poele [S5] Garniture > [CUT], en petits morceaux. Émince {oignon} et {champignon}. Fais dorer dans {huile-olive} à cœur, puis ajoute {creme}.
+Enfourne > verserplat:Garniture, puis purée / enfourner:Enfourne > four 20 Parmentier @200 > Étale la garniture dans un plat, couvre de purée et de {fromage-rape}, puis enfourne.
+@cordon|Cordons bleus {de}|20|2|cordon bleu
+X, jambon-blanc 4 piece, emmental 120 g, oeuf 2 piece, farine 50 g, chapelure 120 g, huile-neutre 5 cs
+Garnis > couper:Escalopes fines / etaler:Garnis > couper > Coupe {X} en 4 escalopes et aplatis-les. Pose {jambon-blanc} et {emmental} en tranches, replie et ferme avec un cure-dent.
+Pane > tremper:Farine, œuf, chapelure > melanger > Passe dans {farine}, puis dans {oeuf} battus, puis dans {chapelure} mélangée à ~.
+Fais dorer > poele:Fais dorer / couperviande:Vérifie à cœur > poele 16 Cordons bleus > Chauffe {huile-neutre} et cuis à feu moyen, environ 8 min de chaque côté, jusqu’à cuisson à cœur.
+@citron_four|{X} au four, citron et herbes|10|1|lemon herb baked
+X, citrons 1 piece, ail 3 piece, herbes-de-provence 1 cs, pommes-de-terre-grenaille 700 g, huile-olive 3 cs
+%FOUR 200
+Lance les pommes de terre > - > four 20 Pommes de terre @200 > Coupe {pommes-de-terre-grenaille} en deux, mélange avec {huile-olive} et enfourne dans un grand plat.
+Ajoute le reste > parsemerbol:Assaisonne / enfourner:Enfourne > four 22 Cuisson @200 > [CUT]. Mélange avec {ail} haché, {herbes-de-provence}, le jus de {citrons} et ~. Ajoute dans le plat et enfourne jusqu’à cuisson complète.
+@magret_miel|{X} au miel et au vinaigre balsamique|10|2|duck breast honey
+X, miel 3 cs, vinaigre-balsamique 3 cs, thym 1 cc
+%MAGRET
+Fais la sauce > verser:Miel et vinaigre / servir:Sers > poele 3 Sauce > Dans la poêle vidée, chauffe {miel}, {vinaigre-balsamique} et {thym} jusqu’à ce que ça nappe. Sers avec [X] en tranches et ~.
+@magret_orange|{X} à l’orange|15|2|duck orange sauce
+X, oranges 2 piece, miel 2 cs, vinaigre-de-cidre 2 cs, fond-de-veau 1 cs, beurre 20 g
+%MAGRET
+Fais la sauce > verser:Verse le jus / servir:Sers > poele 6 Sauce > Dans la poêle vidée, fais bouillir {miel} et {vinaigre-de-cidre}, puis le jus de {oranges} et {fond-de-veau}. Laisse réduire et ajoute {beurre} et ~.
+@magret_figues|{X} aux figues|10|2|duck figs
+X, figues 8 piece, miel 2 cs, vinaigre-balsamique 2 cs, beurre 20 g
+%MAGRET
+Poêle les figues > poele:Fais dorer / servir:Sers > poele 5 Figues > Vide la graisse, fais fondre {beurre} et dore {figues} coupées en deux avec {miel}, {vinaigre-balsamique} et ~.
+@caramel|{X} au caramel|15|1|caramel pork
+X, sucre 80 g, nuoc-mam 3 cs, sauce-soja 2 cs, ail 3 piece, huile-neutre 1 cs, oignons-nouveaux 3 piece
+Fais dorer > couper:Coupe / poele:Fais dorer > poele 10 Dorer > [CUT]. Hache {ail}. Fais dorer dans {huile-neutre}, puis réserve.
+Fais le caramel > fondre:Fais fondre > poele 5 Caramel > Fais fondre {sucre} avec 3 cuillères d’eau jusqu’à une couleur ambrée. Hors du feu, ajoute {nuoc-mam}, {sauce-soja} et un verre d’eau. Attention aux projections.
+%RIZ riz-thai
+Laisse mijoter > mijoter:Laisse mijoter / servir:Sers > bouillir [M] Mijoter > Remets [X] et laisse mijoter jusqu’à ce que la sauce nappe et que la viande soit tendre. Sers avec {oignons-nouveaux} émincés.
+@poele_entier|{X} au thym et à l’ail|5|1|pan fried chops
+X, ail 4 piece, thym 1 cs, beurre 30 g, huile-olive 1 cs
+Saisis > - > poele [S] Cuisson > [CUT]. Cuis dans {huile-olive}, des deux côtés, jusqu’à la cuisson conseillée.
+Arrose > fondre:Beurre, ail et thym / servir:Sers > poele 2 Beurre > Ajoute {beurre}, {ail} écrasé et {thym}. Arrose la viande de beurre mousseux, laisse reposer 3 min et ajoute ~.
+@moutarde_e|{X} à la moutarde et à la crème|5|1|pork chops mustard
+X, moutarde-a-l-ancienne 2 cs, creme 200 ml, echalotes 2 piece, beurre 25 g
+Fais dorer > poele:Fais dorer / reserver:Mets de côté > poele [S] Cuisson > [CUT]. Cuis dans {beurre} à feu moyen, des deux côtés, jusqu’à cuisson à cœur. Réserve.
+Fais la sauce > verser:Verse la crème / servir:Sers > poele 7 Sauce > Fais fondre {echalotes} hachées, puis ajoute {creme} et {moutarde-a-l-ancienne}. Laisse épaissir, ajoute ~ et remets la viande.
+@pommes_cidre|{X} aux pommes et au cidre|10|1|pork chops apples cider
+X, pomme 3 piece, cidre 250 ml, oignon 1 piece, creme-fraiche-epaisse 100 g, beurre 30 g
+Fais dorer > poele:Fais dorer / reserver:Mets de côté > poele [S] Cuisson > [CUT]. Cuis dans {beurre}, des deux côtés, jusqu’à cuisson à cœur. Réserve.
+Cuis les pommes > couper:Coupe / poele:Fais dorer > poele 9 Pommes > Épluche {pomme} et coupe en quartiers. Émince {oignon}. Fais dorer dans la même poêle.
+Fais la sauce > verser:Verse le cidre / servir:Sers > poele 8 Sauce > Verse {cidre} et laisse réduire. Ajoute {creme-fraiche-epaisse}, ~ et la viande.
+@charcutiere|{X} sauce charcutière|10|1|pork chops charcutiere
+X, oignon 2 piece, cornichons 60 g, moutarde 1 cs, vin-blanc 150 ml, concentre-tomate 1 cs, fond-de-veau 1 cs, beurre 25 g
+Fais dorer > poele:Fais dorer / reserver:Mets de côté > poele [S] Cuisson > [CUT]. Cuis dans {beurre}, des deux côtés, jusqu’à cuisson à cœur. Réserve.
+Fais la sauce > couper:Émince / verser:Verse > poele 12 Sauce > Fais fondre {oignon} émincés. Verse {vin-blanc}, {concentre-tomate}, {fond-de-veau} et un verre d’eau, puis laisse réduire. Ajoute {moutarde}, {cornichons} en rondelles et ~.
+@goulash|Goulash {de}|20|1|goulash
+X, oignon 3 piece, poivron-rouge 2 piece, paprika 3 cs, ail 2 piece, concentre-tomate 2 cs, pomme-de-terre 600 g, bouillon 700 ml, huile-neutre 2 cs
+%DORER huile-neutre {oignon}
+Laisse mijoter > couper:Coupe / mijoter:Laisse mijoter > bouillir 90 Mijoter > Hors du feu, ajoute {paprika}. Ajoute {ail} haché, {poivron-rouge} en lanières, {concentre-tomate} et {bouillon}. Couvre et laisse mijoter à feu doux.
+Ajoute les pommes de terre > couper:Coupe / mijoter:Laisse mijoter > bouillir 30 Pommes de terre > Ajoute {pomme-de-terre} en dés. La viande doit se défaire à la fourchette. Ajoute ~.
+@biere|{X} à la bière|20|1|beer stew carbonnade
+X, biere 500 ml, oignon 4 piece, pain 2 piece, moutarde 2 cs, cassonade 1 cs, laurier 1 piece, thym 1 cc, farine 1 cs, beurre 30 g
+%DORER beurre {oignon}
+Laisse mijoter > verser:Verse la bière / mijoter:Laisse mijoter > bouillir [ML] Mijoter > Saupoudre de {farine}. Verse {biere} et un verre d’eau, puis ajoute {cassonade}, {laurier}, {thym} et {pain} en tranches tartinées de {moutarde}. Couvre et laisse mijoter à feu doux jusqu’à ce que la viande soit fondante. Ajoute ~.
+@bourguignon|{X} bourguignon|25|2|beef bourguignon
+X, vin-rouge 750 ml, lardons 150 g, champignon 250 g, carotte 3 piece, oignon 2 piece, ail 2 piece, farine 2 cs, bouquet-garni 1 piece, huile-neutre 2 cs
+%DORER huile-neutre {oignon}, {carotte} et {lardons}
+Laisse mijoter > verser:Verse le vin / mijoter:Laisse mijoter > bouillir 150 Mijoter > Saupoudre de {farine}. Verse {vin-rouge}, ajoute {ail} haché et {bouquet-garni}. Couvre et laisse mijoter à tout petit feu.
+Ajoute les champignons > poele:Fais dorer / verser:Ajoute-les > poele 8 Champignons > Coupe {champignon} en quartiers, fais-les dorer à part et ajoute-les à la fin avec ~.
+@tajine_pruneaux|Tajine {de} aux pruneaux et aux amandes|20|1|tagine prunes almonds
+X, pruneaux 200 g, amandes 60 g, oignon 2 piece, ras-el-hanout 1 cs, cannelle 1 cc, miel 2 cs, bouillon 500 ml, huile-olive 2 cs
+%DORER huile-olive {oignon}, {ras-el-hanout} et {cannelle}
+Laisse mijoter > verser:Verse le bouillon / mijoter:Laisse mijoter > bouillir 100 Tajine > Verse {bouillon}, couvre et laisse mijoter à feu doux.
+Ajoute les pruneaux > verser:Pruneaux et miel / parsemer:Amandes > bouillir 20 Pruneaux > Ajoute {pruneaux} et {miel}, puis poursuis sans couvercle. Ajoute ~ et {amandes} grillées.
+%SEMOULE_S
+@massaman|Curry massaman {de}|20|2|massaman curry
+X, lait-coco 600 ml, pate-de-curry-rouge 3 cs, pomme-de-terre 500 g, oignon 2 piece, cacahuetes 60 g, nuoc-mam 2 cs, sucre-roux 1 cs, cannelle 1 cc, huile-neutre 1 cs
+%DORER huile-neutre {oignon}, {pate-de-curry-rouge} et {cannelle}
+Laisse mijoter > verser:Verse le coco / mijoter:Laisse mijoter > bouillir 90 Mijoter > Verse {lait-coco} et un grand verre d’eau. Couvre et laisse mijoter à feu doux.
+Termine > couper:Coupe / mijoter:Laisse mijoter > bouillir 25 Pommes de terre > Ajoute {pomme-de-terre} en morceaux, {cacahuetes}, {nuoc-mam} et {sucre-roux}. Poursuis jusqu’à ce que tout soit tendre.
+@daube|Daube {de} aux olives|20|1|daube provencale
+X, vin-rouge 500 ml, carotte 3 piece, oignon 2 piece, ail 3 piece, olives-noires 100 g, tomates-concassees 400 g, herbes-de-provence 1 cs, huile-olive 2 cs
+%DORER huile-olive {oignon} et {carotte}
+Laisse mijoter > verser:Verse le vin / mijoter:Laisse mijoter > bouillir 150 Mijoter > Verse {vin-rouge}, {tomates-concassees}, {ail} haché et {herbes-de-provence}. Couvre et laisse mijoter à tout petit feu. Ajoute {olives-noires} et ~ à la fin.
+@carottes|{X} aux carottes|20|1|beef carrots stew
+X, carotte 10 piece, oignon 2 piece, ail 2 piece, bouquet-garni 1 piece, vin-blanc 200 ml, bouillon-de-boeuf 400 ml, farine 1 cs, huile-neutre 2 cs
+%DORER huile-neutre {oignon} et {ail}
+Laisse mijoter > couper:Coupe / mijoter:Laisse mijoter > bouillir 140 Mijoter > Saupoudre de {farine}. Verse {vin-blanc} et {bouillon-de-boeuf}, ajoute {carotte} en rondelles épaisses et {bouquet-garni}. Couvre et laisse mijoter à feu doux, puis ajoute ~.
+@pot_au_feu|Pot-au-feu|20|1|pot au feu
+X, carotte 4 piece, poireaux 400 g, navets 400 g, pomme-de-terre 600 g, oignon 1 piece, clous-de-girofle 2 piece, bouquet-garni 1 piece, moutarde 2 cs
+Lance la viande > bouillir:Couvre d’eau > bouillir 120 Viande > Mets {X} en gros morceaux dans une marmite, couvre d’eau froide et porte à petits bouillons. Écume, puis ajoute {oignon} piqué de {clous-de-girofle}, {bouquet-garni} et ~.
+Ajoute les légumes > couper:Coupe / verser:Ajoute-les > bouillir 30 Légumes > Coupe {carotte}, {poireaux} et {navets} en gros morceaux et ajoute-les.
+Termine > eplucher:Épluche / servir:Sers > bouillir 25 Pommes de terre > Épluche {pomme-de-terre} et ajoute-les. Sers avec un peu de bouillon et {moutarde}.
+@ragu|Tagliatelles au ragù {de}|20|1|beef ragu
+X, tomates-concassees 800 g, carotte 1 piece, oignon 1 piece, ail 2 piece, vin-rouge 200 ml, laurier 1 piece, parmesan 50 g, huile-olive 2 cs
+%DORER huile-olive {oignon}, {carotte} et {ail}
+Laisse mijoter > verser:Ajoute la tomate / mijoter:Laisse mijoter > bouillir 150 Ragù > Verse {vin-rouge}, laisse évaporer, puis ajoute {tomates-concassees} et {laurier}. Couvre et laisse mijoter, puis effiloche la viande à la fourchette.
+%PATES tagliatelles
+Sers > parsemer:Parmesan / servir:Sers > melanger > Mélange avec la sauce, {parmesan} et ~.
+@cidre|{X} au cidre et aux champignons|15|1|cider braised
+X, cidre 500 ml, champignon 250 g, oignon 2 piece, lardons 100 g, creme-fraiche-epaisse 100 g, farine 1 cs, beurre 30 g, thym 1 cc
+%DORER beurre {oignon} et {lardons}
+Laisse mijoter > verser:Verse le cidre / mijoter:Laisse mijoter > bouillir 75 Mijoter > Saupoudre de {farine}. Verse {cidre}, ajoute {thym} et {champignon} en quartiers. Couvre et laisse mijoter jusqu’à ce que la viande soit tendre.
+Termine > verser:Ajoute la crème / servir:Sers > melanger > Ajoute {creme-fraiche-epaisse}, goûte et ajoute ~.
+@pulled|Pulled pork au four|15|1|pulled pork
+X, sauce-barbecue 200 ml, paprika-fume 2 cs, sucre-roux 2 cs, ail-en-poudre 1 cs, cumin 1 cc, vinaigre-de-cidre 3 cs, pain-burger 4 piece, chou-blanc 200 g
+%FOUR 150
+Assaisonne > parsemer:Frotte d’épices > melanger > Garde {X} en un seul morceau et frotte-le avec {paprika-fume}, {sucre-roux}, {ail-en-poudre}, {cumin} et ~.
+Enfourne longtemps > enfourner:Enfourne couvert > four 210 Porc @150 > Mets dans une cocotte avec {vinaigre-de-cidre} et un verre d’eau. Couvre et enfourne : la viande doit se défaire toute seule.
+Effiloche > ecraser:Effiloche / servir:Monte > melanger > Effiloche à la fourchette et mélange avec {sauce-barbecue}. Sers dans {pain-burger} avec {chou-blanc} finement râpé.
+@curry_mijote|Curry {de} aux épices douces|20|1|lamb curry
+X, oignon 2 piece, ail 3 piece, curry 3 cs, garam-masala 1 cs, tomates-concassees 400 g, yaourt 125 g, huile-neutre 2 cs, coriandre-fraiche 2 cs
+%DORER huile-neutre {oignon}, {ail}, {curry} et {garam-masala}
+Laisse mijoter > verser:Ajoute la tomate / mijoter:Laisse mijoter > bouillir 100 Mijoter > Verse {tomates-concassees} et un verre d’eau. Couvre et laisse mijoter à feu doux.
+%RIZ riz-basmati
+Termine > verser:Ajoute le yaourt / servir:Sers > melanger > Hors du feu, ajoute {yaourt}, {coriandre-fraiche} et ~.
+@navarin|Navarin {de}|25|1|navarin lamb stew
+X, carotte 4 piece, navets 400 g, pommes-de-terre-grenaille 500 g, petits-pois 200 g, oignon 1 piece, concentre-tomate 2 cs, bouillon 700 ml, bouquet-garni 1 piece, farine 1 cs, huile-olive 2 cs
+%DORER huile-olive {oignon}
+Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 60 Mijoter > Saupoudre de {farine}. Ajoute {concentre-tomate}, {bouillon} et {bouquet-garni}. Couvre et laisse mijoter.
+Ajoute les légumes > couper:Coupe / mijoter:Laisse mijoter > bouillir 30 Légumes > Ajoute {carotte} et {navets} en morceaux et {pommes-de-terre-grenaille}, puis {petits-pois} pour les dix dernières minutes. Ajoute ~.
+@blanquette|Blanquette {de}|20|2|blanquette de veau
+X, carotte 4 piece, champignon 250 g, oignon 1 piece, bouquet-garni 1 piece, beurre 40 g, farine 40 g, creme-fraiche-epaisse 150 g, jus-de-citron 1 cs
+Lance la viande > couper:Prépare / bouillir:Couvre d’eau > bouillir 75 Viande > [CUT]. Couvre d’eau froide, porte à petits bouillons et écume. Ajoute {oignon} entier, {carotte} en rondelles et {bouquet-garni}.
+Ajoute les champignons > couper:Coupe / verser:Ajoute-les > bouillir 15 Champignons > Coupe {champignon} en quartiers et ajoute-les.
+%RIZ riz
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 8 Sauce > Fais fondre {beurre}, ajoute {farine}, puis 500 ml du bouillon de cuisson en fouettant. Hors du feu, ajoute {creme-fraiche-epaisse}, {jus-de-citron} et ~, puis la viande et les légumes.
+@marengo|{X} marengo|20|1|veal marengo
+X, champignon 250 g, tomates-concassees 400 g, vin-blanc 250 ml, oignon 2 piece, ail 2 piece, farine 1 cs, bouquet-garni 1 piece, huile-olive 2 cs
+%DORER huile-olive {oignon} et {ail}
+Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 80 Mijoter > Saupoudre de {farine}. Verse {vin-blanc} et {tomates-concassees}, ajoute {bouquet-garni}. Couvre et laisse mijoter, avec {champignon} en quartiers pour les 20 dernières minutes. Ajoute ~.
+@saltimbocca|Saltimbocca {de}|10|1|saltimbocca
+X, jambon-cru 4 piece, sauge 1 cs, vin-blanc 150 ml, beurre 40 g
+Garnis > etaler:Jambon et sauge > melanger > [CUT]. Pose {jambon-cru} et {sauge} dessus, puis fixe avec un cure-dent.
+Fais dorer > - > poele 7 Escalopes > Fais fondre {beurre} et cuis des deux côtés, jusqu’à cuisson à cœur.
+Fais la sauce > verser:Verse le vin / servir:Sers > poele 4 Sauce > Retire la viande, verse {vin-blanc}, laisse réduire, puis ajoute ~.
+@citron_poele|{X} au citron|10|1|veal piccata lemon
+X, citrons 2 piece, farine 40 g, beurre 50 g, capres 1 cs, persil 1 cs
+Fais dorer > parsemer:Farine / poele:Fais dorer > poele 7 Escalopes > [CUT]. Passe dans {farine} mélangée à ~, puis cuis des deux côtés dans {beurre} mousseux, jusqu’à cuisson à cœur.
+Fais la sauce > verser:Jus de citron / servir:Sers > poele 2 Sauce > Verse le jus de {citrons} et {capres}. Nappe la viande et parsème de {persil}.
+@moutarde_mij|{X} à la moutarde|15|1|rabbit mustard
+X, moutarde 4 cs, creme-fraiche-epaisse 200 g, oignon 2 piece, vin-blanc 250 ml, thym 1 cc, beurre 30 g
+Fais dorer > etaler:Moutarde / cocotte:Fais dorer > poele 12 Dorer > [CUT]. Badigeonne les morceaux de {moutarde}. Émince {oignon}, puis fais tout dorer dans {beurre}.
+Laisse mijoter > verser:Verse le vin / mijoter:Laisse mijoter > bouillir 45 Mijoter > Verse {vin-blanc}, ajoute {thym}, couvre et laisse mijoter jusqu’à ce que la chair se détache de l’os. Ajoute {creme-fraiche-epaisse} et ~ à la fin.
+@chasseur|{X} chasseur|15|1|chasseur mushroom tomato
+X, champignon 300 g, echalotes 3 piece, vin-blanc 200 ml, tomates-concassees 400 g, estragon 1 cs, beurre 30 g, farine 1 cs
+%DORER beurre {echalotes}
+Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 45 Mijoter > Ajoute {champignon} en lamelles et {farine}, puis verse {vin-blanc} et {tomates-concassees}. Couvre et laisse mijoter jusqu’à cuisson à cœur. Ajoute {estragon} et ~.

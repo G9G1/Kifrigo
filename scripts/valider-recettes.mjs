@@ -14,11 +14,15 @@ for (const [id, i] of Object.entries(ing)) for (const a of i.allergenes) if (!AL
 for (const [id, f] of Object.entries(familles)) for (const m of f.membres) if (!ing[m]) err(id, `membre inconnu ${m}`)
 // repères par personne pour un plat principal
 const REPERES = { pates: [80, 100], riz: [60, 80], 'riz-risotto': [60, 80], 'boeuf-hache': [120, 150], 'blanc-poulet': [120, 150] }
+const plats = lire('plats.json'), pp = lire('photos-plats.json'), composes = new Set(plats.map(p => p.id))
+// déjà cuits, séchés ou en boîte : pas de consigne de cuisson à cœur
+const PRETS = ['lardons', 'anchois', 'chorizo', 'jambon-blanc', 'jambon-cru', 'saucisses-de-francfort', 'saucisses-de-strasbourg', 'saumon-fume', 'thon-en-boite']
 const vus = new Set(), photos = new Set()
-for (const r of recettes) {
+for (const r of [...recettes, ...plats]) {
+  const compose = composes.has(r.id)
   if (vus.has(r.id)) err(r, 'identifiant en double'); vus.add(r.id)
   if (!['plat','dessert','gouter'].includes(r.type)) err(r, 'type inconnu')
-  if (!/^#[0-9a-f]{6}$/.test(r.teinte ?? '')) err(r, 'teinte absente')
+  if (!compose && !/^#[0-9a-f]{6}$/.test(r.teinte ?? '')) err(r, 'teinte absente')
   if (!(r.portions > 0)) err(r, 'portions absentes')
   const ids = r.ingredients.map(i => i.id)
   if (new Set(ids).size !== ids.length) err(r, 'ingrédient en double')
@@ -27,7 +31,7 @@ for (const r of recettes) {
     if (!(i.q > 0)) err(r, `quantité absente pour ${i.id}`)
     if (!UNITES.includes(i.u)) err(r, `unité inconnue pour ${i.id}`)
     const rep = REPERES[i.id]
-    if (r.type === 'plat' && rep) { const p = i.q / r.portions; if ((p < rep[0] || p > rep[1]) && !r.ecarts?.[i.id]) err(r, `${i.id} : ${p} par personne, hors repère ${rep.join('-')} sans justification`) }
+    if (r.type === 'plat' && rep) { const p = i.q / r.portions; if (compose ? p > rep[1] || p < 15 : (p < rep[0] || p > rep[1]) && !r.ecarts?.[i.id]) err(r, `${i.id} : ${p} par personne, hors repère ${rep.join('-')} sans justification`) }
   }
   const cites = new Set()
   let prechauffe = null
@@ -46,9 +50,10 @@ for (const r of recettes) {
   if (prechauffe && !r.equipement.some(g => g.includes('four'))) err(r, 'four non déclaré')
   const cuit = r.etapes.filter(e => e.geste !== 'repos').reduce((s, e) => s + (e.minuteur ?? 0), 0) / 60
   if (r.temps.cuisson && cuit > r.temps.cuisson * 1.6 + 5) err(r, `cuisson annoncée ${r.temps.cuisson} min, minuteurs ${cuit} min`)
-  if (r.ingredients.some(i => ing[i.id]?.viande && i.id !== 'lardons') && !r.securite) err(r, 'consigne de cuisson sûre absente')
+  if (r.ingredients.some(i => ing[i.id]?.viande && !(compose ? PRETS : ['lardons']).includes(i.id)) && !r.securite) err(r, 'consigne de cuisson sûre absente')
   if (r.echelle.mode === 'pivot' && !ids.includes(r.echelle.ingredient)) err(r, 'pivot absent')
-  if (r.type !== 'plat' && r.cuissons.includes('four') && !r.moule && !r.echelle.piece) err(r, 'taille du moule absente')
+  if (r.type !== 'plat' && r.cuissons.includes('four') && !compose && !r.moule && !r.echelle.piece) err(r, 'taille du moule absente')
+  if (compose) { if (!pp.photos[pp.plats[r.id]?.[0]]) err(r, 'photo absente'); if (!r.principal?.length || r.principal.some(p => !ids.includes(p))) err(r, 'aliment principal absent'); continue }
   if ((r.sources?.length ?? 0) < 2) err(r, 'moins de deux sources')
   const p = r.photo
   if (!p?.petite?.startsWith('https://upload.wikimedia.org/') || !p.grande || !p.auteur || !p.licence || !p.page) err(r, 'photo ou crédit incomplet')
@@ -67,11 +72,15 @@ for (const v of videos) {
   if (photos.has(p?.page) || recettes.some(r => r.photo.page === p?.page)) err({ id: v.nom }, 'photo déjà utilisée'); photos.add(p?.page)
   for (const i of v.ingredients) if (!ing[i]) err({ id: v.nom }, `ingrédient inconnu ${i}`)
 }
+for (const p of pp.photos) {
+  if (!p.petite.startsWith('https://upload.wikimedia.org/') || !p.grande || !p.immense || !p.auteur || !p.licence || !p.licenceUrl) err({ id: p.page }, 'photo ou crédit incomplet')
+  if (photos.has(p.page) || recettes.some(r => r.photo.page === p.page)) err({ id: p.page }, 'photo déjà utilisée'); photos.add(p.page)
+}
 for (const r of recettes) if (!r.principal?.length || r.principal.some(p => !r.ingredients.some(i => i.id === p))) err(r, 'aliment principal absent')
-if (process.argv.includes('--photos')) for (const r of [...recettes, ...videos.map(v => ({ id: v.nom, photo: photosVideos[v.id] }))]) for (const u of r.etapes ? [r.photo.petite, r.photo.grande] : [r.photo.petite]) {
+if (process.argv.includes('--photos')) for (const r of [...recettes, ...videos.map(v => ({ id: v.nom, photo: photosVideos[v.id] })), ...pp.photos.map(p => ({ id: p.page, photo: p }))]) for (const u of r.etapes ? [r.photo.petite, r.photo.grande] : [r.photo.petite]) {
   const x = await fetch(u, { method: 'HEAD', headers: { 'User-Agent': 'Kifrigo/1.0 (https://github.com/G9G1/Kifrigo)' } })
   if (x.status === 404 || x.status === 410) err(r, `photo introuvable (${x.status})`); else if (!x.ok) console.warn(`${r.id} : photo non vérifiée (${x.status})`)
-  await new Promise(f => setTimeout(f, 250))
+  await new Promise(f => setTimeout(f, r.etapes ? 250 : 120))
 }
 if (erreurs.length) { console.error(erreurs.join('\n')); console.error(`\n${erreurs.length} erreur(s) dans les recettes.`); process.exit(1) }
-console.log(`${recettes.length} recettes et ${videos.length} vidéos valides.`)
+console.log(`${recettes.length} recettes, ${plats.length} plats composés, ${videos.length} vidéos et ${pp.photos.length} photos valides.`)

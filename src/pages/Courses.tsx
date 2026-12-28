@@ -1,9 +1,11 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { EMOJI_RAYON, PLATS, platParId, lienPlat } from '../lib/donnees'
+import { EMOJI_RAYON, RECETTES, platParId, lienPlat } from '../lib/donnees'
 import { copier, lignes, parRayon, terminer, texteListe, type LigneCourse } from '../lib/courses'
+import { pour } from '../lib/portions'
 import { bascule, modifier, useEtat } from '../lib/etat'
 import { Bouton, Feuille, PastilleVideo, Rond, Visuel, basculerCourse, useAvis } from '../ui/Commun'
+import type { Plat } from '../lib/types'
 import { Icone } from '../ui/Icones'
 import { aller } from '../ui/route'
 
@@ -21,7 +23,7 @@ export function Courses() {
       <section className="mt-6"><ul className="space-y-2.5"><AnimatePresence initial={false}>{e.courses.map(c => { const p = platParId(c.id); return p && <motion.li layout key={c.id} exit={{ opacity: 0, x: -60 }} className="flex items-center gap-3 rounded-[22px] bg-surface p-2 pr-1">
         <button onClick={() => aller(lienPlat(p))} aria-label={`Ouvrir ${p.nom}`} className="relative size-16 shrink-0 overflow-hidden rounded-[16px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></button>
         <span className="min-w-0 flex-1"><span className="block font-titre text-[17px] font-bold leading-[1.08] [font-stretch:84%]">{p.nom}</span>
-          {p.recette ? <span className="mt-1 flex items-center gap-1 text-sm"><button aria-label={`Une personne de moins pour ${p.nom}`} disabled={c.personnes <= 1} onClick={() => modifier(s => ({ courses: s.courses.map(x => x.id === c.id ? { ...x, personnes: x.personnes - 1 } : x) }))} className="grid size-9 place-items-center rounded-full bg-fond disabled:opacity-40"><Icone nom="moins" t={16} /></button><span className="min-w-[84px] text-center">{c.personnes} personne{c.personnes > 1 ? 's' : ''}</span><button aria-label={`Une personne de plus pour ${p.nom}`} disabled={c.personnes >= 12} onClick={() => modifier(s => ({ courses: s.courses.map(x => x.id === c.id ? { ...x, personnes: x.personnes + 1 } : x) }))} className="grid size-9 place-items-center rounded-full bg-fond disabled:opacity-40"><Icone nom="plus" t={16} /></button></span> : <PastilleVideo className="mt-1" />}</span>
+          {pour(p, 1).ingredients.length ? <span className="mt-1 flex items-center gap-1 text-sm"><button aria-label={`Une personne de moins pour ${p.nom}`} disabled={c.personnes <= 1} onClick={() => modifier(s => ({ courses: s.courses.map(x => x.id === c.id ? { ...x, personnes: x.personnes - 1 } : x) }))} className="grid size-9 place-items-center rounded-full bg-fond disabled:opacity-40"><Icone nom="moins" t={16} /></button><span className="min-w-[84px] text-center">{c.personnes} personne{c.personnes > 1 ? 's' : ''}</span><button aria-label={`Une personne de plus pour ${p.nom}`} disabled={c.personnes >= 12} onClick={() => modifier(s => ({ courses: s.courses.map(x => x.id === c.id ? { ...x, personnes: x.personnes + 1 } : x) }))} className="grid size-9 place-items-center rounded-full bg-fond disabled:opacity-40"><Icone nom="plus" t={16} /></button></span> : <PastilleVideo className="mt-1" />}</span>
         <Rond nom="croix" label={`Enlever ${p.nom} des courses`} onClick={() => modifier(s => ({ courses: s.courses.filter(x => x.id !== c.id) }))} /></motion.li> })}</AnimatePresence></ul>
         <Bouton genre="contour" className="mt-2.5 w-full" onClick={() => setChoisir(true)}><Icone nom="plus" t={20} />Ajouter des plats</Bouton></section>
       <div className="sticky top-0 z-20 -mx-[var(--marge)] mt-7 bg-fond px-[var(--marge)] pb-3 pt-[calc(10px+env(safe-area-inset-top))]">
@@ -57,10 +59,10 @@ function Case({ i, coche, barre, note, onClick }: { i: LigneCourse; coche: boole
     {i.id[0] === '+' && <Rond nom="croix" label={`Effacer ${i.nom}`} onClick={() => modifier(s => ({ ajouts: s.ajouts.filter(a => '+' + a !== i.id), pris: s.pris.filter(a => a !== i.id) }))} />}</div></motion.li>
 }
 function ChoixPlats({ fermer }: { fermer: () => void }) {
-  const e = useEtat(), fav = e.aimes.map(platParId).filter(p => !!p).reverse(), autres = PLATS.filter(p => p.recette && !e.aimes.includes(p.id) && !e.refus.includes(p.id))
+  const e = useEtat(), fav = e.aimes.map(platParId).filter(p => !!p).reverse(), autres = RECETTES.map(r => platParId(r.id)!).filter(p => !e.aimes.includes(p.id))
   const n = e.courses.length
-  const rang = (p: typeof PLATS[number]) => { const a = e.courses.some(c => c.id === p.id); return <button key={p.id} aria-pressed={a} onClick={() => basculerCourse(p.id)} className={`flex w-full items-center gap-3 rounded-[20px] p-2 pr-4 text-left transition-colors ${a ? 'bg-jaune text-[#1d1420]' : 'bg-surface'}`}><span className="relative size-14 shrink-0 overflow-hidden rounded-[14px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></span><span className="flex-1 font-semibold">{p.nom}</span><Icone nom={a ? 'coche' : 'plus'} /></button> }
+  const rang = (p: Plat) => { const a = e.courses.some(c => c.id === p.id); return <button key={p.id} aria-pressed={a} onClick={() => basculerCourse(p.id)} className={`flex w-full items-center gap-3 rounded-[20px] p-2 pr-4 text-left transition-colors ${a ? 'bg-jaune text-[#1d1420]' : 'bg-surface'}`}><span className="relative size-14 shrink-0 overflow-hidden rounded-[14px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></span><span className="flex-1 font-semibold">{p.nom}</span><Icone nom={a ? 'coche' : 'plus'} /></button> }
   return <><h3 className="mb-3 text-xl">Vos favoris</h3>{fav.length ? <div className="space-y-2">{fav.map(rang)}</div> : <p className="text-doux">Touche le cœur d’un plat pour le retrouver ici.</p>}
-    <h3 className="mb-3 mt-7 text-xl">Les recettes écrites</h3><div className="space-y-2">{autres.map(rang)}</div>
+    <h3 className="mb-3 mt-7 text-xl">Des classiques</h3><div className="space-y-2">{autres.map(rang)}</div>
     <div className="sticky bottom-0 -mx-5 bg-fond px-5 pt-3"><Bouton className="w-full" onClick={fermer}>{n ? `Faire la liste pour ${n} plat${n > 1 ? 's' : ''}` : 'Fermer'}</Bouton></div></>
 }

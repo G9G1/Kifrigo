@@ -1,0 +1,49 @@
+# id|avec article|total en g pour 4|préparation|eau (min)|four (min)|poêle (min)|façons|accords
+butternut|le butternut|900|Épluche {X}, retire les graines et coupe la chair en dés de 2 cm|18|35|18|velouteG gratin puree roti curry risotto quiche tarte poelee pates lasagnes galettes cake crumble dahl parmentier frites brick couscous gnocchi salade pizza soufflé houmous quesadilla tajine chili|hlcbfn mps
+potimarron|le potimarron|900|Lave {X}, retire les graines et coupe la chair en dés de 2 cm, sans l’éplucher|15|30|16|velouteG gratin puree roti curry risotto quiche tarte poelee pates lasagnes galettes cake crumble dahl parmentier frites couscous gnocchi salade soufflé houmous|hlcbfnmp
+potiron|le potiron|900|Épluche {X}, retire les graines et coupe la chair en dés de 2 cm|15|35|16|velouteG gratin puree roti curry risotto tarte galettes cake crumble parmentier soufflé|hlcbn
+patisson|le pâtisson|800|Épluche {X}, retire les graines et coupe la chair en dés de 2 cm|15|35|16|velouteG gratin roti poelee curry|hl
+courge-spaghetti|la courge spaghetti|1200|Coupe {X} en deux et retire les graines|30|45|16|gratinC|h
+carotte|les carottes|800|Épluche {X} et coupe-les en fines rondelles|15|30|15|velouteG gratin puree roti curry poelee galettes cake dahl houmous tarte couscous tajine salade_r soufflé frites|clhn
+courgette|les courgettes|800|Lave {X} et coupe-les en rondelles fines, sans les éplucher|8|25|12|velouteG gratin roti curry risotto quiche tarte poelee omelette pates lasagnes galettes wok rizsaute farci cake crumble frites pizza brick couscous tempura flan croque wrap clafoutis quesadilla chakchouka|hflspwmbj
+aubergine|les aubergines|800|Lave {X} et coupe-les en dés de 2 cm|10|35|18|gratin roti curry pates lasagnes farci pizza wok couscous tempura crumble caviar chili tajine moussaka parmi chakchouka|fhm
+brocoli|le brocoli|700|Lave {X} et détache-le en petits bouquets|8|20|10|velouteG gratin puree roti curry risotto quiche poelee omelette pates galettes wok rizsaute cake flan salade tempura soufflé crumble pizza|blspmhwn
+chou-fleur|le chou-fleur|900|Lave {X} et détache-le en petits bouquets|12|30|15|velouteG gratin puree roti curry quiche galettes couscous tempura soufflé dahl steak_l tajine cake|mlcbjs
+chou-romanesco|le chou romanesco|800|Lave {X} et détache-le en petits bouquets|10|25|12|velouteG gratin roti pates curry poelee|mb
+epinards|les épinards|700|Lave {X} et essore-les bien|4|10|6|velouteG gratin curry risotto quiche tarte omelette pates lasagnes cake brick dahl soufflé croque quesadilla pizza chakchouka flan|hfspblwn
+blettes|les blettes|900|Lave {X}, puis coupe les côtes et le vert en lanières|10|20|12|gratin quiche tarte poelee risotto velouteG cake|hlm
+poireaux|les poireaux|800|Lave bien {X} et coupe-les en fines rondelles|12|25|15|velouteG gratin quiche tarte risotto poelee omelette pates cake brick crumble flan parmentier|hlspbmj
+champignon|les champignons|600|Nettoie {X} et coupe-les en lamelles|10|20|10|velouteG gratin risotto quiche tarte poelee omelette pates lasagnes wok rizsaute pizza croque farci brick stroganoff crumble curry tempura|lphbmjwn
+pleurotes|les pleurotes|600|Nettoie {X} et déchire-les en lanières|10|20|10|risotto poelee omelette pates wok tarte tempura|lb
+cepes|les cèpes|500|Brosse {X} et coupe-les en lamelles|10|20|12|risotto poelee omelette pates tarte velouteG|m
+poivron|les poivrons|800|Lave {X}, retire les graines et coupe-les en lanières|10|30|15|roti curry risotto quiche poelee pates farci pizza wok rizsaute couscous cake velouteG tarte omelette fajitas houmous chakchouka|fohpw
+tomate|les tomates|900|Lave {X} et coupe-les en tranches|15|25|10|tarte quiche farci crumble gratin velouteG pizza croque omelette cake clafoutis salade_c|hfm
+pomme-de-terre|les pommes de terre|1000|Épluche {X} et coupe-les en rondelles fines|15|40|20|gratin puree roti poelee frites galettes salade curry velouteG omelette soufflé dahl croquettes tajine|lbrmhjs
+patates-douces|les patates douces|900|Épluche {X} et coupe-les en dés de 2 cm|15|30|16|velouteG gratin puree roti curry frites galettes dahl parmentier couscous houmous chili tajine gnocchi salade quesadilla crumble|hclf
+panais|le panais|800|Épluche {X} et coupe-le en petits morceaux|15|30|16|velouteG puree roti gratin frites galettes curry poelee|clb
+navets|les navets|800|Épluche {X} et coupe-les en quartiers|18|35|18|velouteG puree roti gratin poelee couscous|l
+rutabaga|le rutabaga|800|Épluche {X} et coupe-le en petits morceaux|22|40|20|puree velouteG roti gratin|l
+celeri-rave|le céleri-rave|800|Épluche {X} et coupe-le en petits morceaux|18|35|18|velouteG puree gratin roti steak_l parmentier frites|bmln
+topinambours|les topinambours|800|Épluche {X} et coupe-les en morceaux|18|35|18|velouteG puree roti gratin poelee|ln
+betterave|les betteraves|600|Épluche {X} et coupe-les en petits dés|35|40|20|velouteG houmous salade risotto roti galettes|hfn
+fenouil|le fenouil|800|Lave {X} et coupe-le en fines lamelles|15|35|18|velouteG gratin roti poelee risotto tarte|smh
+asperges|les asperges|800|Casse le bout dur, lave {X} et coupe-les en tronçons|8|20|10|velouteG risotto quiche tarte omelette pates gratin roti poelee salade|sjmhwl
+haricots-verts|les haricots verts|700|Équeute et lave {X}|12|25|12|poelee salade curry wok gratin tempura|flnp
+petits-pois|les petits pois|600|Rince {X}, frais ou surgelés|8|15|8|velouteG risotto puree quiche omelette pates rizsaute curry|hjlsw
+feves|les fèves|600|Rince {X}, épluchées, fraîches ou surgelées|8|15|8|velouteG risotto salade pates houmous poelee|hf
+pois-gourmands|les pois gourmands|500|Lave et équeute {X}|5|12|6|wok rizsaute poelee curry|pw
+chou-vert|le chou vert|800|Lave {X} et coupe-le en fines lanières|15|25|18|poelee gratin velouteG braise|l
+chou-blanc|le chou blanc|800|Retire le trognon et coupe {X} en fines lanières|15|25|16|poelee wok salade_r braise galettes|lp
+chou-rouge|le chou rouge|800|Retire le trognon et coupe {X} en fines lanières|20|30|20|salade_r braise poelee|n
+chou-chinois|le chou chinois|700|Lave {X} et coupe-le en lanières|6|15|8|wok rizsaute salade_r curry|pw
+pak-choi|le pak choï|700|Lave {X} et coupe-le en morceaux|5|12|6|wok rizsaute|pw
+chou-kale|le chou kale|500|Lave {X}, retire les côtes dures et déchire les feuilles|8|15|10|poelee pates curry dahl velouteG risotto|lf
+choux-de-bruxelles|les choux de Bruxelles|700|Lave {X}, retire les premières feuilles et coupe-les en deux|12|25|15|poelee gratin roti pates|lbnm
+endives|les endives|900|Lave {X} et coupe-les en lanières|15|30|15|gratin tarte poelee velouteG braise|jbmh
+artichauts|les cœurs d’artichaut|500|Coupe {X} en quartiers|15|25|12|risotto pates tarte poelee pizza salade gratin|fhj
+mais|le maïs|500|Égrène {X}|8|15|8|velouteG galettes salade quesadilla cake poelee|fpc
+oignon|les oignons|800|Épluche {X} et émince-les finement|20|30|25|tarte quiche velouteG cake|hlm
+salsifis|les salsifis|700|Rince {X}, épluchés, frais ou surgelés|25|35|15|gratin poelee|l
+avocats|les avocats|400|Ouvre {X}, retire le noyau et coupe la chair en dés|1|1|1|toast saladeA wrapA|
+concombre|le concombre|600|Lave {X} et coupe-le en fines rondelles|1|1|1|saladeA gaspacho|
+chataignes|les châtaignes cuites|400|Émiette grossièrement {X}|10|15|10|velouteG poelee risotto cake|lb

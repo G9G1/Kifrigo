@@ -10,8 +10,7 @@ import { Icone } from './Icones'
 
 export function Photo({ r, taille = 'petite', className = '', charge = 'lazy', style }: { r: Recette | Plat; taille?: 'petite' | 'grande' | 'immense'; className?: string; charge?: 'lazy' | 'eager'; style?: CSSProperties }) {
   const [ko, setKo] = useState(false)
-  if (ko && !('photo' in r && r.photo && 'etapes' in r)) return <Affiche p={r as Plat} className={className} style={style} />
-  if (ko) return <div className={`grid place-items-center text-6xl ${className}`} style={{ background: r.teinte, ...style }} role="img" aria-label={r.nom}>{INGREDIENTS[r.principal[0]].emoji}</div>
+  if (ko || !r.photo) return <Affiche p={r as Plat} className={className} style={style} />
   return <img src={r.photo[taille]} alt={r.nom} crossOrigin="anonymous" loading={charge} decoding="async" draggable={false} onError={() => setKo(true)} className={`object-cover ${className}`} style={{ background: r.teinte, ...style }} />
 }
 // Places des aliments sur l'affiche : le principal au centre, les autres autour, coupés par le bord.
