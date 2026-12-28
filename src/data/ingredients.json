@@ -564,7 +564,7 @@
 "potiron": {
 "nom": "potiron",
 "pluriel": "potiron",
-"emoji": "🎃",
+"emoji": "#potiron",
 "rayon": "Légumes",
 "allergenes": [],
 "synonymes": [
@@ -574,7 +574,7 @@
 "potimarron": {
 "nom": "potimarron",
 "pluriel": "potimarron",
-"emoji": "🎃",
+"emoji": "#potimarron",
 "rayon": "Légumes",
 "allergenes": [],
 "synonymes": []
@@ -582,7 +582,7 @@
 "butternut": {
 "nom": "butternut",
 "pluriel": "butternut",
-"emoji": "🎃",
+"emoji": "#butternut",
 "rayon": "Légumes",
 "allergenes": [],
 "synonymes": [
@@ -592,7 +592,7 @@
 "courge-spaghetti": {
 "nom": "courge spaghetti",
 "pluriel": "courge spaghetti",
-"emoji": "🎃",
+"emoji": "#spaghetti",
 "rayon": "Légumes",
 "allergenes": [],
 "synonymes": []
@@ -600,7 +600,7 @@
 "patisson": {
 "nom": "pâtisson",
 "pluriel": "pâtisson",
-"emoji": "🎃",
+"emoji": "#patisson",
 "rayon": "Légumes",
 "allergenes": [],
 "synonymes": []
@@ -5166,7 +5166,7 @@
 "graines-de-courge": {
 "nom": "graines de courge",
 "pluriel": "graines de courge",
-"emoji": "🎃",
+"emoji": "🌱",
 "rayon": "Noix et graines",
 "allergenes": [],
 "synonymes": []

@@ -9,6 +9,7 @@ import type { Unite } from '../lib/types'
 import { Aliment, Bouton, Chercher, Feuille, Puce, Roule, noms } from '../ui/Commun'
 import { Icone } from '../ui/Icones'
 import { aller } from '../ui/route'
+import { Emo } from '../ui/Emo'
 
 const joursAvant = (d: string) => Math.ceil((new Date(d + 'T23:59:59').getTime() - Date.now()) / 864e5) - 1
 export const textePeremption = (d: string) => { const j = joursAvant(d); return j < 0 ? 'dépassé' : j === 0 ? 'aujourd’hui' : j === 1 ? 'demain' : `${j} jours` }
@@ -30,7 +31,7 @@ export function Cuisine() {
         {nb > 0 && !q && <motion.section key="chez" initial={{ height: 0, opacity: 0 }} animate={{ height: 'auto', opacity: 1 }} exit={{ height: 0, opacity: 0 }} className="overflow-hidden"><div className="pb-6">
           <h2 className="text-2xl">Chez vous <span className="chiffre text-tomate" aria-live="polite">{nb}</span></h2><p className="mb-3 mt-1 text-sm text-doux">Touche un aliment pour noter une quantité ou une date limite.</p>
           <div className="flex flex-wrap gap-2"><AnimatePresence mode="popLayout">{Object.entries(e.stock).sort((a, b) => (a[1].date ?? '9') < (b[1].date ?? '9') ? -1 : 1).map(([id, s]) => { const presse = s.date && joursAvant(s.date) <= 3; return (
-            <motion.button layout key={id} initial={{ scale: .4, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: .4, opacity: 0 }} transition={{ type: 'spring', stiffness: 460, damping: 26 }} onClick={() => setDetail(id)} className={`inline-flex min-h-11 items-center gap-2 rounded-full px-3.5 text-left text-[15px] font-medium ${presse ? 'bg-alerte-clair text-alerte' : 'bg-surface'}`}><span aria-hidden="true" className="text-xl">{INGREDIENTS[id].emoji}</span>{court(id)}{s.q !== undefined && <span className="opacity-75">{quantite(s.q, s.u!)}</span>}{s.date && <span className="font-bold">{textePeremption(s.date)}</span>}</motion.button>) })}</AnimatePresence></div>
+            <motion.button layout key={id} initial={{ scale: .4, opacity: 0 }} animate={{ scale: 1, opacity: 1 }} exit={{ scale: .4, opacity: 0 }} transition={{ type: 'spring', stiffness: 460, damping: 26 }} onClick={() => setDetail(id)} className={`inline-flex min-h-11 items-center gap-2 rounded-full px-3.5 text-left text-[15px] font-medium ${presse ? 'bg-alerte-clair text-alerte' : 'bg-surface'}`}><span aria-hidden="true" className="text-xl"><Emo c={INGREDIENTS[id].emoji} /></span>{court(id)}{s.q !== undefined && <span className="opacity-75">{quantite(s.q, s.u!)}</span>}{s.date && <span className="font-bold">{textePeremption(s.date)}</span>}</motion.button>) })}</AnimatePresence></div>
         </div></motion.section>}</AnimatePresence>
       </div>
       <div className="sticky top-0 z-20 bg-fond pb-3 pt-[calc(10px+env(safe-area-inset-top))]">
@@ -53,7 +54,7 @@ const IDEES_BASIQUES = ['sel', 'poivre', 'sucre', 'farine', 'huile-olive', 'huil
 function Basiques() {
   const e = useEtat(), [q, setQ] = useState(''), n = normaliser(q)
   const l = n ? Object.keys(INGREDIENTS).filter(id => [court(id), ...INGREDIENTS[id].synonymes].some(m => normaliser(m).includes(n))).slice(0, 40) : [...new Set([...e.basiques, ...IDEES_BASIQUES.filter(i => INGREDIENTS[i])])]
-  return <><p className="mb-4 text-doux">Choisis ce qu’il y a toujours chez vous.</p><div className="mb-4 flex"><Chercher valeur={q} changer={setQ} texte="Chercher un autre aliment" /></div><div className="flex flex-wrap gap-2">{l.map(id => <Puce key={id} actif={e.basiques.includes(id)} onClick={() => modifier(s => ({ basiques: bascule(s.basiques, id) }))}><span aria-hidden="true">{INGREDIENTS[id].emoji}</span>{court(id)}</Puce>)}</div></>
+  return <><p className="mb-4 text-doux">Choisis ce qu’il y a toujours chez vous.</p><div className="mb-4 flex"><Chercher valeur={q} changer={setQ} texte="Chercher un autre aliment" /></div><div className="flex flex-wrap gap-2">{l.map(id => <Puce key={id} actif={e.basiques.includes(id)} onClick={() => modifier(s => ({ basiques: bascule(s.basiques, id) }))}><span aria-hidden="true"><Emo c={INGREDIENTS[id].emoji} /></span>{court(id)}</Puce>)}</div></>
 }
 const champ = 'h-12 w-full rounded-xl border-2 border-trait bg-surface px-3 text-base'
 function Detail({ id, fermer }: { id: string; fermer: () => void }) {
@@ -72,7 +73,7 @@ function Liste({ fermer }: { fermer: () => void }) {
   const ok = lus.filter(d => d.id), non = lus.filter(d => !d.id), n = ok.filter(d => d.garde).length
   return <>
     <p className="mb-3 text-doux">Décoche ce qui est faux. Rien n’est ajouté avant ta validation.</p>
-    <ul className="space-y-2">{ok.map((d, k) => <li key={k}><label className="flex min-h-12 items-center gap-3 rounded-xl bg-surface px-3"><input type="checkbox" checked={d.garde} onChange={() => setLus(lus.map(x => x === d ? { ...x, garde: !x.garde } : x))} className="size-6 accent-[#db2b17]" /><span aria-hidden="true">{INGREDIENTS[d.id!].emoji}</span><span className="flex-1 font-semibold">{court(d.id!)}{d.q ? ` : ${quantite(d.q, d.u!)}` : ''}{d.incertain && <span className="block text-sm font-medium text-alerte">Pas sûr, lu dans « {d.brut} »</span>}</span></label></li>)}</ul>
+    <ul className="space-y-2">{ok.map((d, k) => <li key={k}><label className="flex min-h-12 items-center gap-3 rounded-xl bg-surface px-3"><input type="checkbox" checked={d.garde} onChange={() => setLus(lus.map(x => x === d ? { ...x, garde: !x.garde } : x))} className="size-6 accent-[#db2b17]" /><span aria-hidden="true"><Emo c={INGREDIENTS[d.id!].emoji} /></span><span className="flex-1 font-semibold">{court(d.id!)}{d.q ? ` : ${quantite(d.q, d.u!)}` : ''}{d.incertain && <span className="block text-sm font-medium text-alerte">Pas sûr, lu dans « {d.brut} »</span>}</span></label></li>)}</ul>
     {non.length > 0 && <p className="mt-3 text-sm text-doux">Pas reconnu : {non.map(d => d.brut).join(', ')}.</p>}
     <div className="mt-4 flex gap-3"><Bouton genre="contour" onClick={() => setLus(undefined)}>Corriger</Bouton><Bouton className="flex-1" disabled={!n} onClick={() => { modifier(e => { const s = { ...e.stock }; for (const d of ok) if (d.garde) s[d.id!] = { ...s[d.id!], ...(d.q ? { q: d.q, u: d.u } : {}) }; return { stock: s } }); fermer() }}>Ajouter {n || ''} ingrédient{n > 1 ? 's' : ''}</Bouton></div>
   </>

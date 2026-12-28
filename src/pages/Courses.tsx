@@ -9,6 +9,7 @@ import { Bouton, Feuille, PastilleVideo, Rond, Visuel, basculerCourse, useAvis }
 import type { Plat } from '../lib/types'
 import { Icone } from '../ui/Icones'
 import { aller } from '../ui/route'
+import { Emo } from '../ui/Emo'
 
 let ongletGarde: 'maison' | 'magasin' = 'maison'
 export function Courses() {
@@ -55,7 +56,7 @@ function Case({ i, coche, barre, note, onClick }: { i: LigneCourse; coche: boole
   return <motion.li layout initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, x: 50 }} transition={{ duration: .22 }}><div className="flex items-center">
     <button role="checkbox" aria-checked={coche} onClick={onClick} data-course={i.id} className="flex min-h-16 min-w-0 flex-1 items-center gap-3 py-2 text-left">
       <span className={`grid size-8 shrink-0 place-items-center rounded-[10px] border-[2.5px] transition-colors ${coche ? 'border-basilic bg-basilic text-fond' : 'border-doux'}`}>{coche && <motion.span initial={{ scale: 0 }} animate={{ scale: 1 }} transition={{ type: 'spring', stiffness: 600, damping: 18 }}><Icone nom="coche" t={22} /></motion.span>}</span>
-      <span aria-hidden="true" className="w-9 text-center text-[28px] leading-none">{i.emoji}</span>
+      <span aria-hidden="true" className="w-9 text-center text-[28px] leading-none"><Emo c={i.emoji} /></span>
       <span className={`min-w-0 flex-1 ${barre ? 'text-doux line-through' : ''}`}><span className="text-lg font-semibold">{i.nom}</span>{i.texte && <span className="ml-2 text-doux">{i.texte}</span>}{i.pour.length > 1 && !barre && <span className="block truncate text-sm text-doux">pour {i.pour.length} plats</span>}</span>
       {note && <span className="text-sm font-semibold text-basilic">{note}</span>}</button>
     {i.id[0] === '+' && <Rond nom="croix" label={`Effacer ${i.nom}`} onClick={() => modifier(s => ({ ajouts: s.ajouts.filter(a => '+' + a !== i.id), pris: s.pris.filter(a => a !== i.id) }))} />}</div></motion.li>

@@ -7,6 +7,7 @@ import { duree } from '../lib/quantites'
 import type { Plat, Recette } from '../lib/types'
 import { aller } from './route'
 import { Icone } from './Icones'
+import { Emo } from './Emo'
 
 export function Photo({ r, taille = 'petite', className = '', charge = 'lazy', style }: { r: Recette | Plat; taille?: 'petite' | 'grande' | 'immense' | 'ecran'; className?: string; charge?: 'lazy' | 'eager'; style?: CSSProperties }) {
   const [ko, setKo] = useState(false)
@@ -23,7 +24,7 @@ export function Affiche({ p, className = '', style }: { p: Plat; className?: str
   const vus = new Set<string>()
   const emojis = [...p.principal, ...p.ingredients.map(i => i.id).filter(i => !FADES.has(i))].map((i, k) => RONDS.test(INGREDIENTS[i].emoji) ? k ? '' : '🍲' : INGREDIENTS[i].emoji).filter(e => e && !vus.has(e) && vus.add(e)).slice(0, 5)
   return <div role="img" aria-label={p.nom} className={`relative overflow-hidden [container-type:size] ${className}`} style={{ background: `radial-gradient(circle at 50% 42%, color-mix(in oklab, ${p.teinte}, #ffb020 38%), ${p.teinte} 72%)`, ...style }}>
-    {emojis.map((x, i) => <span key={x} aria-hidden="true" className="absolute -translate-x-1/2 -translate-y-1/2 leading-none" style={{ left: PLACES[i].l + '%', top: PLACES[i].t + '%', fontSize: `min(${PLACES[i].s}cqw, ${PLACES[i].s}cqh)` }}><span className="flotte block" style={{ animationDelay: `${-i * 1.7}s` }}>{x}</span></span>)}
+    {emojis.map((x, i) => <span key={x} aria-hidden="true" className="absolute -translate-x-1/2 -translate-y-1/2 leading-none" style={{ left: PLACES[i].l + '%', top: PLACES[i].t + '%', fontSize: `min(${PLACES[i].s}cqw, ${PLACES[i].s}cqh)` }}><span className="flotte block" style={{ animationDelay: `${-i * 1.7}s` }}><Emo c={x} /></span></span>)}
   </div>
 }
 export const Visuel = ({ p, taille, ...o }: { p: Plat; taille?: 'petite' | 'grande' | 'immense' | 'ecran'; className?: string; charge?: 'lazy' | 'eager'; style?: CSSProperties }) => <Photo r={p} taille={taille} {...o} />
@@ -78,7 +79,7 @@ export function Puce({ actif, onClick, children, danger, className = '' }: { act
 export function Aliment({ id, emoji, nom, actif, onClick, detail }: { id: string; emoji: string; nom: string; actif: boolean; onClick: () => void; detail?: string }) {
   return (
     <button data-aliment={id} aria-pressed={actif} onClick={onClick} className={`relative flex min-h-[104px] flex-col items-center justify-center gap-1.5 rounded-[20px] px-1.5 py-2.5 text-center transition-colors duration-200 ${actif ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}>
-      <motion.span className="text-[36px] leading-none" aria-hidden="true" initial={false} animate={actif ? { scale: [1, 1.45, 1.15], rotate: [0, -16, -6] } : { scale: 1, rotate: 0 }} transition={{ duration: .38 }}>{emoji}</motion.span>
+      <motion.span className="text-[36px] leading-none" aria-hidden="true" initial={false} animate={actif ? { scale: [1, 1.45, 1.15], rotate: [0, -16, -6] } : { scale: 1, rotate: 0 }} transition={{ duration: .38 }}><Emo c={emoji} /></motion.span>
       <span className="block text-[13px] font-semibold leading-tight first-letter:uppercase">{nom}</span>
       {detail && <span className="text-xs leading-none opacity-80">{detail}</span>}
     </button>

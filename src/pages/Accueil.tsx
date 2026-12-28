@@ -14,6 +14,7 @@ import { Scene } from '../ui/Scene'
 import { Icone } from '../ui/Icones'
 import { aller, mouvementActif } from '../ui/route'
 import { textePeremption } from './Cuisine'
+import { Emo } from '../ui/Emo'
 
 const PAUSE_ENTRE = 7000
 const heure = new Date().getHours()
@@ -46,7 +47,7 @@ export function Accueil() {
       <section className="px-[var(--marge)]">
         <button onClick={() => aller('/cuisine')} className="flex w-full items-center gap-4 rounded-[28px] bg-heros p-5 text-left text-white transition-transform active:scale-[.98] min-[900px]:p-8">
           <span className="min-w-0 flex-1"><span className="block font-titre text-[28px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-5xl">{stocke ? 'Il reste quoi chez vous ?' : 'Dis-moi ce que tu as'}</span><span className="mt-2 block">{stocke ? `${Object.keys(e.stock).length} aliments notés. Touche pour les mettre à jour.` : 'Touche tes aliments, je te montre ce que vous pouvez cuisiner tout de suite.'}</span></span>
-          <span className="flex shrink-0 text-[34px] leading-none min-[900px]:text-6xl" aria-hidden="true">{(stocke ? Object.keys(e.stock).slice(0, 3).map(i => INGREDIENTS[i].emoji) : ['🥚', '🥔', '🧀']).map((x, i) => <span key={i} className="flotte -ml-2" style={{ animationDelay: `${-i * 1.4}s` }}>{x}</span>)}</span>
+          <span className="flex shrink-0 text-[34px] leading-none min-[900px]:text-6xl" aria-hidden="true">{(stocke ? Object.keys(e.stock).slice(0, 3).map(i => INGREDIENTS[i].emoji) : ['🥚', '🥔', '🧀']).map((x, i) => <span key={i} className="flotte -ml-2" style={{ animationDelay: `${-i * 1.4}s` }}><Emo c={x} /></span>)}</span>
         </button>
         <div className="mt-3 grid grid-cols-2 gap-3">{([['de', 'Surprends-moi', 'Un plat au hasard, pour vous', surprise], ['semaine', 'La semaine', soirs ? `${soirs} dîner${soirs > 1 ? 's' : ''} prévu${soirs > 1 ? 's' : ''}` : '7 dîners, une seule liste', () => aller('/semaine')]] as [string, string, string, () => void][]).map(([i, t, d, f]) => <button key={t} onClick={f} className="group flex flex-col items-start gap-3 rounded-[28px] bg-surface p-4 text-left transition-transform active:scale-[.97] min-[900px]:flex-row min-[900px]:items-center min-[900px]:p-6"><span className="grid size-13 place-items-center rounded-full bg-menthe text-[#12211b] transition-transform duration-300 group-hover:rotate-12"><Icone nom={i} t={26} /></span><span><span className="block font-titre text-[21px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-3xl">{t}</span><span className="mt-1.5 block text-sm text-doux">{d}</span></span></button>)}</div>
       </section>

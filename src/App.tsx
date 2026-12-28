@@ -2,7 +2,8 @@ import { useEffect, useLayoutEffect } from 'react'
 import { MotionConfig, motion } from 'motion/react'
 import { RECETTES, platParId, recetteParId } from './lib/donnees'
 import { modifier, useEtat } from './lib/etat'
-import { demarrerSurveillance } from './lib/minuteurs'
+import { demarrerSurveillance, useMinuteurs } from './lib/minuteurs'
+import { useEcranAllume } from './lib/alarme'
 import { Avis } from './ui/Commun'
 import { Icone } from './ui/Icones'
 import { BarreMinuteurs } from './ui/Minuteurs'
@@ -22,6 +23,7 @@ export function App() {
   const route = useRoute(), etat = useEtat()
   const [, page, id, n] = route.split('/')
   useEffect(() => demarrerSurveillance(), [])
+  useEcranAllume(useMinuteurs().some(m => m.fin !== undefined || m.sonne))
   useEffect(() => { const d = document.documentElement; if (etat.theme === 'auto') delete d.dataset.theme; else d.dataset.theme = etat.theme; if (etat.mouvement) delete d.dataset.calme; else d.dataset.calme = '' }, [etat.theme, etat.mouvement])
   useLayoutEffect(() => { if (page !== 'cuisiner') scrollTo(0, enArriere ? positionDe(route) : 0) }, [page, id])
   // Une fois l'app installée, garde les petites photos pour la cuisine hors connexion.

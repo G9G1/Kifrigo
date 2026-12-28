@@ -1,10 +1,11 @@
 import { useId, type CSSProperties, type ReactNode } from 'react'
 import { INGREDIENTS } from '../lib/donnees'
 import type { Vignette } from '../lib/types'
+import { EmoSvg } from './Emo'
 
 const K = '#12211b', CHOCO = '#6b3a1f', CREME = '#fff1c9', JAUNE = '#ffa91f', EAU = '#7cc8ee', ROUGE = '#db2b17', PATE = '#efc98a'
 const d = (s: number): CSSProperties => ({ animationDelay: `${s}s` })
-const Em = ({ c, x, y, t = 30, className, delai = 0 }: { c: string; x: number; y: number; t?: number; className?: string; delai?: number }) => <g className={className} style={d(delai)}><text x={x} y={y} fontSize={t} textAnchor="middle" dominantBaseline="central" stroke="none" fill={K}>{c}</text></g>
+const Em = ({ c, x, y, t = 30, className, delai = 0 }: { c: string; x: number; y: number; t?: number; className?: string; delai?: number }) => <g className={className} style={d(delai)}>{c[0] === '#' ? <EmoSvg c={c} x={x} y={y} t={t} /> : <text x={x} y={y} fontSize={t} textAnchor="middle" dominantBaseline="central" stroke="none" fill={K}>{c}</text>}</g>
 /** Aliments qui tombent l'un après l'autre dans un récipient. */
 const Chute = ({ e, y = 74 }: { e: string[]; y?: number }) => <>{e.slice(0, 4).map((c, i, l) => <Em key={i} c={c} x={100 + (i - (l.length - 1) / 2) * (l.length > 3 ? 23 : 29)} y={y} t={l.length > 3 ? 27 : 33} className="s s-tombe" delai={i * .28} />)}</>
 const Bol = ({ dans = CREME, children, avant }: { dans?: string; children?: ReactNode; avant?: ReactNode }) => <><ellipse cx="100" cy="80" rx="58" ry="13" fill="#fff" /><ellipse cx="100" cy="83" rx="49" ry="9" fill={dans} stroke="none" />{children}<path d="M42 80a58 13 0 0 0 116 0c0 34-22 52-58 52S42 114 42 80z" fill="#fff" />{avant}</>

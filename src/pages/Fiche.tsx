@@ -12,6 +12,7 @@ import { Explication, Phrase } from '../ui/Technique'
 import type { Technique } from '../lib/techniques'
 import { Icone } from '../ui/Icones'
 import { aller, mouvementActif, retour } from '../ui/route'
+import { Emo } from '../ui/Emo'
 
 export const nomEquip = (id: string) => EQUIPEMENTS.find(x => x.id === id)!.nom.toLowerCase()
 const Etiquette = ({ a }: { a: boolean }) => <span className={`flex shrink-0 items-center gap-1 whitespace-nowrap text-sm font-semibold ${a ? 'text-basilic' : 'text-alerte'}`}>{a && <Icone nom="coche" t={16} />}{a ? 'j’ai' : 'il manque'}</span>
@@ -31,7 +32,7 @@ export function Fiche({ r }: { r: Recette }) {
           <h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2>
           <div className="mt-4"><Compteur n={e.personnes} changer={n => modifier(() => ({ personnes: n }))} unite="personne" /></div>
           <div className="mt-5"><Actions p={p} /></div>
-          <ul className="mt-4 divide-y divide-trait">{c.ingredients.map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none">{INGREDIENTS[i.id].emoji}</span><span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}</span><Etiquette a={!m.includes(i.id)} /></li>)}</ul>
+          <ul className="mt-4 divide-y divide-trait">{c.ingredients.map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none"><Emo c={INGREDIENTS[i.id].emoji} /></span><span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}</span><Etiquette a={!m.includes(i.id)} /></li>)}</ul>
           {c.moule && <p className="mt-5"><strong>Moule :</strong> {c.moule}.</p>}
           {c.notes.map(n => <p key={n} className="mt-2 text-doux">{n}</p>)}
           <p className="mt-5"><strong>Allergènes :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : 'aucun parmi les 14 principaux'}. <span className="text-doux">Vérifie les étiquettes.</span></p>
@@ -102,7 +103,7 @@ export function PageVideo({ p }: { p: Plat }) {
       {!autorisee(p, e) && <p className="mt-6 rounded-[20px] bg-alerte-clair p-4 font-semibold text-alerte">Attention : cette recette ne respecte pas tes réglages (allergie, aliment exclu ou équipement).</p>}
       <section className="pt-9"><h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2>{c.ingredients.length > 0 && <div className="mt-4"><Compteur n={e.personnes} changer={n => modifier(() => ({ personnes: n }))} unite="personne" /></div>}
         {c.notes.map(n => <p key={n} className="mt-3 max-w-prose text-doux">{n}</p>)}<div className="mt-5"><Actions p={p} /></div>
-        <ul className="mt-4 grid gap-x-12 min-[700px]:grid-cols-2">{[...c.ingredients, ...c.libres.map(id => ({ id, q: 0, u: 'g' as const }))].map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 border-b border-trait py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none">{INGREDIENTS[i.id].emoji}</span>{i.q ? <span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}</span> : <span className="flex-1 text-[17px]"><span className="inline-block first-letter:uppercase">{court(i.id)}</span> <span className="text-sm text-doux">{libre}</span></span>}<Etiquette a={!m.includes(i.id)} /></li>)}</ul>
+        <ul className="mt-4 grid gap-x-12 min-[700px]:grid-cols-2">{[...c.ingredients, ...c.libres.map(id => ({ id, q: 0, u: 'g' as const }))].map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 border-b border-trait py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none"><Emo c={INGREDIENTS[i.id].emoji} /></span>{i.q ? <span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}</span> : <span className="flex-1 text-[17px]"><span className="inline-block first-letter:uppercase">{court(i.id)}</span> <span className="text-sm text-doux">{libre}</span></span>}<Etiquette a={!m.includes(i.id)} /></li>)}</ul>
         <p className="mt-6 max-w-prose rounded-[20px] bg-surface p-5"><strong>Allergènes repérés :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : 'aucun'}. Cette liste vient de la description de la vidéo et peut être incomplète. En cas d’allergie, vérifie chaque ingrédient avant de cuisiner.</p></section>
       <CarnetPlat id={p.id} />
       <MemeEsprit p={p} />

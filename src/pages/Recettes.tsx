@@ -9,6 +9,7 @@ import type { Plat, TypeRecette } from '../lib/types'
 import { Aliment, Bouton, Carte, Chercher, Feuille, Puce, noms } from '../ui/Commun'
 import { Icone } from '../ui/Icones'
 import { aller, remplacer, useRoute } from '../ui/route'
+import { Emo } from '../ui/Emo'
 
 interface Envie { type?: TypeRecette; autour?: string; avec: string[]; texte: string; facon?: string; rapide?: boolean; vege?: boolean; porc?: boolean; montre: number }
 const VIDE: Envie = { avec: [], texte: '', montre: 24 }
@@ -45,12 +46,12 @@ export function Recettes() {
   const recherche = encodeURIComponent(['recette', facon?.toLowerCase() ?? '', v.texte, v.type && v.type !== 'plat' ? TYPE_MOT[v.type] : '', ...voulus.map(seul)].filter(Boolean).join(' '))
   return <>
     <header className="bg-heros pb-6 pt-[calc(26px+env(safe-area-inset-top))] text-white min-[900px]:pb-10 min-[900px]:pt-14"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
-      <h1 className="max-w-[20ch] !leading-[1.28] text-[clamp(36px,9.6vw,68px)]">Je veux <button onClick={() => setChoix('type')} className={`${mot} bg-white text-[#12211b]`}><Mot>{v.type ? UN[v.type] : 'quelque chose'}</Mot></button> autour de <button onClick={() => setChoix('autour')} className={`${mot} ${v.autour ? 'bg-menthe text-[#12211b]' : 'bg-white text-[#12211b]'}`}><Mot>{v.autour ? `${emoji(v.autour)} ${seul(v.autour)}` : '… choisis'}</Mot></button>
-        {v.avec.map(id => <span key={id}> + <button onClick={() => poser({ avec: v.avec.filter(x => x !== id) })} aria-label={`Retirer ${court(id)}`} className={`${mot} bg-white text-[#12211b]`}><Mot>{`${emoji(id)} ${seul(id)}`}</Mot><Icone nom="croix" t={18} className="self-center" /></button></span>)}{' '}
+      <h1 className="max-w-[20ch] !leading-[1.28] text-[clamp(36px,9.6vw,68px)]">Je veux <button onClick={() => setChoix('type')} className={`${mot} bg-white text-[#12211b]`}><Mot>{v.type ? UN[v.type] : 'quelque chose'}</Mot></button> autour de <button onClick={() => setChoix('autour')} className={`${mot} ${v.autour ? 'bg-menthe text-[#12211b]' : 'bg-white text-[#12211b]'}`}><Mot dessin={v.autour ? emoji(v.autour) : undefined}>{v.autour ? seul(v.autour) : '… choisis'}</Mot></button>
+        {v.avec.map(id => <span key={id}> + <button onClick={() => poser({ avec: v.avec.filter(x => x !== id) })} aria-label={`Retirer ${court(id)}`} className={`${mot} bg-white text-[#12211b]`}><Mot dessin={emoji(id)}>{seul(id)}</Mot><Icone nom="croix" t={18} className="self-center" /></button></span>)}{' '}
         <button onClick={() => setChoix('avec')} aria-label="Ajouter un aliment" className="inline-grid size-[1.15em] place-items-center rounded-full bg-tomate align-middle text-white transition-transform active:scale-90"><Icone nom="plus" /></button></h1>
     </div>
       <div className="mx-auto mt-6 max-w-[1500px] px-[var(--marge)] [&_label]:h-15 [&_label]:bg-white [&_label]:text-[#12211b] [&_input]:text-lg [&_input]:placeholder:text-[#12211b]/70"><div className="flex max-w-3xl"><Chercher valeur={v.texte} changer={t => poser({ texte: t })} texte="Une idée ? Gratin, wok, tarte aux figues…" /></div></div>
-      {!v.autour && !v.texte && <div className="onglets mt-5">{ENVIES.filter(id => nbAutour(id)).map(id => <button key={id} onClick={() => poser({ autour: id })} className="flex min-h-13 items-center gap-2 rounded-full bg-white/15 pl-2.5 pr-4 font-semibold transition-transform active:scale-95"><span aria-hidden="true" className="text-2xl">{emoji(id)}</span>{seul(id)}</button>)}</div>}
+      {!v.autour && !v.texte && <div className="onglets mt-5">{ENVIES.filter(id => nbAutour(id)).map(id => <button key={id} onClick={() => poser({ autour: id })} className="flex min-h-13 items-center gap-2 rounded-full bg-white/15 pl-2.5 pr-4 font-semibold transition-transform active:scale-95"><span aria-hidden="true" className="text-2xl"><Emo c={emoji(id)} /></span>{seul(id)}</button>)}</div>}
     </header>
     <div className="onglets sticky top-0 z-20 bg-fond py-3">
       <Puce actif={stock} onClick={() => remplacer(stock ? '/recettes' : '/recettes/stock')}>Avec ce que j’ai</Puce>
@@ -78,7 +79,7 @@ export function Recettes() {
   </>
 }
 const TYPE_MOT: Record<string, string> = { dessert: 'dessert', gouter: 'goûter' }
-const Mot = ({ children }: { children: string }) => <span className="mot"><span key={children}>{children}</span></span>
+const Mot = ({ children, dessin }: { children: string; dessin?: string }) => <span className="mot"><span key={children}>{dessin && <><Emo c={dessin} /> </>}{children}</span></span>
 const Grille = ({ l, detail }: { l: Plat[]; detail: (p: Plat) => { detail?: string; bon?: boolean; panier?: boolean } }) => <div className={grille}><AnimatePresence mode="popLayout" initial={false}>{l.map(p => <motion.div key={p.id} layout="position" initial={{ opacity: 0, scale: .85 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .85, transition: { duration: .15 } }} transition={{ type: 'spring', stiffness: 380, damping: 34 }}><Carte p={p} {...detail(p)} /></motion.div>)}</AnimatePresence></div>
 /** Tous les aliments : ceux qui donnent une recette d'abord, les autres par la recherche. */
 function Choisir({ base, quoi, actifs, choisir }: { base: Plat[]; quoi: 'principal' | 'ingredients'; actifs: string[]; choisir: (id: string) => void }) {

@@ -3,6 +3,7 @@ import { ALLERGENES, EQUIPEMENTS, FAMILLES, INGREDIENTS, PLATS, platParId } from
 import { bascule, ecartes, modifier, reprendrePlat, restaurer, sauvegarde, useEtat, type Etat } from '../lib/etat'
 import { nomIngredient, proposables } from '../lib/filtres'
 import { normaliser } from '../lib/liste-libre'
+import { ChoixAlarme } from '../ui/Alarme'
 import { Bouton, Chercher, Compteur, Puce, useAvis } from '../ui/Commun'
 
 function Equip() { const e = useEtat(); return <div className="flex flex-wrap gap-2">{EQUIPEMENTS.map(x => <Puce key={x.id} actif={e.equipement.includes(x.id)} onClick={() => modifier(s => ({ equipement: bascule(s.equipement, x.id) }))}><span aria-hidden="true">{x.emoji}</span>{x.nom}</Puce>)}</div> }
@@ -26,6 +27,7 @@ export function Reglages() {
       <Bloc titre="Allergies"><Allergies /></Bloc>
       <Bloc titre="Jamais dans l’assiette" aide="Les aliments que l’un de vous refuse de manger."><Jamais /></Bloc>
       <Bloc titre="Apparence"><div className="flex flex-wrap gap-2">{([['auto', 'Comme l’appareil'], ['clair', 'Clair'], ['sombre', 'Sombre']] as [Etat['theme'], string][]).map(([k, t]) => <Puce key={k} actif={e.theme === k} onClick={() => modifier(() => ({ theme: k }))}>{t}</Puce>)}</div></Bloc>
+      <Bloc titre="Alarme des minuteurs"><ChoixAlarme /></Bloc>
       <Bloc titre="Animations" aide="Coupe les images qui bougent et le défilement automatique."><div className="flex gap-2"><Puce actif={e.mouvement} onClick={() => modifier(() => ({ mouvement: true }))}>Avec</Puce><Puce actif={!e.mouvement} onClick={() => modifier(() => ({ mouvement: false }))}>Sans</Puce></div></Bloc>
       {ecartes(e).length > 0 && <Bloc titre="Écartés aujourd’hui" aide="Ils reviendront demain. Touche un plat pour le revoir tout de suite."><div className="flex flex-wrap gap-2">{ecartes(e).map(id => { const p = platParId(id); return p && <Puce key={id} actif={false} onClick={() => reprendrePlat(id)}>{p.nom}</Puce> })}</div></Bloc>}
       <Bloc titre="Installer sur le téléphone"><p className="text-doux"><strong className="text-encre">iPhone ou iPad :</strong> dans Safari, touche Partager, puis « Sur l’écran d’accueil ».</p><p className="mt-2 text-doux"><strong className="text-encre">Android ou PC :</strong> dans Chrome, ouvre le menu, puis « Installer l’application ».</p></Bloc>

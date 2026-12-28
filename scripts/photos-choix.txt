@@ -1,53 +1,53 @@
 # Réserves de belles photos par façon de cuisiner. U, E, N et mot.x : photos choisies à l'œil sur Wikimedia Commons (détail dans photos-belles.txt).
 # P, V, R : photos déjà utilisées par un plat composé, une vidéo ou une recette.
 [reserves]
-gratin: P23 P1 P2 P137 V12 V14 V93 V90 gratin.0 gratin.1 tartiflette.4 tartiflette.0 P206
-soupeo: U454 E29 E39 V99 V101 V102 P21 P22 P14 P162 veloute.0 veloute.b
-soupev: soupever.3 soupever.8 P59 P171 P191 V95 soupever.c P31
-soupeb: P156 champi.c P209 champi.1 champi.2 soupec.5 soupec.3 E840
-souper: soupet.2 P121 P130 P131 P603 soupet.b soupet.3
-risotto: R11 V33 P12 P18 P19 P35 P95 P170 P186 P20
-pates: U5 U163 U349 U103 U468 P42 P53 P66 P104 P118 P193 P205 P577 P578 E515 E555 E290
-wok: U344 V73 V74 V75 V76 V78 E281 E881 P265 P419 P225 P287 padthai.3 padthai.b
-riz: U522 P68 P189 P234 P377 P319 P621 rizcantonais.5 rizcantonais.8
-curry: U107 P33 P60 P113 P410 P437 P326 E254 pouletcurry.0 pouletcurry.5 V51 P596
-quiche: U118 P62 P63 P75 P93 P101 P126 P127 P174 P100 V10 E58
-tartef: E58 U118 P37 P89 P125 P214 V86 U619 P174 P101
-pizza: N14 N19 N20 N24 N25 N26 N31 N32 N36 N279 U281 P581 N11 N49
-roti: E78 E89 P3 P17 P24 E200 E208 E455 P160 P177 legrotis.2
-poelee: U42 E489 P64 P179 P196 E18 U36 P213 E414 V22
-puree: P138 P148 P16 V89 puree.3
-galettes: P44 P45 P141 P385 N224 U463
-cakesale: U471 N682 V147 U407
-crumble: N59 N87 V126 P458 P502 P536 P518 crumble.5 crumble.c fruitcrumble.3 fruitcrumble.7 crumble.0 clafoutisb.6
-crumblesale: P536 P458 gratin.1 gratin.0
-souffle: souffle.2 souffle.3 P82 P646 souffle.5
+gratin: P23 P1 P2 P137 V12 V14 V93 V90 gratin.0 gratin.1 tartiflette.4 tartiflette.0 P206 zgratin.24 zgratin.27 zgratin.8 zgp.0 zgp.6 zgp.11 zgp.13 zgp.20 zgp.28 zgp.12 zgp.7 zxgratin.26 zxgratin.47
+soupeo: U454 E29 E39 V99 V101 V102 P21 P22 P14 P162 veloute.0 veloute.b zsoupe.4 zsoupe.5 zsoupe.6 zsoupe.7 zsoupe.9 zsoupe.11 zsoupe.12 zsoupe.17 zsoupe.42 zsoupe.44 zsoupe.46 zsoupe.50 zsoupe.51 zsoupe.58 zxsoupe.133 zxsoupe.43
+soupev: soupever.3 soupever.8 P59 P171 P191 V95 soupever.c P31 zsoupe.18 zsoupe.26 zsoupe.28 zsoupe.31 zsoupe.32 zsoupe.29 zsoupe.20 zxsoupe.59 zxsoupe.60 zxsoupe.66 zxsoupe.70 zxsoupe.138 zxsoupe.81 zxpuree.34
+soupeb: P156 champi.c P209 champi.1 champi.2 soupec.5 soupec.3 E840 zsoupe.13 zsoupe.23 zsoupe.25 zxsoupe.26 zxsoupe.35 zxsoupe.41 zxsoupe.42 zxsoupe.50 zxsoupe.57 zxsoupe.61 zxsoupe.67 zxsoupe.73 zxsoupe.74 zxsoupe.77 zxsoupe.79 zxsoupe.85 zxsoupe.97 zxsoupe.99 zxsoupe.101 zxsoupe.103 zxsoupe.63 zxsoupe.25 zxsoupe.1 zxsoupe.40 zxsoupe.5
+souper: soupet.2 P121 P130 P131 P603 soupet.b soupet.3 zxsoupe.131 zxsoupe.3
+risotto: R11 V33 P12 P18 P19 P35 P95 P170 P186 P20 zrisotto.3 zrisotto.6 zrisotto.20 zrisotto.22 zrisotto.26 zrisotto.19 zrisotto.15 zrisotto.38 zrisotto.1 zrisotto.24 zrisotto.27 zrisotto.12
+pates: U5 U163 U349 U103 U468 P42 P53 P66 P104 P118 P193 P205 P577 P578 E515 E555 E290 zpates.1 zpates.3 zpates.4 zpates.23 zpates.30 zpates.34 zpates.35 zpates.47 zpates.48 zpates.49 zpates.53 zpates.64 zpates.67 zpates.69 zpates.18 zpates.0
+wok: U344 V73 V74 V75 V76 V78 E281 E881 P265 P419 P225 P287 padthai.3 padthai.b zwok.3 zwok.5 zwok.6 zwok.12 zwok.13 zwok.14 zwok.2 zwok.31 zwok.34 zwok.37 zwok.39 zwok.41 zwok.21
+riz: U522 P68 P189 P234 P377 P319 P621 rizcantonais.5 rizcantonais.8 zriz.5 zriz.14 zriz.17 zriz.26 zriz.13 zriz.9
+curry: U107 P33 P60 P113 P410 P437 P326 E254 pouletcurry.0 pouletcurry.5 V51 P596 zcurry.25 zcurry.34 zcurry.39 zcurry.42 zcurry.45 zcurry.35 zcurry.21 zcurry.36 zcurry.38
+quiche: U118 P62 P63 P75 P93 P101 P126 P127 P174 P100 V10 E58 zquiche.0 zquiche.1 zquiche.2 zquiche.4 zquiche.24 zquiche.25 zquiche.26 zquiche.28 zquiche.30 zquiche.27
+tartef: E58 U118 P37 P89 P125 P214 V86 U619 P174 P101 ztarte.6 ztarte.36 ztarte.30 ztarte.35 ztarte.17 ztarte.25 ztarte.31 ztarte.32 ztarte.21 zxc.0 zt.5 zt.8 zt.15 zt.24 zt.4 zt.10 zt.1
+pizza: N14 N19 N20 N24 N25 N26 N31 N32 N36 N279 U281 P581 N11 N49 zpizza.2 zpizza.7 zpizza.8 zpizza.11 zpizza.14 zpizza.16 zpizza.18 zpizza.20 zpizza.31 zpizza.38 zpizza.39 zpizza.45 zpizza.47 zpizza.23 zpizza.44 zpizza.4 zpizza.0
+roti: E78 E89 P3 P17 P24 E200 E208 E455 P160 P177 legrotis.2 zroti.4 zroti.14 zroti.16 zroti.20 zroti.21 zroti.24 zroti.25 zroti.28 zroti.53 zpuree.34 zpuree.35 zpuree.32 zcs.17
+poelee: U42 E489 P64 P179 P196 E18 U36 P213 E414 V22 zpoelee.37 zpoelee.39 zpoelee.15 zpoelee.16 zpoelee.12 zxpoelee.14 zxpoelee.40 zxpoelee.50 zgp.8 zp.5 zp.17 zp.20 zp.21 zp.82 zp.25 zp.37 zp.28 zp.44 zp.48 zp.92 zp.13 zp.61 zp.73
+puree: P138 P148 P16 V89 puree.3 zpuree.26 zpuree.28 zpuree.25 zpuree.40 zxpuree.3 zxpuree.25 zxpuree.8
+galettes: P44 P45 P141 P385 N224 U463 zgalettes.20 zgalettes.22 zgalettes.24 zgalettes.25 zgalettes.27 zgalettes.28 zgalettes.29 zgalettes.31 zgalettes.37 zgalettes.4
+cakesale: U471 N682 V147 U407 zc.27
+crumble: N59 N87 V126 P458 P502 P536 P518 crumble.5 crumble.c fruitcrumble.3 fruitcrumble.7 crumble.0 clafoutisb.6 zcs.1
+crumblesale: P536 P458 gratin.1 gratin.0 zxc.27
+souffle: souffle.2 souffle.3 P82 P646 souffle.5 zsl.1 zsl.3 zsl.4
 clafoutis: clafoutis.3 clafoutis.4 clafoutis.2 clafoutis.8 P508
-quesadilla: P258 U680 P212
-croque: U135 U490 P110 N22 rarebit.3
-lasagnes: V72 P313 lasagne.7 lasagne.a lasagne.3 P105
-dahl: P596 P81 V57 E421
-couscous: E232 P264 P339 P629 couscous.1 couscous.4 couscous.a E115
+quesadilla: P258 U680 P212 zcq.31 zcq.33 zcq.36 zcq.38 zcq.42 zcq.47 zcq.49 zcq.50
+croque: U135 U490 P110 N22 rarebit.3 zcq.54 zcq.59 zcq.73 zcq.74 zcq.79 zcq.80 zcq.83 zcq.84 zcq.87 zcq.88 zcq.93 zcq.94
+lasagnes: V72 P313 lasagne.7 lasagne.a lasagne.3 P105 zsl.19 zsl.28 zsl.36 zsl.38 zsl.43 zsl.34 zsl.26 zsl.32 zsl.24 zxgratin.16 zxgratin.20 zxgratin.21
+dahl: P596 P81 V57 E421 zcq.116 zcq.117 zcq.119 zcq.121 zcq.124 zcq.118
+couscous: E232 P264 P339 P629 couscous.1 couscous.4 couscous.a E115 zcq.95 zcq.96 zcq.97 zcq.98 zcq.99 zcq.101 zcq.103 zcq.105 zcq.108
 tajine: tajine.0 tajine.2 tajine.5 tajine.7 tajine.a P260 P300 V97 V98
 parmentier: P384 V17 P370 R7
-salade: E8 E40 E52 E91 E105 E125 E144 E149 E170 U129 U243 U393 U457 U458 P8 P9 P13 P167 P180 U33 E129
-rapee: P28 P29 coleslaw.d coleslaw.9 E0 E82 P204
+salade: E8 E40 E52 E91 E105 E125 E144 E149 E170 U129 U243 U393 U457 U458 P8 P9 P13 P167 P180 U33 E129 zsalade.36 zsalade.38 zsalade.52 zsalade.54 zsalade.55 zsalade.72 zsalade.78 zsalade.77 zsalade.37 zsalade.69 zcs.24 zcs.25 zcs.26 zcs.27 zcs.28 zcs.33 zcs.35 zcs.37 zcs.42 zcs.17
+rapee: P28 P29 coleslaw.d coleslaw.9 E0 E82 P204 zcs.12 zcs.19
 saladef: N491 N433 P523 P526 P547 P556 fruitsalade.6 fruitsalade.b U25 E192
 muffins: muffins.6 muffins.8 P464 P491 P445 muffins.0 muffins.7 N464
 gateau: E74 N328 V145 V146 V147 P515 P532 gmyrt.3 bundt.3 bundt.0 bundt.2
 verrine: N57 N63 N70 N89 N93 U426 U433 E32 E73 fromageb.2
 chakchouka: E432 E473 E309 E480 E527 E557 P85 P86
-poisson: P376 P388 P389 P381 P396 P364 saumon.0 saumon.4 saumon.6 saumon.9 poissonfour.0 poissongrille.1 poissongrille.6 cabillaud.3 cabillaud.a saumonfour.7 E423
+poisson: P376 P388 P389 P381 P396 P364 saumon.0 saumon.4 saumon.6 saumon.9 poissonfour.0 poissongrille.1 poissongrille.6 cabillaud.3 cabillaud.a saumonfour.7 E423 zgp.38 zgp.39 zgp.43 zg2.2 zg2.7 zg2.8 zg2.5
 frites: U41 N235 N789 P149 P158 P151 frites.d
 brick: samosa.2 samosa.6 samosa.d P98 P112 P630 V50 V85 E716
 gnocchi: P7 P154 P580
 houmous: E9 P124 P593 N791
 chili: R4 V7 V9
-omelette: U389 P40 P175 P187 P146 P147 P604 tortilla.1 tortilla.3
+omelette: U389 P40 P175 P187 P146 P147 P604 tortilla.1 tortilla.3 zomelette.0 zomelette.3 zomelette.4 zomelette.19 zomelette.20 zomelette.25 zomelette.26 zomelette.27 zomelette.28 zomelette.31 zomelette.42 zomelette.41 zomelette.10 zomelette.45 zomelette.46
 tempura: P55 P114 P49 U227
 fajitas: P123 P230 fajitas.1 fajitas.b
 croquettes: P645 N818 N387
-creme: P223 pouletcreme.0 pouletcreme.7 E254
+creme: P223 pouletcreme.0 pouletcreme.7 E254 zg2.26 zg2.37 zg2.36 zg2.43 zg2.47 zg2.21
 compote: P500 P537 U180
 smoothier: N78 P482 U127 milkshake.9
 smoothiem: E22 E127 P504
@@ -91,6 +91,163 @@ P44:courgette P45:courgette,brocoli,poireaux P174:asperges P37:courgette,aubergi
 P42:courgette P53:aubergine P66:brocoli,chou-romanesco P104:champignon,cepes,pleurotes P118:cepes,champignon,pleurotes P193:feves,petits-pois,asperges P205:chou-kale,epinards P170:fenouil P19:potiron,butternut,potimarron P20:potiron,butternut,potimarron P18:potiron,butternut,potimarron,carotte P12:potimarron,butternut,potiron
 P40:courgette P175:asperges P187:petits-pois P81:epinards P60:brocoli P33:courgette P113:champignon,pleurotes,cepes P82:epinards,blettes P149:patates-douces,carotte,butternut,potimarron P158:panais,celeri-rave P151:patates-douces U41:patates-douces,carotte,butternut,potimarron,potiron P49:courgette P55:aubergine P114:champignon,pleurotes P137:pomme-de-terre V12:patates-douces,pomme-de-terre,carotte tartiflette.4:pomme-de-terre tartiflette.0:pomme-de-terre P1:butternut,potimarron,potiron,patisson,carotte P2:butternut,potimarron,potiron,patisson,carotte P51:aubergine
 P28:carotte P29:carotte coleslaw.9:carotte coleslaw.d:chou-blanc,chou-chinois P165:betterave P180:haricots-verts E144:haricots-verts,asperges P167:betterave,artichauts P8:butternut,potimarron,potiron P9:butternut,potimarron,potiron P13:potimarron,butternut
+zgratin.24:brocoli,chou-romanesco
+zxgratin.26:brocoli,chou-romanesco
+zgp.11:courgette,aubergine,tomate
+zgp.7:choux-de-bruxelles,brocoli
+zgp.20:pomme-de-terre,navets,celeri-rave,panais,topinambours,rutabaga
+zgp.28:pomme-de-terre,navets,celeri-rave,panais,topinambours,rutabaga
+zgp.6:pomme-de-terre,navets,celeri-rave,panais,topinambours,rutabaga
+zgp.12:pomme-de-terre,navets,celeri-rave,panais,topinambours,rutabaga
+zgratin.27:pomme-de-terre
+zgratin.8:aubergine,tomate
+zsoupe.26:brocoli,chou-romanesco
+zsoupe.28:brocoli,chou-romanesco
+zsoupe.31:brocoli,chou-romanesco
+zsoupe.32:brocoli,chou-romanesco
+zsoupe.29:brocoli,chou-romanesco
+zsoupe.20:brocoli,chou-romanesco
+zxsoupe.59:asperges
+zxsoupe.60:asperges
+zxsoupe.66:asperges
+zxsoupe.63:asperges
+zxsoupe.67:asperges
+zxsoupe.73:asperges
+zxsoupe.61:asperges
+zxsoupe.138:courgette
+zxsoupe.81:panais,poireaux,celeri-rave
+zxpuree.34:petits-pois,feves,pois-gourmands
+zxsoupe.1:champignon,cepes,chataignes
+zxsoupe.5:champignon,cepes,chataignes
+zxsoupe.41:chou-fleur,chou-romanesco
+zxsoupe.40:chou-fleur,chou-romanesco
+zxsoupe.42:chou-fleur,chou-romanesco
+zxsoupe.97:celeri-rave,panais,fenouil
+zxsoupe.101:celeri-rave,panais,fenouil
+zxsoupe.99:celeri-rave,panais,fenouil
+zxsoupe.26:poireaux,pomme-de-terre,celeri-rave
+zxsoupe.25:poireaux,pomme-de-terre,celeri-rave
+zxsoupe.3:betterave
+zxsoupe.131:poivron,tomate
+zxsoupe.133:carotte
+zxsoupe.77:panais,chataignes
+zxsoupe.79:panais,chataignes
+zpoelee.37:haricots-verts,pois-gourmands
+zpoelee.39:haricots-verts,pois-gourmands
+zpoelee.15:haricots-verts,pois-gourmands
+zpoelee.16:haricots-verts,pois-gourmands
+zpoelee.12:haricots-verts,pois-gourmands
+zxpoelee.14:choux-de-bruxelles
+zxpoelee.40:endives
+zxpoelee.50:epinards,chou-kale,blettes,pak-choi
+zgp.8:courgette,concombre
+zpates.1:asperges,petits-pois
+zpates.34:brocoli,chou-romanesco
+zpates.35:brocoli,chou-romanesco
+zpates.48:brocoli,chou-romanesco
+zpates.69:brocoli,chou-romanesco
+zpates.47:brocoli,chou-romanesco
+zpates.64:courgette
+zpates.23:champignon,cepes,pleurotes
+zpates.30:champignon,cepes,pleurotes
+ztarte.6:tomate,poivron
+ztarte.36:tomate,poivron
+ztarte.30:tomate,poivron
+ztarte.25:tomate,poivron
+ztarte.31:tomate,poivron
+ztarte.32:tomate,poivron
+ztarte.21:tomate,poivron
+ztarte.17:tomate,poivron
+ztarte.35:courgette,aubergine
+zxc.0:asperges
+zxc.27:aubergine,courgette
+zrisotto.3:epinards,blettes,chou-kale
+zrisotto.20:petits-pois,feves,artichauts
+zrisotto.26:asperges
+zrisotto.19:asperges
+zrisotto.15:asperges
+zrisotto.38:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zroti.4:courgette,aubergine
+zroti.14:courgette,poivron,pomme-de-terre
+zroti.16:courgette,poivron,pomme-de-terre
+zroti.20:carotte,panais
+zroti.21:carotte,panais
+zroti.24:carotte,panais
+zroti.25:betterave,carotte
+zroti.53:chou-fleur
+zpuree.34:patates-douces
+zpuree.35:patates-douces
+zpuree.32:patates-douces
+zcs.17:butternut,potimarron,potiron,choux-de-bruxelles,patates-douces
+zquiche.24:epinards,blettes,champignon
+zquiche.26:epinards,blettes
+zquiche.30:epinards,blettes
+zquiche.27:epinards,blettes
+zquiche.28:epinards,blettes
+zsalade.36:betterave
+zsalade.38:betterave
+zsalade.52:betterave
+zsalade.37:betterave
+zsalade.54:pomme-de-terre
+zsalade.55:pomme-de-terre
+zsalade.78:haricots-verts,feves,petits-pois,asperges
+zcs.42:courgette,concombre,avocats
+zgalettes.20:courgette
+zgalettes.22:courgette
+zgalettes.24:courgette
+zgalettes.25:pomme-de-terre,panais,celeri-rave
+zgalettes.27:pomme-de-terre,panais,celeri-rave
+zgalettes.28:pomme-de-terre,panais,celeri-rave
+zgalettes.29:pomme-de-terre,panais,celeri-rave
+zgalettes.31:pomme-de-terre,panais,celeri-rave
+zgalettes.37:pomme-de-terre,panais,celeri-rave
+zpuree.26:patates-douces,carotte,butternut,potimarron,potiron
+zpuree.28:patates-douces,carotte,butternut,potimarron,potiron
+zpuree.25:patates-douces,carotte,butternut,potimarron,potiron
+zxpuree.8:carotte,butternut,potimarron,potiron,patates-douces,rutabaga
+zxpuree.25:petits-pois,feves,brocoli
+zxpuree.3:panais,chou-fleur,celeri-rave,navets
+zpuree.40:pomme-de-terre,panais,celeri-rave,chou-fleur,navets,topinambours,rutabaga
+zomelette.0:epinards,asperges
+zomelette.4:epinards,asperges
+zomelette.28:epinards,asperges
+zomelette.42:champignon,cepes,pleurotes
+zomelette.41:champignon,cepes,pleurotes
+zomelette.45:champignon,cepes,pleurotes
+zomelette.46:champignon,cepes,pleurotes
+zomelette.26:pomme-de-terre
+zomelette.10:pomme-de-terre
+zpizza.2:epinards,blettes,chou-kale
+zpizza.47:epinards,blettes,chou-kale
+zpizza.31:champignon,cepes,pleurotes
+zpizza.8:champignon,cepes,pleurotes
+zpizza.11:champignon,cepes,pleurotes
+zpizza.20:poivron
+zpizza.39:aubergine
+zsl.43:epinards,blettes
+zsl.26:saumon,fenouil,epinards
+zcq.87:champignon,cepes,pleurotes
+zcq.119:chou-fleur
+zcq.124:pomme-de-terre
+zcq.117:carotte,patates-douces
+zcq.116:carotte,patates-douces
+zcq.118:carotte,patates-douces
+zriz.26:poivron
+zsoupe.4:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.5:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.6:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.7:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.9:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.11:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.12:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.17:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.42:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.44:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.46:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.50:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.51:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zsoupe.58:butternut,potimarron,potiron,patates-douces,carotte,patisson
+zp.5:epinards,blettes,chou-kale,pak-choi,chou-chinois,chou-vert,haricots-verts,asperges zp.17:epinards,blettes,chou-kale,pak-choi,chou-chinois,chou-vert,haricots-verts,asperges zp.20:epinards,blettes,chou-kale,pak-choi,chou-chinois,chou-vert,haricots-verts,asperges zp.21:epinards,blettes,chou-kale,pak-choi,chou-chinois,chou-vert,haricots-verts,asperges zp.82:epinards,blettes,chou-kale,pak-choi,chou-chinois,chou-vert,haricots-verts,asperges zp.25:poivron,courgette,tomate,aubergine zp.37:poivron,courgette,mais,tomate zp.28:courgette,poireaux,fenouil,artichauts,poivron zp.44:poivron,aubergine,courgette zp.48:courgette,poivron,artichauts,aubergine zp.13:pomme-de-terre,celeri-rave,panais,navets,topinambours,salsifis zp.61:poivron zp.73:chou-blanc,chou-vert,chou-chinois,endives,fenouil zt.24:champignon,cepes,pleurotes,poireaux,oignon zt.8:tomate zt.1:oignon,endives,poireaux zt.10:oignon,poireaux,endives
 [plats]
 moelleux-pomme=E74 yaourt-pomme=gpomme.a yaourt-myrtilles=U744 yaourt-framboises=gframb.6 yaourt-fraises=gfraise.7 yaourt-poires=gpoire.0 yaourt-bananes=U471 yaourt-prunes=gprune.9 yaourt-mures=gmyrt.b yaourt-rhubarbe=gprune.8
 tarte-fraises=tartefraise.2 tarte-myrtilles=U444 tarte-cerises=U418 tarte-peches=tartepeche.3 tarte-nectarines=tartepeche.8 tarte-prunes=tartepruneau.8 tarte-quetsches=gprune.0 tarte-rhubarbe=tartefraise.5 tarte-figues=tartefigue.5 tarte-citron-citrons=tartecitron.a tatin-poires=tartepomme.b yaourt-citron-citrons=V147
@@ -98,6 +255,7 @@ crumble-pomme=fruitcrumble.7 crumble-myrtilles=N59 crumble-framboises=crumble.0 
 raclette=raclette.c tartiflette=tartiflette.4 pommes-cidre-cotes-de-porc=porc.0 fondue-savoyarde=fondue.4 truffade=tartiflette.0 camembert-roti-au-miel=camembert.5 salade-nicoise=nicoise.2 salade-piemontaise=piemontaise.9 coleslaw=coleslaw.d nachos-gratines=nachos.0 pan-con-tomate-et-jambon-cru=pantomate.d galettes-bretonnes-completes=galettebret.1 okonomiyaki=okonomiyaki.6 naans-au-fromage=naan.5 briouates-au-fromage-et-au-miel=samosa.2 feijoada-rapide=feijoada.7 curry-de-pois-chiches-chana-masala=chanamasala.4 chou-farci=choufarci.4 choucroute-garnie=choucroute.7 welsh=rarebit.4 coq-au-vin=coqauvin.3 tortilla-espagnole=tortilla.3 jambalaya=paella.4 bobotie=moussaka.d creme-brulee=creme.1 riz-au-lait-a-la-vanille=rizaulait.c semoule-au-lait-et-raisins=rizaulait.5 carrot-cake=carrotcake.2 poire-belle-helene=fruitsrotis.5 affogato=affogato.0 lassi-a-la-mangue=lassi.4 fromage-blanc-miel-et-noix=fromageb.6 barres-energetiques-avoine-et-cacahuete=E2 granola-maison=U720 pois-chiches-rotis-aux-epices=E100 lentilles-bolognaise=E223 mac-and-cheese=croziflette.b poulet-roti-du-dimanche=pouletroti.b banana-split=glace.4 soupe-a-loignon-gratinee=P583
 gratin-thon-thon-en-boite=gratin.1 bourguignon-boeuf-a-braiser=bourguignon.0 moussaka-aubergine=moussaka.3 stroganoff-steak=stroganoff.5 salade-cesar-blanc-poulet=caesar.d burger-h-boeuf-hache=burger.2 enchiladas-blanc-poulet=enchiladas.c pulled-echine-de-porc=pulledpork.9 magret-orange-magret-de-canard=canard.c butter-blanc-poulet=naan.4 keema-agneau-hache=keema.9 keema-boeuf-hache=keema.0 pot-au-feu-boeuf-a-braiser=potaufeu.0 brouilles-oeuf=U509 florentine-oeuf=U192 toast-avocats=U510 salade-c-tomate=caprese.d
 chaud-chocolat-noir=chocochaud.5 pudding-c-chocolat-noir=N62 tarte-c-chocolat-noir=E159 brownie-chocolat-noir=E4 ganache-c-chocolat-noir=E54 mousse-c-chocolat-noir=V105 fondant-c-chocolat-noir=U169 poele-poires=fruitsrotis.3 roti-poires=fruitsrotis.6 moules-creme-moules=moules.7
+velouteg-chou-fleur=zxsoupe.41 velouteg-chou-fleur-curry=zxsoupe.40 velouteg-chou-fleur-lardons=zxsoupe.42 velouteg-asperges-saumon=zxsoupe.67 velouteg-asperges-jambon=zxsoupe.73 velouteg-betterave=zxsoupe.3 velouteg-panais-curry=zxsoupe.77 velouteg-brocoli-bleu=zsoupe.32 velouteg-brocoli-lardons=zsoupe.28 velouteg-petits-pois=zxpuree.34 gratin-brocoli=zxgratin.26 crumble-aubergine=zxc.27 crumble-courgette=zxc.27 poelee-choux-de-bruxelles-lardons=zxpoelee.14 braise-endives=zxpoelee.40 poelee-haricots-verts-lardons=zpoelee.15 puree-petits-pois=zxpuree.25 puree-panais=zxpuree.3 puree-chou-fleur=zxpuree.3 pates-asperges=zpates.1 pates-champignon-poulet=zpates.30 pates-champignon-lardons=zpates.23 tarte-asperges=zxc.0 risotto-asperges=zrisotto.15 roti-chou-fleur=zroti.53 roti-betterave=zroti.25 quiche-epinards-chevre=zquiche.30 salade-pomme-de-terre=zsalade.55 salade-pomme-de-terre-jambon=zsalade.54 omelette-cepes=zomelette.45 dahl-chou-fleur=zcq.119 dahl-pomme-de-terre=zcq.124 dahl-carotte=zcq.117 croque-jambon-blanc=zcq.84 pizza-aubergine-feta=zpizza.39 gratin-pomme-de-terre-lardons=zgp.12
 [videos]
 Carbonara crème et champignons=U349|Spaghetti bolognaise mijotée=E205|Gratin dauphinois au comté=tartiflette.4|Ratatouille d’hiver au curry=E232|Pilons à la basquaise=pouletroti.9|Saumon crémeux au Cookeo=saumon.8|Crevettes crème, ail et parmesan=scampi.2|Gambas farcies=crevettes.5|Crevettes sucrées au miel=crevettes.2|Steak de lentilles=U463|Steaks végétaux maison=P385|Pois chiches coco et cacahuète=chanamasala.1|Gratin de courgettes au comté=gratin.1|Gratin de courgettes à la béchamel=gratin.0|Brandade de thon=puree.3|Sandwich thon crudités=N12|Tajine de bœuf façon bourguignon=tajine.7|Mousse au chocolat de Roxane=E54|Mousse deux chocolats=mousse.1|Mousse façon Marie Morin=mousse.9|Tarte pommes et camembert=tartepomme.9|Fondant au chocolat de Jo=fondant.6|Gâteau au chocolat caramel=U169|Fondant sans beurre à la noisette=E126|Gâteau multifruits=N51|Banana bread cacahuète et chocolat=U471|Banana bread sans farine ni œufs=U407|Crêpes légères d’Hervé=crepes.0|Crêpes dentelle=U56|Crêpes 4-3-2-1=crepes.5|Gâteau au yaourt grec=bundt.0|Gâteau yaourt et framboises sans farine=gframb.5|Cookies faciles=U734|Cookies de Fadila=U736|Cookies au chocolat blanc=N74|Tarte aux fraises sans cuisson=tartefraise.2|Tarte citron meringuée en verrine=N7
 Curry de poulet au lait de coco=pouletcurry.5|Fondant au chocolat=fondant.7|Crêpes=crepes.1|Gâteau au yaourt=bundt.2|Cookies aux pépites de chocolat=U198|Tarte aux pommes=U605

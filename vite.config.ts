@@ -22,9 +22,10 @@ export default defineConfig({
     workbox: {
       maximumFileSizeToCacheInBytes: 8_000_000,
       globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
+      importScripts: ['notif.js'],
       runtimeCaching: [{
         urlPattern: /^https:\/\/upload\.wikimedia\.org\//, handler: 'CacheFirst',
-        options: { cacheName: 'photos', cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 900, maxAgeSeconds: 60 * 60 * 24 * 180 } },
+        options: { cacheName: 'photos', cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 1200, maxAgeSeconds: 60 * 60 * 24 * 180 } },
       }],
     },
   })],

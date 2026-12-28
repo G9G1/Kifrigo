@@ -1,4 +1,4 @@
-import { useEffect, useState, useSyncExternalStore, type CSSProperties } from 'react'
+import { useState, useSyncExternalStore, type CSSProperties } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { INGREDIENTS, court } from '../lib/donnees'
 import { bascule, cleStock, cuisine, deduire, modifier, useEtat } from '../lib/etat'
@@ -12,20 +12,12 @@ import { Vignettes } from '../ui/Scene'
 import { Icone } from '../ui/Icones'
 import { remplacer } from '../ui/route'
 import { nomEquip } from './Fiche'
+import { Emo } from '../ui/Emo'
+import { ChoixAlarme } from '../ui/Alarme'
+import { useEcranAllume } from '../lib/alarme'
 
 const LARGE = '(min-width: 1060px)'
 const useLarge = () => useSyncExternalStore(f => { const m = matchMedia(LARGE); m.addEventListener('change', f); return () => m.removeEventListener('change', f) }, () => matchMedia(LARGE).matches)
-/** Garde l'écran allumé et reprend le verrou après un passage en arrière-plan. */
-function useEcranAllume() {
-  const [ok, setOk] = useState<boolean>()
-  useEffect(() => {
-    let v: WakeLockSentinel | undefined, fini = false
-    const prendre = async () => { if (document.visibilityState !== 'visible') return; try { const w = await navigator.wakeLock.request('screen'); if (fini) void w.release(); else { v = w; setOk(true) } } catch { setOk(false) } }
-    void prendre(); document.addEventListener('visibilitychange', prendre)
-    return () => { fini = true; document.removeEventListener('visibilitychange', prendre); void v?.release() }
-  }, [])
-  return ok
-}
 export function Cuisiner({ r, etape }: { r: Recette; etape: number }) {
   const e = useEtat(), allume = useEcranAllume(), c = calculer(r, e.personnes)
   const N = r.etapes.length, k = Math.min(Math.max(0, etape), N + 1)
@@ -63,9 +55,9 @@ function Avant({ r, allume }: { r: Recette; allume?: boolean }) {
   const e = useEtat(), c = calculer(r, e.personnes), [pris, setPris] = useState<string[]>([])
   const premierFour = r.etapes.findIndex(s => s.four) + 1
   return <><Photo r={r} taille="grande" charge="eager" className="aspect-[16/9] w-full rounded-2xl" /><h1 className="mt-5 text-[32px] font-extrabold">Sors tes ingrédients</h1><p className="mt-1 text-lg text-doux">Pour {e.personnes} personne{e.personnes > 1 ? 's' : ''}.</p>
-    <ul className="mt-4 grid gap-2 min-[700px]:grid-cols-2">{c.ingredients.map(i => { const p = pris.includes(i.id); return <li key={i.id}><button aria-pressed={p} onClick={() => setPris(bascule(pris, i.id))} className={`flex min-h-14 w-full items-center gap-3 rounded-xl px-4 text-left text-lg ${p ? 'bg-basilic-clair line-through opacity-70' : 'bg-surface'}`}><span aria-hidden="true">{INGREDIENTS[i.id].emoji}</span>{phrase(i)}</button></li> })}</ul>
+    <ul className="mt-4 grid gap-2 min-[700px]:grid-cols-2">{c.ingredients.map(i => { const p = pris.includes(i.id); return <li key={i.id}><button aria-pressed={p} onClick={() => setPris(bascule(pris, i.id))} className={`flex min-h-14 w-full items-center gap-3 rounded-xl px-4 text-left text-lg ${p ? 'bg-basilic-clair line-through opacity-70' : 'bg-surface'}`}><span aria-hidden="true"><Emo c={INGREDIENTS[i.id].emoji} /></span>{phrase(i)}</button></li> })}</ul>
     <div className="mt-5 space-y-3 text-lg">{c.moule && <p><strong>Moule :</strong> {c.moule}.</p>}{premierFour > 0 && <p><strong>Four :</strong> à préchauffer à {r.etapes[premierFour - 1].four} °C, à l’étape {premierFour}.</p>}{c.notes.map(n => <p key={n} className="text-doux">{n}</p>)}{r.securite && <p className="rounded-[20px] bg-alerte-clair p-4 text-[#12211b]"><strong className="text-alerte">Sécurité.</strong> {r.securite}</p>}
-      <p className="rounded-xl bg-surface p-4"><strong>Minuteurs : garde Kifrigo ouvert.</strong> Si tu verrouilles le téléphone ou changes d’application, l’alarme peut ne pas sonner. Le temps restant, lui, sera juste à ton retour. {allume === false ? 'Cet appareil ne permet pas de garder l’écran allumé : règle sa mise en veille.' : 'L’écran reste allumé pendant que tu cuisines.'}</p></div></>
+      <div className="space-y-2"><p className="rounded-xl bg-surface p-4"><strong>Minuteurs : le plus sûr est de garder Kifrigo à l’écran.</strong> {allume === false ? 'Cet appareil ne permet pas de garder l’écran allumé : règle sa mise en veille.' : 'L’écran reste allumé tout seul pendant que tu cuisines et tant qu’un minuteur tourne.'} Si tu quittes, le temps restant sera juste à ton retour.</p><ChoixAlarme /></div></div></>
 }
 function Chrono({ id, nom, recette, secondes }: { id: string; nom: string; recette: string; secondes: number }) {
   const m = useMinuteurs().find(x => x.id === id); useTic(!!m)
