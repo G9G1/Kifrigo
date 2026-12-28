@@ -49,7 +49,7 @@ oignon 6 piece, beurre 50 g, farine 1 cs, vin-blanc 150 ml, bouillon-de-boeuf 12
 Fais fondre les oignons > couper:Émince / cocotte:Fais fondre > poele 35 Oignons > Émince {oignon} et fais-les fondre dans {beurre} à feu doux, jusqu’à ce qu’ils soient bien bruns.
 Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 25 Soupe > Saupoudre de {farine}, puis verse {vin-blanc} et {bouillon-de-boeuf}. Ajoute {thym} et ~.
 %FOUR 220
-Gratine > parsemer:Pain et fromage / enfourner:Enfourne > four 8 Gratin @220 > Verse dans des bols qui vont au four, pose {pain} en tranches et {gruyere} râpé, puis enfourne.
+Gratine > parsemer:Pain et fromage / enfourner:Enfourne > four 8 Gratin @220 > Verse dans des bols qui vont au four, pose {pain} et {gruyere} râpé, puis enfourne.
 @Tartiflette|plat|4|reblochon pomme-de-terre|20|1|tartiflette
 pomme-de-terre 1000 g, reblochon 450 g, lardons 200 g, oignon 2 piece, vin-blanc 100 ml, creme-fraiche-epaisse 2 cs
 Cuis les pommes de terre > eplucher:Épluche / bouillir:Fais cuire > bouillir 18 Pommes de terre > Épluche {pomme-de-terre}, coupe en tranches et cuis dans l’eau salée.
@@ -80,7 +80,7 @@ Enfourne > parsemer:Miel et romarin / enfourner:Enfourne > four 18 Camembert @18
 @Salade de chèvre chaud|plat|4|buche-de-chevre salade-verte|10|1|warm goat cheese salad
 buche-de-chevre 200 g, pain 8 piece, salade-verte 200 g, noix 40 g, miel 1 cs, moutarde 1 cc, vinaigre-de-cidre 1 cs, huile-olive 3 cs
 %FOUR 210
-Enfourne > couper:Coupe / enfourner:Enfourne > four 8 Toasts @210 > Pose {buche-de-chevre} en rondelles sur {pain} en tranches, ajoute {miel} et enfourne.
+Enfourne > couper:Coupe / enfourner:Enfourne > four 8 Toasts @210 > Pose {buche-de-chevre} en rondelles sur {pain}, ajoute {miel} et enfourne.
 Assemble > fouetter:Vinaigrette / servir:Sers > melanger > Fouette {moutarde}, {vinaigre-de-cidre}, {huile-olive} et ~. Verse sur {salade-verte}, puis ajoute {noix} et les toasts.
 @Salade niçoise|plat|4|thon-en-boite tomate|20|1|nicoise salad
 thon-en-boite 280 g, tomate 4 piece, haricots-verts 250 g, oeuf 4 piece, olives-noires 80 g, anchois 30 g, oignons-nouveaux 2 piece, basilic 1 cs, huile-olive 4 cs
@@ -163,10 +163,10 @@ Mélange > casser:Bats les œufs > melanger > Bats {oeuf} avec ~ et mélange ave
 Cuis la tortilla > mijoterpoele:Couvre / crepe:Retourne > poele 13 Tortilla > Verse dans la poêle et cuis à feu doux. Retourne avec une assiette et termine l’autre face, jusqu’à ce que l’œuf soit bien pris.
 @Pan con tomate et jambon cru|plat|4|tomate jambon-cru|10|1|pan con tomate
 pain 8 piece, tomate 3 piece, ail 1 piece, jambon-cru 8 piece, huile-olive 3 cs
-Assemble > frotter:Frotte à l’ail / servir:Sers > melanger > Grille {pain} en tranches et frotte-les avec {ail}. Râpe {tomate}, étale la pulpe, arrose de {huile-olive}, ajoute ~ et {jambon-cru}.
+Assemble > frotter:Frotte à l’ail / servir:Sers > melanger > Grille {pain} et frotte-les avec {ail}. Râpe {tomate}, étale la pulpe, arrose de {huile-olive}, ajoute ~ et {jambon-cru}.
 @Bruschetta tomate basilic|plat|4|tomate pain|10|1|bruschetta
 pain 8 piece, tomate 4 piece, ail 1 piece, basilic 2 cs, huile-olive 4 cs
-Assemble > couper:Coupe / servir:Sers > melanger > Coupe {tomate} en petits dés et mélange avec {basilic}, {huile-olive} et ~. Grille {pain} en tranches, frotte avec {ail} et garnis.
+Assemble > couper:Coupe / servir:Sers > melanger > Coupe {tomate} en petits dés et mélange avec {basilic}, {huile-olive} et ~. Grille {pain}, frotte avec {ail} et garnis.
 @Croque-madame|plat|4|jambon-blanc oeuf|10|1|croque madame
 pain-de-mie 8 piece, jambon-blanc 4 piece, emmental 160 g, creme-fraiche-epaisse 4 cs, oeuf 4 piece, beurre 20 g
 %FOUR 200
@@ -427,8 +427,8 @@ Fais fondre > fondre:Fais fondre > poele 8 Fromage > Chauffe {biere}, ajoute {ch
 Enfourne > couches:Superpose / enfourner:Enfourne > four 10 Welsh @210 > Mets {pain} et {jambon-blanc} dans des petits plats, couvre de fromage et enfourne.
 Ajoute l’œuf > casser:Casse les œufs / servir:Sers > poele 5 Œufs > Cuis {oeuf} au plat, blancs bien pris, et pose-les dessus avec ~.
 @Bagel saumon et fromage frais|plat|2|saumon-fume fromage-a-tartiner|10|1|salmon bagel
-pain 2 piece, saumon-fume 120 g, fromage-a-tartiner 80 g, concombre 100 g, aneth 1 cs, jus-de-citron 1 cs
-Monte > etaler:Tartine / servir:Monte > melanger > Ouvre {pain}, ou des bagels, et fais griller. Tartine de {fromage-a-tartiner} mélangé à {aneth} et {jus-de-citron}. Ajoute {concombre} en rondelles, {saumon-fume} et ~.
+pain 4 piece, saumon-fume 120 g, fromage-a-tartiner 80 g, concombre 100 g, aneth 1 cs, jus-de-citron 1 cs
+Monte > etaler:Tartine / servir:Monte > melanger > Fais griller {pain}, ou des bagels ouverts. Tartine de {fromage-a-tartiner} mélangé à {aneth} et {jus-de-citron}. Ajoute {concombre} en rondelles, {saumon-fume} et ~.
 @Club sandwich au poulet|plat|4|blanc-poulet pain-de-mie|15|1|club sandwich
 pain-de-mie 12 piece, blanc-poulet 400 g, bacon 8 piece, tomate 2 piece, salade-verte 80 g, oeuf 3 piece, mayonnaise 6 cs, huile-neutre 1 cs
 Cuis > poele:Fais dorer / bouillir:Cuis les œufs > poele 12 Poulet > Coupe {blanc-poulet} en fines escalopes et cuis à cœur dans {huile-neutre}, puis fais griller {bacon}. Cuis {oeuf} 10 min dans l’eau bouillante.

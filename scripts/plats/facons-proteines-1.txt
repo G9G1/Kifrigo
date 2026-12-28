@@ -281,7 +281,7 @@ Ajoute les pommes de terre > couper:Coupe / mijoter:Laisse mijoter > bouillir 30
 @biere|{X} à la bière|20|1|beer stew carbonnade
 X, biere 500 ml, oignon 4 piece, pain 2 piece, moutarde 2 cs, cassonade 1 cs, laurier 1 piece, thym 1 cc, farine 1 cs, beurre 30 g
 %DORER beurre {oignon}
-Laisse mijoter > verser:Verse la bière / mijoter:Laisse mijoter > bouillir [ML] Mijoter > Saupoudre de {farine}. Verse {biere} et un verre d’eau, puis ajoute {cassonade}, {laurier}, {thym} et {pain} en tranches tartinées de {moutarde}. Couvre et laisse mijoter à feu doux jusqu’à ce que la viande soit fondante. Ajoute ~.
+Laisse mijoter > verser:Verse la bière / mijoter:Laisse mijoter > bouillir [ML] Mijoter > Saupoudre de {farine}. Verse {biere} et un verre d’eau, puis ajoute {cassonade}, {laurier}, {thym} et {pain} tartinées de {moutarde}. Couvre et laisse mijoter à feu doux jusqu’à ce que la viande soit fondante. Ajoute ~.
 @bourguignon|{X} bourguignon|25|2|beef bourguignon
 X, vin-rouge 750 ml, lardons 150 g, champignon 250 g, carotte 3 piece, oignon 2 piece, ail 2 piece, farine 2 cs, bouquet-garni 1 piece, huile-neutre 2 cs
 %DORER huile-neutre {oignon}, {carotte} et {lardons}

@@ -101,7 +101,7 @@ Prépare la crème > fouetter:Fouette > melanger > Fouette {oeuf}, {sucre}, {cre
 Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 30 Gratin @180 > [CUT]. Range dans un plat, verse la crème, parsème de {amandes-effilees} et enfourne jusqu’à ce que la crème soit bien prise.
 @perdu|Pain perdu {aux}|gouter|4|10|1|french toast
 X*.5, pain 8 piece, oeuf 3 piece, lait 300 ml, sucre 40 g, beurre 40 g, sucre-vanille 1 piece
-Trempe > fouetter:Fouette / tremper:Trempe > melanger > Fouette {oeuf}, {lait}, {sucre} et {sucre-vanille}. Trempe {pain} rassis en tranches des deux côtés.
+Trempe > fouetter:Fouette / tremper:Trempe > melanger > Fouette {oeuf}, {lait}, {sucre} et {sucre-vanille}. Trempe {pain} rassis des deux côtés.
 Fais dorer > poele:Fais dorer / servir:Sers > poele 12 Pain perdu > Fais dorer dans {beurre}, 3 min de chaque côté, jusqu’à ce que l’œuf soit cuit. [CUT] et sers dessus.
 @tatin|Tarte Tatin {aux}|dessert|8|25|2|tarte tatin
 X*1.3, pate-feuilletee 1 piece, sucre 130 g, beurre 80 g

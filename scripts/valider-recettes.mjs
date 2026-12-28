@@ -16,7 +16,7 @@ for (const [id, f] of Object.entries(familles)) for (const m of f.membres) if (!
 const REPERES = { pates: [80, 100], riz: [60, 80], 'riz-risotto': [60, 80], 'boeuf-hache': [120, 150], 'blanc-poulet': [120, 150] }
 const plats = lire('plats.json'), pp = lire('photos-plats.json'), composes = new Set(plats.map(p => p.id))
 // déjà cuits, séchés ou en boîte : pas de consigne de cuisson à cœur
-const PRETS = ['lardons', 'anchois', 'chorizo', 'jambon-blanc', 'jambon-cru', 'saucisses-de-francfort', 'saucisses-de-strasbourg', 'saumon-fume', 'thon-en-boite']
+const PRETS = ['bacon', 'pancetta', 'guanciale', 'confit-de-canard', 'gesiers', 'rillettes', 'pate-de-campagne', 'saucisson', 'salami', 'mortadelle', 'viande-des-grisons', 'coppa', 'speck', 'foie-gras', 'blanc-de-dinde-en-tranches', 'lardons', 'anchois', 'chorizo', 'jambon-blanc', 'jambon-cru', 'saucisses-de-francfort', 'saucisses-de-strasbourg', 'saumon-fume', 'thon-en-boite']
 const vus = new Set(), photos = new Set()
 for (const r of [...recettes, ...plats]) {
   const compose = composes.has(r.id)

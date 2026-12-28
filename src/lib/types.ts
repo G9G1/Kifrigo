@@ -7,7 +7,7 @@ export interface Famille { nom: string; emoji: string; rayon: string; membres: s
 export interface LigneIngredient { id: string; q: number; u: Unite }
 export interface Vignette { scene: string; mot: string; aliments: string[] }
 export interface Etape { titre: string; geste: Geste; scenes: Vignette[]; texte: string; minuteur?: number; nomMinuteur?: string; four?: number; astuces?: Partial<Record<Equipement, string>>; methode?: string; 
-  /** Dans un menu : quantités, plat et heure propres à cette étape. */ ings?: LigneIngredient[]; plat?: string; role?: string; heure?: string; moule?: string; prevu?: number
+  /** Dans un menu : quantités, plat et heure propres à cette étape. */ ings?: LigneIngredient[]; facteur?: number; plat?: string; role?: string; heure?: string; moule?: string; prevu?: number
   autrement?: { nom: string; texte: string; scenes: Vignette[]; minuteur?: number; nomMinuteur?: string } }
 export interface Recette {
   id: string; nom: string; teinte: string; principal: string[]; type: TypeRecette; portions: number

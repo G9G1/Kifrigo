@@ -25,3 +25,11 @@ raisin|le raisin|600|Lave {X} et égrène|clafoutis tarte salade|grape
 citrons|les citrons|4 piece|-|tarte_citron yaourt_citron mousse_citron lemon_curd|lemon
 noix-de-coco|la noix de coco|0|-||coconut
 chocolat-noir|le chocolat noir|200 g|-|mousse_c fondant_c brownie tarte_c pudding_c chaud truffes ganache_c sauciss|chocolate
+groseilles|les groseilles|500|Rince {X} et égrappe|crumble_acide yaourt muffins|redcurrant
+cassis|le cassis|500|Rince {X} et retire les tiges|crumble_acide yaourt muffins|blackcurrant
+griottes|les griottes|700|Rince {X} et dénoyaute|crumble_acide tarte yaourt|sour cherry
+reines-claudes|les reines-claudes|800|Lave {X}, coupe en deux et dénoyaute|crumble clafoutis compote|greengage
+fruits-rouges-surgeles|les fruits rouges|500|Sors {X} du congélateur au dernier moment|clafoutis yaourt muffins moelleux|mixed berries
+papaye|la papaye|800|Épluche {X}, retire les graines et coupe la chair en dés|smoothie|papaya
+clementines|les clémentines|700|Épluche {X} et sépare les quartiers|salade smoothie|clementine
+kakis|les kakis|700|Lave {X}, épluche et coupe en dés|smoothie|persimmon

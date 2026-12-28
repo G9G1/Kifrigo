@@ -17,7 +17,7 @@ describe('entrées', () => {
   it('a une section fournie, sans grosse salade-repas', () => {
     const l = PLATS.filter(p => estType(p, 'entree'))
     expect(l.length).toBeGreaterThan(80)
-    expect(PLATS.filter(p => p.type === 'entree')).toHaveLength(26)
+    expect(PLATS.filter(p => p.type === 'entree')).toHaveLength(88)
     for (const p of PLATS.filter(p => p.type === 'entree')) expect(p.photo, p.nom).toBeTruthy()
     if (VOIR) console.log(l.map(p => p.nom).join(" | "))
   })
@@ -94,12 +94,12 @@ describe('onglets', () => { for (const t of ['entree', 'plat', 'dessert', 'goute
 import { familleDe, parFamille } from '../src/lib/rubriques'
 it('les six familles couvrent tous les plats', () => { const f = parFamille(PLATS); expect(f.map(x => x[1].length)).toMatchInlineSnapshot(`
   [
+    260,
+    169,
+    315,
+    425,
+    529,
     200,
-    113,
-    265,
-    384,
-    461,
-    178,
   ]
 `); expect(f).toHaveLength(6); expect(f.reduce((s, x) => s + x[1].length, 0)).toBe(PLATS.filter(p => p.type === 'plat').length); expect(familleDe(PLATS.find(p => /^Curry de crevettes/.test(p.nom))!)).toBe('Poissons') })
 import { chercher } from '../src/lib/chercher'

@@ -9,11 +9,11 @@ import type { Plat } from './types'
  */
 export interface Garde { ok: boolean; jours: number; raison?: string; ranger: string; manger: string; congele: boolean }
 const NON: [RegExp, string][] = [
-  [/tartare|carpaccio|ceviche|sashimi|sushi/i, 'Du cru, ça se mange tout de suite : jette ce qui reste.'], [/^moules/i, 'Les moules se mangent tout de suite.'],
+  [/tartare|carpaccio|ceviche|sashimi|sushi|makis|chirashi|poke bowl|tahitienne|^huîtres|^bulots mayonnaise/i, 'Du cru, ça se mange tout de suite : jette ce qui reste.'], [/^(moules|palourdes|coques)|aux palourdes/i, 'Les coquillages se mangent tout de suite.'],
   [/soufflé/i, 'Un soufflé retombe et ne se réchauffe pas.'], [/frites|beignets|tempura|accras|nuggets|gougères/i, 'Il perd tout son croustillant le lendemain.'],
-  [/croque|toast|bruschetta|burger|pan con|quesadilla|tacos|fajitas|wrap|sandwich|nachos/i, 'Le pain ramollit. Prépare plutôt la garniture en double et monte-le au dernier moment.'],
+  [/croque|toast|bruschetta|burger|pan con|quesadilla|tacos|fajitas|wrap|sandwich|nachos|pan bagnat|^croissants|tartines/i, 'Le pain ramollit. Prépare plutôt la garniture en double et monte-le au dernier moment.'],
   [/œufs? (cocotte|poché|brouillé|à la florentine)|omelette|chakchouka|lyonnaise|shakshuka/i, 'Les œufs deviennent caoutchouteux une fois réchauffés.'], [/avocat|guacamole/i, 'L’avocat noircit en quelques heures.'],
-  [/raclette|fondue|camembert (rôti|au)/i, 'Le fromage fondu fige et ne redevient pas pareil.'],
+  [/raclette|fondue|(camembert|brie) (rôti|au)|mont d’or|provolone/i, 'Le fromage fondu fige et ne redevient pas pareil.'],
 ]
 const RIZ = /^riz/
 export function conservation(p: Plat): Garde {

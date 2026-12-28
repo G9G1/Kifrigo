@@ -1,0 +1,23 @@
+import { describe, expect, it } from 'vitest'
+import ING from '../src/data/ingredients.json'
+import PLATS from '../src/data/plats.json'
+import { composer } from '../src/lib/quantites'
+
+type I = { rayon: string; vaut?: string }
+const ing = ING as unknown as Record<string, I>, plats = PLATS as unknown as { principal: string[]; ingredients: { id: string }[] }[]
+const base = (i: string) => ing[i].vaut ?? i
+const vedettes = new Set(plats.flatMap(p => p.principal).flatMap(i => [i, base(i)])), dedans = new Set(plats.flatMap(p => p.ingredients.map(i => i.id)).flatMap(i => [i, base(i)]))
+describe('Chaque aliment sert à quelque chose', () => {
+  it('chaque viande, poisson, légume et fruit a au moins un plat à lui', () => {
+    const sans = Object.keys(ing).filter(i => /^(Viandes|Poissons|Légumes|Fruits)$/.test(ing[i].rayon) && !vedettes.has(i) && !vedettes.has(base(i)))
+    // Des parfums, qu'on met dans un plat sans en faire le plat.
+    expect(sans.filter(i => !['piment-frais', 'gingembre'].includes(i))).toEqual([])
+  })
+  it('chaque aliment du catalogue apparaît dans au moins une recette', () => {
+    expect(Object.keys(ing).filter(i => !dedans.has(i) && !dedans.has(base(i)))).toEqual([])
+  })
+  it('l’eau de la recette suit le nombre de personnes', () => {
+    expect(composer('Verse 500 ml d’eau.', [], 2).map(m => m.texte).join('')).toBe('Verse 1 l d’eau.')
+    expect(composer('Verse 250 ml d’eau.', []).map(m => m.texte).join('')).toBe('Verse 25 cl d’eau.')
+  })
+})

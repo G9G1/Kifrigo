@@ -46,29 +46,32 @@ def macro(l, I):
         f, _, x = a.partition(' '); A, B, C = x.split(' ; ')
         return ['Nettoie > egoutter:Rince > couper > [CUT].', f'Fais le fond > couper:Hache / cocotte:Fais fondre > poele 5 Fond > Fais fondre {A} dans {{{f}}}, dans une grande marmite. Verse {B}.', f'Ouvre les moules > verser:Ajoute-les / mijoter:Couvre > bouillir 6 Moules > Ajoute les moules, couvre et secoue de temps en temps. Elles sont cuites quand elles sont ouvertes. Jette celles qui restent fermées. Termine avec {C}.']
     err.append('macro ' + c); return []
-VOL = {'blanc-poulet','cuisse-poulet','pilons-de-poulet','hauts-de-cuisse','poulet-entier','ailes-de-poulet','escalope-de-dinde','lapin'}
+VOL = {'blanc-poulet','cuisse-poulet','pilons-de-poulet','hauts-de-cuisse','poulet-entier','ailes-de-poulet','escalope-de-dinde','lapin','roti-de-dinde','pintade','caille','pigeon','oie','foies-de-volaille','kebab','nuggets-de-poulet'}
 HACH = {'boeuf-hache','porc-hache','agneau-hache'}
-SAUC = {'merguez','saucisses-de-toulouse'}
-CUITS = {'jambon-blanc','jambon-cru','chorizo','bacon','saucisses-de-strasbourg','saucisses-de-francfort','blanc-de-dinde-en-tranches','lardons','saucisses-de-morteau'}
+SAUC = {'merguez','saucisses-de-toulouse','chipolatas','andouillette','boudin-blanc','boudin-noir'}
+CUITS = {'jambon-blanc','jambon-cru','chorizo','bacon','saucisses-de-strasbourg','saucisses-de-francfort','blanc-de-dinde-en-tranches','lardons','pancetta','guanciale','confit-de-canard','gesiers','rillettes','pate-de-campagne','saucisson','salami','mortadelle','viande-des-grisons','coppa','speck','foie-gras'}
 def securite(ids):
     s = []
     if ids & VOL: s.append('Volaille : cuis jusqu’à 74 °C à cœur. La chair ne doit plus être rose et le jus doit couler clair.')
     if ids & HACH: s.append('Viande hachée : cuis-la à cœur, à 70 °C, sans partie rose.')
+    if 'saucisses-de-morteau' in ids: s.append('Saucisse fumée crue : cuis-la à cœur, à 70 °C.')
+    if ids & {'sanglier','chevreuil'}: s.append('Gibier : cuis-le bien à cœur, à 70 °C, à cause des parasites.')
     if ids & SAUC: s.append('Saucisses et merguez : cuis à cœur, à 70 °C, sans partie rose.')
-    r = {i for i in ids if ING[i].get('viande') and ING[i]['rayon'] == 'Viandes'} - VOL - HACH - CUITS - SAUC
+    r = {i for i in ids if ING[i].get('viande') and ING[i]['rayon'] == 'Viandes'} - VOL - HACH - CUITS - SAUC - {'sanglier','chevreuil','saucisses-de-morteau'}
     if any(ING[i].get('porc') for i in r) : s.append('Porc : 63 °C à cœur, puis 3 min de repos.')
     elif r: s.append('Viande : 63 °C à cœur, puis 3 min de repos. Les enfants, les femmes enceintes et les personnes fragiles la mangent bien cuite.')
-    p = {i for i in ids if ING[i]['rayon'] == 'Poissons'} - {'thon-en-boite','anchois','saumon-fume'}
+    p = {i for i in ids if ING[i]['rayon'] == 'Poissons'} - {'thon-en-boite','anchois','saumon-fume','truite-fumee','surimi','tarama','oeufs-de-lump','oeufs-de-saumon','caviar','maquereaux-en-boite'}
     if p: s.append('Poisson et fruits de mer : cuis jusqu’à ce que la chair soit opaque, à 63 °C à cœur.')
     return ' '.join(s) or None
 # Une pincée de sel ne sale pas un kilo de pommes de terre : la dose suit ce qu'il y a déjà de salé dans le plat.
-TRES_SALE = set('sauce-soja nuoc-mam sauce-d-huitre bouillon bouillon-de-legumes bouillon-de-poulet bouillon-de-boeuf fond-de-veau lardons bacon chorizo jambon-cru jambon-blanc feta bleu roquefort reblochon anchois capres olives-noires olives-vertes saumon-fume morue-salee cornichons merguez saucisses-de-toulouse chipolatas pate-de-curry-rouge pate-de-tikka-masala sauce-pizza choucroute croutons'.split())
-UN_PEU_SALE = set('parmesan fromage-rape comte emmental gruyere cheddar buche-de-chevre fromage-ail-et-fines-herbes moutarde moutarde-a-l-ancienne pate-brisee pate-feuilletee pate-a-pizza mayonnaise ketchup pesto pain-burger tortillas-de-ble epices-mexicaines'.split())
+TRES_SALE = set('sauce-soja nuoc-mam sauce-d-huitre bouillon bouillon-de-legumes bouillon-de-poulet bouillon-de-boeuf fond-de-veau lardons bacon chorizo jambon-cru jambon-blanc feta bleu roquefort reblochon anchois capres olives-noires olives-vertes saumon-fume morue-salee cornichons merguez saucisses-de-toulouse chipolatas pate-de-curry-rouge pate-de-tikka-masala sauce-pizza choucroute croutons speck pancetta guanciale salami saucisson mortadelle coppa viande-des-grisons rillettes pate-de-campagne saucisses-de-morteau andouillette boudin-noir confit-de-canard gesiers hareng truite-fumee surimi tarama oeufs-de-lump oeufs-de-saumon caviar huitres coques palourdes bulots bigorneaux tapenade kimchi miso dashi olives sauce-barbecue poisson-pane maroilles munster frites-surgelees soupe-en-brique ratatouille-en-boite chips haricots-a-la-tomate fromage-a-burger fleur-de-sel'.split())
+UN_PEU_SALE = set('parmesan fromage-rape comte emmental gruyere cheddar buche-de-chevre fromage-ail-et-fines-herbes moutarde moutarde-a-l-ancienne pate-brisee pate-feuilletee pate-a-pizza mayonnaise ketchup pesto pain-burger tortillas-de-ble epices-mexicaines gouda mimolette manchego ossau-iraty provolone scamorza cantal morbier saint-nectaire epoisses mont-d-or cancoillotte edam halloumi raviolis tortellinis gyozas tofu-fume steak-vegetal pain-de-mie croissants houmous'.split())
 def assaisonner(x, ids, L, p, type_):
     if type_ in ('dessert', 'gouter'): return 1, 'pincee'
     if x == 'poivre': return max(1, round(p / 2)), 'pincee'
     if ids & TRES_SALE: return 1, 'pincee'
     return (.5 if ids & UN_PEU_SALE or type_ == 'entree' or p < 4 or any('eau salée' in l or 'bouillante salée' in l for l in L) else 1), 'cc'
+ENTIERS = 'Rôti de |Gigot|Oie |Pintade|Poule au pot|Terrine|Pastilla|Spanakopita|Pissaladière|Flamiche|Focaccia|Fougasse|Pain maison|Pain naan|Pâte à pizza|Mont d’or|Socca|Mille-feuille|Strudel|Pudding|Cassoulet'
 def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, pre=None, texteA='', extra=None, equip=None):
     I = [list(i) for i in I]
     L = []
@@ -135,6 +138,9 @@ def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, 
     un = next((i['q'] for i in I if i['id'] in ('pate-brisee', 'pate-sablee', 'pate-feuilletee')), 0)
     if pate and un == 1 and type_ != 'gouter': ech = {'mode': 'entier', 'piece': 'quiche' if 'Quiche' in titre else 'tarte'}
     elif 'four' in G and oe >= 2 and (moule or re.match('Cake|Flan|Clafoutis|Soufflé|Muffins|Gougères|Financiers|Madeleines|Pain d|Gâteau|Moelleux', titre)): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}
+    elif oe >= 2 and (p >= 10 or re.match('Meringues|Nougats|Brioche|Éclairs|Macarons|Chouquettes', titre)): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}
+    # Deux macarons ou 550 g de gigot, ça ne se prépare pas : un gâteau, un pain, une fournée ou un rôti se font en entier.
+    elif (type_ in ('dessert', 'gouter') and p >= 8 and not re.match('Vin chaud', titre)) or re.match(ENTIERS, titre): ech = {'mode': 'entier'}
     else: ech = {'mode': 'lineaire'}
     r = {'id': id, 'nom': titre, 'type': type_, 'principal': princ, 'portions': p, 'temps': {'preparation': prep, 'cuisson': round(cuis), 'repos': round(rep)}, 'difficulte': diff, 'cuissons': cu, 'equipement': eq, 'echelle': ech, 'ingredients': I, 'etapes': et, 'en': en}
     if moule: r['moule'] = moule
@@ -253,7 +259,8 @@ for v in lignes('fruits.txt'):
         else: print('doublon ingrédient', f, id)
 # --- plats du monde
 CRU = 'Poisson cru : prends-le très frais et congèle-le d’abord 7 jours au congélateur, à cause des parasites. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
-for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [('B', b) for b in R('basiques.txt').split('\n@')[1:]]:
+BASES = set('''Pommes de terre sautées à l’ail|Œufs brouillés crémeux|Rôti de bœuf au four|Gigot d’agneau rôti à l’ail|Rôti de dinde au four|Sole meunière|Sardines grillées au citron|Burger maison classique|Pâtes au pesto maison|Sandwich jambon-beurre|Sandwich grillé au cheddar|Purée express au fromage|Frites surgelées au four bien croustillantes|Crêpes au sucre|Gâteau au yaourt nature|Cookies aux pépites de chocolat|Tiramisu au café|Pommes au four au miel|Radis au beurre et à la fleur de sel|Pain à la banane|Pain maison en cocotte|Pâte à pizza maison|Galettes de sarrasin maison|Edamame à la fleur de sel'''.split('|'))
+for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [b for f in ('complement-1.txt','complement-2.txt','complement-3.txt','complement-4.txt') for b in R(f).split('\n@')[1:]] + [('B', b) for b in R('basiques.txt').split('\n@')[1:]]:
     basique = isinstance(b, tuple); b = b[1] if basique else b
     L = b.strip().split('\n'); h = L[0].split('|')
     if len(h) != 7: err.append('monde ' + L[0]); continue
@@ -261,13 +268,19 @@ for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [
     k = fabriquer(sl(h[0]), h[0], h[1], int(h[2]), int(h[4]), int(h[5]), I, L[2:], [], {}, {}, h[6])
     ids = [i['id'] for i in k['ingredients']]
     if re.match('Tartare de saumon|Ceviche', h[0]): k['securite'] = CRU
+    if re.match('Poisson à la tahitienne|Poke bowl|Makis|Chirashi', h[0]): k['securite'] = CRU
+    if h[0].startswith('Huîtres nature'): k['securite'] = 'Huîtres crues : achetées vivantes, gardées au frigo et mangées le jour même. Déconseillées aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
+    if 'Tartare de bœuf' in h[0]: k['securite'] = 'Viande crue : demande au boucher un morceau pour tartare et mange-le aussitôt. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
+    if h[0].startswith('Bulots mayonnaise'): k['securite'] += ' Mayonnaise à l’œuf cru : déconseillée aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
+    if h[1] == 'entree' and set(ids) & {'foie-gras','rillettes','pate-de-campagne','coppa','viande-des-grisons','saucisson','truite-fumee','tarama','oeufs-de-lump','oeufs-de-saumon','caviar','surimi'}: k['securite'] = 'Produit froid du rayon frais : garde-le au frigo et respecte la date. Déconseillé aux femmes enceintes et aux personnes fragiles.'
+    if set(ids) & {'mont-d-or'}: k['securite'] = 'Mont d’or au lait cru : déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
     if 'carpaccio-de-boeuf' in ids: k['securite'] = 'Viande crue : garde-la au frigo jusqu’au dernier moment et mange-la le jour même. Déconseillée aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
     if 'saumon-fume' in ids and h[1] == 'entree': k['securite'] = 'Saumon fumé : déconseillé aux femmes enceintes et aux personnes fragiles.'
     for p in h[3].split():
         x = p if p in ids else next((i for i in ids if ING[i].get('vaut') == p), None)
         if x: k['principal'].append(x)
         elif not k['principal']: err.append(f'{h[0]} : principal {p}')
-    if basique or h[0] in ('Pommes de terre sautées à l’ail', 'Œufs brouillés crémeux'): k['basique'] = 1
+    if basique or h[0] in BASES: k['basique'] = 1
     if h[0].startswith(('Œufs à la coque', 'Œufs mollets', 'Œufs au plat')): k['securite'] = 'Jaune coulant : prends des œufs très frais. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles, qui cuisent aussi le jaune.'
     OUT.append(reperes(k, k['id']))
 for f in set(REP) - SERVIS: err.append('sources jamais utilisées ' + f)

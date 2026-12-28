@@ -47,3 +47,12 @@ salsifis|les salsifis|700|Rince {X}, épluchés, frais ou surgelés|25|35|15|gra
 avocats|les avocats|400|Ouvre {X}, retire le noyau et coupe la chair en dés|1|1|1|toast saladeA wrapA|
 concombre|le concombre|600|Lave {X} et coupe-le en fines rondelles|1|1|1|saladeA gaspacho|
 chataignes|les châtaignes cuites|400|Émiette grossièrement {X}|10|15|10|velouteG poelee risotto cake|lb
+chou-rave|le chou-rave|800|Épluche {X} et coupe-le en petits morceaux|18|35|18|velouteG puree gratin roti frites|l
+igname|l’igname|900|Épluche {X} et coupe-la en petits morceaux|20|40|20|puree gratin|l
+celeri|le céleri|700|Lave {X}, retire les fils et coupe-le en petits morceaux|20|35|18|velouteG gratin|bl
+girolles|les girolles|500|Brosse {X} et passe-les vite sous l’eau|12|20|12|risotto omelette pates tarte|fh
+shiitakes|les shiitakes|400|Retire le pied de {X} et coupe-les en lamelles|10|20|10|wok risotto rizsaute|p
+edamame|les edamame|400|Rince {X}, écossés, frais ou surgelés|6|12|6|rizsaute wok salade|p
+germes-de-soja|les germes de soja|400|Rince bien {X}|3|10|5|wok rizsaute|p
+radis|les radis|600|Lave {X} et coupe-les en deux|10|25|10|roti poelee|h
+echalotes|les échalotes|600|Épluche {X} et émince-les|20|30|22|tarte|h

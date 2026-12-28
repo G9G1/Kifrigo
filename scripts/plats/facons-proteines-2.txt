@@ -339,7 +339,7 @@ X, lait-coco 300 ml, curry 1 cs, echalotes 3 piece, ail 2 piece, coriandre-fraic
 @moules_tomate|Moules à la provençale|20|1|mussels tomato
 X, tomates-concassees 400 g, oignon 1 piece, ail 3 piece, herbes-de-provence 1 cc, huile-olive 2 cs, persil 2 cs
 %MOULES huile-olive {oignon} et {ail} hachés, puis {herbes-de-provence} ; {tomates-concassees} ; {persil}
-@calamars_tomate|{X} à la tomate mijotés|15|1|squid tomato stew
+@calamars_tomate|{X} à la tomate mijoté§a§|15|1|squid tomato stew
 X, tomates-concassees 400 g, oignon 1 piece, ail 3 piece, vin-blanc 150 ml, piment-d-espelette 1 cc, huile-olive 2 cs, persil 1 cs
 Fais revenir > couper:Prépare / cocotte:Fais revenir > poele 8 Calamars > [CUT]. Émince {oignon} et {ail}. Fais revenir dans {huile-olive}, puis verse {vin-blanc}.
 %RIZ riz

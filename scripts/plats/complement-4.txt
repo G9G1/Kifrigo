@@ -1,0 +1,204 @@
+# Les derniers aliments sans plat : sauces, épices, boissons et produits de placard.
+@Nouilles udon sautées au bœuf|plat|4|udon steak|15|1|yaki udon beef
+udon 700 g, steak 400 g, chou-blanc 200 g, carotte 1 piece, oignons-nouveaux 3 piece, sauce-soja 3 cs, sauce-teriyaki 3 cs, huile-neutre 2 cs
+Saute > couper:En lanières / poele:À feu vif > poele 11 Bœuf > Saisis {steak} en lanières dans {huile-neutre}, puis réserve. Fais sauter {carotte} et {chou-blanc} en fines lanières.
+Termine > verser:Ajoute la sauce / servir:Sers > poele 4 Udon > Ajoute {udon} précuits, séparés sous l’eau chaude, puis le bœuf, {sauce-soja}, {sauce-teriyaki} et {oignons-nouveaux}.
+@Curry vert au poulet et au combava|plat|4|blanc-poulet pate-de-curry-vert|15|1|thai green curry chicken
+blanc-poulet 560 g, pate-de-curry-vert 3 cs, lait-coco 400 ml, haricots-verts 200 g, aubergine 1 piece, nuoc-mam 1 cs, sucre 1 cc, feuilles-de-combava 4 piece, basilic-thai 2 cs, huile-neutre 1 cs
+%RIZ riz-thai
+Mijote > poele:Fais revenir / mijoter:Laisse mijoter > bouillir 20 Curry > Chauffe {pate-de-curry-vert} dans {huile-neutre}. Ajoute {lait-coco}, {feuilles-de-combava}, {aubergine} et {haricots-verts} en morceaux. Ajoute {blanc-poulet} en lanières pour les 12 dernières minutes, puis {nuoc-mam}, {sucre} et {basilic-thai}.
+@Soupe tom kha au poulet et galanga|plat|4|blanc-poulet galanga|15|1|tom kha gai
+blanc-poulet 500 g, galanga 30 g, lait-coco 600 ml, bouillon-de-poulet 400 ml, citronnelle 2 piece, champignon 250 g, nuoc-mam 2 cs, citrons-verts 2 piece, coriandre-fraiche 2 cs
+Infuse > couper:En tranches / bouillir:Fais frémir > bouillir 12 Bouillon > Fais frémir {bouillon-de-poulet}, {lait-coco}, {galanga} en tranches et {citronnelle} écrasée. Ces deux-là parfument, on ne les mange pas.
+Cuis > couper:En lamelles / mijoter:À feu doux > bouillir 12 Poulet > Ajoute {blanc-poulet} et {champignon} en lamelles, et cuis à cœur. Hors du feu, ajoute {nuoc-mam}, le jus de {citrons-verts} et {coriandre-fraiche}.
+@Couscous de légumes à la harissa|plat|4|semoule|20|1|vegetable couscous harissa
+semoule 280 g, carotte 3 piece, navets 300 g, courgette 2 piece, pois-chiches 400 g, concentre-tomate 2 cs, epices-a-couscous 1 cs, harissa 1 cs, bouillon-de-legumes 1000 ml, oignon 1 piece, huile-olive 3 cs
+Mijote > couper:En gros morceaux / mijoter:Laisse mijoter > bouillir 35 Légumes > Fais revenir {oignon} dans {huile-olive} avec {epices-a-couscous} et {concentre-tomate}. Ajoute {carotte}, {navets} et {bouillon-de-legumes}, puis {courgette} et {pois-chiches} rincés à mi-cuisson, avec ~.
+Sers > repos:Laisse gonfler / servir:Sers > repos 5 Semoule > Couvre {semoule} d’autant d’eau bouillante, laisse gonfler et égraine. Sers avec {harissa} à part.
+@Fattouche au sumac|entree|4|sumac tomate|15|1|fattoush salad
+tomate 3 piece, concombre 250 g, radis 100 g, salade-verte 120 g, pain-pita 2 piece, sumac 1 cs, menthe 2 cs, huile-olive 4 cs, jus-de-citron 2 cs
+%FOUR 200
+Grille le pain > couper:En morceaux / enfourner:Enfourne > four 7 Pain @200 > Déchire {pain-pita}, mélange avec un peu de l’huile et enfourne jusqu’à ce que ce soit croustillant.
+Mélange > couper:En dés / verser:Assaisonne > melanger > Mélange {tomate}, {concombre}, {radis}, {salade-verte} et {menthe}. Ajoute {huile-olive}, {jus-de-citron}, {sumac} et ~, puis le pain au dernier moment.
+@Bœuf grillé, sauce chimichurri|plat|4|steak chimichurri|5|1|steak chimichurri
+steak 640 g, chimichurri 6 cs, huile-neutre 1 cs
+Grille > poele:À feu vif / verser:Nappe > poele 6 Steak > Saisis {steak} dans {huile-neutre}, 3 min de chaque côté. Laisse reposer, tranche, ajoute ~ et nappe de {chimichurri}.
+@Asperges sauce hollandaise|entree|4|asperges sauce-hollandaise|10|1|asparagus hollandaise
+asperges 800 g, sauce-hollandaise 200 g, cerfeuil 1 cs
+Cuis > eplucher:Épluche / bouillir:Fais cuire > bouillir 12 Asperges > Épluche {asperges} blanches et cuis dans l’eau salée jusqu’à ce qu’un couteau entre facilement. Nappe de {sauce-hollandaise} tiède et de {cerfeuil}.
+@Poulet laqué à la sauce hoisin|plat|4|hauts-de-cuisse|10|1|hoisin glazed chicken thighs
+hauts-de-cuisse 8 piece, sauce-hoisin 5 cs, sauce-soja 1 cs, miel 1 cs, gingembre 2 cc, graines-de-sesame 1 cs
+%FOUR 200
+Enfourne > verser:Badigeonne / enfourner:Enfourne > four 38 Poulet @200 > Mélange {sauce-hoisin}, {sauce-soja}, {miel} et {gingembre}. Badigeonne {hauts-de-cuisse} et enfourne. Remets de la sauce à mi-cuisson et parsème de {graines-de-sesame}.
+@Nasi goreng, riz sauté indonésien|plat|4|riz crevettes|15|1|nasi goreng
+riz 280 g, crevettes 250 g, oeuf 4 piece, sambal-oelek 1 cs, sauce-soja 4 cs, sucre-roux 1 cs, ail 3 piece, oignon 1 piece, oignons-frits 3 cs, huile-neutre 3 cs
+Cuis le riz > bouillir:Fais cuire > bouillir 11 Riz > Cuis {riz}, égoutte et étale pour qu’il refroidisse vite.
+Saute > poele:À feu vif / casser:Casse les œufs > poele 14 Riz sauté > Fais revenir {oignon}, {ail}, {sambal-oelek} et {crevettes} dans {huile-neutre}. Ajoute le riz, {sauce-soja} et {sucre-roux}. Cuis {oeuf} au plat à part et sers avec {oignons-frits}.
+@Ailes de poulet miel et sriracha|plat|4|ailes-de-poulet|10|1|sriracha honey chicken wings
+ailes-de-poulet 1200 g, sriracha 3 cs, miel 3 cs, sauce-soja 2 cs, citrons-verts 1 piece, huile-neutre 1 cs
+%FOUR 210
+Enfourne > verserplat:Sur une plaque / enfourner:Enfourne > four 40 Ailes @210 > Sèche {ailes-de-poulet}, mélange avec {huile-neutre} et enfourne en retournant à mi-cuisson.
+Laque > bouillir:Fais réduire / melanger:Enrobe > poele 4 Sauce > Fais réduire {sriracha}, {miel}, {sauce-soja} et le jus de {citrons-verts}, puis enrobe les ailes.
+@Dahl aux feuilles de curry et graines de moutarde|plat|4|lentilles-corail|10|1|tadka dal curry leaves mustard seeds
+lentilles-corail 280 g, tomate 2 piece, curcuma 1 cc, feuilles-de-curry 10 piece, graines-de-moutarde 1 cc, fenugrec 0.5 cc, coriandre-en-poudre 1 cc, ail 3 piece, beurre-clarifie 40 g
+%RIZ riz-basmati
+Cuis > bouillir:Laisse mijoter > bouillir 22 Lentilles > Cuis {lentilles-corail} rincées avec {tomate}, {curcuma}, {coriandre-en-poudre}, 1000 ml d’eau et ~.
+Parfume > poele:Fais crépiter / verser:Verse > poele 3 Épices > Chauffe {beurre-clarifie} avec {graines-de-moutarde}, {fenugrec}, {ail} émincé et {feuilles-de-curry} jusqu’à ce que ça crépite. Verse sur les lentilles.
+@Saumon, crème au raifort et pommes de terre|plat|4|saumon raifort|10|1|salmon horseradish cream
+saumon 560 g, raifort 30 g, creme-fraiche-epaisse 150 g, pomme-de-terre 800 g, aneth 1 cs, jus-de-citron 1 cs, huile-neutre 1 cs
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} en morceaux dans l’eau salée.
+Cuis le saumon > poele:Fais dorer / melanger:Fais la sauce > poele 9 Saumon > Cuis {saumon} dans {huile-neutre} jusqu’à ce que la chair soit opaque. Mélange {creme-fraiche-epaisse}, {raifort} râpé, {jus-de-citron}, {aneth} et ~.
+@Poulet au curcuma frais et au gingembre|plat|4|blanc-poulet curcuma-frais|15|1|turmeric ginger chicken
+blanc-poulet 560 g, curcuma-frais 20 g, gingembre 1 cs, lait-coco 300 ml, oignon 1 piece, ail 2 piece, epinards 200 g, huile-de-coco 2 cs
+%RIZ riz-basmati
+Cuis > couper:En dés / mijoterpoele:Laisse mijoter > poele 20 Poulet > Fais revenir {oignon}, {ail}, {gingembre} et {curcuma-frais} râpés dans {huile-de-coco}. Ajoute {blanc-poulet} en dés, {lait-coco} et ~, cuis à cœur, puis ajoute {epinards}. Le curcuma tache : mets un tablier.
+@Nuggets de poulet, sauce yaourt et crudités|plat|4|nuggets-de-poulet|5|1|chicken nuggets dip
+nuggets-de-poulet 20 piece, yaourt-grec 150 g, moutarde 1 cs, miel 1 cs, carotte 3 piece, concombre 200 g
+%FOUR 200
+Enfourne > enfourner:Enfourne > four 16 Nuggets @200 > Étale {nuggets-de-poulet} et enfourne selon le paquet, en retournant à mi-cuisson.
+Sers > couper:En bâtonnets / melanger:Fais la sauce > melanger > Mélange {yaourt-grec}, {moutarde}, {miel} et ~. Sers avec {carotte} et {concombre} en bâtonnets.
+@Bolognaise aux protéines de soja|plat|4|proteines-de-soja-texturees spaghetti|10|1|vegan bolognese tvp
+proteines-de-soja-texturees 100 g, coulis-de-tomates 500 ml, oignon 1 piece, carotte 1 piece, ail 2 piece, sauce-soja 2 cs, marjolaine 1 cc, huile-olive 3 cs
+Réhydrate > repos:Fais tremper / egoutter:Presse > repos 10 Trempage > Couvre {proteines-de-soja-texturees} d’eau bouillante, puis égoutte et presse.
+Mijote > poele:Fais revenir / mijoterpoele:Laisse mijoter > poele 28 Sauce > Fais dorer {oignon}, {carotte} et {ail} hachés avec le soja dans {huile-olive}. Ajoute {sauce-soja}, {coulis-de-tomates}, {marjolaine} et ~.
+%PATES spaghetti
+@Pâtes sans gluten, sauce tomate et basilic|plat|4|pates-sans-gluten|5|1|gluten free pasta tomato basil
+coulis-de-tomates 500 ml, ail 2 piece, basilic 2 cs, huile-olive 3 cs, parmesan 40 g
+%PATES pates-sans-gluten
+Fais la sauce > poele:Fais revenir / mijoterpoele:Laisse mijoter > poele 14 Sauce > Fais dorer {ail} dans {huile-olive}, ajoute {coulis-de-tomates} et ~. Mélange avec les pâtes, {basilic} et {parmesan}.
+@Pâtes crème de soja, champignons et persil|plat|4|pates champignon creme-de-soja|10|1|vegan creamy mushroom pasta
+creme-de-soja 250 ml, champignon 400 g, ail 2 piece, moutarde 1 cc, persil 2 cs, huile-olive 2 cs, graines-de-chanvre 1 cs
+%PATES pates
+Cuis > poele:Fais dorer / verser:Ajoute la crème > poele 14 Sauce > Dore {champignon} en lamelles et {ail} dans {huile-olive}. Ajoute {creme-de-soja}, {moutarde} et ~, puis les pâtes, {persil} et {graines-de-chanvre}.
+@Croque végétal au fromage végétal et à la tomate|plat|2|fromage-vegetal pain-sans-gluten|10|1|vegan grilled cheese tomato
+pain-sans-gluten 4 piece, fromage-vegetal 120 g, tomate 1 piece, moutarde 1 cc, basilic 1 cs, huile-olive 1 cs
+Monte et dore > etaler:Garnis / poele:À feu doux > poele 10 Croques > Tartine {pain-sans-gluten} de {moutarde}. Garnis de {fromage-vegetal}, {tomate} en tranches, {basilic} et ~. Dore dans {huile-olive} à feu doux, à couvert.
+@Gratin de chou-fleur à l’edam|plat|4|chou-fleur edam|15|1|cauliflower gratin edam
+chou-fleur 900 g, edam 150 g, sauce-blanche 400 g, muscade 1 pincee
+Cuis > bouillir:Fais cuire / egoutter:Égoutte > bouillir 11 Chou-fleur > Cuis {chou-fleur} en bouquets dans l’eau salée, puis égoutte bien.
+%FOUR 200
+Gratine > verserplat:Dans le plat / enfourner:Enfourne > four 20 Gratin @200 > Nappe de {sauce-blanche}, ajoute {muscade}, {edam} râpé et ~, puis enfourne.
+@Gyros maison au tzatziki|plat|4|echine-de-porc tzatziki|15|1|pork gyros tzatziki
+echine-de-porc 600 g, tzatziki 200 g, pain-pita 4 piece, tomate 2 piece, oignons-rouges 1 piece, origan 2 cc, paprika 1 cc, oignon-en-poudre 1 cc, huile-olive 2 cs
+Cuis > couper:En fines lanières / poele:À feu vif > poele 14 Porc > Mélange {echine-de-porc} en fines lanières avec {huile-olive}, {origan}, {paprika}, {oignon-en-poudre} et ~. Dore à feu vif jusqu’à cuisson à cœur.
+Garnis > etaler:Garnis / servir:Roule > melanger > Garnis {pain-pita} chauds de viande, {tomate}, {oignons-rouges} émincés et {tzatziki}.
+@Poulet au jus et légumes rôtis|plat|4|cuisse-poulet jus-de-viande|15|1|roast chicken gravy vegetables
+cuisse-poulet 4 piece, jus-de-viande 200 ml, carotte 4 piece, pomme-de-terre 700 g, oignon 1 piece, thym 1 cc, huile-olive 3 cs
+%FOUR 200
+Enfourne > couper:En morceaux / enfourner:Enfourne > four 48 Poulet @200 > Mets {carotte}, {pomme-de-terre} et {oignon} en morceaux dans un plat avec {cuisse-poulet}, {huile-olive}, {thym} et ~. Enfourne et remue à mi-cuisson. Sers avec {jus-de-viande} chaud.
+@Porc au jus d’ananas|plat|4|filet-mignon-de-porc jus-d-ananas|10|1|pineapple pork
+filet-mignon-de-porc 600 g, jus-d-ananas 250 ml, sauce-soja 3 cs, gingembre 2 cc, maizena 1 cc, poivron-rouge 1 piece, huile-neutre 1 cs
+%RIZ riz-thai
+Cuis > couper:En dés / poele:Fais dorer > poele 17 Porc > Dore {filet-mignon-de-porc} en dés et {poivron-rouge} dans {huile-neutre}. Ajoute {jus-d-ananas}, {sauce-soja}, {gingembre} et {maizena} délayée, et laisse épaissir.
+@Porc au caramel à l’eau de coco|plat|4|poitrine-de-porc eau-de-coco oeuf|15|2|thit kho caramelized pork eggs
+poitrine-de-porc 800 g, eau-de-coco 600 ml, oeuf 4 piece, sucre 50 g, nuoc-mam 4 cs, ail 4 piece, echalotes 2 piece
+%RIZ riz-thai
+Fais le caramel > fondre:Fais fondre / cocotte:Enrobe > poele 10 Caramel > Fais fondre {sucre} à sec jusqu’à une couleur ambrée. Ajoute {poitrine-de-porc} en cubes, {ail} et {echalotes}. Attention aux projections.
+Mijote > verser:Mouille / mijoter:À feu doux > bouillir 75 Mijoter > Verse {eau-de-coco} et {nuoc-mam}. Ajoute {oeuf} cuits durs et écalés pour les 30 dernières minutes.
+@Rôti de porc glacé au cola|plat|8|roti-de-porc cola|10|1|cola glazed ham
+roti-de-porc 1600 g, cola 1000 ml, moutarde 2 cs, cassonade 60 g, clous-de-girofle 6 piece, oignon 1 piece
+Cuis > cocotte:Couvre / mijoter:À feu doux > bouillir 90 Rôti > Couvre {roti-de-porc} de {cola} avec {oignon} et ~. Laisse mijoter à couvert, en retournant à mi-cuisson.
+%FOUR 210
+Glace > verser:Badigeonne / enfourner:Enfourne > four 18 Glacer @210 > Badigeonne de {moutarde}, {cassonade} et un peu de jus. Pique de {clous-de-girofle} et enfourne jusqu’à ce que ça brille.
+@Escalopes de veau au marsala|plat|4|escalope-de-veau marsala|10|1|veal marsala
+escalope-de-veau 560 g, marsala 150 ml, champignon 250 g, farine 3 cs, beurre 40 g, persil 1 cs
+Cuis > tremper:Farine / poele:Fais dorer > poele 7 Escalopes > Passe {escalope-de-veau} dans {farine} et dore dans la moitié de {beurre}. Réserve.
+Fais la sauce > poele:Fais dorer / verser:Verse > poele 11 Sauce > Dore {champignon} en lamelles dans le reste du beurre. Verse {marsala} hors du feu, laisse réduire, puis ajoute {persil}, ~ et la viande.
+@Saint-Jacques au champagne|plat|4|coquilles-saint-jacques champagne|10|2|scallops champagne sauce
+coquilles-saint-jacques 500 g, champagne 200 ml, echalotes 2 piece, creme 150 ml, beurre 40 g
+Fais la sauce > couper:Hache / bouillir:Fais réduire > poele 12 Sauce > Fais fondre {echalotes} hachées dans la moitié de {beurre}. Verse {champagne}, fais réduire des deux tiers, ajoute {creme} et ~.
+Cuis > poele:À feu vif > poele 4 Saint-Jacques > Sèche {coquilles-saint-jacques} et dore dans le reste du beurre, 2 min de chaque côté, jusqu’à ce qu’elles soient opaques.
+@Palourdes au saké et au beurre|plat|2|palourdes sake|10|1|sake steamed clams
+palourdes 800 g, sake 150 ml, beurre 20 g, gingembre 1 cc, sauce-soja 1 cc, oignons-nouveaux 2 piece
+Dessable > repos:Eau salée > repos 60 Dessabler > Laisse {palourdes} dans l’eau froide bien salée, puis rince. Jette celles qui restent ouvertes.
+Cuis > mijoter:Couvre / servir:Sers > bouillir 6 Palourdes > Fais bouillir {sake} et {gingembre}, ajoute les palourdes et couvre. Jette celles qui restent fermées. Ajoute {beurre}, {sauce-soja} et {oignons-nouveaux}.
+@Tagliatelles au saumon et à la tapenade|plat|4|tagliatelles saumon tapenade|10|1|salmon tapenade pasta
+saumon 400 g, tapenade 80 g, tomates-cerises 300 g, huile-olive 2 cs, basilic 2 cs
+%PATES tagliatelles
+Cuis > poele:Fais dorer / melanger:Mélange > poele 9 Saumon > Cuis {saumon} en dés dans {huile-olive} jusqu’à ce qu’il soit opaque, avec {tomates-cerises}. Ajoute {tapenade}, les pâtes et {basilic}.
+@Salade composée du placard|plat|2|salade-verte thon-en-boite vinaigrette|10|1|mixed salad tuna egg corn
+salade-verte 150 g, thon-en-boite 140 g, oeuf 2 piece, mais-en-boite 140 g, tomate 2 piece, pickles 40 g, vinaigrette 4 cs, graines-de-lin 1 cs
+Cuis les œufs > bouillir:Fais cuire > bouillir 10 Œufs > Cuis {oeuf} dans l’eau bouillante, puis refroidis et écale.
+Assemble > couper:Coupe / verser:Assaisonne > melanger > Mélange {salade-verte}, {thon-en-boite}, {mais-en-boite}, {tomate} et {pickles}. Ajoute les œufs, {graines-de-lin} et {vinaigrette}.
+@Pain naan à la nigelle|plat|4|farine nigelle|15|1|naan nigella seeds
+farine 350 g, yaourt 125 g, levure-fraiche 12 g, nigelle 1 cs, huile-neutre 2 cs, sel 1 cc, beurre 25 g
+Pétris > melanger:Pétris / repos:Laisse lever > repos 75 Levée > Délaye {levure-fraiche} dans 120 ml d’eau tiède. Ajoute {farine}, {yaourt}, {huile-neutre} et {sel}, pétris 8 min et laisse doubler.
+Cuis > etaler:Étale / poele:Retourne > poele 16 Naans > Étale 6 galettes, parsème de {nigelle} et cuis dans une poêle très chaude, 1 à 2 min de chaque côté. Badigeonne de {beurre} fondu.
+@Porridge à la boisson d’avoine et aux baies de goji|gouter|2|flocons-d-avoine boisson-a-l-avoine baies-de-goji|5|1|oatmeal goji berries
+flocons-d-avoine 100 g, boisson-a-l-avoine 400 ml, baies-de-goji 25 g, puree-d-amande 2 cs, bananes 1 piece, sirop-d-agave 1 cs
+Cuis > bouillir:Remue / servir:Garnis > bouillir 6 Porridge > Chauffe {flocons-d-avoine} et {boisson-a-l-avoine} en remuant. Garnis de {bananes}, {baies-de-goji}, {puree-d-amande} et {sirop-d-agave}. Les baies de goji sont déconseillées avec un traitement anticoagulant.
+@Pancakes au lait fermenté|gouter|4|lait-fermente farine|10|1|buttermilk pancakes
+lait-fermente 350 ml, farine 250 g, oeuf 2 piece, bicarbonate 0.5 cc, levure-chimique 6 g, sucre 30 g, beurre 40 g, myrtilles 100 g, sel 1 pincee
+Fais la pâte > fouetter:Fouette > melanger > Fouette {lait-fermente}, {oeuf} et {beurre} fondu. Ajoute {farine}, {bicarbonate}, {levure-chimique}, {sucre} et {sel}, sans trop mélanger.
+Cuis > louche:Une petite louche / crepe:Retourne > poele 15 Pancakes > Cuis des petites louches et retourne quand des bulles apparaissent. Sers avec {myrtilles}.
+@Crêpes sans lait à la boisson de soja|gouter|4|boisson-au-soja farine|5|1|dairy free crepes soy milk
+boisson-au-soja 500 ml, farine 250 g, oeuf 3 piece, margarine 30 g, sucre-complet 2 cs, sel 1 pincee
+Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 30 Pâte > Fouette {farine}, {oeuf}, {sucre-complet} et {sel}, puis verse {boisson-au-soja} petit à petit.
+Cuis > louche:Une louche / crepe:Retourne > poele 22 Crêpes > Cuis dans {margarine}, une minute environ de chaque côté.
+@Riz au lait végétal à l’amande|dessert|4|riz-rond boisson-a-l-amande|5|1|almond milk rice pudding
+riz-rond 130 g, boisson-a-l-amande 900 ml, sucre 60 g, vanille 1 piece, cannelle 1 pincee
+Cuis > bouillir:À feu doux > bouillir 40 Riz > Chauffe {boisson-a-l-amande} et {vanille}. Ajoute {riz-rond} et cuis à feu très doux en remuant souvent. Ajoute {sucre} à la fin et {cannelle}. Refroidis vite et mets au frigo.
+@Piña colada sans alcool|gouter|4|creme-de-coco jus-d-ananas|5|1|virgin pina colada
+creme-de-coco 150 ml, jus-d-ananas 600 ml, ananas 200 g, citrons-verts 1 piece
+Mixe > ecraser:Mixe / servir:Sers > melanger > Mixe {ananas}, {jus-d-ananas}, {creme-de-coco}, le jus de {citrons-verts} et quelques glaçons. Sers aussitôt.
+@Milk-shake au chocolat en poudre et à la banane|gouter|2|chocolat-en-poudre bananes|5|1|chocolate banana milkshake
+chocolat-en-poudre 3 cs, bananes 2 piece, lait 400 ml, glace-a-la-vanille 100 g
+Mixe > ecraser:Mixe / servir:Sers > melanger > Mixe {bananes}, {lait}, {chocolat-en-poudre} et {glace-a-la-vanille}, et sers aussitôt.
+@Pain d’épices moelleux à la mélasse|gouter|10|melasse farine-complete|10|1|molasses gingerbread cake
+melasse 200 g, farine-complete 250 g, beurre 100 g, oeuf 2 piece, lait 120 ml, bicarbonate 1 cc, gingembre-en-poudre 2 cc, cannelle 2 cc, sucre-roux 60 g
+%FOUR 165
+Prépare et enfourne > fouetter:Fouette / moule:Dans le moule / enfourner:Enfourne > four 45 Pain d’épices @165 > Fais fondre {beurre} avec {melasse} et {sucre-roux}. Ajoute {lait}, {oeuf}, {farine-complete}, {bicarbonate}, {gingembre-en-poudre} et {cannelle}. Verse dans un moule à cake beurré de 26 cm et enfourne.
+@Gâteau moelleux sans gluten au chocolat|gouter|8|farine-sans-gluten chocolat-noir|10|1|gluten free chocolate cake
+farine-sans-gluten 80 g, chocolat-noir 200 g, beurre 120 g, oeuf 4 piece, sucre 120 g, fecule-de-pomme-de-terre 20 g
+%FOUR 180
+Prépare et enfourne > bain:Fais fondre / fouetter:Fouette / enfourner:Enfourne > four 25 Gâteau @180 > Fais fondre {chocolat-noir} et {beurre}. Fouette {oeuf} et {sucre}, ajoute le chocolat, {farine-sans-gluten} et {fecule-de-pomme-de-terre}. Verse dans un moule beurré de 22 cm et enfourne.
+@Petits gâteaux coco à la farine de coco|gouter|10|farine-de-coco coco-rapee|10|1|coconut flour muffins
+farine-de-coco 60 g, coco-rapee 60 g, oeuf 4 piece, sucre 90 g, yaourt-au-soja 200 g, levure-chimique 6 g, huile-de-coco 4 cs
+%FOUR 180
+Prépare et enfourne > fouetter:Fouette / enfourner:Enfourne > four 22 Gâteaux @180 > Fouette {oeuf}, {sucre}, {yaourt-au-soja} et {huile-de-coco} fondue. Ajoute {farine-de-coco}, {coco-rapee} et {levure-chimique}. Laisse gonfler 5 min, remplis 10 moules et enfourne.
+@Energy balls banane séchée et noix du Brésil|gouter|14|bananes-sechees noix-du-bresil|15|1|energy balls dried fruit nuts
+bananes-sechees 120 g, noix-du-bresil 60 g, dattes 100 g, son-d-avoine 30 g, cacao 1 cs
+Mixe > ecraser:Mixe / boules:Forme des boules > repos 30 Au frais > Mixe {bananes-sechees}, {noix-du-bresil}, {dattes} dénoyautées et {son-d-avoine}. Forme 14 boules et roule dans {cacao}. Une ou deux suffisent : la noix du Brésil est très riche en sélénium.
+@Panna cotta à l’agar-agar et à la lavande|dessert|4|creme agar-agar|10|1|lavender panna cotta
+creme 400 ml, lait 100 ml, sucre 50 g, agar-agar 2 g, lavande 1 cc, miel 1 cs
+Infuse > bouillir:Chauffe / egoutter:Filtre > repos 10 Infusion > Chauffe {creme}, {lait} et {sucre} avec {lavande} alimentaire. Laisse infuser et filtre.
+Fais prendre > bouillir:Fais bouillir / ramequins:Remplis / frigo:Au frais > bouillir 2 Agar-agar > Ajoute {agar-agar} et fais bouillir 2 min en fouettant. Verse dans 4 verres, laisse 3 h au frigo et sers avec {miel}.
+@Banoffee en verrines|dessert|4|bananes creme-dessert|10|1|banoffee trifle
+bananes 3 piece, creme-dessert 250 g, biscuits-au-chocolat 100 g, creme 200 ml, sucre-glace 20 g, caramel 40 g
+Monte > fouetter:Chantilly / couches:Alterne > melanger > Fouette {creme} bien froide avec {sucre-glace}. Alterne dans des verres {biscuits-au-chocolat} émiettés, {creme-dessert}, {bananes} en rondelles et chantilly. Termine par {caramel}.
+@Coupe glacée au sorbet et aux fruits rouges|dessert|4|sorbet framboises|5|1|sorbet berries sundae
+sorbet 500 ml, framboises 200 g, fraises 200 g, menthe 1 cs, sucre-glace 1 cs
+Dresse > ecraser:Mixe / servir:Dresse > melanger > Mixe la moitié de {framboises} avec {sucre-glace}. Mets {sorbet} dans des coupes avec le reste des framboises et {fraises}, nappe et ajoute {menthe}.
+@Yaourt aux fruits croquant au granola|gouter|1|yaourt-aux-fruits granola|2|1|fruit yogurt granola
+yaourt-aux-fruits 150 g, granola 40 g, amandes 10 g
+Dresse > servir:Garnis > melanger > Verse {yaourt-aux-fruits} dans un bol. Ajoute {granola} et {amandes} concassées au dernier moment, pour garder le croquant.
+@Jus de tomate épicé façon Virgin Mary|gouter|2|jus-de-tomate|5|1|virgin mary tomato juice
+jus-de-tomate 400 ml, jus-de-citron 1 cs, sauce-worcestershire 1 cc, sauce-piquante 1 cc, celeri 1 piece, liveche 1 pincee
+Mélange > verser:Mélange / servir:Sur des glaçons > melanger > Mélange {jus-de-tomate}, {jus-de-citron}, {sauce-worcestershire}, {sauce-piquante}, {liveche} et du poivre. Sers sur des glaçons avec {celeri} en bâtons.
+@Punch aux fruits sans alcool|gouter|6|jus-de-pomme limonade|10|1|non alcoholic fruit punch
+jus-de-pomme 500 ml, limonade 500 ml, sirop 60 ml, oranges 1 piece, fraises 150 g, menthe 1 cs
+Prépare > couper:Coupe / verser:Mélange > repos 30 Au frais > Mélange {jus-de-pomme}, {sirop}, {oranges} en tranches, {fraises} et {menthe}. Laisse au frigo et ajoute {limonade} bien froide au moment de servir.
+@Infusion chaude au miel, citron et gingembre|gouter|2|tisane|5|1|ginger lemon honey herbal tea
+tisane 2 piece, gingembre 2 cc, miel 2 cc, jus-de-citron 2 cs
+Infuse > bouillir:Fais chauffer / repos:Laisse infuser > repos 7 Infusion > Verse 500 ml d’eau bouillante sur {tisane} et {gingembre}. Laisse infuser, filtre, puis ajoute {miel} et {jus-de-citron}. Pas de miel avant 1 an.
+@Figues de Barbarie bien fraîches au citron vert|dessert|2|cactus-figue|10|1|prickly pear fruit cut
+cactus-figue 6 piece, citrons-verts 1 piece, sucre 1 cc
+Prépare > eplucher:Avec des gants / couper:En rondelles > repos 30 Au frais > Porte des gants épais : la peau de {cactus-figue} a de fines épines. Fends la peau, retire-la et coupe la chair. Ajoute le jus de {citrons-verts} et {sucre}, et mets au frigo.
+@Flan au lait concentré|dessert|6|lait-concentre oeuf|10|1|leche flan evaporated milk
+lait-concentre 400 ml, lait-en-poudre 40 g, oeuf 5 piece, sucre 100 g, caramel 80 g, vanille 1 piece
+%FOUR 160
+Prépare et enfourne > fouetter:Fouette / verser:Caramel / enfourner:Au bain-marie > four 48 Flan @160 > Fouette {oeuf}, {sucre}, {lait-concentre}, {lait-en-poudre} et {vanille}. Verse {caramel} dans un moule, puis la crème, et cuis au bain-marie. Laisse 4 h au frigo et démoule.
+@Sablés décorés de sucre glace coloré|gouter|24|farine|30|1|decorated sugar cookies
+farine 250 g, beurre 125 g, sucre 100 g, oeuf 1 piece, sucre-glace 150 g, jus-de-citron 2 cs, colorant-alimentaire 1 pincee
+Fais la pâte > melanger:Mélange / frigo:Au frais > repos 60 Au frais > Mélange {beurre} mou, {sucre}, {oeuf} et {farine}. Aplatis et mets au frigo.
+%FOUR 175
+Cuis > etaler:Étale / enfourner:Enfourne > four 11 Sablés @175 > Étale, découpe des formes et enfourne jusqu’à ce que les bords blondissent. Laisse refroidir.
+Décore > melanger:Mélange / verser:Décore > melanger > Mélange {sucre-glace}, {jus-de-citron} et {colorant-alimentaire}, puis décore.
+@Marshmallows maison au sirop de glucose|gouter|20|sirop-de-glucose gelatine|20|3|homemade marshmallows
+sirop-de-glucose 100 g, sucre 250 g, gelatine 8 piece, oeuf 2 piece, vanille 1 piece, sucre-glace 50 g, maizena 50 g
+Cuis le sirop > bouillir:Fais bouillir > bouillir 10 Sirop > Ramollis {gelatine} dans l’eau froide. Cuis {sucre}, {sirop-de-glucose} et 80 ml d’eau à 125 °C au thermomètre, puis ajoute la gélatine hors du feu.
+Monte > neige:En neige / verser:Verse en filet > repos 240 Repos > Verse le sirop brûlant en filet sur les blancs de {oeuf} en neige, avec {vanille}, et fouette jusqu’à tiédir. Étale et laisse prendre.
+Coupe > couper:En cubes / parsemer:Enrobe > melanger > Coupe en cubes et enrobe de {sucre-glace} mélangé à {maizena}.
+@Porridge à la boisson de riz et à la poire|gouter|2|flocons-d-avoine boisson-au-riz poires|5|1|porridge pear
+flocons-d-avoine 100 g, boisson-au-riz 400 ml, poires 1 piece, noisettes 20 g, cannelle 1 pincee
+Cuis > bouillir:Remue / servir:Garnis > bouillir 6 Porridge > Chauffe {flocons-d-avoine} et {boisson-au-riz} avec {cannelle} en remuant. Ajoute {poires} mûre en dés et {noisettes} concassées. Pas de boisson de riz pour les enfants de moins de 5 ans.

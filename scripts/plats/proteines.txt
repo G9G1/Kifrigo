@@ -37,3 +37,14 @@ moules|les moules|2000 g|Gratte et rince {X}. Jette celles qui restent ouvertes 
 coquilles-saint-jacques|les noix de Saint-Jacques|400 g|Sèche {X} avec du papier absorbant|4|6|mollusque|poireaux_p risotto_p ail_persil pates_p|scallops
 calamars|les calamars|600 g|Rince {X} et coupe en anneaux|3|40|mollusque|calamars_tomate ail_persil calamars_frits|squid
 oeuf|les œufs|8 piece|Sors {X} du frigo|8|10|oeuf|curry_oeufs cocotte_o mimosa brouilles florentine|eggs
+merlu|le merlu|600 g|Retire les arêtes de {X} et coupe en gros morceaux|7|12|poisson|papillote creme_citron tomates_four croute plancha soupe_p galettes_p|hake
+merlan|le merlan|600 g|Retire les arêtes de {X}, en filets|6|10|poisson|papillote fishchips tomates_four croute parmentier_p|whiting
+eglefin|l’églefin|600 g|Retire les arêtes de {X} et coupe en gros morceaux|7|12|poisson|creme_citron curry_coco fishchips parmentier_p galettes_p|haddock
+bar|le bar|600 g|Retire les arêtes de {X}, en filets|7|12|poisson|papillote plancha tomates_four creme_citron|sea bass
+rouget|le rouget|600 g|Retire les arêtes de {X}, en filets|5|10|poisson|plancha tomates_four papillote|red mullet
+fletan|le flétan|600 g|Retire les arêtes de {X} et coupe en pavés|8|12|poisson|creme_citron papillote croute curry_coco|halibut
+espadon|l’espadon|560 g|Coupe {X} en cubes|8|12|poisson|plancha brochettes_p basquaise pates_p|swordfish
+tilapia|le tilapia|600 g|Retire les arêtes de {X}, en filets|7|12|poisson|tomates_four curry_coco tacos_p papillote croute|tilapia
+panga|le panga|600 g|Coupe {X} en gros morceaux|7|12|poisson|curry_coco creme_citron tomates_four|pangasius fish
+seiche|la seiche|700 g|Rince {X} et coupe en lanières|4|40|mollusque|calamars_tomate ail_persil|cuttlefish
+chipolatas|les chipolatas|600 g|Coupe {X} en tronçons|12|30|porc|lentilles saucisse_puree|chipolata sausage

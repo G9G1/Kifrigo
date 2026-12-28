@@ -1,0 +1,472 @@
+# Légumes, féculents, conserves et produits végétaux : les classiques qui manquaient.
+@Échalotes confites au vin rouge|plat|4|echalotes|10|1|shallots braised red wine
+echalotes 16 piece, vin-rouge 200 ml, sucre 1 cs, beurre 30 g, thym 1 cc
+Cuis > poele:Fais dorer / mijoterpoele:Laisse confire > poele 35 Échalotes > Épluche {echalotes} et fais dorer entières dans {beurre} avec {sucre}. Verse {vin-rouge}, ajoute {thym} et ~, et laisse confire à feu doux.
+@Oignons nouveaux grillés|plat|4|oignons-nouveaux|5|1|grilled spring onions
+oignons-nouveaux 16 piece, huile-olive 2 cs, citrons 1 piece, fleur-de-sel 1 cc
+Grille > poele:Fais griller / verser:Citron > poele 10 Oignons > Huile {oignons-nouveaux} avec {huile-olive} et grille en tournant jusqu’à ce qu’ils soient bien marqués et tendres. Ajoute le jus de {citrons} et {fleur-de-sel}.
+@Soupe à l’ail et à l’œuf|plat|4|ail oeuf|10|1|garlic soup egg
+ail 10 piece, oeuf 4 piece, pain 4 piece, bouillon 1000 ml, paprika-fume 1 cc, huile-olive 4 cs
+Fais dorer > couper:Émince / poele:Fais dorer > poele 6 Ail > Émince {ail} et dore doucement dans {huile-olive} avec {pain} en dés. Hors du feu, ajoute {paprika-fume}.
+Cuis > verser:Verse le bouillon / casser:Casse les œufs > bouillir 18 Soupe > Verse {bouillon}, ajoute ~ et laisse frémir 12 min. Casse {oeuf} dedans et poche jusqu’à ce que les blancs soient bien pris.
+@Salade de mâche, betterave et noix|entree|4|mache betterave|10|1|lamb's lettuce beetroot walnut salad
+mache 150 g, betterave 300 g, noix 40 g, huile-de-noix 3 cs, vinaigre-de-cidre 1 cs, moutarde 1 cc
+Mélange > couper:En dés / fouetter:Fouette la sauce > melanger > Coupe {betterave} cuite en dés. Fouette {moutarde}, {vinaigre-de-cidre}, {huile-de-noix} et ~. Mélange avec {mache} bien lavée et {noix} juste avant de servir.
+@Salade de roquette, tomates cerises et parmesan|entree|4|roquette|10|1|arugula parmesan salad
+roquette 150 g, tomates-cerises 250 g, parmesan 50 g, pignons-de-pin 20 g, huile-olive 3 cs, vinaigre-balsamique 1 cs
+Mélange > couper:En copeaux / verser:Assaisonne > melanger > Coupe {tomates-cerises} en deux. Mélange {roquette}, {huile-olive}, {vinaigre-balsamique} et ~. Ajoute {parmesan} en copeaux et {pignons-de-pin} grillés.
+@Salade iceberg, sauce au bleu|entree|4|iceberg bleu|10|1|wedge salad blue cheese
+iceberg 1 piece, bleu 80 g, yaourt-grec 120 g, bacon 6 piece, tomates-cerises 150 g, jus-de-citron 1 cs, ciboulette 1 cs
+Prépare > ecraser:Écrase / poele:Fais croustiller > poele 6 Bacon > Écrase {bleu} avec {yaourt-grec}, {jus-de-citron} et ~. Fais croustiller {bacon}.
+Dresse > couper:En quartiers / verser:Nappe > melanger > Coupe {iceberg} en quartiers, nappe de sauce. Ajoute le bacon émietté, {tomates-cerises} et {ciboulette}.
+@Chou-rave rémoulade à la pomme|entree|4|chou-rave pomme|15|1|kohlrabi slaw apple
+chou-rave 500 g, pomme 1 piece, mayonnaise 3 cs, yaourt 60 g, moutarde 1 cc, jus-de-citron 1 cs, persil 1 cs
+Mélange > eplucher:Épluche / couper:Râpe > melanger > Épluche {chou-rave} et râpe-le avec {pomme}. Mélange avec {jus-de-citron}, {mayonnaise}, {yaourt}, {moutarde}, {persil} et ~.
+@Branches de céleri au fromage frais et aux noix|entree|4|celeri|10|1|stuffed celery sticks cream cheese
+celeri 6 piece, fromage-ail-et-fines-herbes 150 g, noix 40 g, paprika 1 pincee
+Garnis > couper:En tronçons / etaler:Garnis > melanger > Lave {celeri} et retire les fils. Garnis de {fromage-ail-et-fines-herbes}, ajoute {noix} concassées, {paprika} et ~.
+@Céleri branche braisé|plat|4|celeri|10|1|braised celery
+celeri 8 piece, carotte 1 piece, oignon 1 piece, bouillon-de-legumes 300 ml, beurre 25 g, thym 1 cc
+Cuis > couper:En tronçons / mijoterpoele:Couvre > bouillir 35 Céleri > Fais fondre {oignon} et {carotte} en petits dés dans {beurre}. Ajoute {celeri} en tronçons, {bouillon-de-legumes}, {thym} et ~. Couvre, puis laisse réduire à la fin.
+@Salade de cœurs de palmier, avocat et crevettes|entree|4|coeurs-de-palmier|10|1|hearts of palm salad
+coeurs-de-palmier 400 g, avocats 1 piece, crevettes 150 g, tomate 2 piece, citrons-verts 1 piece, huile-olive 2 cs, coriandre-fraiche 1 cs
+Mélange > couper:En rondelles / verser:Assaisonne > melanger > Égoutte {coeurs-de-palmier} et coupe en rondelles, avec {avocats} et {tomate} en dés. Ajoute {crevettes} cuites, le jus de {citrons-verts}, {huile-olive}, {coriandre-fraiche} et ~.
+@Saumon à l’oseille|plat|4|saumon oseille|10|1|salmon sorrel sauce
+saumon 560 g, oseille 120 g, creme 250 ml, echalotes 2 piece, vin-blanc 80 ml, beurre 25 g
+Fais la sauce > poele:Fais fondre / verser:Verse > poele 10 Sauce > Fais fondre {echalotes} hachées dans la moitié de {beurre}, verse {vin-blanc} et laisse réduire. Ajoute {creme}, puis {oseille} en lanières : elle fond tout de suite.
+Cuis le saumon > poele:Fais dorer > poele 9 Saumon > Cuis {saumon} dans le reste du beurre jusqu’à ce que la chair soit opaque. Ajoute ~ et nappe.
+@Velouté de cresson|plat|4|cresson pomme-de-terre|10|1|watercress soup
+cresson 300 g, pomme-de-terre 400 g, oignon 1 piece, bouillon-de-legumes 900 ml, creme 80 ml, beurre 20 g
+Cuis > cocotte:Fais revenir / bouillir:Fais cuire > bouillir 25 Soupe > Fais fondre {oignon} dans {beurre}. Ajoute {pomme-de-terre} en dés et {bouillon-de-legumes}. Ajoute {cresson} bien lavé pour les 5 dernières minutes.
+Mixe > ecraser:Mixe / verser:Ajoute la crème > melanger > Mixe avec {creme} et ~. Le cresson sauvage doit toujours être bien cuit.
+@Gratin de cardons au gruyère|plat|4|cardons|25|2|cardoon gratin
+cardons 1000 g, bechamel 400 g, gruyere 100 g, jus-de-citron 2 cs, muscade 1 pincee
+Cuis les cardons > couper:Retire les fils / bouillir:Fais cuire > bouillir 45 Cardons > Retire les fils de {cardons}, coupe en tronçons et cuis dans l’eau salée avec {jus-de-citron}. Égoutte.
+%FOUR 200
+Gratine > verserplat:Dans le plat / enfourner:Enfourne > four 25 Gratin @200 > Mélange avec {bechamel}, {muscade} et ~. Couvre de {gruyere} et enfourne.
+@Gratin de salsifis au jambon|plat|4|salsifis jambon-blanc|15|1|salsify gratin
+salsifis 800 g, jambon-blanc 4 piece, creme 250 ml, emmental 100 g, muscade 1 pincee
+Cuis > bouillir:Fais cuire > bouillir 25 Salsifis > Cuis {salsifis} dans l’eau salée, puis égoutte. En boîte, rince-les seulement.
+%FOUR 200
+Gratine > verserplat:Dans le plat / enfourner:Enfourne > four 20 Gratin @200 > Roule dans {jambon-blanc}, arrose de {creme}, ajoute {muscade}, {emmental} et ~, puis enfourne.
+@Salsifis persillés au beurre|plat|4|salsifis|10|1|salsify butter parsley
+salsifis 800 g, beurre 40 g, ail 2 piece, persil 3 cs
+Cuis > bouillir:Fais cuire > bouillir 25 Salsifis > Cuis {salsifis} dans l’eau salée, puis égoutte bien.
+Fais dorer > poele:Fais dorer / parsemer:Persillade > poele 8 Dorer > Fais dorer dans {beurre}, puis ajoute {ail} et {persil} hachés et ~.
+@Bœuf sauté aux pousses de bambou|plat|4|steak pousses-de-bambou|15|1|beef bamboo shoots stir fry
+steak 450 g, pousses-de-bambou 250 g, shiitakes 150 g, oignon 1 piece, sauce-soja 3 cs, sauce-d-huitre 2 cs, gingembre 2 cc, maizena 1 cc, huile-neutre 2 cs
+%RIZ riz-thai
+Saute > couper:En lanières / poele:À feu vif > poele 10 Sauté > Coupe {steak} en lanières et mélange avec {maizena}. Saisis dans {huile-neutre}, puis ajoute {oignon}, {shiitakes}, {gingembre} et {pousses-de-bambou} rincées. Termine avec {sauce-soja} et {sauce-d-huitre}.
+@Nouilles sautées aux germes de soja et au porc|plat|4|germes-de-soja filet-mignon-de-porc|15|1|chow mein bean sprouts
+nouilles-chinoises 280 g, germes-de-soja 250 g, filet-mignon-de-porc 350 g, carotte 1 piece, oignons-nouveaux 4 piece, sauce-soja 4 cs, huile-de-sesame 1 cs, huile-neutre 2 cs
+Cuis les nouilles > bouillir:Fais cuire > bouillir 5 Nouilles > Cuis {nouilles-chinoises} selon le paquet et égoutte.
+Saute > couper:En lanières / poele:À feu vif > poele 12 Sauté > Saisis {filet-mignon-de-porc} en fines lanières dans {huile-neutre} avec {carotte} en bâtonnets. Ajoute {germes-de-soja} rincés et cuis-les bien, 3 min au moins. Ajoute les nouilles, {sauce-soja}, {huile-de-sesame} et {oignons-nouveaux}.
+@Toasts avocat, œuf et graines germées|entree|2|graines-germees avocats|10|1|avocado toast sprouts egg
+pain-complet 2 piece, avocats 1 piece, oeuf 2 piece, graines-germees 30 g, jus-de-citron 1 cs, graines-de-sesame 1 cc
+Cuis les œufs > bouillir:Fais cuire > bouillir 10 Œufs > Cuis {oeuf} dans l’eau bouillante, puis refroidis et écale.
+Garnis > ecraser:Écrase / etaler:Tartine > melanger > Écrase {avocats} avec {jus-de-citron} et ~. Tartine {pain-complet} grillé, ajoute l’œuf en tranches, {graines-germees} bien rincées et {graines-de-sesame}.
+@Tagliatelles à la truffe|plat|4|tagliatelles truffe|5|1|tagliatelle truffle
+truffe 20 g, creme 200 ml, parmesan 60 g, beurre 30 g
+%PATES tagliatelles
+Mélange > fondre:Fais tiédir / parsemer:Truffe > poele 5 Sauce > Chauffe {creme} et {beurre} à feu doux avec la moitié de {truffe} râpée. Ajoute les pâtes, {parmesan} et ~, puis râpe le reste de truffe au moment de servir.
+@Brouillade d’œufs à la truffe|plat|2|oeuf truffe|5|1|scrambled eggs truffle
+oeuf 5 piece, truffe 10 g, beurre 25 g, creme-fraiche-epaisse 1 cs, pain 2 piece
+Cuis > casser:Casse les œufs / poele:Remue sans arrêt > poele 7 Œufs > Bats {oeuf} avec la moitié de {truffe} râpée. Cuis à feu très doux dans {beurre} en remuant, puis ajoute {creme-fraiche-epaisse} et ~. Parsème du reste de truffe et sers avec {pain} grillé.
+@Edamame à la fleur de sel|entree|4|edamame|5|1|edamame salted
+edamame 500 g, fleur-de-sel 1 cc, huile-de-sesame 1 cc, citrons-verts 1 piece
+Cuis > bouillir:Fais cuire / parsemer:Fleur de sel > bouillir 5 Edamame > Cuis {edamame} dans l’eau bouillante, égoutte et ajoute {huile-de-sesame}, {fleur-de-sel} et le jus de {citrons-verts}. On mange les grains, pas la cosse.
+@Radis au beurre et à la fleur de sel|entree|4|radis|5|1|radishes butter
+radis 300 g, beurre 60 g, pain 4 piece, fleur-de-sel 1 cc
+Dresse > egoutter:Lave / servir:Sers > melanger > Lave {radis} et coupe les racines. Sers avec {beurre} mou, {pain} et {fleur-de-sel}.
+@Salade de radis, concombre et feta|entree|4|radis concombre feta|10|1|radish cucumber salad
+radis 250 g, concombre 300 g, feta 120 g, aneth 1 cs, huile-olive 3 cs, jus-de-citron 2 cs
+Mélange > couper:En fines rondelles / verser:Assaisonne > melanger > Coupe {radis} et {concombre} en fines rondelles. Ajoute {feta} émiettée, {aneth}, {huile-olive}, {jus-de-citron} et ~.
+@Salade de radis noir à la crème|entree|4|radis-noir|10|1|black radish salad
+radis-noir 350 g, creme-fraiche-epaisse 120 g, ciboulette 2 cs, vinaigre-de-cidre 1 cs, pomme 1 piece
+Mélange > eplucher:Épluche / couper:Râpe > melanger > Épluche {radis-noir}, râpe-le avec {pomme} et laisse dégorger 10 min avec du sel, puis presse. Mélange avec {creme-fraiche-epaisse}, {vinaigre-de-cidre}, {ciboulette} et ~.
+@Daikon mijoté au miso|plat|4|daikon|10|1|simmered daikon miso
+daikon 900 g, dashi 700 ml, miso 3 cs, mirin 2 cs, sucre 1 cc, oignons-nouveaux 2 piece
+Cuis > couper:En grosses rondelles / mijoter:Laisse frémir > bouillir 35 Daikon > Épluche {daikon} et coupe en rondelles de 3 cm. Laisse frémir dans {dashi} jusqu’à ce qu’un couteau entre facilement.
+Nappe > melanger:Mélange la sauce / verser:Nappe > melanger > Délaye {miso}, {mirin} et {sucre} avec un peu de bouillon. Nappe et ajoute {oignons-nouveaux} émincés.
+@Frites de manioc|plat|4|manioc|15|1|cassava fries
+manioc 900 g, huile-olive 4 cs, paprika-fume 1 cc, citrons-verts 1 piece
+Cuis bien > eplucher:Épluche / bouillir:Fais cuire > bouillir 25 Manioc > Épluche {manioc}, retire la fibre du centre et coupe en gros bâtonnets. Cuis dans l’eau bouillante salée jusqu’à ce qu’il soit bien tendre, puis jette l’eau. Le manioc ne se mange jamais cru.
+%FOUR 220
+Enfourne > verserplat:Sur une plaque / enfourner:Enfourne > four 25 Frites @220 > Mélange avec {huile-olive}, {paprika-fume} et ~, puis enfourne. Sers avec {citrons-verts}.
+@Foufou de manioc et banane plantain|plat|4|manioc banane-plantain|15|2|fufu
+manioc 700 g, banane-plantain 2 piece, beurre 20 g
+Cuis bien > eplucher:Épluche / bouillir:Fais cuire > bouillir 30 Cuisson > Épluche {manioc} et {banane-plantain}, coupe en morceaux et cuis dans l’eau salée jusqu’à ce que ce soit très tendre. Jette l’eau : le manioc ne se mange jamais cru.
+Pile > ecraser:Écrase / boules:Forme une boule > melanger > Mixe ou pile avec {beurre}, un peu d’eau chaude et ~, jusqu’à une pâte élastique. Sers avec un plat en sauce.
+@Igname sautée à l’ail|plat|4|igname|15|1|fried yam
+igname 900 g, ail 3 piece, huile-neutre 4 cs, persil 2 cs, piment-de-cayenne 1 pincee
+Cuis > eplucher:Épluche / bouillir:Fais cuire > bouillir 18 Igname > Épluche {igname}, coupe en morceaux et cuis dans l’eau salée. L’igname se mange toujours bien cuite.
+Fais dorer > poele:Fais dorer > poele 12 Dorer > Fais dorer dans {huile-neutre}, puis ajoute {ail} et {persil} hachés, {piment-de-cayenne} et ~.
+@Taro au lait de coco|plat|4|taro|15|1|taro coconut milk
+taro 800 g, lait-coco 400 ml, oignon 1 piece, gingembre 2 cc, curcuma 1 cc, huile-neutre 2 cs, citrons-verts 1 piece
+Cuis > eplucher:Avec des gants / mijoter:Laisse mijoter > bouillir 35 Taro > Épluche {taro} avec des gants, il peut irriter la peau, et coupe en dés. Fais revenir {oignon}, {gingembre} et {curcuma} dans {huile-neutre}. Ajoute le taro, {lait-coco}, un verre d’eau et ~. Laisse mijoter jusqu’à ce qu’il soit très tendre : il ne se mange jamais cru. Sers avec {citrons-verts}.
+@Bananes plantain frites (alloco)|plat|4|banane-plantain|10|1|fried plantain alloco
+banane-plantain 4 piece, huile-neutre 300 ml, oignon 1 piece, tomate 2 piece, piment-frais 1 piece
+Fais la sauce > couper:Hache / poele:Fais revenir > poele 12 Sauce > Fais revenir {oignon}, {tomate} et {piment-frais} hachés dans une cuillère de l’huile, avec ~.
+Fais frire > cocotte:Fais frire / egoutter:Égoutte > poele 12 Friture > Coupe {banane-plantain} bien mûres en rondelles. Frire en petites quantités dans {huile-neutre} à 170 °C, remplie au tiers au plus. Ne quitte jamais l’huile chaude.
+@Mafé végétarien au gombo|plat|4|gombos|20|1|okra stew
+gombos 400 g, patates-douces 400 g, tomates-concassees 400 g, beurre-de-cacahuete 100 g, oignon 1 piece, ail 2 piece, bouillon-de-legumes 400 ml, huile-neutre 2 cs, piment-frais 1 piece
+%RIZ riz
+Mijote > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 30 Mafé > Fais revenir {oignon} et {ail} hachés dans {huile-neutre}. Ajoute {patates-douces} en dés, {tomates-concassees}, {bouillon-de-legumes}, {beurre-de-cacahuete}, {piment-frais} entier et ~. Ajoute {gombos} en rondelles pour les 12 dernières minutes.
+@Gratin de chayotes (christophines)|plat|4|chayote|15|1|christophine gratin
+chayote 1000 g, lardons 150 g, oignons-nouveaux 3 piece, lait 250 ml, maizena 2 cs, emmental 100 g, ail 1 piece
+Cuis > couper:En deux / bouillir:Fais cuire > bouillir 30 Chayotes > Coupe {chayote} en deux et cuis dans l’eau salée. Retire la chair et écrase-la.
+%FOUR 200
+Gratine > poele:Fais dorer / enfourner:Enfourne > four 20 Gratin @200 > Fais dorer {lardons}, {oignons-nouveaux} et {ail}. Épaissis {lait} avec {maizena}, mélange avec la chair et ~. Couvre de {emmental} et enfourne.
+@Tacos au nopal et au fromage frais|plat|4|nopal tacos|15|1|nopales tacos
+nopal 400 g, tacos 8 piece, oignon 1 piece, tomate 2 piece, feta 120 g, citrons-verts 1 piece, coriandre-fraiche 2 cs, huile-neutre 2 cs
+Cuis > couper:Retire les épines / poele:Fais dorer > poele 15 Nopal > Retire toutes les épines de {nopal} et coupe en lanières. Fais revenir avec {oignon} dans {huile-neutre} jusqu’à ce que le jus gluant s’évapore.
+Garnis > etaler:Garnis / servir:Sers > melanger > Garnis {tacos} avec le nopal, {tomate} en dés, {feta}, {coriandre-fraiche}, le jus de {citrons-verts} et ~.
+@Salade d’algues au sésame|entree|4|wakame algues|10|1|wakame seaweed salad
+wakame 15 g, algues 40 g, concombre 200 g, sauce-soja 2 cs, vinaigre-de-riz 2 cs, huile-de-sesame 1 cs, sucre 1 cc, graines-de-sesame 1 cs
+Réhydrate > repos:Fais tremper / egoutter:Égoutte > repos 10 Trempage > Fais tremper {wakame} et rince {algues} pour enlever le sel. Presse bien.
+Mélange > couper:En rondelles / verser:Assaisonne > melanger > Mélange avec {concombre} en fines rondelles, {sauce-soja}, {vinaigre-de-riz}, {sucre}, {huile-de-sesame} et {graines-de-sesame}. Une petite portion suffit : les algues sont très riches en iode.
+@Onigiris au thon|plat|4|riz-a-sushi algue-nori thon-en-boite|30|1|onigiri
+riz-a-sushi 320 g, thon-en-boite 140 g, mayonnaise 2 cs, sauce-soja 1 cs, algue-nori 4 piece, graines-de-sesame 1 cs
+Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} et cuis à couvert dans la même quantité d’eau. Laisse tiédir.
+Forme > boules:Forme des triangles / servir:Entoure d’algue > melanger > Mélange {thon-en-boite}, {mayonnaise} et {sauce-soja}. Avec les mains mouillées et salées, forme 8 triangles autour du thon. Entoure de {algue-nori} et parsème de {graines-de-sesame}. Mange-les le jour même.
+@Margose sautée à l’œuf et au tofu|plat|4|margose tofu|15|1|goya champuru
+margose 350 g, tofu 300 g, oeuf 3 piece, poitrine-de-porc 150 g, sauce-soja 2 cs, huile-de-sesame 1 cs
+Prépare > couper:En demi-lunes / egoutter:Fais dégorger > repos 10 Dégorger > Vide {margose}, coupe en fines tranches et frotte avec du sel : elle sera moins amère. Rince et presse.
+Saute > poele:À feu vif / casser:Ajoute les œufs > poele 13 Sauté > Fais dorer {poitrine-de-porc} en lanières, puis {tofu} en dés et la margose dans {huile-de-sesame}. Ajoute {sauce-soja}, puis {oeuf} battus et cuis jusqu’à ce qu’ils soient pris.
+@Dolmas, feuilles de vigne au riz|entree|6|feuilles-de-vigne riz-rond|45|2|dolmas stuffed grape leaves
+feuilles-de-vigne 30 piece, riz-rond 200 g, oignon 2 piece, menthe 3 cs, aneth 2 cs, pignons-de-pin 30 g, raisins-secs 30 g, citrons 2 piece, huile-olive 100 ml
+Fais la farce > couper:Hache / poele:Fais revenir > poele 8 Farce > Fais fondre {oignon} hachés dans la moitié de {huile-olive}. Ajoute {riz-rond}, {pignons-de-pin}, {raisins-secs}, {menthe}, {aneth} et ~.
+Roule et cuis > etaler:Garnis et roule / mijoter:À feu doux > bouillir 45 Dolmas > Rince {feuilles-de-vigne}. Mets une cuillère de farce, replie et roule. Serre dans une casserole avec le jus de {citrons}, le reste de l’huile et de l’eau à hauteur. Pose une assiette dessus et cuis à feu doux. Garde au frigo 2 jours au plus.
+@Feuilles de manioc au coco (saka-saka)|plat|4|feuilles-de-manioc|10|1|cassava leaves stew
+feuilles-de-manioc 600 g, lait-coco 400 ml, oignon 2 piece, ail 3 piece, poivron 1 piece, beurre-de-cacahuete 80 g, crevettes 250 g, huile-neutre 3 cs
+%RIZ riz
+Cuis longtemps > bouillir:À découvert > bouillir 60 Feuilles > Cuis {feuilles-de-manioc} pilées, surgelées, dans beaucoup d’eau et sans couvercle. Cette longue cuisson est obligatoire : crues, elles sont toxiques. Égoutte et jette l’eau.
+Mijote > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 30 Mijoter > Fais revenir {oignon}, {ail} et {poivron} hachés dans {huile-neutre}. Ajoute les feuilles, {lait-coco}, {beurre-de-cacahuete} et ~. Ajoute {crevettes} pour les 6 dernières minutes.
+@Girolles poêlées à l’ail et au persil|plat|4|girolles|15|1|sauteed chanterelles
+girolles 600 g, ail 2 piece, persil 3 cs, beurre 40 g, huile-olive 1 cs
+Cuis > poele:À feu vif / parsemer:Persillade > poele 14 Girolles > Brosse {girolles} et passe-les vite sous l’eau. Cuis à feu vif dans {huile-olive} jusqu’à ce que l’eau s’évapore, puis ajoute {beurre}, {ail} et {persil} hachés et ~. Cuis toujours bien les champignons sauvages.
+@Shiitakes sautés au soja et au sésame|plat|4|shiitakes|10|1|sauteed shiitake
+shiitakes 500 g, sauce-soja 3 cs, ail 2 piece, huile-de-sesame 1 cs, graines-de-sesame 1 cs, oignons-nouveaux 2 piece, huile-neutre 1 cs
+Cuis > couper:Retire les pieds / poele:À feu vif > poele 12 Shiitakes > Coupe {shiitakes} en lamelles et cuis-les bien dans {huile-neutre}. Ajoute {ail}, {sauce-soja} et {huile-de-sesame}, puis {oignons-nouveaux} et {graines-de-sesame}.
+@Tarte salée à l’oignon et au bacon|plat|6|oignon bacon|20|1|onion bacon tart
+pate-brisee 1 piece, oignon 6 piece, bacon 120 g, oeuf 3 piece, creme 200 ml, muscade 1 pincee, beurre 30 g
+Fais fondre l’oignon > couper:Émince / poele:Fais fondre > poele 25 Oignon > Émince {oignon} et fais fondre dans {beurre} à feu doux. Ajoute {bacon} en lanières à la fin.
+%FOUR 190
+Enfourne > foncer:Pose la pâte / enfourner:Enfourne > four 35 Tarte @190 > Étale {pate-brisee} dans un moule de 28 cm. Ajoute l’oignon, puis {oeuf}, {creme}, {muscade} et ~ fouettés, et enfourne.
+@Tomates farcies au thon|entree|4|tomate thon-en-boite|15|1|tuna stuffed tomatoes
+tomate 4 piece, thon-en-boite 140 g, fromage-a-tartiner 100 g, capres 1 cs, basilic 1 cs, jus-de-citron 1 cs
+Garnis > couper:Creuse / etaler:Garnis > melanger > Creuse {tomate} et retourne-les pour les égoutter. Mélange {thon-en-boite} égoutté, {fromage-a-tartiner}, {capres}, {basilic}, {jus-de-citron} et ~, puis garnis.
+@Salade de chou rouge aux pommes et aux noix|entree|4|chou-rouge pomme|15|1|red cabbage apple walnut salad
+chou-rouge 400 g, pomme 1 piece, noix 40 g, raisins-secs 30 g, huile-de-noix 3 cs, vinaigre-de-cidre 2 cs, miel 1 cc
+Mélange > couper:Très fin / verser:Assaisonne > repos 30 Repos > Émince {chou-rouge} très finement. Mélange avec {vinaigre-de-cidre}, {miel}, {huile-de-noix} et ~. Après 30 min, ajoute {pomme} en dés, {noix} et {raisins-secs}.
+@Salade de courgettes crues au parmesan|entree|4|courgette|10|1|raw zucchini ribbon salad
+courgette 2 piece, parmesan 40 g, pignons-de-pin 20 g, menthe 1 cs, huile-olive 3 cs, jus-de-citron 2 cs
+Mélange > couper:En rubans / verser:Assaisonne > melanger > Coupe {courgette} en rubans à l’économe. Mélange avec {huile-olive}, {jus-de-citron}, {menthe} et ~. Ajoute {parmesan} et {pignons-de-pin}. Une courgette très amère ne se mange pas.
+@Champignons farcis à l’ail et aux fines herbes|entree|4|champignon|15|1|stuffed mushrooms cream cheese
+champignon 500 g, fromage-ail-et-fines-herbes 150 g, chapelure 3 cs, parmesan 30 g, huile-olive 1 cs
+%FOUR 200
+Garnis et enfourne > couper:Retire les pieds / enfourner:Enfourne > four 20 Champignons @200 > Retire les pieds de {champignon}. Garnis de {fromage-ail-et-fines-herbes}, ajoute {chapelure}, {parmesan}, {huile-olive} et ~, puis enfourne.
+@Salade de choucroute aux pommes et au lard|plat|4|choucroute pomme|15|1|sauerkraut salad
+choucroute 500 g, pomme 2 piece, lardons 150 g, oignons-rouges 1 piece, huile-neutre 2 cs, vinaigre-de-cidre 1 cs, cumin 1 cc
+Mélange > poele:Fais dorer / melanger:Mélange > poele 8 Lardons > Fais dorer {lardons}. Rince {choucroute} crue et presse-la. Mélange avec {pomme} en bâtonnets, {oignons-rouges} émincés, {cumin}, {huile-neutre}, {vinaigre-de-cidre}, les lardons tièdes et ~.
+@Pierogis poêlés à la choucroute|plat|4|choucroute|40|2|pierogi sauerkraut
+farine 350 g, oeuf 1 piece, choucroute 300 g, champignon 200 g, oignon 1 piece, beurre 60 g, creme-fraiche-epaisse 100 g
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, {oeuf}, 150 ml d’eau tiède et une pincée de sel. Couvre.
+Fais la farce > poele:Fais revenir > poele 15 Farce > Fais revenir {oignon} et {champignon} hachés dans la moitié de {beurre}. Ajoute {choucroute} rincée, pressée et hachée, et ~.
+Forme et cuis > etaler:Garnis et ferme / bouillir:Fais cuire > bouillir 12 Pierogis > Étale la pâte, découpe des disques, garnis et soude. Cuis par petites quantités jusqu’à ce qu’ils remontent, 2 min de plus. Dore dans le reste du beurre et sers avec {creme-fraiche-epaisse}.
+@Soupe au pistou|plat|6|haricots-blancs haricots-verts courgette|25|1|soupe au pistou
+haricots-verts 250 g, haricots-blancs 400 g, courgette 2 piece, carotte 2 piece, tomate 2 piece, pomme-de-terre 300 g, coquillettes 80 g, basilic 6 cs, ail 3 piece, parmesan 60 g, huile-olive 80 ml
+Cuis la soupe > couper:En petits dés / bouillir:Laisse mijoter > bouillir 40 Soupe > Mets {carotte}, {pomme-de-terre}, {haricots-verts}, {courgette} et {tomate} en petits morceaux dans 1800 ml d’eau avec ~. Ajoute {haricots-blancs} rincés et {coquillettes} pour les 12 dernières minutes.
+Fais le pistou > ecraser:Écrase / servir:Sers > melanger > Mixe {basilic}, {ail}, {parmesan} et {huile-olive}. Ajoute dans les bols, hors du feu.
+@Minestrone|plat|6|haricots-borlotti|20|1|minestrone
+haricots-borlotti 400 g, carotte 2 piece, celeri 2 piece, courgette 1 piece, chou-vert 200 g, tomates-concassees 400 g, oignon 1 piece, pates 100 g, parmesan 50 g, huile-olive 3 cs, bouillon-de-legumes 1500 ml
+Cuis > couper:En dés / bouillir:Laisse mijoter > bouillir 40 Minestrone > Fais fondre {oignon}, {carotte} et {celeri} en dés dans {huile-olive}. Ajoute {chou-vert}, {courgette}, {tomates-concassees}, {bouillon-de-legumes} et ~. Ajoute {haricots-borlotti} rincés et {pates} pour les 12 dernières minutes. Sers avec {parmesan}.
+@Bouillon aux vermicelles|plat|4|vermicelles|5|1|vermicelli soup
+vermicelles 120 g, bouillon-de-poulet 1200 ml, carotte 1 piece, persil 1 cs
+Cuis > bouillir:Fais cuire > bouillir 10 Bouillon > Porte {bouillon-de-poulet} à ébullition avec {carotte} en tout petits dés. Ajoute {vermicelles} et cuis 4 min. Termine avec {persil} et ~.
+@Vermicelles de riz sautés aux crevettes|plat|4|vermicelles-de-riz crevettes|15|1|singapore noodles shrimp
+vermicelles-de-riz 250 g, crevettes 300 g, poivron-rouge 1 piece, oeuf 2 piece, curry 2 cc, sauce-soja 3 cs, oignons-nouveaux 3 piece, huile-neutre 3 cs
+Trempe > repos:Eau chaude / egoutter:Égoutte > repos 6 Vermicelles > Couvre {vermicelles-de-riz} d’eau bouillante, puis égoutte.
+Saute > poele:À feu vif > poele 11 Sauté > Cuis {oeuf} en omelette et réserve. Saisis {crevettes} et {poivron-rouge} dans {huile-neutre}, ajoute {curry}, les vermicelles, {sauce-soja}, l’omelette en lanières et {oignons-nouveaux}.
+@Mango sticky rice|dessert|4|riz-gluant mangue|15|1|mango sticky rice
+riz-gluant 250 g, mangue 500 g, lait-coco 400 ml, sucre 70 g, graines-de-sesame 1 cs, sel 1 pincee
+Trempe > repos:Fais tremper > repos 240 Trempage > Couvre {riz-gluant} d’eau froide et laisse au moins 4 h, puis égoutte.
+Cuis > bouillir:À la vapeur / verser:Lait de coco > bouillir 25 Riz > Cuis à la vapeur dans un linge. Chauffe {lait-coco}, {sucre} et {sel}, et verse les deux tiers sur le riz chaud. Couvre 15 min.
+Sers > couper:En tranches / servir:Sers > melanger > Sers avec {mangue} en tranches, le reste de lait de coco et {graines-de-sesame}.
+@Salade de riz sauvage, cranberries et noix de pécan|plat|4|riz-sauvage cranberries-sechees noix-de-pecan|15|1|wild rice salad cranberry pecan
+riz-sauvage 250 g, cranberries-sechees 60 g, noix-de-pecan 60 g, feta 120 g, persil 3 cs, jus-d-orange 60 ml, huile-olive 3 cs
+Cuis > bouillir:Fais cuire > bouillir 45 Riz sauvage > Rince {riz-sauvage} et cuis dans beaucoup d’eau jusqu’à ce que les grains s’ouvrent. Égoutte.
+Mélange > verser:Assaisonne / melanger:Mélange > melanger > Mélange tiède avec {jus-d-orange}, {huile-olive}, {cranberries-sechees}, {noix-de-pecan} grillées, {feta}, {persil} et ~.
+@Nouilles soba froides au sésame|plat|4|soba|10|1|cold soba noodles
+soba 320 g, concombre 200 g, edamame 150 g, sauce-soja 4 cs, vinaigre-de-riz 2 cs, tahini 2 cs, huile-de-sesame 1 cs, graines-de-sesame 1 cs, oignons-nouveaux 3 piece
+Cuis > bouillir:Fais cuire / egoutter:Rince à l’eau froide > bouillir 5 Soba > Cuis {soba} et {edamame} selon le paquet, puis rince à l’eau froide.
+Mélange > fouetter:Fouette la sauce / melanger:Mélange > melanger > Fouette {tahini}, {sauce-soja}, {vinaigre-de-riz} et {huile-de-sesame}. Mélange avec les nouilles, {concombre} en bâtonnets, {oignons-nouveaux} et {graines-de-sesame}.
+@Nouilles instantanées améliorées, œuf et légumes|plat|1|nouilles-instantanees oeuf|5|1|upgraded instant ramen egg
+nouilles-instantanees 1 piece, oeuf 1 piece, epinards 50 g, mais-en-boite 40 g, oignons-nouveaux 1 piece, huile-de-sesame 1 cc
+Cuis > bouillir:Fais cuire / casser:Casse l’œuf > bouillir 6 Nouilles > Cuis {nouilles-instantanees} avec la moitié du sachet, déjà très salé. Ajoute {epinards} et {mais-en-boite}, casse {oeuf} dedans et poche jusqu’à ce que le blanc soit bien pris. Ajoute {oignons-nouveaux} et {huile-de-sesame}.
+@Salade de blé, tomates et feta|plat|4|ble-precuit feta|10|1|wheat berry salad feta
+ble-precuit 280 g, tomate 3 piece, concombre 200 g, feta 150 g, olives-noires 50 g, basilic 2 cs, huile-olive 4 cs, jus-de-citron 2 cs
+Cuis > bouillir:Fais cuire > bouillir 11 Blé > Cuis {ble-precuit} dans l’eau salée, égoutte et rince à l’eau froide.
+Mélange > couper:En dés / melanger:Mélange > melanger > Ajoute {tomate} et {concombre} en dés, {feta}, {olives-noires}, {basilic}, {huile-olive}, {jus-de-citron} et ~.
+@Blé façon risotto aux champignons|plat|4|ble-precuit champignon|10|1|wheat risotto mushrooms
+ble-precuit 300 g, champignon 400 g, oignon 1 piece, bouillon-de-legumes 700 ml, creme 100 ml, parmesan 50 g, huile-olive 2 cs
+Cuis > poele:Fais revenir / mijoterpoele:Laisse mijoter > poele 22 Blé > Fais dorer {oignon} et {champignon} émincés dans {huile-olive}. Ajoute {ble-precuit}, puis {bouillon-de-legumes} petit à petit. Termine avec {creme}, {parmesan} et ~.
+@Épeautre aux légumes rôtis|plat|4|epeautre butternut|15|1|farro roasted vegetables
+epeautre 280 g, butternut 500 g, oignons-rouges 2 piece, chevre-frais 100 g, noix 40 g, huile-olive 4 cs, thym 1 cc
+Cuis > bouillir:Fais cuire > bouillir 35 Épeautre > Rince {epeautre} et cuis dans beaucoup d’eau. Égoutte.
+%FOUR 200
+Rôtis > couper:En dés / enfourner:Enfourne > four 30 Légumes @200 > Mélange {butternut} et {oignons-rouges} en morceaux avec {huile-olive}, {thym} et ~, puis enfourne. Mélange avec l’épeautre, {chevre-frais} et {noix}.
+@Soupe d’orge aux légumes|plat|4|orge-perle|15|1|barley vegetable soup
+orge-perle 160 g, carotte 3 piece, poireaux 200 g, celeri 2 piece, pomme-de-terre 200 g, bouillon-de-boeuf 1500 ml, laurier 1 piece, beurre 20 g
+Cuis > couper:En dés / bouillir:Laisse mijoter > bouillir 45 Soupe > Fais fondre {poireaux}, {carotte} et {celeri} dans {beurre}. Ajoute {orge-perle} rincé, {pomme-de-terre}, {bouillon-de-boeuf}, {laurier} et ~.
+@Galettes de millet aux carottes|plat|4|millet carotte|15|1|millet patties
+millet 200 g, carotte 2 piece, oeuf 2 piece, fromage-rape 80 g, farine 3 cs, cumin 1 cc, persil 2 cs, huile-olive 3 cs
+Cuis > bouillir:Fais cuire > bouillir 18 Millet > Rince {millet} et cuis à couvert dans deux fois son volume d’eau. Laisse tiédir.
+Forme et dore > boules:Forme / poele:Fais dorer > poele 14 Galettes > Mélange avec {carotte} râpée, {oeuf}, {fromage-rape}, {farine}, {cumin}, {persil} et ~. Forme des galettes et dore dans {huile-olive} jusqu’à ce qu’elles soient cuites au centre.
+@Kacha de sarrasin aux champignons et à l’oignon|plat|4|sarrasin-en-grains champignon|10|1|buckwheat kasha mushrooms
+sarrasin-en-grains 260 g, champignon 400 g, oignon 2 piece, beurre 40 g, persil 2 cs, bouillon-de-legumes 600 ml
+Cuis > bouillir:À couvert > bouillir 14 Sarrasin > Rince {sarrasin-en-grains} et cuis à couvert dans {bouillon-de-legumes} jusqu’à absorption.
+Mélange > poele:Fais dorer > poele 15 Champignons > Fais dorer {oignon} et {champignon} émincés dans {beurre}. Mélange avec le sarrasin, {persil} et ~.
+@Porridge d’amarante aux fruits rouges|gouter|2|amarante fruits-rouges-surgeles|5|1|amaranth porridge berries
+amarante 100 g, lait 400 ml, fruits-rouges-surgeles 150 g, miel 2 cs, cannelle 1 pincee
+Cuis > bouillir:Remue > bouillir 25 Amarante > Rince {amarante} dans un tamis fin. Cuis à feu doux dans {lait} avec {cannelle}, en remuant souvent.
+Garnis > bouillir:Fais chauffer / servir:Sers > bouillir 3 Fruits > Fais bouillir {fruits-rouges-surgeles} 2 min avec {miel} : surgelés, ils se mangent cuits. Verse dessus.
+@Salade de fonio à la mangue et à l’avocat|plat|4|fonio mangue|15|1|fonio salad
+fonio 220 g, mangue 300 g, avocats 1 piece, poivron-rouge 1 piece, citrons-verts 2 piece, coriandre-fraiche 3 cs, huile-olive 4 cs
+Cuis > bouillir:Fais gonfler > bouillir 5 Fonio > Rince {fonio}. Verse dans deux fois son volume d’eau bouillante, couvre, coupe le feu après 2 min et laisse gonfler. Égrène.
+Mélange > couper:En dés / verser:Assaisonne > melanger > Ajoute {mangue}, {avocats} et {poivron-rouge} en dés, le jus de {citrons-verts}, {huile-olive}, {coriandre-fraiche} et ~.
+@Injeras, galettes de teff|plat|4|teff|15|2|injera
+teff 250 g, farine 80 g, levure-de-boulanger-seche 4 g, huile-neutre 1 cs, sel 1 pincee
+Fais la pâte > fouetter:Fouette / repos:Laisse fermenter > repos 720 Fermentation > Fouette {teff} en farine, {farine}, {levure-de-boulanger-seche} et 600 ml d’eau tiède. Couvre et laisse une nuit. Ajoute {sel}.
+Cuis > louche:Une louche / poele:Couvre > poele 20 Injeras > Huile une poêle avec {huile-neutre}. Verse une louche, couvre et cuis d’un seul côté jusqu’à ce que le dessus soit sec et plein de trous. Sers avec un ragoût.
+@Bowl de muesli, yaourt et fruits|gouter|1|muesli yaourt|5|1|muesli yogurt fruit bowl
+muesli 60 g, yaourt 150 g, bananes 0.5 piece, myrtilles 50 g, miel 1 cc
+Dresse > couper:En rondelles / servir:Sers > melanger > Verse {yaourt} dans un bol, ajoute {muesli}, {bananes} en rondelles, {myrtilles} et {miel}.
+@Bircher muesli à la pomme|gouter|2|muesli pomme|10|1|bircher muesli
+muesli 120 g, pomme 1 piece, lait 200 ml, yaourt 125 g, noisettes 20 g, jus-de-citron 1 cs, miel 1 cs
+Trempe > melanger:Mélange / frigo:Au frais > repos 480 Au frais > Mélange {muesli}, {lait} et {yaourt}, puis laisse une nuit au frigo.
+Termine > couper:Râpe / servir:Sers > melanger > Ajoute {pomme} râpée avec {jus-de-citron}, {miel} et {noisettes}.
+@Parfait au granola et aux fruits rouges|gouter|2|granola|5|1|granola parfait berries
+granola 100 g, yaourt-grec 300 g, fraises 200 g, miel 2 cs
+Monte > couper:Coupe / couches:Alterne > melanger > Coupe {fraises}. Alterne dans des verres {yaourt-grec}, {granola} et fraises. Termine avec {miel}.
+@Açaï bowl|gouter|2|acai bananes|10|1|acai bowl
+acai 200 g, bananes 2 piece, myrtilles 100 g, lait 80 ml, granola 60 g, coco-rapee 2 cs, miel 1 cs
+Mixe > ecraser:Mixe / servir:Garnis > melanger > Mixe {acai} surgelé, une banane et demie sur {bananes}, la moitié de {myrtilles} et {lait}. Garnis avec le reste des fruits, {granola}, {coco-rapee} et {miel}.
+@Tartines complètes, ricotta et miel|gouter|2|pain-complet ricotta|5|1|ricotta honey toast
+pain-complet 4 piece, ricotta 150 g, miel 2 cs, noix 20 g, cannelle 1 pincee
+Tartine > etaler:Tartine / parsemer:Noix > melanger > Grille {pain-complet}, tartine de {ricotta}. Ajoute {miel}, {noix} et {cannelle}.
+@Burger maison classique|plat|4|boeuf-hache pain-burger|15|1|classic cheeseburger
+boeuf-hache 500 g, pain-burger 4 piece, cheddar 100 g, tomate 1 piece, salade-verte 60 g, oignons-rouges 1 piece, cornichons 40 g, ketchup 3 cs, moutarde 1 cs, huile-neutre 1 cs
+Cuis > boules:Forme / poele:Fais dorer > poele 9 Steaks > Forme 4 steaks avec {boeuf-hache}, ajoute ~ et cuis à cœur dans {huile-neutre}. Pose {cheddar} pour la dernière minute.
+Monte > etaler:Tartine / servir:Monte > melanger > Tartine {pain-burger} grillés de {ketchup} et {moutarde}. Ajoute {salade-verte}, {tomate}, {oignons-rouges}, {cornichons} et les steaks.
+@Naans garnis au poulet tikka|plat|4|naan blanc-poulet|10|1|naan chicken tikka wrap
+naan 4 piece, blanc-poulet 500 g, yaourt 120 g, pate-de-tikka-masala 2 cs, concombre 150 g, menthe 1 cs, salade-verte 60 g, huile-neutre 1 cs
+Marine et cuis > melanger:Mélange / poele:Fais dorer > poele 11 Poulet > Mélange {blanc-poulet} en dés, {pate-de-tikka-masala} et la moitié de {yaourt}. Dore dans {huile-neutre} jusqu’à cuisson à cœur.
+Garnis > etaler:Garnis / servir:Plie > melanger > Mélange le reste du yaourt avec {menthe} et ~. Réchauffe {naan}, puis garnis de {salade-verte}, {concombre}, poulet et sauce.
+@Biscottes au fromage frais et concombre|entree|2|biscottes|5|1|cracker cream cheese cucumber
+biscottes 6 piece, fromage-ail-et-fines-herbes 80 g, concombre 100 g, radis 40 g, ciboulette 1 cs
+Tartine > etaler:Tartine / parsemer:Garnis > melanger > Tartine {biscottes} de {fromage-ail-et-fines-herbes}. Ajoute {concombre} et {radis} en fines rondelles, {ciboulette} et ~.
+@Croissants perdus aux amandes|gouter|4|croissants amandes-effilees|10|1|almond croissant
+croissants 4 piece, poudre-d-amandes 80 g, sucre 70 g, beurre 60 g, oeuf 1 piece, amandes-effilees 40 g, sucre-glace 1 cs, rhum 1 cc
+%FOUR 180
+Garnis > fouetter:Fouette / etaler:Garnis > melanger > Fouette {beurre} mou, {sucre}, {poudre-d-amandes}, {oeuf} et {rhum}. Ouvre {croissants} de la veille, garnis et tartine le dessus.
+Enfourne > parsemer:Amandes / enfourner:Enfourne > four 16 Croissants @180 > Ajoute {amandes-effilees} et enfourne. Saupoudre de {sucre-glace}.
+@Galettes de riz, beurre de cacahuète et banane|gouter|1|galettes-de-riz bananes|5|1|rice cakes peanut butter banana
+galettes-de-riz 3 piece, beurre-de-cacahuete 2 cs, bananes 1 piece, graines-de-chia 1 cc
+Tartine > etaler:Tartine / couper:En rondelles > melanger > Tartine {galettes-de-riz} de {beurre-de-cacahuete}. Ajoute {bananes} en rondelles et {graines-de-chia}.
+@Purée express au fromage|plat|4|puree-en-flocons|5|1|cheesy mashed potatoes
+puree-en-flocons 125 g, lait 300 ml, fromage-rape 100 g, beurre 30 g, muscade 1 pincee
+Prépare > bouillir:Chauffe / melanger:Mélange > bouillir 5 Purée > Chauffe {lait} avec la quantité d’eau écrite sur le paquet. Hors du feu, verse {puree-en-flocons}, ajoute {beurre}, {fromage-rape}, {muscade} et ~.
+@Pop-corn caramel beurre salé|gouter|4|mais-a-pop-corn|5|1|caramel popcorn
+mais-a-pop-corn 100 g, sucre 100 g, beurre-demi-sel 50 g, huile-neutre 2 cs
+Fais éclater > cocotte:Couvre > poele 5 Pop-corn > Chauffe {huile-neutre} et {mais-a-pop-corn} dans une grande casserole couverte. Secoue jusqu’à ce que ça ne claque presque plus.
+Fais le caramel > fondre:Fais fondre / verser:Verse > poele 7 Caramel > Fais fondre {sucre} à sec, ajoute {beurre-demi-sel} hors du feu. Verse sur le pop-corn et mélange avec une cuillère. Attention, le caramel brûle. Pas de pop-corn avant 5 ans, à cause du risque d’étouffement.
+@Perles de tapioca au lait de coco|dessert|4|perles-de-tapioca|5|1|tapioca pudding coconut milk
+perles-de-tapioca 100 g, lait-coco 400 ml, lait 300 ml, sucre 60 g, mangue 200 g, sel 1 pincee
+Cuis > bouillir:Remue souvent > bouillir 20 Tapioca > Chauffe {lait-coco}, {lait}, {sucre} et {sel}. Ajoute {perles-de-tapioca} en pluie et remue jusqu’à ce qu’elles soient transparentes. Sers tiède ou froid avec {mangue} en dés.
+@Trempette d’avocat et chips|entree|4|chips avocats|10|1|avocado dip chips
+chips 100 g, avocats 2 piece, yaourt-grec 80 g, citrons-verts 1 piece, ail 1 piece, coriandre-fraiche 1 cs
+Écrase > ecraser:Écrase / servir:Sers > melanger > Écrase {avocats} avec {yaourt-grec}, le jus de {citrons-verts}, {ail} râpé, {coriandre-fraiche} et ~. Sers avec {chips}.
+@Tacos de maïs au bœuf et haricots|plat|4|tortillas-de-mais boeuf-hache|15|1|corn tortilla tacos beef
+tortillas-de-mais 8 piece, boeuf-hache 400 g, haricots-rouges 250 g, oignon 1 piece, epices-mexicaines 1 cs, tomate 2 piece, iceberg 100 g, creme-fraiche-epaisse 100 g, huile-neutre 1 cs
+Cuis > poele:Fais dorer > poele 14 Garniture > Fais dorer {boeuf-hache} et {oignon} haché dans {huile-neutre} jusqu’à cuisson à cœur. Ajoute {epices-mexicaines}, {haricots-rouges} rincés et ~.
+Garnis > etaler:Garnis / servir:Sers > melanger > Réchauffe {tortillas-de-mais}. Garnis de viande, {iceberg} en lanières, {tomate} et {creme-fraiche-epaisse}.
+@Sandwich jambon-beurre|plat|2|pain jambon-blanc|5|1|jambon beurre sandwich
+pain 4 piece, jambon-blanc 4 piece, beurre-demi-sel 30 g, cornichons 40 g, salade-verte 30 g
+Monte > etaler:Tartine / servir:Garnis > melanger > Tartine {pain} de {beurre-demi-sel} mou. Ajoute {jambon-blanc}, {cornichons} en rondelles et {salade-verte}.
+@Pan bagnat|plat|4|pain thon-en-boite|15|1|pan bagnat
+pain 8 piece, thon-en-boite 200 g, tomate 3 piece, oeuf 3 piece, radis 80 g, anchois 6 piece, olives-noires 40 g, oignons-nouveaux 2 piece, huile-olive 5 cs, vinaigre-de-vin 1 cs, basilic 1 cs
+Cuis les œufs > bouillir:Fais cuire > bouillir 10 Œufs > Cuis {oeuf} dans l’eau bouillante, puis écale et coupe en tranches.
+Monte > verser:Arrose le pain / servir:Garnis > repos 30 Au frais > Arrose {pain} de {huile-olive} et {vinaigre-de-vin}. Garnis de {tomate}, {thon-en-boite}, œufs, {radis}, {anchois}, {olives-noires}, {oignons-nouveaux} et {basilic}. Serre et laisse au frigo.
+@Sandwich grillé au cheddar|plat|2|pain-de-mie cheddar|5|1|grilled cheese sandwich
+pain-de-mie 4 piece, cheddar 120 g, beurre 25 g, moutarde 1 cc
+Monte et dore > etaler:Garnis / poele:À feu doux > poele 9 Sandwichs > Tartine l’extérieur de {pain-de-mie} de {beurre} mou, et l’intérieur de {moutarde}. Garnis de {cheddar} en tranches et ~. Dore à feu doux, 4 min de chaque côté, jusqu’à ce que le fromage coule.
+@Frites surgelées au four bien croustillantes|plat|4|frites-surgelees|2|1|oven baked fries
+frites-surgelees 800 g, huile-neutre 1 cs, paprika 1 cc
+%FOUR 220
+Enfourne > verserplat:En une seule couche / enfourner:Enfourne > four 25 Frites @220 > Étale {frites-surgelees} sans les décongeler, avec {huile-neutre} et {paprika}. Retourne à mi-cuisson et ajoute ~ à la sortie. Arrête quand elles sont dorées, pas brunes.
+@Poutine|plat|4|frites-surgelees|10|1|poutine
+frites-surgelees 800 g, mozzarella 250 g, bouillon-de-boeuf 400 ml, beurre 30 g, farine 30 g, sauce-worcestershire 1 cs
+%FOUR 220
+Cuis les frites > enfourner:Enfourne > four 25 Frites @220 > Étale {frites-surgelees} sur une plaque et enfourne, en retournant à mi-cuisson.
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 10 Sauce > Fais brunir {beurre} et {farine}, puis verse {bouillon-de-boeuf} en fouettant. Ajoute {sauce-worcestershire} et ~. Verse bien chaud sur les frites et {mozzarella} en morceaux.
+@Quinoa aux légumes rôtis et au citron|plat|4|quinoa courgette|15|1|quinoa roasted vegetables
+quinoa 260 g, courgette 2 piece, poivron-rouge 2 piece, oignons-rouges 1 piece, pois-chiches 250 g, citrons 1 piece, huile-olive 5 cs, persil 3 cs, cumin 1 cc
+%FOUR 210
+Rôtis > couper:En dés / enfourner:Enfourne > four 28 Légumes @210 > Mélange {courgette}, {poivron-rouge}, {oignons-rouges}, {pois-chiches}, {cumin}, la moitié de {huile-olive} et ~, puis enfourne.
+Cuis > egoutter:Rince / bouillir:Fais cuire > bouillir 13 Quinoa > Rince bien {quinoa} et cuis dans l’eau salée. Égoutte et mélange avec les légumes, le jus de {citrons}, le reste de l’huile et {persil}.
+@Boulgour à la tomate et aux pois chiches|plat|4|boulgour pois-chiches|10|1|bulgur tomato chickpeas
+boulgour 280 g, pois-chiches 400 g, oignon 1 piece, concentre-tomate 2 cs, bouillon-de-legumes 600 ml, paprika 1 cc, yaourt 125 g, menthe 1 cs, huile-olive 3 cs
+Cuis > poele:Fais revenir / mijoterpoele:Couvre > bouillir 16 Boulgour > Fais fondre {oignon} dans {huile-olive}. Ajoute {concentre-tomate}, {paprika}, {boulgour}, {pois-chiches} rincés, {bouillon-de-legumes} et ~. Couvre à feu doux. Sers avec {yaourt} et {menthe}.
+@Polenta grillée au parmesan|plat|4|polenta|10|1|grilled polenta
+polenta 220 g, bouillon-de-legumes 900 ml, parmesan 70 g, beurre 30 g, romarin 1 cc, huile-olive 2 cs
+Cuis > bouillir:Remue > bouillir 8 Polenta > Verse {polenta} en pluie dans {bouillon-de-legumes} bouillant en fouettant. Ajoute {beurre}, {parmesan}, {romarin} et ~. Étale sur 2 cm.
+Fais prendre > frigo:Au frais > repos 60 Au frais > Laisse durcir au frigo.
+Grille > couper:En bâtonnets / poele:Fais dorer > poele 10 Dorer > Coupe en bâtonnets et dore dans {huile-olive}.
+@Pâtes aux tomates séchées et à la ricotta|plat|4|pates tomates-sechees ricotta|10|1|pasta sun dried tomatoes ricotta
+tomates-sechees 100 g, ricotta 200 g, basilic 2 cs, ail 1 piece, pignons-de-pin 30 g, parmesan 40 g
+%PATES fusilli
+Mélange > ecraser:Mixe / melanger:Mélange > melanger > Mixe {tomates-sechees} avec {ail}, {parmesan} et un peu d’eau de cuisson. Mélange avec les pâtes, {ricotta}, {pignons-de-pin}, {basilic} et ~.
+@Dahl de haricots mungo|plat|4|haricots-mungo|10|1|mung dal
+haricots-mungo 280 g, lait-coco 200 ml, oignon 1 piece, ail 3 piece, gingembre 2 cc, tomate 2 piece, curcuma 1 cc, garam-masala 2 cc, huile-neutre 2 cs, coriandre-fraiche 2 cs
+%RIZ riz-basmati
+Mijote > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 45 Dahl > Fais revenir {oignon}, {ail} et {gingembre} hachés dans {huile-neutre} avec {curcuma} et {garam-masala}. Ajoute {haricots-mungo} rincés, {tomate}, 1200 ml d’eau et ~. Quand ils sont bien tendres, ajoute {lait-coco} et {coriandre-fraiche}.
+@Petit-déjeuner anglais|plat|2|haricots-a-la-tomate oeuf bacon|10|1|full english breakfast
+haricots-a-la-tomate 400 g, oeuf 4 piece, bacon 6 piece, chipolatas 4 piece, champignon 150 g, tomate 1 piece, pain-de-mie 2 piece, beurre 15 g
+Cuis les viandes > poele:Fais dorer > poele 14 Viandes > Cuis {chipolatas} à cœur, avec {champignon} et {tomate} en deux. Ajoute {bacon} à la fin.
+Termine > bouillir:Fais chauffer / casser:Casse les œufs > poele 6 Œufs > Chauffe {haricots-a-la-tomate}. Cuis {oeuf} dans {beurre} jusqu’à ce que les blancs soient pris, ajoute ~ et sers avec {pain-de-mie} grillé.
+@Dal makhani aux lentilles noires|plat|4|lentilles-noires|10|1|dal makhani
+lentilles-noires 280 g, haricots-rouges 250 g, coulis-de-tomates 200 ml, oignon 1 piece, ail 3 piece, gingembre 2 cc, garam-masala 2 cc, creme 100 ml, beurre 40 g
+Cuis > bouillir:Fais cuire > bouillir 30 Lentilles > Rince {lentilles-noires} et cuis dans beaucoup d’eau, puis égoutte.
+Mijote > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 30 Mijoter > Fais revenir {oignon}, {ail} et {gingembre} dans {beurre} avec {garam-masala}. Ajoute {coulis-de-tomates}, les lentilles, {haricots-rouges} rincés, un verre d’eau et ~. Termine avec {creme}.
+@Soupe de pois cassés au lard|plat|4|pois-casses|10|1|split pea soup bacon
+pois-casses 350 g, lardons 150 g, carotte 2 piece, oignon 1 piece, laurier 1 piece, croutons 50 g, creme 60 ml
+Cuis > cocotte:Fais dorer / bouillir:Laisse mijoter > bouillir 55 Soupe > Fais dorer {lardons} et réserve-les. Dans la même cocotte, fais fondre {oignon} et {carotte}. Ajoute {pois-casses} rincés, {laurier} et 1500 ml d’eau.
+Mixe > ecraser:Mixe / servir:Sers > melanger > Retire le laurier, mixe avec {creme} et ~. Sers avec les lardons et {croutons}.
+@Salade de haricots de Lima, thon et oignon rouge|plat|4|haricots-de-lima thon-en-boite|10|1|butter bean tuna salad
+haricots-de-lima 500 g, thon-en-boite 200 g, oignons-rouges 1 piece, tomates-cerises 200 g, persil 3 cs, huile-olive 4 cs, vinaigre-de-vin 1 cs
+Mélange > egoutter:Rince / melanger:Mélange > melanger > Rince {haricots-de-lima} en boîte. Mélange avec {thon-en-boite}, {oignons-rouges} émincé, {tomates-cerises}, {persil}, {huile-olive}, {vinaigre-de-vin} et ~. Secs, ils doivent être trempés une nuit puis bien bouillis.
+@Salade mexicaine au maïs et haricots rouges|plat|4|mais-en-boite haricots-rouges|10|1|mexican corn bean salad
+mais-en-boite 300 g, haricots-rouges 400 g, poivron-rouge 1 piece, avocats 1 piece, oignons-rouges 1 piece, citrons-verts 2 piece, coriandre-fraiche 2 cs, huile-olive 3 cs, cumin 1 cc
+Mélange > egoutter:Rince / melanger:Mélange > melanger > Rince {mais-en-boite} et {haricots-rouges} en boîte. Mélange avec {poivron-rouge}, {oignons-rouges} et {avocats} en dés, le jus de {citrons-verts}, {huile-olive}, {cumin}, {coriandre-fraiche} et ~.
+@Riz sauté au kimchi et à l’œuf|plat|2|kimchi riz oeuf|10|1|kimchi fried rice
+kimchi 200 g, riz 160 g, oeuf 2 piece, bacon 4 piece, gochujang 1 cs, huile-de-sesame 1 cs, oignons-nouveaux 2 piece, graines-de-sesame 1 cc
+Cuis le riz > bouillir:Fais cuire > bouillir 11 Riz > Cuis {riz}, égoutte et étale pour qu’il refroidisse vite.
+Saute > poele:À feu vif / casser:Casse les œufs > poele 12 Riz sauté > Fais dorer {bacon} et {kimchi} coupés dans {huile-de-sesame}. Ajoute le riz et {gochujang}. Cuis {oeuf} à part et pose dessus avec {oignons-nouveaux} et {graines-de-sesame}.
+@Ratatouille gratinée aux œufs|plat|4|ratatouille-en-boite oeuf|5|1|ratatouille baked eggs
+ratatouille-en-boite 750 g, oeuf 4 piece, mozzarella-rapee 80 g, piment-d-espelette 1 pincee, pain 4 piece
+%FOUR 200
+Enfourne > verserplat:Dans le plat / casser:Casse les œufs / enfourner:Enfourne > four 16 Gratin @200 > Verse {ratatouille-en-boite} dans un plat, casse {oeuf} dans des creux. Ajoute {mozzarella-rapee}, {piment-d-espelette} et ~. Enfourne jusqu’à ce que les blancs soient bien pris et sers avec {pain}.
+@Soupe en brique améliorée, croûtons et fromage|plat|2|soupe-en-brique|5|1|soup croutons cheese
+soupe-en-brique 500 ml, croutons 50 g, fromage-rape 50 g, creme-fraiche-epaisse 2 cs, graines-de-courge 1 cs
+Réchauffe > bouillir:Fais chauffer / parsemer:Garnis > bouillir 5 Soupe > Chauffe {soupe-en-brique}. Ajoute {creme-fraiche-epaisse}, {croutons}, {fromage-rape}, {graines-de-courge} et ~.
+@Rillettes de maquereau à la moutarde|entree|4|maquereaux-en-boite|10|1|mackerel pate
+maquereaux-en-boite 180 g, fromage-a-tartiner 100 g, moutarde-a-l-ancienne 1 cs, jus-de-citron 1 cs, ciboulette 1 cs, pain 4 piece
+Écrase > ecraser:Écrase / etaler:Tartine > melanger > Égoutte {maquereaux-en-boite} et écrase avec {fromage-a-tartiner}, {moutarde-a-l-ancienne}, {jus-de-citron}, {ciboulette} et ~. Sers sur {pain} grillé.
+@Rillettes de sardines au citron|entree|4|sardines|10|1|sardine spread
+sardines 200 g, fromage-a-tartiner 100 g, citrons 0.5 piece, echalotes 1 piece, persil 1 cs, pain 4 piece
+Écrase > ecraser:Écrase / etaler:Tartine > melanger > Égoutte {sardines} en boîte et écrase avec {fromage-a-tartiner}, {echalotes} hachée, le jus de {citrons}, {persil} et ~. Sers sur {pain} grillé.
+@Lupins marinés à l’ail et au citron|entree|4|lupins|5|1|lupini beans
+lupins 300 g, ail 1 piece, huile-olive 2 cs, jus-de-citron 1 cs, persil 1 cs, piment-d-espelette 1 pincee
+Marine > egoutter:Rince / melanger:Mélange > repos 30 Marinade > Rince bien {lupins} en bocal, déjà prêts à manger. Mélange avec {ail} haché, {huile-olive}, {jus-de-citron}, {persil} et {piment-d-espelette}. N’utilise jamais de lupins secs et amers sans la longue préparation écrite sur le paquet.
+@Tofu fumé sauté aux légumes|plat|4|tofu-fume|15|1|smoked tofu stir fry
+tofu-fume 400 g, brocoli 300 g, carotte 2 piece, poivron-rouge 1 piece, sauce-soja 3 cs, miel 1 cs, gingembre 2 cc, graines-de-sesame 1 cs, huile-neutre 2 cs
+%RIZ riz-thai
+Saute > couper:En dés / poele:À feu vif > poele 13 Sauté > Fais dorer {tofu-fume} en dés dans {huile-neutre}. Ajoute {carotte}, {brocoli} et {poivron-rouge} en petits morceaux, puis {gingembre}, {sauce-soja}, {miel} et {graines-de-sesame}.
+@Mousse au chocolat au tofu soyeux|dessert|4|tofu-soyeux chocolat-noir|10|1|silken tofu chocolate mousse
+tofu-soyeux 400 g, chocolat-noir 200 g, sirop-d-erable 2 cs, sel 1 pincee
+Mixe > bain:Fais fondre / ecraser:Mixe > melanger > Fais fondre {chocolat-noir} au bain-marie. Mixe avec {tofu-soyeux} égoutté, {sirop-d-erable} et {sel}.
+Laisse prendre > ramequins:Remplis / frigo:Au frais > repos 120 Au frais > Verse dans 4 verres et laisse au frigo.
+@Tempeh laqué au soja et au gingembre|plat|4|tempeh|10|1|glazed tempeh
+tempeh 400 g, sauce-soja 4 cs, sirop-d-erable 2 cs, gingembre 2 cc, ail 2 piece, brocoli 400 g, huile-neutre 2 cs
+%RIZ riz-basmati
+Cuis > couper:En tranches / poele:Fais dorer > poele 14 Tempeh > Cuis {brocoli} 5 min à la vapeur. Dore {tempeh} en tranches dans {huile-neutre}, 4 min de chaque côté. Ajoute {ail}, {gingembre}, {sauce-soja} et {sirop-d-erable}, et laisse laquer.
+@Burger végétarien|plat|4|steak-vegetal|10|1|veggie burger
+steak-vegetal 4 piece, pain-burger 4 piece, avocats 1 piece, tomate 1 piece, roquette 40 g, houmous 80 g, huile-olive 1 cs
+Cuis > poele:Fais dorer > poele 9 Steaks > Cuis {steak-vegetal} dans {huile-olive} selon le paquet.
+Monte > etaler:Tartine / servir:Monte > melanger > Tartine {pain-burger} grillés de {houmous}. Ajoute {roquette}, {tomate}, {avocats}, les steaks et ~.
+@Assiette mezze au houmous|entree|4|houmous|10|1|mezze platter hummus
+houmous 250 g, pain-pita 4 piece, carotte 2 piece, concombre 200 g, olives-noires 60 g, feta 100 g, zaatar 1 cc, huile-olive 1 cs
+Dresse > couper:En bâtonnets / servir:Dispose > melanger > Étale {houmous}, ajoute {huile-olive} et {zaatar}. Entoure de {carotte} et {concombre} en bâtonnets, {olives-noires}, {feta} et {pain-pita} réchauffés.
+@Pâtes au pesto maison|plat|4|pates basilic|10|1|pasta pesto
+basilic 8 cs, pignons-de-pin 40 g, parmesan 60 g, ail 1 piece, huile-olive 100 ml
+%PATES linguine
+Fais le pesto > ecraser:Mixe / melanger:Mélange > melanger > Mixe {basilic}, {pignons-de-pin}, {parmesan}, {ail} et {huile-olive} par à-coups. Mélange avec les pâtes, un peu d’eau de cuisson et ~. Avec un pesto tout prêt, compte 4 cuillères.
+@Raviolis au beurre de sauge|plat|4|raviolis|5|1|ravioli sage butter
+raviolis 500 g, beurre 60 g, sauge 2 cs, parmesan 40 g, noisettes 30 g
+Cuis > bouillir:Fais cuire > bouillir 4 Raviolis > Cuis {raviolis} frais dans l’eau frémissante salée jusqu’à ce qu’ils remontent.
+Nappe > fondre:Beurre noisette / verser:Nappe > poele 4 Beurre > Fais mousser {beurre} avec {sauge} jusqu’à une couleur noisette. Ajoute les raviolis, {parmesan}, {noisettes} concassées et ~.
+@Tortellinis crème, jambon et petits pois|plat|4|tortellinis petits-pois|5|1|tortellini cream ham peas
+tortellinis 500 g, creme 200 ml, jambon-blanc 3 piece, petits-pois 200 g, parmesan 40 g
+Cuis > bouillir:Fais cuire > bouillir 5 Tortellinis > Cuis {tortellinis} et {petits-pois} surgelés ensemble dans l’eau salée, puis égoutte.
+Mélange > verser:Ajoute la crème > poele 4 Sauce > Chauffe {creme} avec {jambon-blanc} en lanières. Mélange avec les pâtes, {parmesan} et ~.
+@Gyozas maison au porc|plat|4|porc-hache|40|2|gyoza
+farine 250 g, porc-hache 300 g, chou-chinois 200 g, oignons-nouveaux 3 piece, ail 2 piece, gingembre 2 cc, sauce-soja 4 cs, huile-de-sesame 1 cs, vinaigre-de-riz 2 cs, huile-neutre 2 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} avec 130 ml d’eau chaude. Couvre. Avec des feuilles à gyoza du commerce, passe à la suite.
+Garnis > couper:Hache / etaler:Garnis et plie > melanger > Mélange {porc-hache}, {chou-chinois} haché et pressé, {oignons-nouveaux}, {ail}, {gingembre}, {huile-de-sesame} et la moitié de {sauce-soja}. Garnis des disques fins et soude avec de l’eau.
+Cuis > poele:Fais dorer / mijoterpoele:Couvre > poele 10 Gyozas > Dore le dessous dans {huile-neutre}, verse un petit verre d’eau et couvre 6 min, jusqu’à cuisson à cœur. Sers avec le reste de sauce mélangé à {vinaigre-de-riz}.
+@Gyozas du commerce poêlés, sauce soja|plat|2|gyozas|5|1|pan fried dumplings
+gyozas 14 piece, huile-neutre 1 cs, sauce-soja 2 cs, vinaigre-de-riz 1 cs, huile-de-sesame 1 cc, oignons-nouveaux 1 piece
+Cuis > poele:Fais dorer / mijoterpoele:Couvre > poele 9 Gyozas > Dore le dessous de {gyozas} dans {huile-neutre}, verse un petit verre d’eau, couvre 5 min, puis laisse croustiller. Vérifie que le centre est brûlant.
+Sers > melanger:Mélange la sauce > melanger > Mélange {sauce-soja}, {vinaigre-de-riz}, {huile-de-sesame} et {oignons-nouveaux} émincé.
+@Socca niçoise|plat|4|farine-de-pois-chiche|5|1|socca nice
+farine-de-pois-chiche 250 g, huile-olive 4 cs, cumin 1 pincee, poivre 1 cc
+Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 60 Pâte > Fouette {farine-de-pois-chiche}, 500 ml d’eau, {huile-olive}, {cumin} et une demi-cuillère à café de sel.
+%FOUR 240
+Enfourne > verserplat:En couche fine / enfourner:Enfourne > four 14 Socca @240 > Chauffe une plaque huilée au four, verse en couche fine et enfourne tout en haut, jusqu’à ce que le bord soit bien brun. Ajoute {poivre}.
+@Galettes de sarrasin maison|plat|4|farine-de-sarrasin|10|1|buckwheat galette batter crepe
+farine-de-sarrasin 250 g, oeuf 1 piece, beurre 40 g, sel 1 pincee
+Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 120 Pâte > Fouette {farine-de-sarrasin}, {sel} et {oeuf}, puis verse 550 ml d’eau petit à petit.
+Cuis > louche:Une louche / crepe:Retourne > poele 24 Galettes > Beurre une poêle très chaude avec {beurre}. Cuis 2 min de chaque côté. Garnis comme tu veux.
+@Pâte à pizza maison|plat|4|farine levure-de-boulanger-seche|15|1|pizza dough homemade
+farine 500 g, levure-de-boulanger-seche 7 g, huile-olive 2 cs, sucre 1 cc, sel 2 cc
+Pétris > melanger:Pétris > melanger > Délaye {levure-de-boulanger-seche} et {sucre} dans 300 ml d’eau tiède. Ajoute {farine}, {huile-olive} et {sel}, et pétris 10 min.
+Laisse lever > repos:Sous un linge > repos 90 Levée > Laisse doubler dans un endroit tiède. Étale deux pizzas, garnis et cuis 10 à 12 min à 240 °C.
+@Focaccia au romarin|plat|6|farine levure-de-boulanger-seche|15|1|focaccia rosemary
+farine 500 g, levure-de-boulanger-seche 7 g, huile-olive 80 ml, romarin 1 cs, fleur-de-sel 1 cc, sel 2 cc
+Pétris > melanger:Pétris / repos:Laisse lever > repos 90 Levée > Mélange {farine}, {levure-de-boulanger-seche}, {sel}, 350 ml d’eau tiède et un quart de {huile-olive}. Couvre et laisse doubler.
+Étale > etaler:Enfonce les doigts / repos:Laisse lever > repos 30 Seconde levée > Étale sur une plaque huilée et enfonce les doigts partout. Arrose du reste d’huile, ajoute {romarin} et {fleur-de-sel}.
+%FOUR 220
+Enfourne > enfourner:Enfourne > four 22 Focaccia @220 > Enfourne jusqu’à ce qu’elle soit bien dorée.
+@Fougasse aux olives|plat|6|farine olives-noires|20|1|fougasse olive
+farine 500 g, levure-de-boulanger-seche 7 g, olives-noires 120 g, huile-olive 4 cs, herbes-de-provence 1 cs, sel 1 cc
+Pétris > melanger:Pétris / repos:Laisse lever > repos 75 Levée > Pétris {farine}, {levure-de-boulanger-seche}, {sel}, 300 ml d’eau tiède et la moitié de {huile-olive}. Ajoute {olives-noires} dénoyautées et laisse doubler.
+%FOUR 220
+Forme et enfourne > couper:Entaille / enfourner:Enfourne > four 20 Fougasse @220 > Étale deux ovales, fais des entailles et écarte-les. Badigeonne du reste d’huile, ajoute {herbes-de-provence} et enfourne.
+@Pain maison en cocotte|plat|8|farine|10|1|no knead bread dutch oven
+farine 500 g, levure-de-boulanger-seche 3 g, sel 2 cc
+Mélange > melanger:Mélange / repos:Laisse lever > repos 720 Levée > Mélange {farine}, {levure-de-boulanger-seche}, {sel} et 360 ml d’eau. Couvre et laisse une nuit, sans pétrir.
+%FOUR 240
+Enfourne > boules:Forme une boule / enfourner:Cocotte fermée > four 45 Pain @240 > Forme une boule farinée, pose dans une cocotte et enfourne 30 min couvert, puis 15 min sans couvercle. Le pain doit sonner creux.
+@Panisses frites|plat|4|farine-de-pois-chiche|10|1|panisse chickpea fries
+farine-de-pois-chiche 250 g, huile-olive 6 cs, fleur-de-sel 1 cc, poivre 1 cc
+Cuis > bouillir:Remue sans arrêt > bouillir 12 Pâte > Fais bouillir 800 ml d’eau avec une cuillère de {huile-olive}. Verse {farine-de-pois-chiche} en fouettant et remue à feu doux jusqu’à ce que ce soit très épais. Étale dans un plat.
+Fais prendre > frigo:Au frais > repos 120 Au frais > Laisse durcir au frigo.
+Fais dorer > couper:En bâtonnets / poele:Fais dorer > poele 14 Panisses > Coupe en bâtonnets et dore dans le reste de l’huile. Ajoute {fleur-de-sel} et {poivre}.
+@Crêpes salées jambon et fromage|plat|4|oeuf jambon-blanc|15|1|ham cheese crepes
+farine 220 g, oeuf 3 piece, lait 450 ml, jambon-blanc 4 piece, emmental 150 g, beurre 30 g
+Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 30 Pâte > Fouette {farine} et {oeuf}, puis {lait} petit à petit et ~.
+Cuis et garnis > louche:Une louche / crepe:Retourne > poele 24 Crêpes > Cuis dans {beurre}. Garnis de {jambon-blanc} et {emmental}, plie et laisse fondre.
+@Pâtes au thon et aux olives|plat|4|thon-en-boite pates|5|1|tuna olive pasta
+thon-en-boite 200 g, concentre-tomate 3 cs, olives-vertes 80 g, ail 2 piece, huile-olive 3 cs, persil 2 cs
+%PATES penne
+Mélange > poele:Fais revenir / verser:Mélange > poele 6 Sauce > Fais revenir {ail} et {concentre-tomate} dans {huile-olive}. Ajoute {thon-en-boite} égoutté, {olives-vertes}, les pâtes, un peu d’eau de cuisson, {persil} et ~.
+@Tapenade verte et noire sur toasts|entree|6|olives-vertes olives-noires|10|1|olive tapenade
+olives-vertes 150 g, olives-noires 150 g, capres 2 cs, anchois 4 piece, ail 1 piece, huile-olive 6 cs, jus-de-citron 1 cs, pain 6 piece
+Mixe > ecraser:Mixe / etaler:Tartine > melanger > Mixe {olives-noires} avec {anchois} et la moitié de {capres} et {huile-olive}. Rince le bol et mixe {olives-vertes}, {ail}, {jus-de-citron} et le reste. Sers sur {pain} grillé.
+@Korma végétarien aux noix de cajou|plat|4|noix-de-cajou pois-chiches|15|1|vegetable korma cashew
+noix-de-cajou 120 g, pois-chiches 400 g, chou-fleur 400 g, oignon 1 piece, ail 2 piece, gingembre 2 cc, lait-coco 250 ml, garam-masala 2 cc, curcuma 1 cc, huile-neutre 2 cs, coriandre-fraiche 2 cs
+%RIZ riz-basmati
+Fais la sauce > repos:Fais tremper / ecraser:Mixe > repos 15 Noix de cajou > Couvre {noix-de-cajou} d’eau bouillante, laisse gonfler, puis mixe avec {lait-coco}.
+Mijote > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 22 Korma > Fais revenir {oignon}, {ail} et {gingembre} hachés dans {huile-neutre} avec {garam-masala} et {curcuma}. Ajoute {chou-fleur} en petits bouquets, {pois-chiches} rincés, la sauce, un verre d’eau et ~. Termine avec {coriandre-fraiche}.
+@Nouilles sauce cacahuète|plat|4|cacahuetes nouilles-chinoises|10|1|peanut noodles
+nouilles-chinoises 320 g, beurre-de-cacahuete 100 g, cacahuetes 50 g, sauce-soja 4 cs, citrons-verts 1 piece, miel 1 cs, ail 1 piece, carotte 1 piece, coriandre-fraiche 2 cs, huile-d-arachide 1 cs
+Cuis > bouillir:Fais cuire > bouillir 5 Nouilles > Cuis {nouilles-chinoises}, garde un verre d’eau et égoutte.
+Mélange > fouetter:Fouette la sauce / melanger:Mélange > melanger > Fouette {beurre-de-cacahuete}, {sauce-soja}, le jus de {citrons-verts}, {miel}, {ail} râpé, {huile-d-arachide} et un peu d’eau de cuisson. Mélange avec les nouilles, {carotte} râpée, {cacahuetes} et {coriandre-fraiche}.
+@Poisson à la tahitienne|entree|4|thon-frais lait-coco|20|1|poisson cru tahitian
+thon-frais 400 g, lait-coco 150 ml, citrons-verts 3 piece, concombre 200 g, tomate 2 piece, oignons-nouveaux 2 piece
+Prépare > couper:En dés / verser:Citron vert > melanger > Coupe {thon-frais} en dés. Mélange avec le jus de {citrons-verts} et ~, et laisse 5 min.
+Mélange > verser:Lait de coco / servir:Sers > melanger > Ajoute {concombre} et {tomate} en dés, {oignons-nouveaux} et {lait-coco} bien froid. Sers aussitôt.
+@Gnocchis au pesto et aux tomates cerises|plat|4|gnocchis pesto|5|1|gnocchi pesto cherry tomatoes
+gnocchis 800 g, pesto 5 cs, tomates-cerises 300 g, mozzarella 125 g, huile-olive 1 cs
+Cuis > poele:Fais dorer / fondre:Fais fondre > poele 12 Gnocchis > Dore {gnocchis} dans {huile-olive}. Ajoute {tomates-cerises} en deux et laisse 4 min. Hors du feu, ajoute {pesto}, {mozzarella} en dés et ~.

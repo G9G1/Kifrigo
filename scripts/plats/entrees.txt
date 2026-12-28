@@ -75,7 +75,7 @@ oeuf 6 piece, mayonnaise 6 cs, moutarde 1 cc, salade-verte 80 g, ciboulette 1 cs
 Cuis les œufs > bouillir:Fais cuire / refroidir:Refroidis > bouillir 10 Œufs durs > Plonge {oeuf} dans l’eau bouillante, puis passe-les sous l’eau froide et écale-les.
 Dresse > couper:Coupe en deux / servir:Sers > melanger > Pose les œufs coupés en deux sur {salade-verte}. Mélange {mayonnaise}, {moutarde} et ~, nappe-les et parsème de {ciboulette}.
 @Salade lyonnaise|entree|4|salade-verte lardons oeuf|15|2|salade lyonnaise
-salade-verte 200 g, lardons 150 g, oeuf 4 piece, pain 0.5 piece, moutarde 1 cs, vinaigre-de-vin 3 cs, huile-olive 2 cs
+salade-verte 200 g, lardons 150 g, oeuf 4 piece, pain 2 piece, moutarde 1 cs, vinaigre-de-vin 3 cs, huile-olive 2 cs
 Fais dorer > couper:Coupe / poele:Fais dorer > poele 10 Lardons et croûtons > Fais dorer {lardons} à sec dans une poêle. Retire-les, puis fais dorer {pain} en dés dans leur gras.
 Poche les œufs > casser:Casse / pocher:Poche > bouillir 3 Œufs pochés > Porte une casserole d’eau à frémissement avec un tiers de {vinaigre-de-vin}. Casse {oeuf} un par un dans un bol, glisse-les dans l’eau et retire-les quand le blanc est bien pris.
 Assemble > fouetter:Fouette / melanger:Mélange > melanger > Fouette {moutarde}, le reste de vinaigre, {huile-olive} et ~. Mélange avec {salade-verte}, les lardons et les croûtons, puis pose un œuf par assiette.
@@ -88,9 +88,9 @@ pain-de-mie 4 piece, saumon-fume 150 g, creme-fraiche-epaisse 4 cs, citrons 1 pi
 Grille > poele:Fais griller > poele 4 Toasts > Fais griller {pain-de-mie}, puis coupe-les en triangles.
 Garnis > etaler:Tartine / parsemer:Parsème > melanger > Mélange {creme-fraiche-epaisse}, {aneth} et {poivre}. Tartine, pose {saumon-fume} et sers avec {citrons} en quartiers.
 @Toasts de chèvre au miel|entree|4|buche-de-chevre|5|1|goat cheese toast honey
-pain 0.5 piece, buche-de-chevre 150 g, miel 1 cs, thym 1 cc, noix 20 g, salade-verte 80 g, huile-olive 1 cs
+pain 4 piece, buche-de-chevre 150 g, miel 1 cs, thym 1 cc, noix 20 g, salade-verte 80 g, huile-olive 1 cs
 %FOUR 200
-Enfourne > couper:Coupe / enfourner:Enfourne > four 8 Toasts @200 > Coupe {pain} en 8 tranches et pose dessus {buche-de-chevre} en rondelles, {miel} et {thym}. Enfourne jusqu’à ce que le fromage fonde.
+Enfourne > couper:Coupe / enfourner:Enfourne > four 8 Toasts @200 > Coupe {pain} en deux et pose dessus {buche-de-chevre} en rondelles, {miel} et {thym}. Enfourne jusqu’à ce que le fromage fonde.
 Sers > verserplat:Arrose / servir:Sers > melanger > Assaisonne {salade-verte} avec {huile-olive} et ~. Pose les toasts dessus et parsème de {noix} concassées.
 @Carottes râpées à l’orange et au cumin|entree|4|carotte oranges|15|1|moroccan carrot salad
 carotte 500 g, oranges 1 piece, jus-de-citron 1 cs, huile-olive 2 cs, cumin 1 cc, coriandre-fraiche 2 cs, raisins-secs 30 g

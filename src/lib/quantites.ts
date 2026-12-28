@@ -1,7 +1,8 @@
 import { INGREDIENTS } from './donnees'
+import { PIECES } from './pieces'
 import type { LigneIngredient, Recette, Unite } from './types'
 
-const ENTIERS = new Set(['oeuf', 'cuisse-poulet', 'pilons-de-poulet', 'poulet-entier', 'biscuits-cuillere', 'pate-brisee', 'pate-feuilletee', 'pate-sablee', 'pate-a-pizza', 'laurier', 'ail', 'sucre-vanille', 'bouquet-garni', 'gelatine', 'clous-de-girofle', 'camembert', 'feuilles-de-brick', 'pate-filo', 'jambon-blanc', 'jambon-cru', 'merguez', 'saucisses-de-strasbourg', 'saucisses-de-francfort', 'saucisses-de-morteau', 'pain-burger', 'tortillas-de-ble', 'tortillas-de-mais', 'pain-pita', 'pain-de-mie', 'fromage-fondu', 'fromage-a-burger', 'anis-etoile', 'algue-nori', 'galettes-de-sarrasin', 'crevettes', 'champignon'])
+const ENTIERS = new Set(['oeuf', 'cuisse-poulet', 'pilons-de-poulet', 'poulet-entier', 'biscuits-cuillere', 'homard', 'langouste', 'huitres', 'escargots', 'caille', 'pigeon', 'souris-d-agneau', 'croissants', 'confit-de-canard', 'boudin-noir', 'boudin-blanc', 'andouillette', 'mont-d-or', 'pate-filo', 'pate-brisee', 'pate-feuilletee', 'pate-sablee', 'pate-a-pizza', 'laurier', 'ail', 'sucre-vanille', 'bouquet-garni', 'gelatine', 'clous-de-girofle', 'camembert', 'feuilles-de-brick', 'pate-filo', 'jambon-blanc', 'jambon-cru', 'merguez', 'saucisses-de-strasbourg', 'saucisses-de-francfort', 'saucisses-de-morteau', 'pain-burger', 'tortillas-de-ble', 'tortillas-de-mais', 'pain-pita', 'pain-de-mie', 'fromage-fondu', 'fromage-a-burger', 'anis-etoile', 'algue-nori', 'galettes-de-sarrasin', 'crevettes', 'champignon'])
 const pas = (v: number, p: number) => Math.round(v / p) * p
 /** Arrondi utile en cuisine : jamais 1,37 œuf ni 143 g de farine. */
 export function arrondir(q: number, u: Unite, id: string): number {
@@ -68,15 +69,15 @@ export function quantite(q: number, u: Unite): string {
 export function phrase(l: LigneIngredient): string {
   const i = INGREDIENTS[l.id]
   if (!l.q) return i.nom
-  if (l.u === 'piece') return `${nombre(l.q)} ${l.q >= 2 ? i.pluriel : i.nom}`
+  if (l.u === 'piece') return `${nombre(l.q)} ${l.q >= 2 ? PIECES[l.id]?.[1] ?? i.pluriel : PIECES[l.id]?.[0] ?? i.nom}`
   return `${quantite(l.q, l.u)} ${de(i.nom)}`
 }
 /** La même phrase, coupée entre la quantité et le nom. */
 export const reste = (l: LigneIngredient) => phrase(l).slice(quantite(l.q, l.u).length)
 export type Morceau = { texte: string; fort?: boolean }
-/** Remplace {ingredient} par sa quantité calculée. */
-export function composer(texte: string, ings: LigneIngredient[]): Morceau[] {
-  return texte.split(/(\{[a-z-]+(?::nom)?\})/).filter(Boolean).map(t => {
+/** Remplace {ingredient} par sa quantité calculée. L'eau écrite dans l'étape suit le même facteur que le reste. */
+export function composer(texte: string, ings: LigneIngredient[], facteur = 1): Morceau[] {
+  return texte.replace(/(\d+) ml d’eau/g, (_, n) => `${quantite(arrondir(n * facteur, 'ml', ''), 'ml')} d’eau`).split(/(\{[a-z-]+(?::nom)?\})/).filter(Boolean).map(t => {
     const m = t.match(/^\{([a-z-]+)(:nom)?\}$/)
     if (!m) return { texte: t }
     if (m[2]) return { texte: INGREDIENTS[m[1]].nom }

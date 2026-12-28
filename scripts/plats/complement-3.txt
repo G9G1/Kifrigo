@@ -1,0 +1,535 @@
+# Fruits, pâtisserie, goûters et boissons : les classiques qui manquaient.
+@Salade d’oranges à la cannelle et à la fleur d’oranger|dessert|4|oranges|10|1|moroccan orange salad cinnamon
+oranges 5 piece, eau-de-fleur-d-oranger 1 cs, cannelle 1 cc, miel 1 cs, pistaches 20 g
+Prépare > couper:En rondelles / frigo:Au frais > repos 30 Au frais > Épluche {oranges} à vif et coupe en rondelles. Arrose de {eau-de-fleur-d-oranger} et {miel}, ajoute {cannelle} et {pistaches}.
+@Gâteau à l’orange bien moelleux|gouter|8|oranges|15|1|orange cake
+oranges 2 piece, farine 200 g, sucre 160 g, beurre 130 g, oeuf 3 piece, levure-chimique 8 g, sucre-glace 60 g
+%FOUR 170
+Fais la pâte > fondre:Fais fondre / fouetter:Fouette > melanger > Fouette {oeuf}, {sucre} et le zeste de {oranges} bien lavées. Ajoute {beurre} fondu, {farine}, {levure-chimique} et la moitié du jus.
+Enfourne > moule:Dans le moule / enfourner:Enfourne > four 40 Gâteau @170 > Verse dans un moule beurré de 24 cm et enfourne. Une lame plantée au centre doit ressortir sèche. Nappe de {sucre-glace} mélangé à un peu de jus.
+@Crêpes Suzette|dessert|4|oranges|15|2|crepes suzette
+oranges 3 piece, farine 200 g, oeuf 3 piece, lait 400 ml, beurre 100 g, sucre 90 g, cognac 3 cs
+Fais les crêpes > fouetter:Fouette / crepe:Retourne > poele 20 Crêpes > Fouette {farine}, {oeuf}, un tiers de {sucre} et {lait}. Cuis des crêpes fines dans un peu du beurre.
+Fais la sauce > fondre:Fais fondre / verser:Verse le jus > poele 9 Sauce > Fais fondre le reste de {beurre} et du sucre avec le zeste et le jus de {oranges}. Ajoute {cognac} hors du feu et laisse frémir. Plie les crêpes et réchauffe-les dedans, sans flamber.
+@Tarte à l’orange sanguine|dessert|8|oranges-sanguines|25|2|blood orange tart
+oranges-sanguines 5 piece, pate-sablee 1 piece, oeuf 3 piece, sucre 110 g, creme 150 ml, maizena 1 cs
+%FOUR 180
+Cuis le fond > foncer:Pose la pâte / enfourner:Enfourne > four 20 Fond @180 > Étale {pate-sablee} dans un moule de 26 cm, pique et cuis à blanc.
+Garnis et enfourne > fouetter:Fouette / enfourner:Enfourne > four 22 Tarte @180 > Fouette {oeuf}, {sucre}, {maizena}, {creme}, le zeste et le jus de trois {oranges-sanguines}. Verse et enfourne. Ajoute les autres en fines tranches quand elle est froide.
+@Clémentines rôties au miel|dessert|4|clementines|5|1|roasted clementines honey
+clementines 8 piece, miel 2 cs, cannelle 1 cc, amandes-effilees 20 g, glace-a-la-vanille 200 g
+%FOUR 190
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 16 Clémentines @190 > Épluche {clementines}, range dans un plat avec {miel} et {cannelle}, puis enfourne. Sers avec {amandes-effilees} et {glace-a-la-vanille}.
+@Gâteau aux clémentines et aux amandes|gouter|8|clementines|15|1|clementine almond cake
+clementines 5 piece, poudre-d-amandes 200 g, sucre 150 g, oeuf 5 piece, levure-chimique 6 g
+Cuis les clémentines > bouillir:Entières > bouillir 60 Clémentines > Lave bien {clementines} non traitées et cuis-les entières dans l’eau. Égoutte, retire les pépins et mixe avec la peau.
+%FOUR 170
+Enfourne > fouetter:Fouette / enfourner:Enfourne > four 48 Gâteau @170 > Fouette {oeuf} et {sucre}, ajoute la purée, {poudre-d-amandes} et {levure-chimique}. Verse dans un moule beurré de 24 cm et enfourne.
+@Tarte au citron meringuée|dessert|8|citrons|35|3|lemon meringue pie
+citrons 4 piece, pate-sablee 1 piece, oeuf 4 piece, sucre 260 g, beurre 80 g, maizena 25 g
+%FOUR 180
+Cuis le fond > foncer:Pose la pâte / enfourner:Enfourne > four 22 Fond @180 > Étale {pate-sablee}, pique et cuis à blanc jusqu’à ce qu’il soit doré.
+Fais la crème > separer:Sépare / fouetter:Fouette sur le feu > poele 9 Crème > Sépare {oeuf}. Fouette les jaunes avec la moitié de {sucre}, {maizena}, le zeste et le jus de {citrons} sur feu doux, jusqu’à épaississement. Ajoute {beurre} et verse sur le fond.
+Fais la meringue > neige:En neige / pointe:Bien ferme > melanger > Monte les blancs en neige et ajoute le reste du sucre petit à petit jusqu’à ce que ce soit brillant.
+%FOUR 160
+Enfourne > spatule:Couvre / enfourner:Enfourne > four 20 Meringue @160 > Couvre la tarte de meringue et enfourne jusqu’à ce qu’elle soit dorée et prise.
+@Tarte au citron vert façon key lime pie|dessert|8|citrons-verts|20|1|key lime pie
+citrons-verts 6 piece, lait-concentre-sucre 400 g, oeuf 3 piece, biscuits-sables 220 g, beurre 90 g, creme 200 ml, sucre-glace 20 g
+%FOUR 170
+Fais la base > ecraser:Écrase / enfourner:Enfourne > four 10 Base @170 > Écrase {biscuits-sables}, mélange avec {beurre} fondu, tasse dans un moule et enfourne.
+Cuis la crème > fouetter:Fouette / enfourner:Enfourne > four 18 Crème @170 > Fouette {oeuf}, {lait-concentre-sucre}, le zeste et le jus de {citrons-verts}. Verse et enfourne.
+Termine > frigo:Au frais / fouetter:Chantilly > repos 180 Au frais > Laisse au frigo, puis couvre de {creme} fouettée avec {sucre-glace}.
+@Pamplemousses grillés au miel|entree|4|pamplemousse|5|1|broiled grapefruit
+pamplemousse 2 piece, miel 2 cs, cannelle 1 pincee
+%FOUR 220
+Enfourne > couper:En deux / enfourner:Enfourne > four 9 Pamplemousses @220 > Coupe {pamplemousse} en deux, décolle les quartiers. Ajoute {miel} et {cannelle}, et enfourne. Le pamplemousse change l’effet de certains médicaments : regarde ta notice.
+@Salade pamplemousse, avocat et crevettes|entree|4|pamplemousse avocats crevettes|15|1|grapefruit avocado shrimp salad
+pamplemousse 2 piece, avocats 2 piece, crevettes 200 g, huile-olive 2 cs, coriandre-fraiche 1 cs, piment-d-espelette 1 pincee
+Mélange > couper:À vif / verser:Assaisonne > melanger > Épluche {pamplemousse} à vif et sépare les quartiers. Ajoute {avocats} en lamelles, {crevettes} cuites, {huile-olive}, {coriandre-fraiche}, {piment-d-espelette} et ~. Le pamplemousse change l’effet de certains médicaments : regarde ta notice.
+@Kumquats confits|dessert|6|kumquats|10|1|candied kumquats
+kumquats 400 g, sucre 200 g, vanille 1 piece
+Cuis > couper:En rondelles / mijoter:À feu doux > bouillir 30 Kumquats > Lave {kumquats}, coupe en rondelles et retire les pépins. Cuis avec {sucre}, {vanille} et 250 ml d’eau jusqu’à ce qu’ils soient transparents. Sers sur un yaourt ou un gâteau.
+@Cheesecake sans cuisson au yuzu|dessert|8|yuzu|25|1|yuzu cheesecake
+yuzu 2 piece, biscuits-sables 200 g, beurre 90 g, fromage-a-tartiner 400 g, creme 250 ml, sucre-glace 110 g
+Fais la base > ecraser:Écrase > melanger > Écrase {biscuits-sables}, mélange avec {beurre} fondu et tasse dans un moule à fond amovible.
+Fais la crème > fouetter:Fouette / frigo:Au frais > repos 300 Au frais > Fouette {creme} bien froide. Mélange {fromage-a-tartiner}, {sucre-glace}, le zeste et 4 cuillères de jus de {yuzu}, puis incorpore la crème. Étale et laisse 5 h au frigo.
+@Cédrat confit au sucre|dessert|6|cedrat|15|2|candied citron peel
+cedrat 1 piece, sucre 300 g
+Retire l’amertume > couper:En lanières / bouillir:Trois fois > bouillir 20 Blanchir > Coupe l’écorce de {cedrat} en lanières. Blanchis trois fois, en changeant l’eau à chaque fois.
+Confis > mijoter:À feu doux / egoutter:Laisse sécher > bouillir 45 Confire > Cuis avec {sucre} et 250 ml d’eau à feu très doux jusqu’à ce que ce soit transparent. Laisse sécher sur une grille.
+@Fraisier|dessert|8|fraises|45|3|fraisier cake
+fraises 600 g, oeuf 8 piece, sucre 220 g, farine 120 g, lait 500 ml, maizena 50 g, beurre 200 g, vanille 1 piece, pate-d-amande 100 g
+%FOUR 180
+Fais la génoise > fouetter:Fouette longtemps / enfourner:Enfourne > four 18 Génoise @180 > Fouette la moitié de {oeuf} avec la moitié de {sucre} jusqu’à ce que ça triple. Incorpore {farine} à la spatule, étale et enfourne.
+Fais la crème > bouillir:Épaissis / fouetter:Fouette > poele 9 Crème > Fouette le reste des œufs, le reste du sucre et {maizena}. Verse {lait} chaud avec {vanille}, puis fais épaissir et bouillir 1 min. Laisse refroidir et fouette avec {beurre} mou.
+Monte > couper:En deux / couches:Alterne / frigo:Au frais > repos 240 Au frais > Coupe deux disques de génoise. Range {fraises} coupées contre le cercle, ajoute crème et fraises, puis couvre de génoise et de {pate-d-amande}.
+@Charlotte aux fraises|dessert|8|fraises biscuits-cuillere|25|1|strawberry charlotte
+fraises 600 g, biscuits-cuillere 30 piece, mascarpone 250 g, creme 300 ml, sucre 90 g, jus-d-orange 150 ml
+Fais la crème > fouetter:Fouette > melanger > Fouette {mascarpone}, {creme} bien froide et {sucre} jusqu’à ce que ça tienne. Ajoute la moitié de {fraises} en dés.
+Monte > tremper:Trempe vite / couches:Alterne / frigo:Au frais > repos 360 Au frais > Trempe {biscuits-cuillere} dans {jus-d-orange} et tapisse un moule. Alterne crème, fraises et biscuits. Tasse et laisse 6 h au frigo. Démoule et décore.
+@Pavlova aux fruits rouges|dessert|8|framboises fraises|25|2|pavlova berries
+oeuf 4 piece, sucre 220 g, maizena 1 cs, vinaigre-blanc 1 cc, creme 300 ml, sucre-glace 30 g, fraises 250 g, framboises 150 g
+%FOUR 120
+Fais la meringue > separer:Sépare / neige:En neige > melanger > Monte les blancs de {oeuf} en neige. Ajoute {sucre} petit à petit jusqu’à ce que ce soit brillant et bien ferme, puis {maizena} et {vinaigre-blanc}.
+Enfourne > spatule:Forme un nid / enfourner:Enfourne > four 75 Meringue @120 > Étale en nid sur du papier cuisson et enfourne. Laisse refroidir dans le four éteint.
+Garnis > fouetter:Chantilly / servir:Garnis > melanger > Fouette {creme} avec {sucre-glace}. Garnis au dernier moment avec {fraises} et {framboises}.
+@Meringues|gouter|20|oeuf|10|1|meringues
+oeuf 3 piece, sucre 90 g, sucre-glace 90 g, jus-de-citron 1 cc
+%FOUR 100
+Monte > separer:Sépare / neige:En neige / pointe:Bien ferme > melanger > Monte les blancs de {oeuf} avec {jus-de-citron}. Ajoute {sucre} petit à petit, puis {sucre-glace} à la spatule.
+Enfourne > boules:Forme des tas / enfourner:Enfourne > four 90 Meringues @100 > Fais 20 petits tas sur du papier cuisson et enfourne. Elles doivent se décoller toutes seules.
+@Gâteau aux framboises et au chocolat blanc|gouter|8|framboises chocolat-blanc|15|1|raspberry white chocolate cake
+framboises 250 g, chocolat-blanc 150 g, beurre 120 g, oeuf 3 piece, sucre 90 g, farine 150 g, levure-chimique 6 g
+%FOUR 170
+Fais la pâte > bain:Fais fondre / fouetter:Fouette > melanger > Fais fondre {chocolat-blanc} et {beurre}. Fouette {oeuf} et {sucre}, ajoute le chocolat, {farine} et {levure-chimique}.
+Enfourne > spatule:Ajoute les fruits / enfourner:Enfourne > four 38 Gâteau @170 > Ajoute {framboises}, verse dans un moule beurré de 24 cm et enfourne. Une lame doit ressortir sèche.
+@Crumble aux fruits rouges|dessert|6|fruits-rouges-surgeles|10|1|mixed berry crumble
+fruits-rouges-surgeles 700 g, sucre 60 g, maizena 1 cs, farine 150 g, beurre 110 g, cassonade 90 g, flocons-d-avoine 40 g
+%FOUR 180
+Enfourne > verserplat:Dans le plat / parsemer:Couvre / enfourner:Enfourne > four 40 Crumble @180 > Mélange {fruits-rouges-surgeles} avec {sucre} et {maizena} dans un plat. Mélange {farine}, {cassonade}, {flocons-d-avoine} et {beurre} froid du bout des doigts. Couvre et enfourne jusqu’à ce que les fruits bouillonnent.
+@Coulis de fruits rouges|dessert|6|fruits-rouges-surgeles|5|1|berry coulis
+fruits-rouges-surgeles 400 g, sucre 60 g, jus-de-citron 1 cs
+Cuis > bouillir:Fais bouillir / ecraser:Mixe > bouillir 6 Coulis > Fais bouillir {fruits-rouges-surgeles} au moins 2 min avec {sucre} et {jus-de-citron}. Mixe et passe au tamis. Se garde 4 jours au frigo.
+@Granité à la fraise|dessert|4|fraises|10|1|strawberry granita
+fraises 500 g, sucre 70 g, jus-de-citron 2 cs
+Mixe > ecraser:Mixe / frigo:Au congélateur > repos 240 Congélation > Mixe {fraises} lavées avec {sucre} et {jus-de-citron}. Verse dans un plat et mets au congélateur. Gratte à la fourchette toutes les 45 min.
+@Tarte aux noix de pécan|dessert|8|noix-de-pecan|15|1|pecan pie
+noix-de-pecan 250 g, pate-brisee 1 piece, oeuf 3 piece, sirop-d-erable 150 ml, vergeoise 100 g, beurre 60 g
+%FOUR 175
+Garnis et enfourne > foncer:Pose la pâte / verser:Verse / enfourner:Enfourne > four 40 Tarte @175 > Étale {pate-brisee} dans un moule de 26 cm et pique. Ajoute {noix-de-pecan}. Fouette {oeuf}, {sirop-d-erable}, {vergeoise} et {beurre} fondu, verse et enfourne jusqu’à ce que le centre soit pris.
+@Tarte aux noix et au caramel|dessert|8|noix caramel|20|1|walnut caramel tart
+noix 250 g, pate-sablee 1 piece, caramel 150 g, creme 100 ml, oeuf 1 piece
+%FOUR 180
+Cuis le fond > foncer:Pose la pâte / enfourner:Enfourne > four 15 Fond @180 > Étale {pate-sablee}, pique et cuis à blanc.
+Garnis > verser:Verse / enfourner:Enfourne > four 22 Tarte @180 > Mélange {caramel}, {creme}, {oeuf} et {noix}. Verse sur le fond et enfourne.
+@Gâteau aux noisettes|gouter|8|noisettes|15|1|hazelnut cake
+noisettes 200 g, sucre 150 g, oeuf 4 piece, beurre 100 g, farine 60 g, levure-chimique 5 g
+%FOUR 180
+Fais la pâte > ecraser:Mixe / fouetter:Fouette > melanger > Mixe {noisettes} grillées en poudre. Fouette {oeuf} et {sucre}, ajoute {beurre} fondu, les noisettes, {farine} et {levure-chimique}.
+Enfourne > moule:Dans le moule / enfourner:Enfourne > four 32 Gâteau @180 > Verse dans un moule beurré de 24 cm et enfourne. Une lame doit ressortir sèche.
+@Pâte à tartiner maison aux noisettes|gouter|10|noisettes chocolat-au-lait|15|1|homemade hazelnut spread
+noisettes 200 g, chocolat-au-lait 150 g, cacao 1 cs, sucre-glace 40 g, huile-neutre 3 cs, sel 1 pincee
+%FOUR 170
+Grille > enfourner:Enfourne > four 12 Noisettes @170 > Grille {noisettes} et frotte-les dans un torchon pour enlever la peau.
+Mixe > ecraser:Mixe longtemps / bain:Fais fondre > melanger > Mixe jusqu’à une pâte liquide, 6 à 8 min avec des pauses. Ajoute {chocolat-au-lait} fondu, {cacao}, {sucre-glace}, {huile-neutre} et {sel}. Garde 2 semaines dans un bocal propre.
+@Nougats aux amandes et au miel façon turrón|gouter|16|amandes|15|2|turron nougat almond
+amandes 250 g, miel 200 g, sucre 150 g, oeuf 1 piece
+Grille > poele:Fais dorer > poele 8 Amandes > Dore {amandes} à sec et garde-les chaudes.
+Cuis > neige:En neige / bouillir:Cuis le sirop > bouillir 15 Sirop > Cuis {miel} et {sucre} à 143 °C au thermomètre. Verse en filet sur le blanc de {oeuf} monté en neige, sans cesser de fouetter.
+Laisse prendre > spatule:Mélange / repos:Laisse durcir > repos 240 Repos > Ajoute les amandes, tasse entre deux feuilles de papier cuisson et coupe quand c’est froid. Le sirop brûle : garde les enfants loin.
+@Cookies aux noix de macadamia et chocolat blanc|gouter|16|noix-de-macadamia chocolat-blanc|15|1|white chocolate macadamia cookies
+noix-de-macadamia 120 g, chocolat-blanc 150 g, beurre 120 g, cassonade 130 g, oeuf 1 piece, farine 200 g, levure-chimique 5 g, sel 1 pincee
+%FOUR 180
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette {beurre} mou et {cassonade}, ajoute {oeuf}, {farine}, {levure-chimique} et {sel}. Ajoute {noix-de-macadamia} et {chocolat-blanc} en morceaux.
+Enfourne > boules:Forme des boules / enfourner:Enfourne > four 11 Cookies @180 > Espace bien et enfourne. Ils sont encore mous à la sortie, c’est normal.
+@Cookies aux pépites de chocolat|gouter|16|pepites-chocolat|15|1|chocolate chip cookies
+pepites-chocolat 180 g, beurre 120 g, cassonade 140 g, oeuf 1 piece, farine 200 g, levure-chimique 5 g, sel 1 pincee
+%FOUR 180
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette {beurre} mou et {cassonade}, ajoute {oeuf}, puis {farine}, {levure-chimique}, {sel} et {pepites-chocolat}.
+Enfourne > boules:Forme des boules / enfourner:Enfourne > four 11 Cookies @180 > Fais 16 boules bien espacées et enfourne. Ils sont encore mous à la sortie, c’est normal.
+@Cookies au beurre de cacahuète|gouter|16|beurre-de-cacahuete|10|1|peanut butter cookies
+beurre-de-cacahuete 250 g, cassonade 130 g, oeuf 1 piece, farine 60 g, cacahuetes 50 g
+%FOUR 180
+Prépare et enfourne > boules:Forme des boules / enfourner:Enfourne > four 11 Cookies @180 > Mélange {beurre-de-cacahuete}, {cassonade}, {oeuf} et {farine}. Forme 16 boules, écrase à la fourchette, ajoute {cacahuetes} et enfourne.
+@Paris-brest|dessert|8|praline|40|3|paris brest
+praline 150 g, farine 130 g, beurre 240 g, oeuf 8 piece, lait 500 ml, sucre 80 g, maizena 45 g, amandes-effilees 30 g, sel 1 pincee
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et un tiers de {beurre}. Verse {farine} d’un coup et remue sur le feu jusqu’à ce que la pâte se détache. Hors du feu, ajoute la moitié de {oeuf}, un œuf à la fois.
+%FOUR 180
+Enfourne > boules:Forme une couronne / parsemer:Amandes / enfourner:Enfourne > four 40 Couronne @180 > Forme une couronne, ajoute {amandes-effilees} et enfourne sans ouvrir le four.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette le reste des œufs, {sucre} et {maizena}, verse {lait} chaud et fais épaissir jusqu’à ébullition. Laisse refroidir, puis fouette avec le reste du beurre mou et {praline}.
+Garnis > couper:En deux / frigo:Au frais > repos 60 Au frais > Coupe la couronne, garnis de crème et laisse au frigo.
+@Éclairs au chocolat|dessert|10|chocolat-noir|40|3|chocolate eclairs
+chocolat-noir 200 g, farine 130 g, beurre 90 g, oeuf 8 piece, lait 500 ml, sucre 80 g, maizena 40 g, sucre-glace 80 g, sel 1 pincee
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute la moitié de {oeuf}, un œuf à la fois.
+%FOUR 180
+Enfourne > boules:Forme des bâtons / enfourner:Enfourne > four 32 Éclairs @180 > Forme 10 bâtons et enfourne sans ouvrir le four.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette le reste des œufs, {sucre} et {maizena}, verse {lait} chaud et fais bouillir en remuant. Ajoute les trois quarts de {chocolat-noir} et laisse refroidir.
+Garnis > verser:Garnis / tremper:Glace > melanger > Garnis les éclairs. Fais fondre le reste du chocolat avec {sucre-glace} et 2 cuillères d’eau, et trempe le dessus.
+@Profiteroles au chocolat|dessert|6|chocolat-noir glace-a-la-vanille|25|2|profiteroles
+chocolat-noir 200 g, glace-a-la-vanille 500 ml, farine 130 g, beurre 90 g, oeuf 4 piece, creme 150 ml, sel 1 pincee
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute {oeuf} un par un.
+%FOUR 180
+Enfourne > boules:Forme des choux / enfourner:Enfourne > four 28 Choux @180 > Forme 24 petits choux et enfourne sans ouvrir le four. Laisse refroidir.
+Garnis > couper:En deux / versechoco:Nappe > poele 4 Sauce > Chauffe {creme} et fais fondre {chocolat-noir} dedans. Garnis les choux de {glace-a-la-vanille} et nappe de sauce chaude.
+@Chouquettes|gouter|24|oeuf farine|20|2|chouquettes
+farine 130 g, beurre 90 g, oeuf 4 piece, sucre 1 cs, sucre-en-morceaux 80 g, sel 1 pincee
+Fais la pâte > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel}, {sucre} et {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute {oeuf} un par un, en gardant un peu du dernier pour dorer.
+%FOUR 180
+Enfourne > boules:Forme des choux / parsemer:Sucre / enfourner:Enfourne > four 25 Chouquettes @180 > Forme 24 petits choux, dore à l’œuf et couvre de sucre perlé, ou de {sucre-en-morceaux} concassé. Enfourne sans ouvrir le four.
+@Mille-feuille à la vanille|dessert|6|pate-feuilletee vanille|30|3|mille feuille
+pate-feuilletee 2 piece, lait 600 ml, vanille 1 piece, oeuf 4 piece, sucre 110 g, maizena 55 g, beurre 50 g, sucre-glace 60 g
+%FOUR 190
+Cuis la pâte > piquer:Pique / enfourner:Entre deux plaques > four 28 Pâte @190 > Pique {pate-feuilletee}, saupoudre d’un peu de {sucre-glace}, pose une plaque dessus et enfourne. Coupe trois rectangles égaux.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette {oeuf}, {sucre} et {maizena}. Verse {lait} chaud avec {vanille}, fais bouillir en remuant et ajoute {beurre}. Laisse bien refroidir.
+Monte > couches:Alterne / frigo:Au frais > repos 60 Au frais > Alterne pâte et crème, et termine par le reste du sucre glace.
+@Tarte tropézienne|dessert|8|brioche|15|1|tarte tropezienne
+brioche 1 piece, lait 400 ml, oeuf 3 piece, sucre 80 g, maizena 40 g, creme 200 ml, eau-de-fleur-d-oranger 1 cs, sucre-en-morceaux 20 g
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette {oeuf}, {sucre} et {maizena}. Verse {lait} chaud et fais bouillir en remuant. Ajoute {eau-de-fleur-d-oranger} et laisse refroidir.
+Garnis > spatule:Incorpore / frigo:Au frais > repos 120 Au frais > Incorpore {creme} fouettée bien ferme. Coupe {brioche} ronde en deux, garnis de crème et ajoute {sucre-en-morceaux} concassé.
+@Pain perdu brioché au caramel|gouter|4|brioche caramel|5|1|brioche french toast caramel
+brioche 320 g, oeuf 3 piece, lait 250 ml, sucre-vanille 1 piece, beurre 30 g, caramel 80 g
+Cuis > tremper:Trempe / poele:Fais dorer > poele 12 Brioche > Fouette {oeuf}, {lait} et {sucre-vanille}. Trempe {brioche} en tranches et dore dans {beurre}, 3 min de chaque côté. Nappe de {caramel}.
+@Brioche maison|gouter|8|farine beurre|25|2|homemade brioche
+farine 500 g, levure-de-boulanger-seche 8 g, oeuf 5 piece, sucre 70 g, beurre 200 g, lait 80 ml, sel 2 cc
+Pétris > melanger:Pétris longtemps > melanger > Délaye {levure-de-boulanger-seche} dans {lait} tiède. Ajoute {farine}, {sucre}, {sel} et {oeuf}, en gardant un peu du dernier pour dorer. Pétris 10 min. Ajoute {beurre} mou petit à petit et pétris encore 10 min.
+Laisse lever > repos:Laisse lever > repos 120 Levée > Couvre et laisse doubler. Forme des boules, range dans un moule et laisse encore lever 1 h.
+%FOUR 170
+Enfourne > parsemer:Dore à l’œuf / enfourner:Enfourne > four 32 Brioche @170 > Dore avec l’œuf mis de côté et enfourne.
+@Pain au lait|gouter|10|farine lait|20|1|milk bread rolls
+farine 500 g, lait 280 ml, levure-de-boulanger-seche 8 g, sucre 60 g, oeuf 1 piece, beurre 70 g, sel 1 cc
+Pétris > melanger:Pétris / repos:Laisse lever > repos 90 Levée > Mélange {levure-de-boulanger-seche} et {lait} tiède. Ajoute {farine}, {sucre}, {sel} et {beurre} mou, pétris 10 min et laisse doubler.
+Forme > boules:Forme des petits pains / repos:Laisse lever > repos 45 Seconde levée > Forme 10 petits pains sur une plaque.
+%FOUR 180
+Enfourne > parsemer:Dore à l’œuf / enfourner:Enfourne > four 16 Pains au lait @180 > Badigeonne de {oeuf} battu et enfourne.
+@Roulés à la cannelle|gouter|12|cannelle farine|30|2|cinnamon rolls
+farine 500 g, lait 250 ml, levure-de-boulanger-seche 8 g, sucre 60 g, beurre 130 g, oeuf 1 piece, vergeoise 120 g, cannelle 2 cs, fromage-a-tartiner 100 g, sucre-glace 80 g, sel 1 cc
+Pétris > melanger:Pétris / repos:Laisse lever > repos 90 Levée > Mélange {levure-de-boulanger-seche}, {lait} tiède, {farine}, {sucre}, {oeuf}, {sel} et la moitié de {beurre}. Pétris 10 min et laisse doubler.
+Roule > etaler:Étale et garnis / couper:Coupe > repos 40 Seconde levée > Étale en rectangle, tartine du reste de beurre, ajoute {vergeoise} et {cannelle}. Roule, coupe 12 tranches et range dans un plat.
+%FOUR 180
+Enfourne > enfourner:Enfourne / verser:Nappe > four 23 Roulés @180 > Enfourne, puis nappe tiède de {fromage-a-tartiner} fouetté avec {sucre-glace}.
+@Opéra|dessert|10|cafe chocolat-noir|50|3|opera cake
+cafe 200 ml, chocolat-noir 200 g, poudre-d-amandes 150 g, oeuf 5 piece, sucre 200 g, farine 40 g, beurre 220 g, creme 150 ml
+%FOUR 200
+Fais le biscuit > fouetter:Fouette / enfourner:Enfourne > four 10 Biscuit @200 > Fouette {oeuf}, les trois quarts de {sucre}, {poudre-d-amandes} et {farine}. Étale finement sur une plaque et enfourne. Coupe trois rectangles.
+Fais les crèmes > versechoco:Ganache / fouetter:Crème au café > poele 6 Crèmes > Chauffe {creme} et verse sur {chocolat-noir}. Fais un sirop avec {cafe} et le reste du sucre. Fouette {beurre} mou avec un tiers du sirop refroidi.
+Monte > tremper:Imbibe / couches:Alterne / frigo:Au frais > repos 180 Au frais > Imbibe chaque biscuit de sirop, puis alterne crème au café et ganache. Termine par la ganache.
+@Forêt-noire|dessert|10|cerises chocolat-noir|40|2|black forest cake
+cerises 500 g, chocolat-noir 100 g, oeuf 5 piece, sucre 150 g, farine 110 g, cacao 40 g, creme 600 ml, sucre-glace 60 g
+%FOUR 180
+Fais la génoise > fouetter:Fouette longtemps / enfourner:Enfourne > four 26 Génoise @180 > Fouette {oeuf} et {sucre} jusqu’à ce que ça triple. Incorpore {farine} et {cacao}. Enfourne dans un moule beurré de 24 cm, laisse refroidir et coupe en trois.
+Monte > fouetter:Chantilly / couches:Alterne / frigo:Au frais > repos 120 Au frais > Fouette {creme} avec {sucre-glace}. Alterne génoise, crème et {cerises} dénoyautées. Couvre de crème et de {chocolat-noir} en copeaux.
+@Bûche roulée au chocolat|dessert|8|chocolat-noir|30|2|yule log chocolate
+chocolat-noir 200 g, oeuf 4 piece, sucre 110 g, farine 100 g, creme 300 ml, beurre 40 g, sucre-glace 1 cs
+%FOUR 200
+Fais le biscuit > neige:En neige / enfourner:Enfourne > four 10 Biscuit @200 > Fouette les jaunes de {oeuf} avec {sucre}, ajoute {farine}, puis les blancs en neige. Étale sur une plaque et enfourne. Roule tout de suite dans un torchon humide.
+Garnis > versechoco:Ganache / etaler:Garnis et roule / frigo:Au frais > repos 180 Au frais > Chauffe {creme}, verse sur {chocolat-noir} avec {beurre} et laisse épaissir. Garnis, roule, couvre du reste et raye à la fourchette. Ajoute {sucre-glace}.
+@Moelleux au chocolat cœur coulant|dessert|6|chocolat-noir|15|1|molten chocolate cake
+chocolat-noir 200 g, beurre 130 g, oeuf 4 piece, sucre 90 g, farine 60 g
+%FOUR 210
+Fais la pâte > bain:Fais fondre / fouetter:Fouette > melanger > Fais fondre {chocolat-noir} et {beurre}. Fouette {oeuf} et {sucre}, ajoute le chocolat et {farine}.
+Enfourne > ramequins:Remplis / enfourner:Enfourne > four 10 Moelleux @210 > Verse dans 6 ramequins beurrés. Enfourne : le bord est cuit, le centre encore coulant.
+@Macarons au chocolat|gouter|20|poudre-d-amandes chocolat-noir|40|3|chocolate macarons
+poudre-d-amandes 125 g, sucre-glace 200 g, oeuf 3 piece, sucre 40 g, cacao 15 g, chocolat-noir 120 g, creme 120 ml
+Fais les coques > neige:En neige / spatule:Mélange > repos 40 Croûtage > Mixe {poudre-d-amandes}, {sucre-glace} et {cacao}, puis tamise. Monte les blancs de {oeuf} en neige avec {sucre}. Mélange à la spatule jusqu’à une pâte brillante. Forme 40 petits disques et laisse sécher.
+%FOUR 150
+Enfourne > enfourner:Enfourne > four 14 Coques @150 > Enfourne une plaque à la fois. Laisse refroidir avant de décoller.
+Garnis > versechoco:Ganache / frigo:Au frais > repos 720 Au frais > Chauffe {creme}, verse sur {chocolat-noir}, laisse épaissir et garnis. Attends le lendemain.
+@Crème anglaise|dessert|6|oeuf lait|5|2|creme anglaise custard sauce
+lait 500 ml, oeuf 5 piece, sucre 80 g, vanille 1 piece
+Cuis > separer:Sépare / fouetter:Remue sans arrêt > poele 12 Crème > Chauffe {lait} avec {vanille}. Fouette les jaunes de {oeuf} et {sucre}, verse le lait et remets à feu doux en remuant, sans bouillir, jusqu’à 83 °C : la crème nappe la cuillère. Refroidis vite et garde 2 jours au frigo.
+@Caramel au beurre salé|gouter|10|sucre beurre-demi-sel|5|2|salted caramel sauce
+sucre 200 g, beurre-demi-sel 80 g, creme 200 ml, fleur-de-sel 1 pincee
+Cuis > fondre:Fais fondre / verser:Crème tiède > poele 12 Caramel > Fais fondre {sucre} à sec jusqu’à une couleur ambrée. Hors du feu, ajoute {beurre-demi-sel}, puis {creme} tiède petit à petit et {fleur-de-sel}. Remets 2 min sur le feu. Attention, ça projette et ça brûle.
+@Chantilly maison|dessert|6|creme|5|1|whipped cream
+creme 300 ml, sucre-glace 30 g, vanille 1 piece
+Monte > fouetter:Fouette / servir:Sers > melanger > Mets le bol et {creme} entière, à 30 % de matière grasse au moins, bien au froid. Fouette avec les graines de {vanille}, ajoute {sucre-glace} quand ça épaissit et arrête dès que ça tient.
+@Pudding au pain|gouter|8|pain|15|1|bread pudding
+pain 300 g, lait 600 ml, oeuf 3 piece, sucre 100 g, raisins-secs 80 g, vanille 1 piece, beurre 15 g
+Trempe > tremper:Trempe > repos 30 Trempage > Couvre {pain} rassis en morceaux de {lait} chaud avec {vanille}, puis écrase.
+%FOUR 180
+Enfourne > fouetter:Fouette / enfourner:Enfourne > four 45 Pudding @180 > Ajoute {oeuf}, {sucre} et {raisins-secs}. Verse dans un moule beurré de 24 cm avec {beurre} et enfourne.
+@Confiture de fraises|gouter|20|fraises|15|1|strawberry jam
+fraises 1000 g, sucre 700 g, jus-de-citron 3 cs
+Macère > couper:Coupe / repos:Laisse macérer > repos 240 Macération > Lave {fraises}, équeute et mélange avec {sucre} et {jus-de-citron}.
+Cuis > bouillir:À gros bouillons / verser:En pots > bouillir 25 Confiture > Cuis en remuant, jusqu’à ce qu’une goutte fige sur une assiette froide. Verse brûlante dans des pots ébouillantés, ferme et retourne. Garde au frigo après ouverture.
+@Confiture d’abricots|gouter|20|abricots|15|1|apricot jam
+abricots 1000 g, sucre 650 g, jus-de-citron 2 cs, vanille 1 piece
+Macère > couper:En morceaux / repos:Laisse macérer > repos 240 Macération > Dénoyaute {abricots}, mélange avec {sucre}, {jus-de-citron} et {vanille}.
+Cuis > bouillir:À gros bouillons / verser:En pots > bouillir 30 Confiture > Cuis en remuant, jusqu’à ce qu’une goutte fige sur une assiette froide. Verse brûlante dans des pots ébouillantés et ferme.
+@Gelée de groseilles|gouter|20|groseilles|15|1|redcurrant jelly
+groseilles 1000 g, sucre 700 g
+Extrais le jus > bouillir:Fais éclater / egoutter:Filtre > bouillir 8 Groseilles > Chauffe {groseilles} avec un verre d’eau jusqu’à ce qu’elles éclatent. Filtre dans un linge.
+Cuis > bouillir:À gros bouillons / verser:En pots > bouillir 6 Gelée > Ajoute {sucre} au jus et fais bouillir jusqu’à ce qu’une goutte fige. Verse brûlante dans des pots ébouillantés et ferme.
+@Tarte aux groseilles meringuée|dessert|8|groseilles|20|2|redcurrant meringue tart
+groseilles 400 g, pate-sablee 1 piece, oeuf 4 piece, sucre 200 g, poudre-d-amandes 40 g
+%FOUR 180
+Cuis le fond > foncer:Pose la pâte / enfourner:Enfourne > four 20 Fond @180 > Étale {pate-sablee}, pique, ajoute {poudre-d-amandes} et cuis à blanc.
+Fais la meringue > neige:En neige / spatule:Mélange > melanger > Monte les blancs de {oeuf} en neige avec {sucre}, puis mélange avec {groseilles} égrappées.
+%FOUR 160
+Enfourne > spatule:Couvre / enfourner:Enfourne > four 32 Tarte @160 > Couvre le fond et enfourne jusqu’à ce que la meringue soit prise et dorée.
+@Mousse de cassis|dessert|6|cassis|20|1|blackcurrant mousse
+cassis 400 g, sucre 100 g, creme 300 ml, gelatine 3 piece
+Fais le coulis > bouillir:Fais chauffer / ecraser:Mixe et filtre > bouillir 5 Coulis > Chauffe {cassis} et {sucre}, mixe et filtre. Ajoute {gelatine} ramollie et laisse tiédir.
+Monte > fouetter:Chantilly / ramequins:Remplis / frigo:Au frais > repos 180 Au frais > Fouette {creme} bien froide et incorpore. Verse dans des verres.
+@Sauce aux airelles|plat|6|airelles|5|1|cranberry sauce
+airelles 300 g, sucre 80 g, jus-d-orange 100 ml, cannelle 1 pincee
+Cuis > bouillir:Fais éclater > bouillir 12 Airelles > Cuis {airelles}, {sucre}, {jus-d-orange} et {cannelle} jusqu’à ce qu’elles éclatent et que ça épaississe. Très bon avec une volaille ou du gibier. Ajoute ~.
+@Clafoutis aux griottes|dessert|6|griottes|15|1|sour cherry clafoutis
+griottes 600 g, oeuf 4 piece, sucre 120 g, farine 100 g, lait 300 ml, creme 100 ml, beurre 15 g
+%FOUR 180
+Prépare > fouetter:Fouette > melanger > Fouette {oeuf}, {sucre} et {farine}, puis verse {lait} et {creme}.
+Enfourne > verserplat:Fruits, puis pâte / enfourner:Enfourne > four 40 Clafoutis @180 > Range {griottes} dans un plat beurré avec {beurre}. Préviens s’il reste des noyaux. Verse la pâte et enfourne.
+@Tarte aux reines-claudes|dessert|8|reines-claudes|20|1|greengage tart
+reines-claudes 800 g, pate-brisee 1 piece, poudre-d-amandes 40 g, sucre 70 g, beurre 20 g
+%FOUR 190
+Garnis et enfourne > foncer:Pose la pâte / rosace:Range les fruits / enfourner:Enfourne > four 38 Tarte @190 > Étale {pate-brisee}, pique et ajoute {poudre-d-amandes}. Range {reines-claudes} dénoyautées, la peau vers le bas. Ajoute {sucre} et {beurre}, et enfourne.
+@Salade de papaye verte épicée|entree|4|papaye|15|1|som tam papaya salad
+papaye 500 g, haricots-verts 80 g, tomates-cerises 120 g, cacahuetes 40 g, ail 1 piece, piment-frais 1 piece, nuoc-mam 2 cs, citrons-verts 2 piece, sucre 1 cs
+Prépare > couper:En fines lanières > couper > Épluche {papaye} verte, retire les graines et râpe-la. Cuis {haricots-verts} 5 min dans l’eau bouillante et coupe-les.
+Mélange > ecraser:Écrase / verser:Assaisonne > melanger > Écrase {ail}, {piment-frais} et {sucre}. Ajoute {nuoc-mam}, le jus de {citrons-verts}, la papaye, les haricots, {tomates-cerises} et {cacahuetes}.
+@Papaye au citron vert et à la menthe|dessert|4|papaye|10|1|papaya lime
+papaye 800 g, citrons-verts 2 piece, menthe 1 cs, miel 1 cs
+Prépare > couper:En dés / verser:Citron vert > melanger > Épluche {papaye} mûre, retire les graines et coupe en dés. Ajoute le jus de {citrons-verts}, {miel} et {menthe}.
+@Mousse aux fruits de la passion|dessert|6|fruits-de-la-passion|15|1|passion fruit mousse
+fruits-de-la-passion 10 piece, lait-concentre-sucre 300 g, creme 300 ml
+Monte > couper:En deux / fouetter:Fouette / frigo:Au frais > repos 180 Au frais > Presse la pulpe de {fruits-de-la-passion} dans un tamis et garde quelques graines. Mélange le jus avec {lait-concentre-sucre}, puis incorpore {creme} fouettée. Verse dans des verres.
+@Salade de litchis à la rose et aux framboises|dessert|4|litchis framboises|15|1|lychee raspberry rose dessert
+litchis 500 g, framboises 200 g, eau-de-rose 1 cc, sucre 1 cs, jus-de-citron 1 cs
+Prépare > eplucher:Épluche / melanger:Mélange > repos 30 Au frais > Épluche et dénoyaute {litchis}. Mélange avec {framboises}, {eau-de-rose}, {sucre} et {jus-de-citron}, et mets au frigo.
+@Salade de fruits exotiques|dessert|6|ananas mangue ramboutans carambole|20|1|tropical fruit salad
+ananas 400 g, mangue 400 g, ramboutans 8 piece, carambole 1 piece, kiwis 2 piece, fruits-de-la-passion 2 piece, citrons-verts 1 piece, sucre-vanille 1 piece
+Prépare > couper:Coupe / melanger:Mélange > repos 30 Au frais > Coupe {ananas}, {mangue} et {kiwis} en dés. Épluche et dénoyaute {ramboutans}, coupe {carambole} en étoiles. Ajoute la pulpe de {fruits-de-la-passion}, le jus de {citrons-verts} et {sucre-vanille}. La carambole est dangereuse en cas de maladie des reins : ne la mets pas dans ce cas.
+@Bol de pitaya|gouter|2|pitaya|10|1|pitaya bowl
+pitaya 1 piece, bananes 2 piece, yaourt-grec 150 g, granola 50 g, coco-rapee 1 cs
+Mixe > ecraser:Mixe / servir:Garnis > melanger > Mixe {pitaya}, {bananes} congelées en rondelles et {yaourt-grec}. Garnis de {granola} et {coco-rapee}.
+@Flan coco antillais|dessert|8|noix-de-coco lait-coco|10|1|coconut flan
+lait-coco 400 ml, noix-de-coco 100 g, lait-concentre-sucre 400 g, lait 200 ml, oeuf 4 piece, caramel 80 g
+%FOUR 160
+Prépare > fouetter:Fouette > melanger > Fouette {oeuf}, {lait-concentre-sucre}, {lait-coco} et {lait}. Ajoute {noix-de-coco} râpée.
+Enfourne > verser:Caramel / enfourner:Au bain-marie > four 55 Flan @160 > Verse {caramel} dans un moule, puis la crème. Cuis au bain-marie, laisse 4 h au frigo et démoule.
+@Salade de grenade, feta et menthe|entree|4|grenade feta|15|1|pomegranate feta salad
+grenade 1 piece, feta 150 g, roquette 100 g, concombre 200 g, menthe 2 cs, huile-olive 3 cs, jus-de-citron 1 cs
+Mélange > couper:En deux / verser:Assaisonne > melanger > Coupe {grenade} et détache les grains dans un bol d’eau. Mélange {roquette}, {concombre} en dés, {feta}, les grains, {menthe}, {huile-olive}, {jus-de-citron} et ~.
+@Kakis au yaourt et au miel|dessert|4|kakis|5|1|persimmon yogurt
+kakis 4 piece, yaourt-grec 300 g, miel 2 cs, noix 30 g, cannelle 1 pincee
+Dresse > couper:En tranches / couches:Alterne > melanger > Prends {kakis} bien mûrs et épluche-les. Alterne avec {yaourt-grec}, puis ajoute {miel}, {noix} et {cannelle}.
+@Coings pochés au sirop|dessert|4|coings|15|1|poached quince
+coings 3 piece, sucre 150 g, vanille 1 piece, jus-de-citron 2 cs, cannelle 1 cc
+Cuis > eplucher:Épluche / mijoter:À feu doux > bouillir 60 Coings > Épluche {coings}, coupe en quartiers et retire le cœur. Cuis dans 800 ml d’eau avec {sucre}, {vanille}, {jus-de-citron} et {cannelle}, jusqu’à ce qu’ils soient roses et tendres.
+@Gelée de coings|gouter|20|coings|20|1|quince jelly
+coings 1500 g, sucre 800 g, jus-de-citron 3 cs
+Extrais le jus > couper:En morceaux / egoutter:Filtre > bouillir 45 Coings > Lave {coings}, coupe avec la peau et cuis couverts d’eau. Filtre dans un linge sans presser.
+Cuis > bouillir:À gros bouillons / verser:En pots > bouillir 30 Gelée > Ajoute {sucre} et {jus-de-citron} au jus, et fais bouillir jusqu’à ce qu’une goutte fige. Verse brûlante dans des pots ébouillantés et ferme.
+@Tajine d’agneau aux coings|plat|4|epaule-d-agneau coings|20|1|lamb quince tagine
+epaule-d-agneau 1000 g, coings 2 piece, oignon 2 piece, miel 2 cs, ras-el-hanout 1 cs, cannelle 1 cc, huile-olive 2 cs, coriandre-fraiche 2 cs
+Fais dorer > cocotte:Fais dorer > poele 12 Dorer > Dore {epaule-d-agneau} en morceaux dans {huile-olive} avec {oignon} émincés, {ras-el-hanout} et {cannelle}.
+Mijote > verser:Mouille / mijoter:Laisse mijoter > bouillir 100 Mijoter > Ajoute 400 ml d’eau et ~, et couvre. Ajoute {coings} en quartiers et {miel} pour les 40 dernières minutes. Termine avec {coriandre-fraiche}.
+@Compote de nèfles|dessert|4|nefles|20|1|loquat compote
+nefles 800 g, sucre 50 g, jus-de-citron 2 cs, vanille 1 piece
+Cuis > couper:Retire les noyaux / mijoter:À feu doux > bouillir 18 Nèfles > Épluche {nefles} et jette tous les noyaux, ils ne se mangent pas. Cuis avec {sucre}, {jus-de-citron}, {vanille} et un petit verre d’eau.
+@Smoothie à la goyave|gouter|4|goyave|10|1|guava smoothie
+goyave 400 g, yaourt 250 g, lait 250 ml, miel 1 cs, jus-de-citron 1 cs
+Mixe > ecraser:Mixe et filtre / servir:Sers > melanger > Lave {goyave}, coupe en morceaux et mixe avec {lait}. Passe au tamis pour enlever les graines, puis mixe avec {yaourt}, {miel} et {jus-de-citron}.
+@Mangoustans et mangue au lait de coco|dessert|4|mangoustan mangue|10|1|mangosteen coconut dessert
+mangoustan 8 piece, mangue 200 g, lait-coco 200 ml, sucre 2 cs, graines-de-sesame 1 cc
+Prépare > bouillir:Fais tiédir / servir:Dresse > poele 3 Lait de coco > Fais tiédir {lait-coco} et {sucre}, puis laisse refroidir. Ouvre {mangoustan}, garde la chair blanche et retire les gros noyaux. Ajoute {mangue} en dés, nappe et parsème de {graines-de-sesame}.
+@Smoothie au corossol|gouter|4|corossol|15|1|soursop smoothie
+corossol 500 g, lait 400 ml, lait-concentre-sucre 60 g, citrons-verts 1 piece
+Mixe > eplucher:Retire les graines / ecraser:Mixe > melanger > Épluche {corossol} et retire toutes les graines, elles sont toxiques. Mixe avec {lait}, {lait-concentre-sucre} et le jus de {citrons-verts}. À boire de temps en temps, pas tous les jours.
+@Effiloché de jacquier façon barbecue|plat|4|jacquier pain-burger|10|1|pulled jackfruit sandwich
+jacquier 500 g, pain-burger 4 piece, sauce-barbecue 120 g, oignon 1 piece, paprika-fume 1 cc, chou-rouge 150 g, mayonnaise 2 cs, huile-neutre 2 cs
+Cuis > poele:Fais dorer / ecraser:Effiloche > poele 22 Jacquier > Rince {jacquier} jeune en boîte. Dore avec {oignon} émincé et {paprika-fume} dans {huile-neutre}, effiloche à la fourchette, puis ajoute {sauce-barbecue}, un peu d’eau et ~.
+Garnis > etaler:Garnis / servir:Sers > melanger > Mélange {chou-rouge} râpé et {mayonnaise}. Garnis {pain-burger}.
+@Crème de durian glacée|dessert|4|durian|10|1|durian ice cream
+durian 300 g, creme 250 ml, lait-concentre-sucre 150 g
+Mixe > ecraser:Mixe / fouetter:Fouette / frigo:Au congélateur > repos 360 Congélation > Mixe {durian} sans noyaux avec {lait-concentre-sucre}. Incorpore {creme} fouettée et congèle. Pas d’alcool avec le durian.
+@Physalis au chocolat|gouter|4|physalis chocolat-noir|15|1|physalis dipped chocolate
+physalis 250 g, chocolat-noir 100 g
+Trempe > bain:Fais fondre / tremper:Trempe > repos 30 Durcir > Fais fondre {chocolat-noir}. Ouvre les feuilles de {physalis}, essuie les fruits et trempe-les. Laisse durcir au frais.
+@Dattes fourrées à la pâte d’amande|gouter|8|dattes pate-d-amande|15|1|stuffed dates marzipan
+dattes 24 piece, pate-d-amande 200 g, sucre 2 cs, eau-de-fleur-d-oranger 1 cc
+Garnis > couper:Ouvre / boules:Garnis > melanger > Ouvre {dattes} et retire les noyaux. Parfume {pate-d-amande} avec {eau-de-fleur-d-oranger}, garnis et roule dans {sucre}.
+@Dattes au chèvre et au bacon|entree|6|dattes chevre-frais|15|1|bacon wrapped dates goat cheese
+dattes 18 piece, chevre-frais 120 g, bacon 9 piece
+%FOUR 200
+Garnis et enfourne > couper:Ouvre / enfourner:Enfourne > four 14 Dattes @200 > Retire les noyaux de {dattes}, garnis de {chevre-frais}, entoure de {bacon} et pique. Enfourne jusqu’à ce que le bacon soit croustillant. Ajoute du poivre.
+@Pruneaux au bacon|entree|6|pruneaux bacon|10|1|prunes wrapped in bacon
+pruneaux 18 piece, bacon 9 piece, thym 1 pincee
+%FOUR 200
+Enfourne > boules:Enroule / enfourner:Enfourne > four 13 Pruneaux @200 > Entoure {pruneaux} dénoyautés d’une demi-tranche de {bacon}, pique, ajoute {thym} et enfourne.
+@Rôti de porc aux pruneaux|plat|6|roti-de-porc pruneaux|15|1|pork roast prunes
+roti-de-porc 1200 g, pruneaux 250 g, oignon 2 piece, cidre 300 ml, moutarde 1 cs, thym 1 cc, huile-neutre 2 cs
+Fais dorer > cocotte:Fais dorer > poele 12 Dorer > Dore {roti-de-porc} dans {huile-neutre} et badigeonne de {moutarde}. Ajoute {oignon} émincés.
+Mijote > verser:Verse le cidre / mijoter:Couvre > bouillir 75 Rôti > Verse {cidre}, ajoute {thym} et ~, et couvre. Ajoute {pruneaux} pour les 25 dernières minutes. Cuis à cœur.
+@Cake aux raisins secs et au rhum|gouter|10|raisins-secs|15|1|raisin rum cake
+raisins-secs 200 g, rhum 4 cs, farine 200 g, beurre 150 g, sucre 130 g, oeuf 3 piece, levure-chimique 8 g
+Trempe > repos:Fais gonfler > repos 30 Raisins > Fais gonfler {raisins-secs} dans {rhum} tiède, ou dans du thé pour une version sans alcool.
+%FOUR 170
+Enfourne > fouetter:Fouette / enfourner:Enfourne > four 50 Cake @170 > Fouette {beurre} mou et {sucre}, ajoute {oeuf}, {farine}, {levure-chimique} et les raisins. Verse dans un moule à cake beurré de 26 cm et enfourne.
+@Tajine de poulet aux abricots secs|plat|4|cuisse-poulet abricots-secs|15|1|chicken apricot tagine
+cuisse-poulet 4 piece, abricots-secs 150 g, oignon 2 piece, amandes 50 g, miel 1 cs, ras-el-hanout 1 cs, bouillon-de-poulet 400 ml, huile-olive 2 cs, coriandre-fraiche 2 cs
+Fais dorer > cocotte:Fais dorer > poele 12 Dorer > Dore {cuisse-poulet} dans {huile-olive} avec {oignon} émincés et {ras-el-hanout}.
+Mijote > verser:Mouille / mijoter:Laisse mijoter > bouillir 45 Mijoter > Ajoute {bouillon-de-poulet}, {abricots-secs}, {miel} et ~. Couvre, cuis à cœur, puis ajoute {amandes} grillées et {coriandre-fraiche}.
+@Boules d’énergie figues et noix|gouter|14|figues-sechees noix|15|1|fig walnut energy balls
+figues-sechees 200 g, noix 100 g, flocons-d-avoine 60 g, coco-rapee 40 g, miel 1 cs
+Mixe > ecraser:Mixe / boules:Forme des boules > repos 30 Au frais > Mixe {figues-sechees}, {noix}, {flocons-d-avoine} et {miel}. Forme 14 boules, roule dans {coco-rapee} et mets au frigo.
+@Cookies avoine et cranberries|gouter|16|cranberries-sechees flocons-d-avoine|15|1|oatmeal cranberry cookies
+cranberries-sechees 120 g, flocons-d-avoine 150 g, farine 120 g, beurre 110 g, cassonade 110 g, oeuf 1 piece, levure-chimique 4 g
+%FOUR 180
+Prépare et enfourne > fouetter:Fouette / boules:Forme / enfourner:Enfourne > four 13 Cookies @180 > Fouette {beurre} mou et {cassonade}, ajoute {oeuf}, {farine}, {levure-chimique}, {flocons-d-avoine} et {cranberries-sechees}. Forme 16 boules et enfourne.
+@Crevettes sauce tamarin|plat|4|crevettes tamarin|10|1|tamarind shrimp
+crevettes 500 g, tamarin 40 g, sucre-roux 2 cs, nuoc-mam 2 cs, ail 3 piece, piment-frais 1 piece, oignons-frits 3 cs, huile-neutre 2 cs
+%RIZ riz-thai
+Cuis > verser:Délaye / poele:À feu vif > poele 9 Crevettes > Délaye {tamarin} dans un verre d’eau chaude et filtre. Saisis {crevettes}, {ail} et {piment-frais} dans {huile-neutre}. Ajoute le tamarin, {sucre-roux} et {nuoc-mam}, laisse épaissir et parsème de {oignons-frits}.
+@Pêches Melba|dessert|4|peches-au-sirop glace-a-la-vanille|10|1|peach melba
+peches-au-sirop 8 piece, glace-a-la-vanille 400 ml, framboises 200 g, sucre-glace 2 cs, creme-chantilly 80 g, amandes-effilees 20 g
+Dresse > ecraser:Mixe / servir:Dresse > melanger > Mixe {framboises} fraîches et {sucre-glace}, et filtre. Mets {glace-a-la-vanille} et {peches-au-sirop} dans des coupes, nappe et ajoute {creme-chantilly} et {amandes-effilees}.
+@Gâteau renversé à l’ananas|gouter|8|ananas-en-boite caramel|15|1|pineapple upside down cake
+ananas-en-boite 8 piece, caramel 100 g, beurre 130 g, sucre 120 g, oeuf 3 piece, farine 180 g, levure-chimique 8 g
+%FOUR 180
+Monte > verser:Caramel / rosace:Range les fruits > melanger > Verse {caramel} dans un moule beurré de 24 cm et range {ananas-en-boite} égoutté.
+Enfourne > fouetter:Fouette / enfourner:Enfourne > four 38 Gâteau @180 > Fouette {beurre} fondu, {sucre} et {oeuf}, ajoute {farine} et {levure-chimique}. Verse, enfourne et démoule tiède.
+@Mont-blanc en verrine|dessert|4|creme-de-marrons|15|1|mont blanc dessert chestnut cream
+creme-de-marrons 250 g, creme 250 ml, sucre-glace 20 g, chocolat-noir 20 g
+Monte > fouetter:Chantilly / couches:Alterne > melanger > Fouette {creme} avec {sucre-glace}. Alterne dans des verres {creme-de-marrons}, des meringues émiettées si tu en as et la chantilly. Ajoute {chocolat-noir} râpé.
+@Gâteau ardéchois à la crème de marrons|gouter|8|creme-de-marrons|10|1|chestnut cream cake
+creme-de-marrons 500 g, oeuf 4 piece, beurre 100 g, farine 60 g, levure-chimique 4 g
+%FOUR 170
+Prépare et enfourne > fondre:Fais fondre / fouetter:Fouette / enfourner:Enfourne > four 38 Gâteau @170 > Fouette {creme-de-marrons} et {oeuf}, ajoute {beurre} fondu, {farine} et {levure-chimique}. Verse dans un moule beurré de 24 cm et enfourne.
+@Gâteau corse à la farine de châtaigne|gouter|8|farine-de-chataigne|10|1|chestnut flour cake
+farine-de-chataigne 200 g, oeuf 4 piece, sucre 110 g, beurre 100 g, lait 120 ml, levure-chimique 8 g, noix 60 g
+%FOUR 175
+Prépare et enfourne > fouetter:Fouette / enfourner:Enfourne > four 32 Gâteau @175 > Fouette {oeuf} et {sucre}, ajoute {beurre} fondu, {lait}, {farine-de-chataigne}, {levure-chimique} et {noix}. Verse dans un moule beurré de 24 cm et enfourne.
+@Mochis à la farine de riz gluant|gouter|8|farine-de-riz|25|2|mochi
+farine-de-riz 200 g, sucre 80 g, maizena 60 g, pate-a-tartiner 120 g
+Prépare le cœur > boules:Forme / frigo:Au congélateur > repos 60 Congélation > Forme 8 petites boules de {pate-a-tartiner} et congèle.
+Cuis > micro:Au micro-ondes / melanger:Remue > bouillir 5 Pâte > Mélange {farine-de-riz} gluant, {sucre} et 250 ml d’eau. Cuis au micro-ondes par tranches d’une minute, en remuant, jusqu’à une pâte transparente et collante.
+Forme > parsemer:Maïzena / boules:Enveloppe > melanger > Coupe en 8 sur {maizena}, aplatis et enveloppe les boules. Mange en petites bouchées bien mâchées : la pâte est très collante, à éviter pour les jeunes enfants et les personnes âgées.
+@Cheesecake aux speculoos|dessert|8|speculoos|20|1|speculoos cheesecake
+speculoos 300 g, beurre 90 g, fromage-a-tartiner 500 g, creme 200 ml, sucre 100 g, oeuf 3 piece
+%FOUR 150
+Fais la base > ecraser:Écrase / moule:Tasse > melanger > Écrase les deux tiers de {speculoos}, mélange avec {beurre} fondu et tasse dans un moule.
+Enfourne > fouetter:Fouette / enfourner:Enfourne > four 55 Cheesecake @150 > Mélange {fromage-a-tartiner}, {sucre}, {oeuf} et {creme}. Verse et enfourne. Laisse refroidir, puis 6 h au frigo. Ajoute le reste des biscuits.
+@Gâteau de petits-beurre au café|dessert|8|petits-beurre cafe|25|1|petit beurre coffee icebox cake
+petits-beurre 300 g, cafe 200 ml, beurre 150 g, sucre-glace 120 g, chocolat-noir 100 g
+Fais la crème > fouetter:Fouette > melanger > Fouette {beurre} mou, {sucre-glace}, {chocolat-noir} fondu et tiède et une cuillère de café.
+Monte > tremper:Trempe vite / couches:Alterne / frigo:Au frais > repos 240 Au frais > Trempe {petits-beurre} dans {cafe} froid. Alterne biscuits et crème dans un plat.
+@Cake à la marmelade d’orange|gouter|10|marmelade-d-orange|10|1|marmalade cake
+marmelade-d-orange 200 g, farine 200 g, beurre 130 g, sucre 90 g, oeuf 3 piece, levure-chimique 8 g
+%FOUR 170
+Prépare et enfourne > fouetter:Fouette / moule:Dans le moule / enfourner:Enfourne > four 48 Cake @170 > Fouette {beurre} mou, {sucre} et {oeuf}. Ajoute {farine}, {levure-chimique} et les trois quarts de {marmelade-d-orange}. Enfourne, puis nappe du reste tiédi.
+@Tarte à la confiture|gouter|8|confiture|15|1|jam tart crostata
+confiture 350 g, pate-sablee 2 piece, oeuf 1 piece
+%FOUR 180
+Garnis et enfourne > foncer:Pose la pâte / etaler:Garnis / enfourner:Enfourne > four 30 Tarte @180 > Étale une {pate-sablee} et pique. Garnis de {confiture}. Fais un quadrillage avec l’autre pâte, dore avec {oeuf} et enfourne.
+@Rice krispies aux guimauves|gouter|12|guimauves cereales|10|1|rice krispie treats
+guimauves 250 g, cereales 180 g, beurre 50 g
+Mélange > fondre:Fais fondre / etaler:Tasse > repos 60 Durcir > Fais fondre {beurre} et {guimauves} à feu doux. Ajoute {cereales} soufflées, mélange, tasse dans un plat beurré et coupe quand c’est froid.
+@Crêpes à la pâte à tartiner|gouter|4|pate-a-tartiner|10|1|chocolate spread crepes
+pate-a-tartiner 120 g, farine 250 g, oeuf 3 piece, lait 500 ml, beurre 30 g, sucre 1 cs, sel 1 pincee
+Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 30 Pâte > Fouette {farine}, {oeuf}, {sucre} et {sel}, puis {lait} petit à petit et {beurre} fondu.
+Cuis > louche:Une louche / crepe:Retourne / etaler:Tartine > poele 22 Crêpes > Cuis une minute environ de chaque côté, puis tartine de {pate-a-tartiner}.
+@Crêpes au sucre|gouter|4|farine oeuf lait|5|1|crepes sugar
+farine 250 g, oeuf 3 piece, lait 500 ml, beurre 30 g, sucre 4 cs, sel 1 pincee
+Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 30 Pâte > Fouette {farine}, {oeuf} et {sel}, puis {lait} petit à petit et {beurre} fondu.
+Cuis > louche:Une louche / crepe:Retourne / parsemer:Sucre > poele 22 Crêpes > Cuis une minute environ de chaque côté et saupoudre de {sucre}.
+@Gâteau au yaourt nature|gouter|8|yaourt|10|1|plain yogurt cake
+yaourt 125 g, sucre 200 g, farine 270 g, oeuf 3 piece, huile-neutre 100 ml, levure-chimique 11 g, sucre-vanille 1 piece
+%FOUR 180
+Prépare et enfourne > casser:Casse les œufs / fouetter:Fouette / enfourner:Enfourne > four 36 Gâteau @180 > Mélange {yaourt}, {sucre}, {sucre-vanille} et {oeuf}. Ajoute {farine}, {levure-chimique} et {huile-neutre}. Verse dans un moule beurré de 24 cm et enfourne. Une lame doit ressortir sèche.
+@Compote pomme et banane sans sucre ajouté|gouter|4|pomme bananes|10|1|apple banana compote
+pomme 5 piece, bananes 2 piece, cannelle 1 pincee, jus-de-citron 1 cs
+Cuis > couper:En morceaux / mijoter:À feu doux / ecraser:Mixe > bouillir 18 Compote > Épluche {pomme} et coupe en morceaux. Cuis avec un petit verre d’eau, {jus-de-citron} et {cannelle}. Ajoute {bananes} pour les 5 dernières minutes et mixe.
+@Muffins à la compote sans beurre|gouter|12|compote|10|1|applesauce muffins
+compote 250 g, farine 220 g, sucre 90 g, oeuf 2 piece, levure-chimique 11 g, huile-neutre 3 cs, cannelle 1 cc
+%FOUR 180
+Prépare et enfourne > fouetter:Fouette / enfourner:Enfourne > four 20 Muffins @180 > Fouette {oeuf}, {sucre}, {compote} et {huile-neutre}. Ajoute {farine}, {levure-chimique} et {cannelle}. Remplis 12 moules et enfourne.
+@Pudding aux graines de chia et à la mangue|gouter|2|graines-de-chia mangue|5|1|chia pudding mango
+graines-de-chia 40 g, lait-coco 200 ml, lait 100 ml, miel 1 cs, mangue 200 g
+Fais gonfler > melanger:Mélange / frigo:Au frais > repos 240 Au frais > Mélange {graines-de-chia}, {lait-coco}, {lait} et {miel}. Remue encore après 10 min et laisse au moins 4 h au frigo : les graines doivent être bien gonflées.
+Garnis > couper:En dés / servir:Sers > melanger > Ajoute {mangue} en dés.
+@Gâteau roulé au pavot|gouter|10|graines-de-pavot|30|2|poppy seed roll makowiec
+graines-de-pavot 200 g, farine 400 g, lait 220 ml, levure-de-boulanger-seche 7 g, sucre 130 g, beurre 80 g, oeuf 2 piece, raisins-secs 60 g, miel 2 cs
+Pétris > melanger:Pétris / repos:Laisse lever > repos 90 Levée > Mélange {levure-de-boulanger-seche}, la moitié de {lait} tiède, {farine}, un tiers de {sucre}, {beurre} mou et la moitié de {oeuf}. Pétris et laisse doubler.
+Fais la garniture > bouillir:Fais cuire / ecraser:Mixe > bouillir 10 Pavot > Cuis {graines-de-pavot} alimentaires dans le reste du lait, puis égoutte et mixe avec {miel}, le reste du sucre et {raisins-secs}.
+%FOUR 175
+Roule et enfourne > etaler:Garnis et roule / enfourner:Enfourne > four 38 Roulé @175 > Étale la pâte, garnis, roule, dore avec le reste d’œuf battu et enfourne.
+@Halva au tahini|gouter|12|tahini|10|2|halva tahini
+tahini 300 g, sucre 250 g, pistaches 50 g, vanille 1 piece
+Cuis le sirop > bouillir:Fais bouillir > bouillir 9 Sirop > Cuis {sucre} et 100 ml d’eau à 120 °C au thermomètre.
+Mélange > verser:Verse / repos:Laisse prendre > repos 360 Repos > Verse sur {tahini} tiède avec {vanille} et {pistaches}. Mélange juste assez, tasse dans un moule et laisse durcir au frigo.
+@Skyr aux fruits et aux graines|gouter|1|skyr|5|1|skyr berries bowl
+skyr 200 g, myrtilles 80 g, graines-de-courge 1 cs, miel 1 cc, flocons-d-avoine 2 cs
+Dresse > servir:Garnis > melanger > Mets {skyr} dans un bol. Ajoute {myrtilles}, {flocons-d-avoine}, {graines-de-courge} et {miel}.
+@Verrines de petits-suisses aux fraises|gouter|4|petits-suisses fraises|10|1|fromage frais strawberries
+petits-suisses 8 piece, fraises 250 g, sucre 2 cs, speculoos 60 g
+Monte > couper:Coupe / couches:Alterne > melanger > Coupe {fraises}. Fouette {petits-suisses} et {sucre}. Alterne dans des verres avec {speculoos} émiettés.
+@Fromage blanc au coulis de framboises|dessert|4|fromage-blanc|5|1|fromage blanc berry coulis
+fromage-blanc 500 g, framboises 200 g, sucre 40 g
+Dresse > ecraser:Écrase / servir:Nappe > melanger > Écrase {framboises} fraîches avec {sucre}. Répartis {fromage-blanc} dans des bols et nappe.
+@Mousse légère au fromage blanc et au citron|dessert|4|fromage-blanc|15|1|fromage blanc mousse
+fromage-blanc 400 g, citrons 1 piece, sucre 60 g, creme 200 ml
+Monte > fouetter:Chantilly / spatule:Mélange / frigo:Au frais > repos 120 Au frais > Fouette {creme} bien froide. Mélange {fromage-blanc}, {sucre}, le zeste et le jus de {citrons}, puis incorpore la crème. Mets au frais.
+@Smoothie au kéfir et aux fruits rouges|gouter|2|kefir|5|1|kefir berry smoothie
+kefir 400 ml, fraises 200 g, bananes 1 piece, miel 1 cc
+Mixe > couper:Coupe / ecraser:Mixe > melanger > Mixe {kefir}, {fraises} lavées, {bananes} et {miel}.
+@Confiture de lait|gouter|12|lait-concentre-sucre|2|1|dulce de leche
+lait-concentre-sucre 400 g, fleur-de-sel 1 pincee
+%FOUR 210
+Enfourne > verserplat:Dans un plat / enfourner:Au bain-marie > four 75 Confiture de lait @210 > Verse {lait-concentre-sucre} dans un petit plat, couvre de papier alu et pose dans un plat rempli d’eau chaude. Enfourne en remettant de l’eau. Fouette avec {fleur-de-sel}. Ne chauffe jamais une boîte fermée : elle peut exploser.
+@Brigadeiros|gouter|20|lait-concentre-sucre cacao|15|1|brigadeiros
+lait-concentre-sucre 400 g, cacao 30 g, beurre 20 g, chocolat-au-lait 60 g
+Cuis > poele:Remue sans arrêt > poele 11 Pâte > Cuis {lait-concentre-sucre}, {cacao} et {beurre} à feu doux en remuant, jusqu’à ce que ça se décolle du fond.
+Roule > frigo:Au frais / boules:Forme / parsemer:Enrobe > repos 60 Au frais > Laisse refroidir, forme 20 boules et roule dans {chocolat-au-lait} râpé.
+@Tiramisu au café|dessert|8|mascarpone cafe biscuits-cuillere|25|1|tiramisu classic
+mascarpone 500 g, biscuits-cuillere 24 piece, cafe 300 ml, creme 250 ml, sucre 90 g, cacao 2 cs, amaretto 2 cs
+Fais la crème > fouetter:Fouette > melanger > Fouette {mascarpone}, {creme} bien froide et {sucre} jusqu’à ce que ça tienne. Cette version est sans œuf cru.
+Monte > tremper:Trempe vite / couches:Alterne / frigo:Au frais > repos 240 Au frais > Mélange {cafe} froid et {amaretto}. Trempe {biscuits-cuillere} très vite, puis alterne biscuits et crème. Couvre de {cacao} avant de servir.
+@Tiramisu au thé matcha|dessert|6|the-matcha mascarpone|20|1|matcha tiramisu
+the-matcha 3 cc, mascarpone 400 g, creme 200 ml, sucre 80 g, biscuits-cuillere 18 piece
+Fais la crème > fouetter:Fouette > melanger > Fouette {mascarpone}, {creme} bien froide et {sucre}.
+Monte > tremper:Trempe vite / couches:Alterne / frigo:Au frais > repos 240 Au frais > Délaye deux tiers de {the-matcha} dans 250 ml d’eau chaude et laisse refroidir. Trempe {biscuits-cuillere}, alterne avec la crème et tamise le reste du matcha dessus.
+@Matcha latte|gouter|1|the-matcha|5|1|matcha latte
+the-matcha 1 cc, lait 200 ml, miel 1 cc
+Prépare > fouetter:Fouette / verser:Verse le lait > poele 3 Lait > Fouette {the-matcha} avec 50 ml d’eau à 80 °C. Chauffe {lait}, fais-le mousser, verse et ajoute {miel}.
+@Thé à la menthe|gouter|4|the menthe|5|1|moroccan mint tea
+the 2 cs, menthe 20 g, sucre-en-morceaux 40 g
+Infuse > bouillir:Fais bouillir / repos:Laisse infuser > repos 5 Infusion > Rince {the} vert avec un peu d’eau bouillante et jette-la. Ajoute {menthe}, {sucre-en-morceaux} et 800 ml d’eau bouillante, laisse infuser et verse de haut.
+@Thé glacé maison à la pêche|gouter|6|the peches|10|1|peach iced tea
+the 3 cs, peches 3 piece, sucre 50 g, jus-de-citron 3 cs
+Infuse > bouillir:Fais chauffer / repos:Laisse infuser / frigo:Au frais > repos 120 Au frais > Cuis {peches} en morceaux 8 min avec {sucre} et 200 ml d’eau, mixe et filtre. Infuse {the} 4 min dans 1000 ml d’eau chaude. Mélange avec {jus-de-citron}, laisse au frigo et bois dans les 24 h.
+@Citronnade maison à la menthe|gouter|6|citrons|10|1|homemade lemonade mint
+citrons 5 piece, sucre 90 g, menthe 2 cs, eau-gazeuse 1000 ml
+Prépare > verser:Presse / melanger:Mélange > melanger > Mélange le jus de {citrons} et {sucre} jusqu’à ce qu’il fonde. Ajoute {menthe} et {eau-gazeuse} bien fraîche.
+@Chai latte|gouter|2|the|5|1|chai latte
+the 2 cc, lait 400 ml, cardamome 1 pincee, cannelle 1 cc, gingembre 1 cc, clous-de-girofle 2 piece, sucre 1 cs
+Infuse > bouillir:Fais frémir / egoutter:Filtre > bouillir 8 Chai > Fais frémir 150 ml d’eau avec {gingembre}, {cardamome}, {cannelle} et {clous-de-girofle}. Ajoute {the}, {lait} et {sucre}, laisse 4 min et filtre.
+@Café frappé|gouter|2|cafe-soluble|5|1|frappe iced coffee
+cafe-soluble 2 cs, sucre 2 cc, lait 300 ml
+Prépare > fouetter:Secoue / servir:Sur des glaçons > melanger > Secoue {cafe-soluble}, {sucre} et 50 ml d’eau froide dans un bocal fermé jusqu’à une mousse épaisse. Verse sur des glaçons et ajoute {lait}.
+@Vin chaud aux épices|gouter|6|vin-rouge oranges|10|1|mulled wine
+vin-rouge 750 ml, oranges 2 piece, sucre 90 g, cannelle 1 cc, clous-de-girofle 4 piece, anis-etoile 2 piece
+Chauffe > couper:En rondelles / mijoter:Sans bouillir > poele 20 Vin chaud > Chauffe {vin-rouge} avec {oranges} en rondelles, {sucre}, {cannelle}, {clous-de-girofle} et {anis-etoile}. Laisse frémir sans bouillir et filtre. Boisson avec alcool, pour adultes seulement.
+@Pommes au four au miel|dessert|4|pomme|5|1|baked apples
+pomme 4 piece, beurre 30 g, miel 3 cs, cannelle 1 cc, raisins-secs 40 g
+%FOUR 180
+Enfourne > couper:Retire le cœur / enfourner:Enfourne > four 35 Pommes @180 > Retire le cœur de {pomme} sans les éplucher. Garnis de {raisins-secs}, {beurre}, {miel} et {cannelle}. Verse un fond d’eau dans le plat et enfourne.
+@Tarte normande aux pommes|dessert|8|pomme|20|1|normandy apple tart
+pomme 5 piece, pate-brisee 1 piece, oeuf 2 piece, creme 200 ml, sucre 90 g, poudre-d-amandes 40 g, amandes-effilees 20 g
+%FOUR 180
+Garnis > foncer:Pose la pâte / rosace:Range les fruits > melanger > Étale {pate-brisee}, pique et range {pomme} en tranches.
+Enfourne > verser:Verse la crème / enfourner:Enfourne > four 40 Tarte @180 > Fouette {oeuf}, {creme}, {sucre} et {poudre-d-amandes}. Verse, ajoute {amandes-effilees} et enfourne.
+@Strudel aux pommes|dessert|6|pomme pate-filo|25|2|apple strudel
+pomme 5 piece, pate-filo 6 piece, raisins-secs 60 g, noix 50 g, sucre 70 g, cannelle 1 cc, chapelure 40 g, beurre 60 g, sucre-glace 1 cs
+%FOUR 190
+Garnis > couper:En petits dés / etaler:Garnis et roule > melanger > Mélange {pomme} en dés, {raisins-secs}, {noix}, {sucre} et {cannelle}. Superpose {pate-filo} badigeonnée de {beurre} fondu, ajoute {chapelure}, les pommes, et roule.
+Enfourne > enfourner:Enfourne > four 33 Strudel @190 > Enfourne jusqu’à ce qu’il soit bien doré, puis saupoudre de {sucre-glace}.
+@Gâteau invisible aux pommes|gouter|8|pomme|20|1|invisible apple cake
+pomme 6 piece, oeuf 2 piece, sucre 60 g, lait 100 ml, farine 80 g, beurre 50 g, levure-chimique 5 g, vanille 1 piece
+%FOUR 180
+Prépare et enfourne > couper:Très fines tranches / enfourner:Enfourne > four 42 Gâteau @180 > Fouette {oeuf}, {sucre}, {vanille}, {lait}, {beurre} fondu, {farine} et {levure-chimique}. Mélange avec {pomme} en tranches très fines, verse dans un moule à cake beurré de 26 cm et enfourne.
+@Poires pochées au vin rouge|dessert|4|poires|10|1|poached pears red wine
+poires 4 piece, vin-rouge 500 ml, sucre 110 g, cannelle 1 cc, anis-etoile 1 piece, oranges 1 piece
+Cuis > eplucher:Épluche / mijoter:À feu doux > bouillir 30 Poires > Épluche {poires} en gardant la queue. Cuis dans {vin-rouge} avec {sucre}, {cannelle}, {anis-etoile} et le zeste de {oranges}, en les retournant. Réserve et laisse réduire le sirop.
+@Tarte bourdaloue aux poires|dessert|8|poires|20|1|pear almond tart bourdaloue
+poires 4 piece, pate-sablee 1 piece, poudre-d-amandes 120 g, sucre 100 g, beurre 100 g, oeuf 2 piece, amandes-effilees 20 g
+%FOUR 180
+Garnis et enfourne > foncer:Pose la pâte / rosace:Range les fruits / enfourner:Enfourne > four 40 Tarte @180 > Étale {pate-sablee} et pique. Fouette {beurre} mou, {sucre}, {oeuf} et {poudre-d-amandes}. Étale, pose {poires} mûres en tranches, ajoute {amandes-effilees} et enfourne.
+@Pain à la banane|gouter|10|bananes|10|1|banana bread
+bananes 4 piece, farine 220 g, sucre-roux 110 g, beurre 90 g, oeuf 2 piece, levure-chimique 10 g, noix 60 g, cannelle 1 cc
+%FOUR 175
+Prépare et enfourne > ecraser:Écrase / moule:Dans le moule / enfourner:Enfourne > four 52 Banana bread @175 > Écrase {bananes} très mûres. Ajoute {beurre} fondu, {oeuf} et {sucre-roux}, puis {farine}, {levure-chimique}, {cannelle} et {noix}. Verse dans un moule à cake beurré de 26 cm et enfourne.
+@Gâteau à la noix de coco|gouter|8|coco-rapee|10|1|coconut cake
+coco-rapee 130 g, sucre 130 g, oeuf 3 piece, yaourt 125 g, farine 150 g, huile-neutre 80 ml, levure-chimique 8 g
+%FOUR 180
+Prépare et enfourne > fouetter:Fouette / enfourner:Enfourne > four 34 Gâteau @180 > Fouette {oeuf}, {sucre}, {yaourt} et {huile-neutre}. Ajoute {farine}, {levure-chimique} et {coco-rapee}. Verse dans un moule beurré de 24 cm et enfourne.
+@Glace à la pistache minute|dessert|4|pistaches|15|1|pistachio ice cream
+pistaches 120 g, creme 300 ml, lait-concentre-sucre 200 g
+Prépare > ecraser:Mixe / fouetter:Fouette / frigo:Au congélateur > repos 360 Congélation > Mixe {pistaches} non salées en poudre et mélange avec {lait-concentre-sucre}. Incorpore {creme} fouettée et congèle.
+@Bananes caramélisées au rhum|dessert|4|bananes rhum|5|1|bananas foster
+bananes 4 piece, rhum 3 cs, beurre 40 g, cassonade 50 g, glace-a-la-vanille 200 g
+Cuis > poele:Fais dorer / verser:Ajoute le rhum > poele 8 Bananes > Fais fondre {beurre} et {cassonade}, dore {bananes} en deux. Hors du feu, ajoute {rhum}, puis laisse frémir 2 min sans allumer. Sers avec {glace-a-la-vanille}.
+@Œufs au lait|dessert|6|oeuf lait|5|1|baked custard
+lait 750 ml, oeuf 5 piece, sucre 110 g, vanille 1 piece
+%FOUR 160
+Prépare et enfourne > fouetter:Fouette / ramequins:Remplis / enfourner:Au bain-marie > four 38 Œufs au lait @160 > Chauffe {lait} avec {vanille}. Fouette {oeuf} et {sucre}, verse le lait chaud, remplis 6 ramequins et cuis au bain-marie. Laisse au frigo.

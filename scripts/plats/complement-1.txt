@@ -1,0 +1,490 @@
+# Viandes, abats et charcuterie, poissons et fruits de mer, fromages : les classiques qui manquaient.
+@Rôti de bœuf au four|plat|6|roti-de-boeuf|10|1|roast beef sliced
+roti-de-boeuf 1000 g, huile-olive 2 cs, beurre 30 g, ail 4 piece, thym 1 cc
+%FOUR 220
+Prépare > repos:À température / frotter:Frotte > repos 45 Hors du frigo > Sors {roti-de-boeuf} du frigo. Sèche-le, frotte avec {huile-olive}, {thym} et ~.
+Enfourne > enfourner:Enfourne > four 30 Rôti @220 > Pose dans un plat avec {ail} en chemise et {beurre}. Compte 15 min par livre pour une viande saignante, 20 min pour à point.
+Laisse reposer > repos:Sous un papier alu / servir:Tranche > repos 12 Repos > Couvre et attends avant de trancher. Mélange le jus rendu à celui du plat.
+@Onglet à l’échalote|plat|2|onglet|10|1|hanger steak shallots
+onglet 360 g, echalotes 5 piece, vin-rouge 100 ml, beurre 30 g, huile-neutre 1 cs
+Saisis > poele:À feu vif > poele 6 Onglet > Sors {onglet} 20 min avant. Saisis 3 min de chaque côté dans {huile-neutre} très chaude, ajoute ~, puis réserve sous un papier alu.
+Fais la sauce > couper:Émince / verser:Verse le vin > poele 10 Échalotes > Émince {echalotes} et fais-les fondre dans la même poêle. Verse {vin-rouge}, laisse réduire, ajoute {beurre} et nappe la viande.
+@Joues de bœuf braisées au vin rouge|plat|6|joue-de-boeuf|25|1|braised beef cheeks
+joue-de-boeuf 1200 g, vin-rouge 750 ml, carotte 4 piece, oignon 2 piece, ail 3 piece, concentre-tomate 1 cs, bouquet-garni 1 piece, farine 1 cs, huile-neutre 2 cs
+Fais dorer > cocotte:Fais dorer > poele 15 Dorer > Coupe {joue-de-boeuf} en gros morceaux et fais dorer dans {huile-neutre}. Ajoute {oignon} et {carotte} en morceaux, puis {farine}.
+Laisse mijoter > verser:Verse le vin / mijoter:Laisse mijoter > bouillir 180 Mijoter > Ajoute {vin-rouge}, {ail}, {concentre-tomate}, {bouquet-garni} et ~. Couvre et laisse à feu très doux : la viande doit s’effilocher à la cuillère.
+@Queue de bœuf mijotée aux carottes|plat|6|queue-de-boeuf|20|1|oxtail stew
+queue-de-boeuf 1800 g, carotte 5 piece, celeri 2 piece, oignon 2 piece, vin-rouge 400 ml, bouillon-de-boeuf 500 ml, laurier 2 piece, huile-neutre 2 cs
+Fais dorer > cocotte:Fais dorer > poele 15 Dorer > Fais dorer {queue-de-boeuf} en tronçons dans {huile-neutre}. Ajoute {oignon}, {carotte} et {celeri} en morceaux.
+Laisse mijoter > verser:Mouille / mijoter:Laisse mijoter > bouillir 210 Mijoter > Verse {vin-rouge} et {bouillon-de-boeuf}, ajoute {laurier} et ~. Couvre et laisse mijoter jusqu’à ce que la viande quitte l’os. Dégraisse avant de servir.
+@Rôti de veau aux champignons|plat|6|roti-de-veau champignon|15|1|roast veal mushrooms
+roti-de-veau 1000 g, champignon 400 g, oignon 2 piece, vin-blanc 200 ml, creme 150 ml, beurre 30 g, huile-olive 1 cs, thym 1 cc
+Fais dorer > cocotte:Fais dorer > poele 12 Dorer > Fais dorer {roti-de-veau} de tous les côtés dans {huile-olive} et {beurre}. Ajoute {oignon} émincé.
+Cuis à couvert > verser:Verse le vin / mijoter:Couvre > bouillir 50 Rôti > Verse {vin-blanc}, ajoute {thym} et ~. Couvre et cuis à feu doux, en retournant à mi-cuisson.
+Fais la sauce > poele:Fais dorer / verser:Ajoute la crème > poele 10 Champignons > Réserve la viande sous un papier alu. Cuis {champignon} en lamelles dans le jus, ajoute {creme} et laisse épaissir.
+@Osso buco à la milanaise|plat|4|osso-buco|20|1|osso buco
+osso-buco 1200 g, tomates-concassees 400 g, carotte 2 piece, celeri 1 piece, oignon 1 piece, vin-blanc 200 ml, bouillon 200 ml, farine 3 cs, huile-olive 3 cs, citrons 1 piece, persil 3 cs, ail 2 piece
+Fais dorer > tremper:Farine / cocotte:Fais dorer > poele 12 Dorer > Passe {osso-buco} dans {farine} et fais dorer dans {huile-olive}. Réserve, puis fais fondre {oignon}, {carotte} et {celeri} en petits dés.
+Laisse mijoter > verser:Mouille / mijoter:Laisse mijoter > bouillir 100 Mijoter > Verse {vin-blanc} et laisse évaporer. Ajoute {tomates-concassees}, {bouillon}, la viande et ~. Couvre et laisse mijoter.
+Termine > couper:Hache / parsemer:Gremolata > melanger > Hache {persil} et {ail} avec le zeste de {citrons} bien lavé. Parsème au moment de servir.
+@Foie de veau en persillade|plat|2|foie-de-veau|5|1|calf liver parsley
+foie-de-veau 280 g, farine 2 cs, ail 2 piece, persil 2 cs, vinaigre-balsamique 2 cs, beurre 30 g
+Cuis > tremper:Farine / poele:Fais dorer > poele 6 Foie > Passe {foie-de-veau} dans {farine} et cuis dans {beurre}, 3 min de chaque côté, jusqu’à cuisson à cœur.
+Termine > parsemer:Persillade / verser:Vinaigre > poele 1 Persillade > Ajoute {ail} et {persil} hachés, ~, puis {vinaigre-balsamique}, et gratte le fond de la poêle.
+@Rôti de dinde au four|plat|6|roti-de-dinde|10|1|roast turkey breast
+roti-de-dinde 1000 g, moutarde 2 cs, huile-olive 2 cs, oignon 2 piece, herbes-de-provence 1 cc, bouillon-de-poulet 200 ml
+%FOUR 180
+Enfourne > frotter:Badigeonne / enfourner:Enfourne > four 55 Rôti @180 > Badigeonne {roti-de-dinde} de {moutarde} et {huile-olive}, ajoute {herbes-de-provence} et ~. Pose sur {oignon} en rondelles, verse {bouillon-de-poulet} dans le plat et arrose souvent.
+Laisse reposer > repos:Laisse reposer / servir:Tranche > repos 10 Repos > Couvre de papier alu avant de trancher : la dinde reste moelleuse.
+@Confit de canard et pommes de terre sautées|plat|4|confit-de-canard pomme-de-terre|10|1|duck confit potatoes
+confit-de-canard 4 piece, pomme-de-terre 900 g, ail 3 piece, persil 3 cs
+Fais croustiller > poele:Côté peau > poele 15 Confit > Pose {confit-de-canard} côté peau dans une poêle froide, chauffe doucement, puis retourne. Réserve au chaud et garde la graisse.
+Cuis les pommes de terre > couper:En rondelles / poele:Fais dorer > poele 25 Pommes de terre > Épluche {pomme-de-terre}, coupe en rondelles, sèche et fais dorer dans 3 cuillères de graisse. Ajoute {ail} et {persil} hachés et ~ à la fin.
+@Parmentier de canard|plat|6|confit-de-canard pomme-de-terre|25|1|duck parmentier
+confit-de-canard 4 piece, pomme-de-terre 1200 g, echalotes 3 piece, beurre 50 g, lait 150 ml, chapelure 3 cs, persil 2 cs
+Fais la purée > eplucher:Épluche / ecraser:Écrase > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} en morceaux dans l’eau salée. Écrase avec {beurre}, {lait} et ~.
+%FOUR 200
+Effiloche le canard > poele:Réchauffe > poele 8 Canard > Réchauffe {confit-de-canard}, retire la peau et les os et effiloche. Fais fondre {echalotes} hachées dans un peu de graisse, mélange avec {persil}.
+Enfourne > verserplat:Canard, puis purée / enfourner:Enfourne > four 20 Parmentier @200 > Étale le canard dans un plat, couvre de purée et de {chapelure}, puis enfourne.
+@Toasts de foie gras et figues|entree|6|foie-gras figues|10|1|foie gras toast fig
+foie-gras 240 g, pain 6 piece, figues 3 piece, fleur-de-sel 1 pincee
+Dresse > couper:Coupe / etaler:Pose > melanger > Grille {pain}. Coupe {foie-gras} bien froid avec une lame passée sous l’eau chaude et pose sans écraser. Ajoute {figues} en tranches et {fleur-de-sel}.
+@Pintade rôtie au chou|plat|4|pintade chou-vert|25|1|roast guinea fowl cabbage
+pintade 1400 g, chou-vert 800 g, lardons 150 g, carotte 2 piece, bouillon-de-poulet 300 ml, huile-olive 2 cs, thym 1 cc
+%FOUR 190
+Lance la pintade > frotter:Frotte / enfourner:Enfourne > four 35 Pintade @190 > Frotte {pintade} avec {huile-olive}, {thym} et ~. Enfourne dans une grande cocotte.
+Prépare le chou > couper:En lanières / poele:Fais dorer > poele 12 Chou > Fais dorer {lardons} avec {carotte} en rondelles. Ajoute {chou-vert} en lanières et laisse tomber.
+Termine > verser:Ajoute tout / enfourner:Enfourne > four 35 Cuisson @190 > Mets le chou autour de la pintade avec {bouillon-de-poulet}, couvre et enfourne jusqu’à cuisson à cœur.
+@Cailles rôties au miel et au raisin|plat|4|caille raisin|15|1|roast quail grapes
+caille 8 piece, raisin 300 g, miel 2 cs, beurre 40 g, vinaigre-balsamique 2 cs, thym 1 cc
+%FOUR 200
+Fais dorer > cocotte:Fais dorer > poele 8 Dorer > Fais dorer {caille} de tous les côtés dans {beurre}, avec {thym} et ~.
+Enfourne > verser:Miel et raisin / enfourner:Enfourne > four 20 Cailles @200 > Ajoute {miel}, {vinaigre-balsamique} et {raisin}. Enfourne et arrose à mi-cuisson, jusqu’à cuisson à cœur.
+@Pigeons aux petits pois|plat|4|pigeon petits-pois|20|2|roast pigeon peas
+pigeon 4 piece, petits-pois 500 g, lardons 120 g, oignons-nouveaux 6 piece, bouillon-de-poulet 250 ml, beurre 30 g
+Fais dorer > cocotte:Fais dorer > poele 12 Dorer > Fais dorer {pigeon} dans {beurre}, avec {lardons} et {oignons-nouveaux}.
+Laisse mijoter > verser:Mouille / mijoter:Couvre > bouillir 35 Mijoter > Verse {bouillon-de-poulet} et ajoute ~. Couvre, et ajoute {petits-pois} pour les 12 dernières minutes. Cuis jusqu’à ce que le jus soit clair.
+@Oie rôtie aux pommes|plat|8|oie pomme|25|2|roast goose apples
+oie 4000 g, pomme 8 piece, oignon 2 piece, sauge 1 cs, miel 2 cs
+%FOUR 180
+Farcis > piquer:Pique la peau / frotter:Assaisonne > melanger > Pique la peau de {oie} sans toucher la chair, pour que la graisse sorte. Glisse dedans {oignon} en quartiers, {sauge} et la moitié de {pomme} en quartiers. Ajoute ~.
+Enfourne > enfourner:Enfourne > four 180 Oie @180 > Pose sur une grille au-dessus d’un plat. Retire la graisse régulièrement. Ajoute le reste des pommes 40 min avant la fin et badigeonne de {miel}. À cœur : 74 °C dans la cuisse.
+Laisse reposer > repos:Laisse reposer / servir:Découpe > repos 20 Repos > Couvre de papier alu avant de découper.
+@Gigot d’agneau rôti à l’ail|plat|8|gigot-d-agneau|15|1|roast leg of lamb
+gigot-d-agneau 2200 g, ail 8 piece, romarin 1 cs, thym 1 cs, huile-olive 3 cs
+%FOUR 200
+Prépare > couper:Entaille / frotter:Frotte > melanger > Fais de petites entailles dans {gigot-d-agneau} et glisse {ail} en lamelles. Frotte avec {huile-olive}, {romarin}, {thym} et ~.
+Enfourne > enfourner:Enfourne > four 65 Gigot @200 > Compte 15 min par livre pour une viande rosée, 20 min pour bien cuite. Verse un verre d’eau dans le plat et arrose.
+Laisse reposer > repos:Laisse reposer / servir:Tranche > repos 15 Repos > Couvre de papier alu. Le jus se répartit et la viande devient tendre.
+@Souris d’agneau confites au miel|plat|4|souris-d-agneau|15|1|braised lamb shanks
+souris-d-agneau 4 piece, miel 3 cs, oignon 2 piece, ail 4 piece, bouillon 500 ml, ras-el-hanout 1 cs, romarin 1 cc, huile-olive 2 cs
+Fais dorer > cocotte:Fais dorer > poele 12 Dorer > Fais dorer {souris-d-agneau} dans {huile-olive} avec {oignon} émincé et {ras-el-hanout}.
+%FOUR 150
+Enfourne > verser:Mouille / enfourner:Enfourne > four 180 Souris @150 > Ajoute {bouillon}, {ail}, {romarin}, {miel} et ~. Couvre et enfourne. Arrose toutes les heures, jusqu’à ce que la viande se détache.
+@Rôti de porc au lait|plat|6|roti-de-porc|10|1|pork roast milk braised
+roti-de-porc 1200 g, lait 1000 ml, ail 6 piece, sauge 1 cs, beurre 30 g, muscade 1 pincee
+Fais dorer > cocotte:Fais dorer > poele 10 Dorer > Fais dorer {roti-de-porc} dans {beurre} avec {ail} et {sauge}.
+Laisse mijoter > verser:Verse le lait / mijoter:À feu doux > bouillir 80 Rôti > Verse {lait}, ajoute {muscade} et ~. Laisse à feu doux, à moitié couvert. Le lait forme des grumeaux : c’est normal, mixe la sauce à la fin.
+@Travers de porc caramélisés au four|plat|4|travers-de-porc|10|1|barbecue ribs oven
+travers-de-porc 1500 g, ketchup 6 cs, miel 4 cs, sauce-soja 3 cs, vinaigre-de-cidre 2 cs, paprika-fume 2 cc, ail 3 piece
+%FOUR 150
+Cuis doucement > verserplat:Dans le plat / enfourner:Enfourne > four 120 Travers @150 > Ajoute ~ sur {travers-de-porc}, emballe dans du papier alu et enfourne.
+Monte le four > prechauffer:Plus chaud > four @200 > Monte le four à 200 °C et ouvre le papier alu.
+Laque > melanger:Mélange la sauce / verser:Nappe > four 25 Laquer @200 > Mélange {ketchup}, {miel}, {sauce-soja}, {vinaigre-de-cidre}, {paprika-fume} et {ail} râpé. Nappe la viande et enfourne jusqu’à ce que ça brille.
+@Poitrine de porc laquée|plat|4|poitrine-de-porc|15|2|crispy pork belly glazed
+poitrine-de-porc 900 g, sauce-soja 5 cs, miel 3 cs, vinaigre-de-riz 2 cs, cinq-epices 1 cc, gingembre 2 cc, ail 3 piece
+Précuis > bouillir:Fais cuire / egoutter:Égoutte > bouillir 45 Précuisson > Cuis {poitrine-de-porc} entière dans l’eau frémissante salée, puis égoutte et sèche.
+%FOUR 200
+Laque > melanger:Mélange la sauce / enfourner:Enfourne > four 40 Laquer @200 > Mélange {sauce-soja}, {miel}, {vinaigre-de-riz}, {cinq-epices}, {gingembre} et {ail} râpés. Badigeonne plusieurs fois pendant la cuisson, puis coupe en tranches.
+@Andouillettes sauce moutarde|plat|4|andouillette|5|1|andouillette mustard
+andouillette 4 piece, moutarde-a-l-ancienne 2 cs, creme-fraiche-epaisse 150 g, vin-blanc 100 ml, echalotes 2 piece, beurre 20 g
+Fais dorer > poele:Fais dorer > poele 15 Andouillettes > Fais dorer {andouillette} à feu doux dans {beurre}, sans les piquer. Réserve.
+Fais la sauce > verser:Verse / servir:Sers > poele 7 Sauce > Fais fondre {echalotes} hachées, verse {vin-blanc} et laisse réduire. Ajoute {creme-fraiche-epaisse}, {moutarde-a-l-ancienne} et ~.
+@Boudin noir aux pommes|plat|4|boudin-noir pomme|10|1|black pudding apples
+boudin-noir 4 piece, pomme 4 piece, beurre 40 g, cannelle 1 pincee
+Cuis les pommes > couper:En quartiers / poele:Fais dorer > poele 10 Pommes > Épluche {pomme}, coupe en quartiers et fais dorer dans {beurre} avec {cannelle}. Réserve.
+Cuis le boudin > piquer:Pique / poele:À feu doux > poele 12 Boudin > Pique {boudin-noir} et cuis à feu doux en le tournant avec précaution. Ajoute ~ et sers avec les pommes.
+@Boudin blanc aux champignons|plat|4|boudin-blanc champignon|10|1|white pudding boudin blanc
+boudin-blanc 4 piece, champignon 300 g, creme 200 ml, echalotes 2 piece, beurre 30 g
+Fais dorer > poele:À feu doux > poele 10 Boudin > Retire la peau de {boudin-blanc} et fais dorer doucement dans {beurre}. Réserve.
+Fais la sauce > couper:En lamelles / verser:Ajoute la crème > poele 12 Champignons > Fais revenir {echalotes} et {champignon} émincés, ajoute {creme} et ~, puis laisse épaissir.
+@Saucisse de Morteau, pommes de terre et cancoillotte|plat|4|saucisses-de-morteau pomme-de-terre cancoillotte|5|1|morteau sausage potatoes
+saucisses-de-morteau 2 piece, pomme-de-terre 1000 g, cancoillotte 250 g, laurier 1 piece
+Cuis > cocotte:Dans l’eau froide / bouillir:Fais frémir > bouillir 40 Morteau > Mets {saucisses-de-morteau} sans les piquer dans l’eau froide avec {laurier}. Fais frémir, et ajoute {pomme-de-terre} en gros morceaux pour les 25 dernières minutes.
+Sers > fondre:Fais fondre / servir:Sers > poele 4 Cancoillotte > Fais fondre {cancoillotte} à feu doux avec ~. Tranche la saucisse et nappe les pommes de terre.
+@Tartines de rillettes et cornichons|entree|4|rillettes|5|1|rillettes bread cornichons
+rillettes 200 g, pain 4 piece, cornichons 60 g, moutarde-a-l-ancienne 1 cs
+Tartine > etaler:Tartine / servir:Sers > melanger > Grille {pain}, tartine d’un peu de {moutarde-a-l-ancienne}, puis de {rillettes}. Ajoute {cornichons} en rondelles.
+@Planche de charcuterie et de fromages|entree|6|saucisson pate-de-campagne coppa brie|15|1|charcuterie board cheese
+saucisson 150 g, pate-de-campagne 200 g, coppa 120 g, brie 200 g, cornichons 80 g, raisin 200 g, noix 50 g, pain 6 piece
+Dresse > couper:Tranche / servir:Dispose > melanger > Sors {brie} une heure avant. Tranche {saucisson}, {pate-de-campagne} et {coppa}. Dispose avec {cornichons}, {raisin}, {noix} et {pain}. Commence par les plus gros éléments et comble les trous.
+@Pâtes au speck et au gorgonzola|plat|4|pates speck gorgonzola|10|1|pasta gorgonzola speck
+speck 120 g, gorgonzola 150 g, creme 150 ml, noix 40 g
+%PATES penne
+Fais la sauce > poele:Fais croustiller / fondre:Fais fondre > poele 8 Sauce > Fais croustiller {speck} en lanières. Baisse le feu, ajoute {creme} et {gorgonzola}, et laisse fondre.
+Mélange > verser:Mélange / parsemer:Noix > melanger > Mélange avec les pâtes et un peu d’eau de cuisson. Ajoute {noix} concassées et ~.
+@Sandwich mortadelle, burrata et pistaches|plat|2|mortadelle burrata|10|1|mortadella burrata sandwich
+mortadelle 120 g, burrata 125 g, pain 4 piece, pistaches 30 g, pesto 2 cs, roquette 30 g
+Monte > etaler:Tartine / servir:Garnis > melanger > Grille {pain} et tartine de {pesto}. Ajoute {roquette}, {mortadelle} en plis, {burrata} déchirée, {pistaches} concassées et ~.
+@Pizza au salami piquant|plat|4|pate-a-pizza salami|15|1|salami pizza
+pate-a-pizza 2 piece, salami 120 g, sauce-pizza 250 g, mozzarella 250 g, piment-d-espelette 1 cc, origan 1 cc, huile-olive 1 cs
+%FOUR 240
+Garnis > etaler:Étale / parsemer:Garnis > melanger > Étale {pate-a-pizza}, puis {sauce-pizza}. Ajoute {mozzarella} égouttée, {salami}, {origan}, {piment-d-espelette} et {huile-olive}.
+Enfourne > enfourner:Enfourne > four 12 Pizza @240 > Cuis une pizza à la fois sur la plaque bien chaude. Ajoute ~ à la sortie.
+@Assiette de viande des Grisons, tomme et roquette|entree|4|viande-des-grisons tomme|10|1|bündnerfleisch bresaola arugula
+viande-des-grisons 120 g, tomme 80 g, roquette 80 g, noix 30 g, huile-olive 3 cs, jus-de-citron 1 cs
+Dresse > couper:En copeaux / verser:Assaisonne > melanger > Étale {viande-des-grisons} sur les assiettes. Ajoute {roquette}, {tomme} en copeaux et {noix}. Arrose de {huile-olive} et {jus-de-citron}, puis ajoute ~.
+@Civet de sanglier|plat|6|sanglier|25|2|wild boar stew
+sanglier 1200 g, vin-rouge 750 ml, lardons 150 g, champignon 250 g, carotte 3 piece, oignon 2 piece, bouquet-garni 1 piece, farine 2 cs, chocolat-noir 10 g, huile-neutre 2 cs
+Fais mariner > couper:Coupe / frigo:Au frais > repos 720 Marinade > Coupe {sanglier} en gros cubes. Couvre de {vin-rouge} avec {oignon} et {carotte} en morceaux et {bouquet-garni}. Laisse une nuit au frigo.
+Fais dorer > egoutter:Égoutte / cocotte:Fais dorer > poele 15 Dorer > Égoutte la viande en gardant la marinade. Fais dorer dans {huile-neutre} avec {lardons}, puis ajoute {farine}.
+Laisse mijoter > verser:Verse la marinade / mijoter:Laisse mijoter > bouillir 150 Mijoter > Verse la marinade et ses légumes, ajoute ~. Porte à ébullition, puis laisse mijoter. Ajoute {champignon} 20 min avant la fin, et {chocolat-noir} pour lier. Cuis bien à cœur.
+@Pavés de chevreuil sauce aux airelles|plat|4|chevreuil airelles|10|2|venison steak cranberry sauce
+chevreuil 600 g, airelles 150 g, vin-rouge 200 ml, fond-de-veau 1 cs, echalotes 2 piece, beurre 40 g, sucre 1 cc, huile-neutre 1 cs
+Saisis > poele:À feu vif > poele 8 Chevreuil > Saisis {chevreuil} en pavés dans {huile-neutre}, 4 min de chaque côté. Ajoute ~ et réserve sous un papier alu.
+Fais la sauce > verser:Verse le vin / servir:Nappe > poele 10 Sauce > Fais fondre {echalotes} hachées, verse {vin-rouge} et {fond-de-veau} délayé, et laisse réduire de moitié. Ajoute {airelles}, {sucre} et {beurre}.
+@Steak de cheval à l’ail|plat|2|cheval|5|1|horse steak
+cheval 320 g, ail 3 piece, persil 2 cs, beurre 20 g, huile-neutre 1 cs
+Saisis > poele:À feu vif / parsemer:Ail et persil > poele 6 Steak > Saisis {cheval} dans {huile-neutre}, 2 à 3 min de chaque côté. Ajoute {beurre}, {ail} et {persil} hachés et ~ pour la dernière minute.
+@Rognons à la moutarde|plat|4|rognons|15|2|kidneys mustard sauce
+rognons 600 g, moutarde 2 cs, creme-fraiche-epaisse 150 g, echalotes 2 piece, cognac 2 cs, beurre 30 g, persil 1 cs
+Saisis > couper:Retire le blanc / poele:À feu vif > poele 6 Rognons > Retire les parties blanches de {rognons} et coupe en morceaux. Saisis à feu vif dans {beurre}, puis égoutte : le premier jus est amer.
+Fais la sauce > verser:Verse / servir:Sers > poele 7 Sauce > Fais fondre {echalotes} hachées, verse {cognac} hors du feu, puis ajoute {creme-fraiche-epaisse}, {moutarde}, ~ et les rognons. Cuis à cœur et parsème de {persil}.
+@Salade de gésiers confits|plat|4|gesiers salade-verte|10|1|gizzard salad
+gesiers 300 g, salade-verte 250 g, tomates-cerises 200 g, noix 40 g, croutons 50 g, vinaigre-de-cidre 2 cs, huile-olive 3 cs, moutarde 1 cc
+Réchauffe > poele:Fais dorer > poele 6 Gésiers > Réchauffe {gesiers} confits dans une poêle, puis verse la moitié de {vinaigre-de-cidre} et gratte le fond.
+Assemble > fouetter:Fouette la sauce / servir:Sers > melanger > Fouette {moutarde}, {huile-olive}, le reste du vinaigre et ~. Mélange {salade-verte}, {tomates-cerises}, {noix}, {croutons} et les gésiers tièdes.
+@Foies de volaille au vinaigre balsamique|plat|4|foies-de-volaille|10|1|chicken livers balsamic
+foies-de-volaille 500 g, oignon 2 piece, vinaigre-balsamique 4 cs, beurre 30 g, huile-olive 1 cs, persil 2 cs
+Fais fondre l’oignon > couper:Émince / poele:Fais fondre > poele 12 Oignon > Émince {oignon} et fais fondre dans {huile-olive}. Réserve.
+Cuis les foies > poele:Fais dorer / verser:Vinaigre > poele 8 Foies > Sèche {foies-de-volaille} et fais dorer dans {beurre} jusqu’à ce qu’il n’y ait plus de rose. Ajoute {vinaigre-balsamique}, l’oignon, ~ et {persil}.
+@Terrine de foies de volaille|entree|8|foies-de-volaille|20|1|chicken liver terrine
+foies-de-volaille 400 g, porc-hache 400 g, oeuf 1 piece, echalotes 2 piece, cognac 3 cs, quatre-epices 1 cc, thym 1 cc, laurier 2 piece
+%FOUR 170
+Mélange > couper:Hache / melanger:Mélange > melanger > Hache {foies-de-volaille} et {echalotes}. Mélange avec {porc-hache}, {oeuf}, {cognac}, {quatre-epices}, {thym} et ~.
+Enfourne > moule:Tasse / enfourner:Au bain-marie > four 80 Terrine @170 > Tasse dans une terrine, pose {laurier}, couvre et cuis au bain-marie. À cœur : 74 °C.
+Laisse refroidir > frigo:Au frais > repos 720 Au frais > Laisse une nuit au frigo, 24 h si tu peux, avant de trancher.
+@Galette kebab maison|plat|4|kebab|15|1|doner kebab wrap
+kebab 500 g, tortillas-de-ble 4 piece, yaourt-grec 150 g, ail 1 piece, jus-de-citron 1 cs, salade-verte 80 g, tomate 2 piece, oignons-rouges 1 piece
+Fais la sauce > melanger:Mélange > melanger > Mélange {yaourt-grec}, {ail} râpé, {jus-de-citron} et ~.
+Cuis et garnis > poele:Fais dorer / etaler:Garnis > poele 9 Viande > Fais dorer {kebab} à feu vif jusqu’à cuisson à cœur. Garnis {tortillas-de-ble} de sauce, {salade-verte}, {tomate} et {oignons-rouges} émincés, puis de viande.
+@Burger de bison au cheddar|plat|4|bison cheddar|15|1|bison burger
+bison 500 g, pain-burger 4 piece, cheddar 100 g, oignon 2 piece, sauce-barbecue 4 cs, salade-verte 60 g, beurre 20 g
+Caramélise l’oignon > couper:Émince / poele:À feu doux > poele 15 Oignon > Émince {oignon} et fais fondre dans {beurre} jusqu’à ce qu’il soit bien brun.
+Cuis et monte > boules:Forme / poele:Fais dorer > poele 9 Steaks > Hache {bison} et forme 4 steaks. Cuis à cœur, sans partie rose, et pose {cheddar} à la fin. Monte dans {pain-burger} avec {sauce-barbecue}, {salade-verte}, l’oignon et ~.
+@Pavés d’autruche au poivre|plat|4|autruche|5|1|ostrich steak
+autruche 560 g, baies-roses 1 cc, creme 200 ml, cognac 2 cs, beurre 25 g, poivre 2 cc
+Saisis > frotter:Poivre / poele:À feu vif > poele 7 Autruche > Presse {poivre} concassé sur {autruche}. Saisis dans {beurre}, 3 min de chaque côté : la viande est très maigre et sèche vite. Réserve.
+Fais la sauce > verser:Verse / servir:Nappe > poele 5 Sauce > Hors du feu, verse {cognac}, puis {creme} et {baies-roses}. Laisse épaissir.
+@Roulés de dinde au fromage frais|entree|4|blanc-de-dinde-en-tranches fromage-a-tartiner|10|1|turkey roll ups cream cheese
+blanc-de-dinde-en-tranches 8 piece, fromage-a-tartiner 150 g, concombre 150 g, ciboulette 2 cs, jus-de-citron 1 cc
+Roule > etaler:Tartine / couper:En bâtonnets > melanger > Mélange {fromage-a-tartiner}, {ciboulette}, {jus-de-citron} et ~. Tartine {blanc-de-dinde-en-tranches}, pose un bâtonnet de {concombre} et roule.
+@Steak au poivre, sauce à la crème|plat|2|steak|5|1|steak au poivre
+steak 360 g, poivre 2 cc, creme 150 ml, cognac 2 cs, beurre 20 g, huile-neutre 1 cs, fond-de-veau 1 cc
+Saisis > frotter:Poivre / poele:À feu vif > poele 6 Steak > Presse {poivre} concassé sur {steak}. Saisis dans {huile-neutre} et {beurre}, 2 à 3 min de chaque côté, puis réserve.
+Fais la sauce > verser:Verse / servir:Nappe > poele 5 Sauce > Hors du feu, verse {cognac}. Remets sur le feu avec {creme} et {fond-de-veau}, et laisse épaissir.
+@Tartare de bœuf au couteau|plat|2|steak|15|1|steak tartare
+steak 320 g, capres 1 cs, cornichons 30 g, echalotes 1 piece, moutarde 1 cs, sauce-worcestershire 1 cc, huile-olive 2 cs, persil 1 cs
+Hache et mélange > couper:Au couteau / melanger:Mélange > melanger > Hache {steak} très frais au couteau, au dernier moment. Mélange avec {capres}, {cornichons}, {echalotes} et {persil} hachés, {moutarde}, {sauce-worcestershire}, {huile-olive} et ~. Sers tout de suite, bien froid.
+@Fondue bourguignonne et ses sauces|plat|4|steak|25|1|fondue bourguignonne
+steak 800 g, huile-neutre 700 ml, mayonnaise 6 cs, ketchup 2 cs, fromage-blanc 100 g, ciboulette 1 cs, moutarde 1 cs, curry 1 cc
+Prépare les sauces > couper:En cubes / melanger:Mélange > melanger > Coupe {steak} en cubes de 2 cm et sèche bien. Partage {mayonnaise} en deux : une avec {ketchup}, une avec {curry}. Mélange {fromage-blanc}, {ciboulette}, {moutarde} et ~.
+Cuis à table > piquerviande:Pique / cocotte:Dans l’huile > poele 15 Huile > Chauffe {huile-neutre} à 170 °C dans le caquelon, rempli au tiers au plus. Chacun plonge sa viande une à deux minutes. Pose le caquelon bien stable, loin des enfants.
+@Cassoulet|plat|6|haricots-blancs confit-de-canard saucisses-de-toulouse|30|2|cassoulet
+haricots-blancs 1000 g, confit-de-canard 3 piece, saucisses-de-toulouse 500 g, lardons 200 g, carotte 2 piece, oignon 1 piece, ail 5 piece, concentre-tomate 2 cs, bouillon-de-poulet 600 ml, bouquet-garni 1 piece, chapelure 40 g
+Fais dorer > cocotte:Fais dorer > poele 15 Viandes > Fais dorer {lardons} et {saucisses-de-toulouse} avec {oignon} et {carotte} en morceaux.
+Laisse mijoter > verser:Ajoute les haricots / mijoter:Laisse mijoter > bouillir 40 Mijoter > Ajoute {haricots-blancs} en boîte rincés, {ail}, {concentre-tomate}, {bouillon-de-poulet}, {bouquet-garni} et ~.
+%FOUR 160
+Enfourne > verserplat:Dans la terrine / enfourner:Enfourne > four 75 Cassoulet @160 > Verse dans un grand plat avec {confit-de-canard} dégraissé. Couvre de {chapelure} et enfourne. Casse la croûte plusieurs fois avec une cuillère.
+@Poule au pot|plat|6|poulet-entier|20|1|poule au pot
+poulet-entier 1800 g, carotte 5 piece, poireaux 400 g, navets 400 g, celeri 1 piece, oignon 1 piece, clous-de-girofle 2 piece, bouquet-garni 1 piece
+Cuis la volaille > cocotte:Dans l’eau froide / mijoter:Fais frémir > bouillir 60 Volaille > Couvre {poulet-entier} d’eau froide avec {oignon} piqué de {clous-de-girofle}, {bouquet-garni} et ~. Écume et laisse frémir.
+Ajoute les légumes > couper:Coupe / mijoter:Laisse mijoter > bouillir 35 Légumes > Ajoute {carotte}, {navets}, {poireaux} et {celeri} en gros morceaux. Sers la volaille découpée avec les légumes et un bol de bouillon.
+@Poulet aux morilles et à la crème|plat|4|blanc-poulet morilles|20|2|chicken morel cream sauce
+blanc-poulet 600 g, morilles 30 g, creme 300 ml, echalotes 2 piece, vin-blanc 100 ml, beurre 30 g
+Prépare les morilles > repos:Fais tremper / egoutter:Rince > repos 30 Trempage > Fais tremper {morilles} séchées dans l’eau tiède, puis rince-les bien. Fraîches ou séchées, elles se mangent toujours bien cuites, jamais crues.
+Cuis > poele:Fais dorer > poele 10 Poulet > Fais dorer {blanc-poulet} dans {beurre} et réserve.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse mijoter > bouillir 20 Sauce > Fais revenir {echalotes} hachées et les morilles, verse {vin-blanc}, puis {creme} et ~. Laisse mijoter 20 min, avec le poulet pour les 8 dernières.
+@Pastilla au poulet et aux amandes|plat|6|blanc-poulet pate-filo|35|2|chicken pastilla
+blanc-poulet 600 g, pate-filo 8 piece, oignon 3 piece, oeuf 3 piece, amandes-effilees 100 g, beurre 60 g, miel 1 cs, cannelle 1 cc, coriandre-fraiche 3 cs, sucre-glace 1 cs, huile-olive 2 cs
+Cuis la farce > cocotte:Fais revenir / casser:Lie avec les œufs > poele 25 Farce > Fais fondre {oignon} émincés dans {huile-olive}, ajoute {blanc-poulet} en morceaux, {miel}, la moitié de {cannelle} et ~. Quand c’est cuit, effiloche, ajoute {oeuf} battus et remue jusqu’à ce qu’ils soient bien pris. Ajoute {coriandre-fraiche}.
+%FOUR 180
+Monte et enfourne > etaler:Beurre les feuilles / enfourner:Enfourne > four 30 Pastilla @180 > Tapisse un moule de 26 cm de {pate-filo} badigeonnée de {beurre} fondu. Ajoute la farce et {amandes-effilees} grillées, referme et enfourne. Saupoudre de {sucre-glace} et du reste de cannelle.
+@Yakitoris au poulet|plat|4|blanc-poulet|15|1|yakitori
+blanc-poulet 560 g, oignons-nouveaux 6 piece, sauce-soja 5 cs, mirin 4 cs, sucre 1 cs, gingembre 1 cc, huile-neutre 1 cs
+Prépare > couper:En dés / piquerviande:Enfile > couper > Coupe {blanc-poulet} en dés et {oignons-nouveaux} en tronçons. Enfile sur des piques.
+Fais la sauce > verser:Mélange / bouillir:Fais réduire > bouillir 6 Sauce > Fais réduire {sauce-soja}, {mirin}, {sucre} et {gingembre} râpé jusqu’à ce que ça nappe.
+Grille > poele:Fais griller / verser:Laque > poele 11 Brochettes > Cuis dans {huile-neutre} en tournant, jusqu’à cuisson à cœur. Badigeonne de sauce à la fin.
+@Tajine de kefta aux œufs|plat|4|boeuf-hache oeuf|20|1|kefta tagine eggs
+boeuf-hache 500 g, oeuf 4 piece, tomates-concassees 500 g, oignon 1 piece, ail 2 piece, cumin 2 cc, paprika 2 cc, coriandre-fraiche 3 cs, huile-olive 2 cs
+Fais la sauce > mijoterpoele:Laisse mijoter > bouillir 15 Sauce > Fais fondre {oignon} et {ail} hachés dans {huile-olive}. Ajoute {tomates-concassees}, {paprika} et ~.
+Cuis > boules:Forme des boulettes / casser:Casse les œufs > bouillir 18 Tajine > Mélange {boeuf-hache}, {cumin} et la moitié de {coriandre-fraiche}, et forme des petites boulettes. Cuis 12 min dans la sauce, casse {oeuf} dessus et couvre jusqu’à ce que les blancs soient bien pris.
+@Souvlakis de porc, sauce yaourt|plat|4|filet-mignon-de-porc|20|1|souvlaki
+filet-mignon-de-porc 600 g, yaourt-grec 200 g, concombre 150 g, ail 2 piece, jus-de-citron 3 cs, origan 2 cc, huile-olive 3 cs, pain-pita 4 piece
+Fais mariner > couper:En cubes / frigo:Au frais > repos 60 Marinade > Coupe {filet-mignon-de-porc} en cubes. Mélange avec {huile-olive}, {origan}, {jus-de-citron} et ~.
+Grille et sers > piquerviande:Enfile / poele:Fais griller > poele 13 Brochettes > Enfile et fais griller jusqu’à cuisson à cœur. Mélange {yaourt-grec}, {concombre} râpé et pressé et {ail}. Sers dans {pain-pita}.
+@Bulgogi, bœuf mariné à la coréenne|plat|4|steak|15|1|bulgogi
+steak 500 g, sauce-soja 5 cs, poires 1 piece, sucre-roux 1 cs, ail 3 piece, huile-de-sesame 1 cs, oignon 1 piece, graines-de-sesame 1 cs
+Fais mariner > couper:Très fines tranches / frigo:Au frais > repos 60 Marinade > Coupe {steak} en tranches très fines. Mélange avec {sauce-soja}, {poires} râpée, {sucre-roux}, {ail} râpé et {huile-de-sesame}.
+%RIZ riz
+Saisis > poele:À feu vif / parsemer:Sésame > poele 7 Bœuf > Saisis la viande et {oignon} émincé à feu très vif, en plusieurs fois. Parsème de {graines-de-sesame} et sers avec le riz.
+@Tonkatsu, porc pané à la japonaise|plat|4|filet-mignon-de-porc|15|1|tonkatsu
+filet-mignon-de-porc 560 g, chapelure 120 g, farine 50 g, oeuf 2 piece, chou-blanc 300 g, ketchup 4 cs, sauce-worcestershire 2 cs, sauce-soja 1 cs, huile-neutre 6 cs
+Pane > couper:Aplatis / tremper:Farine, œuf, chapelure > melanger > Coupe {filet-mignon-de-porc} en tranches épaisses et aplatis. Passe dans {farine}, {oeuf} battus, puis {chapelure} avec ~.
+Fais dorer > poele:Fais dorer / servir:Sers > poele 12 Tonkatsu > Fais dorer dans {huile-neutre} jusqu’à cuisson à cœur. Mélange {ketchup}, {sauce-worcestershire} et {sauce-soja}. Sers sur {chou-blanc} très finement émincé.
+@Sole meunière|plat|2|sole|5|1|sole meuniere
+sole 500 g, farine 3 cs, beurre 60 g, citrons 1 piece, persil 1 cs
+Cuis > tremper:Farine / poele:Fais dorer > poele 8 Sole > Sèche {sole}, passe dans {farine} avec ~ et secoue. Cuis dans la moitié de {beurre}, 4 min de chaque côté.
+Fais le beurre > fondre:Beurre mousseux / verser:Nappe > poele 3 Beurre > Essuie la poêle, fais mousser le reste du beurre jusqu’à ce qu’il sente la noisette. Ajoute le jus de {citrons} et {persil}, et nappe.
+@Limande au beurre et aux câpres|plat|2|limande|5|1|pan fried flatfish capers
+limande 400 g, farine 2 cs, beurre 40 g, capres 1 cs, jus-de-citron 1 cs
+Cuis > tremper:Farine / poele:Fais dorer > poele 7 Limande > Passe {limande} dans {farine} avec ~ et cuis dans {beurre}, 3 min de chaque côté. Ajoute {capres} et {jus-de-citron} à la fin.
+@Raie au beurre noisette et aux câpres|plat|4|raie|10|1|skate wing brown butter
+raie 1000 g, beurre 80 g, capres 2 cs, vinaigre-de-vin 3 cs, laurier 1 piece, persil 1 cs
+Poche > pocher:Fais frémir > bouillir 13 Raie > Couvre {raie} d’eau froide avec deux cuillères de {vinaigre-de-vin}, {laurier} et ~. Laisse frémir sans bouillir, puis égoutte et retire la peau.
+Fais le beurre > fondre:Beurre noisette / verser:Nappe > poele 4 Beurre > Fais fondre {beurre} jusqu’à une couleur noisette. Hors du feu, ajoute {capres}, le reste du vinaigre et {persil}. Une raie qui sent l’ammoniac ne se mange pas.
+@Sardines grillées au citron|plat|4|sardines|15|1|grilled sardines
+sardines 800 g, huile-olive 2 cs, citrons 1 piece, persil 2 cs, ail 1 piece
+Grille > egoutter:Vide et rince / poele:Fais griller > poele 7 Sardines > Vide et rince {sardines}, sèche bien. Huile avec {huile-olive} et grille 3 min de chaque côté à feu vif, au barbecue ou à la poêle.
+Sers > parsemer:Persillade / servir:Sers > melanger > Parsème de {persil} et {ail} hachés et ~. Sers avec {citrons} en quartiers.
+@Harengs pommes à l’huile|entree|4|hareng pomme-de-terre|15|1|herring potato salad
+hareng 300 g, pomme-de-terre 600 g, oignons-rouges 1 piece, huile-neutre 5 cs, vinaigre-de-vin 1 cs, ciboulette 1 cs
+Cuis > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} avec la peau dans l’eau, épluche et coupe en rondelles encore tièdes.
+Assemble > couper:Coupe / verser:Assaisonne > melanger > Ajoute {hareng} fumé en morceaux et {oignons-rouges} en rondelles. Arrose de {huile-neutre}, {vinaigre-de-vin}, {ciboulette} et ~.
+@Matelote d’anguille au vin rouge|plat|4|anguille|20|2|eel stew red wine
+anguille 900 g, vin-rouge 500 ml, champignon 250 g, lardons 100 g, echalotes 6 piece, bouquet-garni 1 piece, beurre 40 g, farine 1 cs
+Fais revenir > cocotte:Fais dorer > poele 10 Garniture > Fais dorer {lardons}, {echalotes} et {champignon} dans la moitié de {beurre}.
+Laisse mijoter > verser:Verse le vin / mijoter:Laisse mijoter > bouillir 28 Matelote > Ajoute {anguille} en tronçons, {vin-rouge}, {bouquet-garni} et ~. Laisse mijoter à feu doux. Lie à la fin avec {farine} écrasée dans le reste du beurre.
+@Turbot au beurre blanc|plat|4|turbot|15|2|turbot beurre blanc
+turbot 700 g, echalotes 3 piece, vin-blanc 150 ml, vinaigre-de-vin 2 cs, beurre 150 g, huile-olive 1 cs
+%FOUR 190
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 16 Turbot @190 > Pose {turbot} dans un plat, arrose de {huile-olive} et ajoute ~. Enfourne jusqu’à ce que la chair soit nacrée et opaque.
+Fais le beurre blanc > bouillir:Fais réduire / fouetter:Fouette > poele 10 Sauce > Fais réduire {echalotes} très finement hachées avec {vin-blanc} et {vinaigre-de-vin}, presque à sec. À feu très doux, fouette en ajoutant {beurre} froid en dés petit à petit, sans laisser bouillir.
+@Brochet au beurre blanc|plat|4|brochet|15|2|pike fish beurre blanc
+brochet 900 g, echalotes 3 piece, vin-blanc 150 ml, vinaigre-de-vin 2 cs, beurre 150 g, bouillon-de-legumes 1000 ml
+Poche > pocher:Fais frémir > bouillir 18 Brochet > Cuis {brochet} dans {bouillon-de-legumes} frémissant avec ~. Attention aux arêtes, il en a beaucoup.
+Fais le beurre blanc > bouillir:Fais réduire / fouetter:Fouette > poele 10 Sauce > Fais réduire {echalotes} hachées avec {vin-blanc} et {vinaigre-de-vin}, presque à sec. À feu très doux, fouette en ajoutant {beurre} froid en dés, sans laisser bouillir.
+@Carpe au four à la bière|plat|4|carpe|15|1|baked carp
+carpe 1200 g, biere 330 ml, oignon 2 piece, beurre 30 g, thym 1 cc
+%FOUR 180
+Enfourne > couper:Émince / enfourner:Enfourne > four 40 Carpe @180 > Émince {oignon} et étale dans un plat avec {thym}. Pose {carpe} vidée, verse {biere}, ajoute {beurre} en morceaux et ~. Enfourne et arrose souvent.
+@Églefin poché au lait, pommes de terre et œuf|plat|4|eglefin pomme-de-terre oeuf|15|1|poached haddock egg potatoes
+eglefin 600 g, lait 600 ml, pomme-de-terre 800 g, oeuf 4 piece, laurier 1 piece, beurre 40 g, ciboulette 1 cs
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} en morceaux dans l’eau salée, avec {oeuf} entiers pour les 10 dernières minutes.
+Poche > pocher:Fais frémir / servir:Sers > bouillir 9 Églefin > Chauffe {lait} avec {laurier}, ajoute {eglefin} et laisse frémir sans bouillir. Égoutte et sers avec {beurre} fondu, {ciboulette}, les œufs et ~.
+@Rillettes de truite fumée|entree|4|truite-fumee|10|1|smoked trout pate
+truite-fumee 200 g, fromage-a-tartiner 120 g, jus-de-citron 1 cs, aneth 1 cs, baies-roses 1 pincee, pain 4 piece
+Mélange > ecraser:Écrase / etaler:Tartine > melanger > Émiette {truite-fumee} et écrase avec {fromage-a-tartiner}, {jus-de-citron}, {aneth}, {baies-roses} et ~. Sers sur {pain} grillé.
+@Salade de surimi à la mayonnaise|entree|4|surimi|10|1|crab stick salad
+surimi 250 g, mais-en-boite 150 g, concombre 200 g, mayonnaise 3 cs, yaourt 60 g, jus-de-citron 1 cs, ciboulette 1 cs
+Mélange > couper:Coupe / melanger:Mélange > melanger > Coupe {surimi} et {concombre} en petits morceaux. Mélange avec {mais-en-boite}, {mayonnaise}, {yaourt}, {jus-de-citron}, {ciboulette} et ~.
+@Blinis maison, tarama et œufs de lump|entree|6|tarama oeufs-de-lump|20|1|blinis tarama
+farine 150 g, yaourt 125 g, oeuf 1 piece, levure-chimique 6 g, lait 60 ml, tarama 150 g, oeufs-de-lump 80 g, beurre 20 g, citrons 1 piece
+Fais les blinis > fouetter:Fouette / crepe:Retourne > poele 12 Blinis > Fouette {farine}, {levure-chimique}, {yaourt}, {oeuf}, {lait} et ~. Cuis des petites louches dans {beurre}, et retourne quand des bulles apparaissent.
+Garnis > etaler:Tartine / servir:Sers > melanger > Tartine de {tarama}, ajoute {oeufs-de-lump} et sers avec {citrons}.
+@Pommes de terre tièdes, crème et œufs de saumon|entree|4|oeufs-de-saumon pomme-de-terre|10|1|potatoes salmon roe sour cream
+pommes-de-terre-grenaille 500 g, oeufs-de-saumon 100 g, creme-fraiche-epaisse 150 g, aneth 1 cs, jus-de-citron 1 cc
+Cuis > bouillir:Fais cuire > bouillir 18 Grenailles > Cuis {pommes-de-terre-grenaille} dans l’eau salée, égoutte et laisse tiédir.
+Garnis > couper:Fends / etaler:Garnis > melanger > Mélange {creme-fraiche-epaisse}, {jus-de-citron} et ~. Fends les pommes de terre, garnis de crème, de {oeufs-de-saumon} et de {aneth}.
+@Caviar sur pommes de terre à la crème|entree|4|caviar pomme-de-terre|10|1|caviar potatoes
+caviar 40 g, pommes-de-terre-grenaille 400 g, creme-fraiche-epaisse 100 g, beurre 20 g
+Cuis et garnis > bouillir:Fais cuire / etaler:Garnis > bouillir 18 Grenailles > Cuis {pommes-de-terre-grenaille} dans l’eau salée, coupe en deux et enrobe de {beurre}. Ajoute une touche de {creme-fraiche-epaisse}, puis {caviar} bien froid, avec une cuillère qui n’est pas en métal.
+@Crabe farci à l’antillaise|entree|4|crabe|20|1|stuffed crab caribbean
+crabe 300 g, pain-de-mie 4 piece, lait 80 ml, oignons-nouveaux 3 piece, ail 2 piece, persil 2 cs, piment-frais 1 piece, citrons-verts 1 piece, chapelure 3 cs, huile-neutre 1 cs
+%FOUR 200
+Fais la farce > couper:Hache / poele:Fais revenir > poele 7 Farce > Trempe {pain-de-mie} dans {lait}. Fais revenir {oignons-nouveaux}, {ail}, {persil} et {piment-frais} hachés dans {huile-neutre}. Ajoute {crabe} émietté, le pain essoré, le jus de {citrons-verts} et ~.
+Gratine > ramequins:Remplis / enfourner:Enfourne > four 14 Gratiner @200 > Remplis les carapaces ou des petits plats, couvre de {chapelure} et enfourne.
+@Homard grillé au beurre persillé|plat|2|homard|15|2|grilled lobster butter
+homard 2 piece, beurre 80 g, ail 2 piece, persil 2 cs, citrons 1 piece, piment-d-espelette 1 pincee
+Précuis > bouillir:Fais cuire > bouillir 5 Homard > Plonge {homard} dans l’eau bouillante très salée, puis coupe en deux dans la longueur.
+%FOUR 220
+Grille > fondre:Beurre / enfourner:Enfourne > four 9 Griller @220 > Mélange {beurre} mou, {ail}, {persil} et {piment-d-espelette}. Tartine la chair et enfourne jusqu’à ce qu’elle soit opaque. Sers avec {citrons}.
+@Langouste grillée au beurre d’ail et citron vert|plat|2|langouste|15|2|grilled spiny lobster
+langouste 2 piece, beurre 70 g, ail 3 piece, citrons-verts 1 piece, coriandre-fraiche 1 cs
+%FOUR 220
+Grille > couper:Fends en deux / enfourner:Enfourne > four 15 Langouste @220 > Fends {langouste} en deux. Mélange {beurre} mou, {ail} râpé, le zeste de {citrons-verts} et ~. Tartine et enfourne jusqu’à ce que la chair soit opaque. Arrose du jus et parsème de {coriandre-fraiche}.
+@Écrevisses à la nage|plat|4|ecrevisses|15|1|crayfish broth
+ecrevisses 1500 g, vin-blanc 400 ml, carotte 2 piece, oignon 1 piece, bouquet-garni 1 piece, piment-d-espelette 1 cc, beurre 40 g
+Fais la nage > couper:En rondelles / bouillir:Laisse frémir > bouillir 20 Nage > Fais frémir {vin-blanc}, 1000 ml d’eau, {carotte} et {oignon} en rondelles, {bouquet-garni}, {piment-d-espelette} et ~.
+Cuis > verser:Plonge / bouillir:Fais cuire > bouillir 6 Écrevisses > Plonge {ecrevisses} châtrées. Elles sont cuites quand elles sont bien rouges. Ajoute {beurre} dans un peu de bouillon et sers.
+@Huîtres nature, vinaigre à l’échalote|entree|4|huitres|15|1|oysters on ice mignonette
+huitres 24 piece, echalotes 2 piece, vinaigre-de-vin 80 ml, citrons 1 piece, pain-complet 4 piece, beurre 30 g
+Prépare > couper:Hache / servir:Sur un lit de glace > melanger > Hache {echalotes} et mélange avec {vinaigre-de-vin} et du poivre du moulin. Ouvre {huitres} au dernier moment avec un gant épais, jette la première eau et celles qui sentent mauvais ou sont déjà ouvertes. Sers avec {citrons}, {pain-complet} et {beurre}.
+@Huîtres chaudes gratinées|entree|4|huitres|20|1|baked oysters
+huitres 16 piece, creme-fraiche-epaisse 120 g, echalotes 2 piece, vin-blanc 60 ml, parmesan 40 g, beurre 15 g
+%FOUR 230
+Fais la sauce > couper:Hache / poele:Fais réduire > poele 7 Sauce > Fais fondre {echalotes} hachées dans {beurre}, verse {vin-blanc} et laisse réduire. Ajoute {creme-fraiche-epaisse} et du poivre.
+Gratine > parsemer:Parmesan / enfourner:Enfourne > four 8 Gratiner @230 > Ouvre {huitres}, vide l’eau, cale sur un lit de gros sel. Nappe de sauce, ajoute {parmesan} et enfourne jusqu’à ce que ce soit bien doré.
+@Spaghetti aux palourdes|plat|4|spaghetti palourdes|20|1|spaghetti alle vongole
+palourdes 1000 g, ail 4 piece, vin-blanc 150 ml, persil 4 cs, huile-olive 5 cs, piment-d-espelette 1 pincee
+Dessable > repos:Eau salée > repos 60 Dessabler > Laisse {palourdes} dans l’eau froide bien salée, puis rince. Jette celles qui restent ouvertes.
+%PATES spaghetti
+Ouvre les palourdes > couper:Émince / mijoter:Couvre > bouillir 6 Palourdes > Fais blondir {ail} dans {huile-olive} avec {piment-d-espelette}. Ajoute les palourdes et {vin-blanc}, couvre. Jette celles qui restent fermées. Mélange avec les pâtes, {persil} et ~.
+@Coques à la crème et au cidre|plat|4|coques|15|1|cockles cream sauce
+coques 1500 g, cidre 200 ml, creme 150 ml, echalotes 3 piece, beurre 30 g, persil 2 cs
+Dessable > repos:Eau salée > repos 60 Dessabler > Laisse {coques} dans l’eau froide bien salée, puis rince plusieurs fois.
+Cuis > couper:Hache / mijoter:Couvre > bouillir 9 Coques > Fais fondre {echalotes} hachées dans {beurre}, verse {cidre}, ajoute les coques et couvre. Quand elles sont ouvertes, ajoute {creme}, {persil} et ~. Jette celles qui restent fermées.
+@Bulots mayonnaise maison|entree|4|bulots|20|1|whelks mayonnaise
+bulots 1200 g, laurier 2 piece, thym 1 cc, oeuf 1 piece, moutarde 1 cs, huile-neutre 200 ml, vinaigre-de-vin 1 cc
+Cuis > egoutter:Rince / bouillir:Fais frémir > bouillir 25 Bulots > Rince {bulots} plusieurs fois. Couvre d’eau froide salée avec {laurier} et {thym}. Compte 25 min dès l’ébullition, puis laisse refroidir dans l’eau.
+Monte la mayonnaise > casser:Le jaune / fouetter:Fouette > melanger > Fouette le jaune de {oeuf} avec {moutarde} et ~. Verse {huile-neutre} en filet sans cesser de fouetter, puis {vinaigre-de-vin}. Garde-la au frigo et mange-la le jour même.
+@Bigorneaux au court-bouillon|entree|4|bigorneaux|10|1|periwinkles
+bigorneaux 800 g, laurier 2 piece, thym 1 cc, piment-de-cayenne 1 pincee, mayonnaise 4 cs
+Cuis > cocotte:Dans l’eau froide / bouillir:Fais cuire > bouillir 6 Bigorneaux > Rince {bigorneaux}. Couvre d’eau froide salée avec {laurier}, {thym}, {piment-de-cayenne} et ~. Compte 5 min dès l’ébullition. Sers tiède avec {mayonnaise} et une pique.
+@Langoustines rôties au beurre|plat|4|langoustines|10|1|roasted langoustines
+langoustines 1200 g, beurre 60 g, ail 2 piece, persil 2 cs, jus-de-citron 1 cs
+%FOUR 220
+Enfourne > couper:Fends en deux / enfourner:Enfourne > four 8 Langoustines @220 > Fends {langoustines} en deux. Mélange {beurre} mou, {ail}, {persil}, {jus-de-citron} et ~. Tartine et enfourne jusqu’à ce que la chair soit opaque.
+@Salade tiède de poulpe et pommes de terre|plat|4|poulpe pomme-de-terre|20|1|octopus potato salad
+poulpe 1200 g, pomme-de-terre 700 g, laurier 2 piece, celeri 1 piece, persil 3 cs, ail 1 piece, huile-olive 5 cs, jus-de-citron 3 cs
+Cuis le poulpe > bouillir:Fais frémir > bouillir 50 Poulpe > Plonge {poulpe} dans l’eau frémissante avec {laurier}. Il est cuit quand un couteau entre sans forcer. Laisse tiédir dans l’eau : il reste tendre.
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} en dés dans l’eau salée.
+Assemble > couper:En morceaux / verser:Assaisonne > melanger > Coupe le poulpe. Mélange avec {celeri} et {ail} hachés, {persil}, {huile-olive}, {jus-de-citron} et ~.
+@Poulpe à la galicienne|entree|4|poulpe|10|1|pulpo a la gallega
+poulpe 900 g, paprika-fume 2 cc, huile-olive 4 cs, pomme-de-terre 300 g, fleur-de-sel 1 cc
+Cuis > bouillir:Fais frémir > bouillir 50 Poulpe > Cuis {poulpe} dans l’eau frémissante, avec {pomme-de-terre} en rondelles pour les 15 dernières minutes.
+Sers > couper:En rondelles / parsemer:Paprika > melanger > Coupe le poulpe et pose sur les pommes de terre. Ajoute {huile-olive}, {paprika-fume} et {fleur-de-sel}.
+@Escargots au beurre persillé|entree|4|escargots|15|1|escargots garlic butter
+escargots 24 piece, beurre 100 g, ail 3 piece, persil 4 cs, echalotes 1 piece, pain 4 piece
+%FOUR 210
+Garnis et enfourne > melanger:Beurre persillé / enfourner:Enfourne > four 10 Escargots @210 > Mélange {beurre} mou, {ail}, {persil} et {echalotes} très finement hachés et ~. Mets {escargots} en boîte rincés dans leurs coquilles, couvre de beurre et enfourne jusqu’à ce que ça bouillonne. Sers avec {pain}.
+@Cuisses de grenouille en persillade|plat|4|cuisses-de-grenouille|10|1|frog legs garlic parsley
+cuisses-de-grenouille 800 g, farine 4 cs, beurre 60 g, ail 4 piece, persil 4 cs, citrons 1 piece
+Cuis > tremper:Farine / poele:Fais dorer > poele 10 Grenouilles > Sèche {cuisses-de-grenouille}, passe dans {farine} et fais dorer dans {beurre}. Ajoute {ail} et {persil} hachés et ~ à la fin. Sers avec {citrons}.
+@Brandade de morue|plat|4|morue-salee pomme-de-terre|20|1|brandade de morue
+morue-salee 600 g, pomme-de-terre 700 g, huile-olive 100 ml, lait 150 ml, ail 3 piece, chapelure 3 cs
+Dessale et cuis > egoutter:Dessale / pocher:Fais frémir > bouillir 12 Morue > Fais dessaler {morue-salee} 24 h au frigo en changeant l’eau trois fois. Cuis à frémissement, puis émiette en retirant les arêtes.
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} en morceaux dans l’eau et égoutte.
+%FOUR 210
+Mélange et gratine > ecraser:Écrase / enfourner:Enfourne > four 15 Gratiner @210 > Écrase la morue, les pommes de terre et {ail} râpé en versant {huile-olive} et {lait} tièdes. Ajoute du poivre, couvre de {chapelure} et enfourne.
+@Pissaladière|plat|6|oignon anchois|20|1|pissaladiere
+pate-a-pizza 1 piece, oignon 8 piece, anchois 12 piece, olives-noires 60 g, thym 1 cc, huile-olive 4 cs
+Fais confire l’oignon > couper:Émince / poele:À feu très doux > poele 40 Oignon > Émince {oignon} et fais fondre dans {huile-olive} avec {thym}, à couvert, sans colorer.
+%FOUR 210
+Enfourne > etaler:Garnis / enfourner:Enfourne > four 20 Pissaladière @210 > Étale {pate-a-pizza} sur une plaque, couvre d’oignon, puis de {anchois} et {olives-noires}. Ajoute du poivre et enfourne.
+@Anchoïade et légumes croquants|entree|6|anchois|15|1|anchoiade raw vegetables dip
+anchois 100 g, ail 2 piece, huile-olive 120 ml, vinaigre-de-vin 1 cs, carotte 3 piece, concombre 200 g, radis 150 g, celeri 2 piece
+Mixe > ecraser:Mixe / couper:En bâtonnets > melanger > Mixe {anchois}, {ail} et {vinaigre-de-vin}, puis ajoute {huile-olive} en filet. Coupe {carotte}, {concombre}, {radis} et {celeri} en bâtonnets et trempe-les.
+@Bouillabaisse simple|plat|6|rouget lotte|30|2|bouillabaisse
+rouget 500 g, lotte 500 g, crevettes 300 g, tomate 4 piece, fenouil 300 g, oignon 1 piece, ail 4 piece, safran 1 pincee, pomme-de-terre 600 g, fumet-de-poisson 1500 ml, huile-olive 4 cs, pain 6 piece
+Fais le bouillon > couper:Coupe / cocotte:Fais revenir > bouillir 25 Bouillon > Fais fondre {oignon}, {fenouil} et {ail} émincés dans {huile-olive}. Ajoute {tomate} en dés, {safran}, {fumet-de-poisson}, {pomme-de-terre} en rondelles et ~.
+Cuis le poisson > verser:Les plus fermes d’abord / mijoter:Fais frémir > bouillir 12 Poisson > Ajoute {lotte} en morceaux, puis 5 min après {rouget} et {crevettes}. La chair doit être opaque. Sers avec {pain} grillé frotté d’ail.
+@Soupe de poisson et rouille|plat|4|rouget merlan|25|2|fish soup rouille croutons
+rouget 400 g, merlan 400 g, tomate 3 piece, oignon 1 piece, ail 4 piece, concentre-tomate 2 cs, safran 1 pincee, mayonnaise 4 cs, piment-d-espelette 1 cc, croutons 60 g, fromage-rape 60 g, huile-olive 3 cs
+Cuis > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 30 Soupe > Fais revenir {oignon} et la moitié de {ail} dans {huile-olive}. Ajoute {rouget} et {merlan} en morceaux, {tomate}, {concentre-tomate}, la moitié de {safran}, 1200 ml d’eau et ~.
+Mixe et sers > ecraser:Mixe et filtre / servir:Sers > melanger > Mixe et passe au tamis pour enlever les arêtes. Mélange {mayonnaise}, {piment-d-espelette}, le reste de l’ail râpé et du safran. Sers avec {croutons} et {fromage-rape}.
+@Makis au saumon et à l’avocat|plat|4|riz-a-sushi saumon algue-nori avocats|40|2|salmon avocado maki
+riz-a-sushi 300 g, saumon 250 g, avocats 1 piece, concombre 100 g, algue-nori 6 piece, vinaigre-de-riz 4 cs, sucre 1 cs, sauce-soja 4 cs, wasabi 1 cc
+Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} jusqu’à ce que l’eau soit claire. Cuis à couvert dans la même quantité d’eau. Mélange avec {vinaigre-de-riz}, {sucre} et ~, puis laisse tiédir.
+Roule > etaler:Étale le riz / couper:Coupe > melanger > Pose {algue-nori} sur une natte, étale le riz en laissant 2 cm. Ajoute {saumon}, {avocats} et {concombre} en bâtonnets. Roule serré, colle le bord avec de l’eau et coupe avec un couteau mouillé. Sers avec {sauce-soja} et {wasabi}.
+@Chirashi au saumon|plat|2|riz-a-sushi saumon|25|1|chirashi salmon
+riz-a-sushi 180 g, saumon 240 g, avocats 1 piece, vinaigre-de-riz 2 cs, sucre 1 cc, sauce-soja 2 cs, graines-de-sesame 1 cc, gingembre 1 cc
+Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} et cuis à couvert dans la même quantité d’eau. Mélange avec {vinaigre-de-riz} et {sucre}, puis laisse tiédir.
+Dresse > couper:Tranche / servir:Dresse > melanger > Pose sur le riz {saumon} en tranches fines et {avocats}. Ajoute {graines-de-sesame}, {gingembre} râpé et {sauce-soja}.
+@Poke bowl au thon|plat|2|thon-frais riz-a-sushi|25|1|tuna poke bowl
+thon-frais 260 g, riz-a-sushi 160 g, avocats 1 piece, mangue 200 g, edamame 100 g, sauce-soja 3 cs, huile-de-sesame 1 cs, citrons-verts 1 piece, graines-de-sesame 1 cc
+Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} et cuis à couvert dans la même quantité d’eau. Laisse tiédir.
+Assemble > couper:En dés / melanger:Assaisonne > melanger > Coupe {thon-frais}, {avocats} et {mangue} en dés. Mélange le thon avec {sauce-soja}, {huile-de-sesame} et le jus de {citrons-verts}. Dresse sur le riz avec {edamame} cuits et {graines-de-sesame}.
+@Burger de poisson pané|plat|4|poisson-pane|10|1|fish burger
+poisson-pane 4 piece, pain-burger 4 piece, salade-verte 60 g, fromage-a-burger 4 piece, mayonnaise 4 cs, cornichons 40 g, jus-de-citron 1 cc
+%FOUR 210
+Enfourne > enfourner:Enfourne > four 18 Poisson @210 > Cuis {poisson-pane} selon le paquet et retourne à mi-cuisson.
+Monte > melanger:Fais la sauce / servir:Monte > melanger > Mélange {mayonnaise}, {cornichons} hachés, {jus-de-citron} et ~. Garnis {pain-burger} grillés de sauce, {salade-verte}, poisson et {fromage-a-burger}.
+@Burrata, tomates et pesto|entree|4|burrata tomate|10|1|burrata tomatoes
+burrata 250 g, tomate 600 g, pesto 2 cs, basilic 2 cs, huile-olive 2 cs, pignons-de-pin 20 g
+Dresse > couper:En tranches / verser:Assaisonne > melanger > Sors {burrata} 30 min avant. Coupe {tomate} en tranches, ajoute ~, pose la burrata au centre et ouvre-la. Ajoute {pesto}, {huile-olive}, {pignons-de-pin} grillés et {basilic}.
+@Brie au four, miel et noix|entree|4|brie|5|1|baked brie honey walnuts
+brie 300 g, miel 2 cs, noix 40 g, romarin 1 cc, pain 4 piece
+%FOUR 180
+Enfourne > verserplat:Dans un plat / enfourner:Enfourne > four 14 Brie @180 > Pose {brie} dans un petit plat, entaille la croûte. Ajoute {miel}, {noix} concassées et {romarin}, et enfourne. Sers avec {pain} grillé.
+@Tartines gratinées au coulommiers et à la pomme|plat|4|coulommiers pomme|10|1|cheese apple toast gratin
+coulommiers 250 g, pain-complet 8 piece, pomme 2 piece, moutarde 1 cs, miel 1 cs, thym 1 cc
+%FOUR 210
+Enfourne > etaler:Garnis / enfourner:Enfourne > four 9 Tartines @210 > Tartine {pain-complet} de {moutarde}. Ajoute {pomme} en fines tranches, {coulommiers}, {thym}, {miel} et ~. Enfourne jusqu’à ce que le fromage coule.
+@Mont d’or au four|plat|4|mont-d-or pomme-de-terre|10|1|baked mont d'or vacherin
+mont-d-or 1 piece, vin-blanc 60 ml, ail 1 piece, pomme-de-terre 1000 g, jambon-cru 8 piece, cornichons 60 g
+%FOUR 180
+Enfourne > verser:Vin et ail / enfourner:Enfourne > four 28 Mont d’or @180 > Creuse un trou dans {mont-d-or}, glisse {ail} et verse {vin-blanc}. Emballe la boîte dans du papier alu et enfourne.
+Cuis les pommes de terre > bouillir:Fais cuire / servir:Sers > bouillir 22 Pommes de terre > Cuis {pomme-de-terre} avec la peau dans l’eau salée. Sers avec {jambon-cru}, {cornichons}, du poivre et le fromage coulant.
+@Morbiflette|plat|6|pomme-de-terre morbier|20|1|morbiflette
+pomme-de-terre 1200 g, morbier 350 g, lardons 200 g, oignon 2 piece, creme-fraiche-epaisse 150 g, vin-blanc 80 ml
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 15 Pommes de terre > Cuis {pomme-de-terre} épluchées en rondelles épaisses dans l’eau, puis égoutte.
+Fais revenir > poele:Fais dorer > poele 12 Garniture > Fais dorer {lardons} et {oignon} émincés, verse {vin-blanc}, puis {creme-fraiche-epaisse} et ~.
+%FOUR 200
+Enfourne > verserplat:Alterne / enfourner:Enfourne > four 22 Morbiflette @200 > Alterne pommes de terre et garniture, couvre de {morbier} en tranches et enfourne.
+@Gratin de pâtes au saint-nectaire|plat|4|pates saint-nectaire|15|1|pasta gratin cheese
+saint-nectaire 250 g, creme 250 ml, jambon-cru 4 piece, noix 30 g
+%PATES macaronis
+%FOUR 200
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 18 Gratin @200 > Mélange les pâtes, {creme}, {jambon-cru} en lanières, la moitié de {saint-nectaire} en dés et ~. Couvre du reste et de {noix}, puis enfourne.
+@Tarte au cantal et à la moutarde|plat|6|cantal|15|1|cheese tart
+pate-brisee 1 piece, cantal 250 g, oeuf 3 piece, creme 200 ml, moutarde 1 cs, muscade 1 pincee
+%FOUR 180
+Garnis > foncer:Pose la pâte / casser:Casse les œufs > melanger > Étale {pate-brisee} dans un moule de 28 cm, pique le fond et tartine de {moutarde}. Ajoute {cantal} râpé. Fouette {oeuf}, {creme}, {muscade} et ~, et verse.
+Enfourne > enfourner:Enfourne > four 35 Tarte @180 > Enfourne jusqu’à ce que le dessus soit doré et le centre pris.
+@Pommes de terre au munster et au cumin|plat|4|munster pomme-de-terre|10|1|munster cheese potatoes
+munster 250 g, pomme-de-terre 1000 g, lardons 150 g, cumin 1 cc, creme 100 ml
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} avec la peau dans l’eau, puis coupe en deux.
+%FOUR 210
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 15 Gratiner @210 > Range dans un plat avec {lardons} dorés à la poêle, {creme}, {munster} en tranches, {cumin} et ~. Enfourne.
+@Flamiche au maroilles|plat|6|maroilles|15|1|flamiche maroilles
+pate-a-pizza 1 piece, maroilles 250 g, oeuf 2 piece, creme-fraiche-epaisse 200 g, muscade 1 pincee
+%FOUR 200
+Enfourne > etaler:Étale / enfourner:Enfourne > four 30 Flamiche @200 > Étale {pate-a-pizza} dans un moule de 28 cm. Couvre de {maroilles} en tranches. Fouette {oeuf}, {creme-fraiche-epaisse}, {muscade} et ~, verse et enfourne.
+@Poulet sauce époisses|plat|4|blanc-poulet epoisses|10|1|chicken cheese sauce
+blanc-poulet 600 g, epoisses 150 g, creme 200 ml, vin-blanc 80 ml, echalotes 2 piece, beurre 20 g
+Cuis > poele:Fais dorer > poele 11 Poulet > Fais dorer {blanc-poulet} dans {beurre} jusqu’à cuisson à cœur. Réserve.
+Fais la sauce > verser:Verse / fondre:Fais fondre > poele 8 Sauce > Fais fondre {echalotes} hachées, verse {vin-blanc}, puis {creme} et {epoisses} en morceaux. Laisse fondre à feu doux, ajoute ~ et nappe.
+@Salade d’endives, roquefort et noix|entree|4|endives roquefort|10|1|endive roquefort walnut salad
+endives 500 g, roquefort 100 g, noix 50 g, pomme 1 piece, huile-de-noix 3 cs, vinaigre-de-cidre 1 cs, moutarde 1 cc
+Mélange > couper:Coupe / fouetter:Fouette la sauce > melanger > Coupe {endives} et {pomme} en morceaux. Fouette {moutarde}, {vinaigre-de-cidre}, {huile-de-noix} et ~. Mélange avec {noix} et {roquefort} émietté.
+@Steak sauce roquefort|plat|2|steak roquefort|5|1|steak roquefort sauce
+steak 360 g, roquefort 70 g, creme 120 ml, beurre 15 g, huile-neutre 1 cs
+Saisis > poele:À feu vif > poele 6 Steak > Saisis {steak} dans {huile-neutre} et {beurre}, 2 à 3 min de chaque côté, puis réserve sous un papier alu.
+Fais la sauce > fondre:Fais fondre / verser:Nappe > poele 4 Sauce > Dans la même poêle, fais fondre {roquefort} dans {creme}. Ajoute du poivre, pas de sel, et nappe.
+@Croquettes de gouda|entree|4|gouda|25|2|cheese croquettes
+gouda 250 g, beurre 50 g, farine 100 g, lait 300 ml, oeuf 2 piece, chapelure 100 g, moutarde 1 cc, huile-neutre 500 ml
+Fais l’appareil > fondre:Fais fondre / fouetter:Fouette > poele 9 Appareil > Fais fondre {beurre}, ajoute la moitié de {farine}, puis {lait} en fouettant. Quand c’est très épais, ajoute {gouda} râpé, {moutarde} et ~. Étale et laisse 2 h au frigo.
+Pane et frire > tremper:Farine, œuf, chapelure / cocotte:Fais frire > poele 10 Friture > Forme des bâtonnets. Passe dans le reste de la farine, {oeuf} battus et {chapelure}. Frire dans {huile-neutre} à 175 °C, remplie au tiers au plus. Ne quitte jamais l’huile chaude.
+@Sablés à la mimolette|entree|6|mimolette|15|1|cheese crackers shortbread
+mimolette 120 g, farine 150 g, beurre 100 g, graines-de-pavot 1 cs
+%FOUR 180
+Fais la pâte > melanger:Du bout des doigts / frigo:Au frais > repos 30 Au frais > Mélange {farine}, {beurre} froid, {mimolette} râpée et ~. Forme un boudin, roule dans {graines-de-pavot} et laisse au frigo.
+Enfourne > couper:En rondelles / enfourner:Enfourne > four 13 Sablés @180 > Coupe en rondelles et enfourne jusqu’à ce que les bords dorent.
+@Manchego, pâte de fruits et amandes|entree|4|manchego|5|1|manchego quince paste
+manchego 200 g, confiture 80 g, amandes 40 g, pain 4 piece, huile-olive 1 cs
+Dresse > couper:En triangles / servir:Dresse > melanger > Coupe {manchego} en triangles fins. Ajoute une touche de {confiture} de coing ou de figue, {amandes} grillées et {pain} arrosé de {huile-olive}.
+@Salade basque à l’ossau-iraty|entree|4|ossau-iraty|10|1|basque cheese salad
+ossau-iraty 150 g, salade-verte 200 g, jambon-cru 4 piece, confiture 2 cs, noix 30 g, huile-olive 3 cs, vinaigre-de-vin 1 cs
+Mélange > couper:En copeaux / verser:Assaisonne > melanger > Fouette {confiture} de cerises, {vinaigre-de-vin}, {huile-olive} et ~. Mélange avec {salade-verte}, puis ajoute {jambon-cru}, {ossau-iraty} en copeaux et {noix}.
+@Provolone grillé à l’origan|entree|4|provolone|5|1|provoleta grilled cheese
+provolone 300 g, origan 1 cc, piment-d-espelette 1 pincee, huile-olive 1 cs, pain 4 piece
+Grille > poele:Fais dorer / servir:Sers > poele 5 Provolone > Coupe {provolone} en tranches épaisses. Dore dans une poêle très chaude avec {huile-olive}, 2 min de chaque côté. Ajoute {origan} et {piment-d-espelette}, et sers tout de suite sur {pain}.
+@Pâtes à la scamorza fumée et aux courgettes|plat|4|pates scamorza courgette|10|1|pasta zucchini smoked cheese
+scamorza 200 g, courgette 2 piece, ail 1 piece, basilic 2 cs, huile-olive 3 cs, parmesan 30 g
+%PATES rigatoni
+Cuis > couper:Coupe / poele:Fais dorer > poele 10 Courgettes > Coupe {courgette} en dés et fais dorer dans {huile-olive} avec {ail}.
+Mélange > fondre:Fais fondre / servir:Sers > poele 2 Fromage > Ajoute les pâtes, un peu d’eau de cuisson et {scamorza} en dés. Remue jusqu’à ce qu’elle file, puis ajoute {parmesan}, {basilic} et ~.
+@Bowl salé au cottage cheese|entree|2|cottage-cheese|10|1|cottage cheese savory bowl
+cottage-cheese 300 g, concombre 150 g, tomates-cerises 150 g, graines-de-tournesol 1 cs, zaatar 1 cc, huile-olive 1 cs
+Dresse > couper:Coupe / parsemer:Graines > melanger > Coupe {concombre} et {tomates-cerises}. Pose sur {cottage-cheese} avec {graines-de-tournesol}, {zaatar}, {huile-olive} et ~.
+@Cannellonis ricotta et épinards|plat|4|cannellonis ricotta epinards|25|1|cannelloni ricotta spinach
+cannellonis 12 piece, ricotta 400 g, epinards 500 g, coulis-de-tomates 600 ml, parmesan 60 g, muscade 1 pincee, ail 1 piece, huile-olive 1 cs
+Fais tomber les épinards > poele:Fais tomber > poele 6 Épinards > Fais tomber {epinards} dans {huile-olive} avec {ail}, puis presse bien pour enlever l’eau.
+%FOUR 190
+Garnis et enfourne > verserplat:Garnis / enfourner:Enfourne > four 35 Cannellonis @190 > Mélange les épinards hachés, {ricotta}, {muscade} et ~. Remplis {cannellonis}, couvre complètement de {coulis-de-tomates}, puis de {parmesan}, et enfourne.
+@Pâtes à la feta rôtie et aux tomates|plat|4|pates feta tomate|5|1|baked feta pasta
+feta 200 g, tomates-cerises 600 g, ail 3 piece, huile-olive 5 cs, origan 1 cc, basilic 2 cs
+%FOUR 200
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 30 Feta @200 > Pose {feta} au milieu d’un plat, entoure de {tomates-cerises} et {ail}. Arrose de {huile-olive}, ajoute {origan} et ~.
+%PATES penne
+Mélange > ecraser:Écrase / servir:Sers > melanger > Écrase la feta et les tomates à la fourchette, mélange avec les pâtes et {basilic}.
+@Spanakopita, feuilleté aux épinards et à la feta|plat|6|epinards feta pate-filo|25|1|spanakopita
+epinards 800 g, feta 250 g, pate-filo 10 piece, oeuf 2 piece, oignons-nouveaux 4 piece, aneth 2 cs, beurre 60 g
+Cuis les épinards > poele:Fais tomber > poele 8 Épinards > Fais tomber {epinards} avec {oignons-nouveaux} émincés, puis presse bien. Mélange avec {feta} émiettée, {oeuf}, {aneth} et ~.
+%FOUR 180
+Monte et enfourne > etaler:Beurre les feuilles / enfourner:Enfourne > four 38 Spanakopita @180 > Superpose la moitié de {pate-filo} badigeonnée de {beurre} fondu dans un plat. Ajoute la farce, couvre du reste, entaille et enfourne.
+@Croissants au jambon et au fromage|plat|4|croissants jambon-blanc|10|1|ham cheese croissant
+croissants 4 piece, jambon-blanc 4 piece, fromage-rape 100 g, bechamel 150 g, moutarde 1 cc
+%FOUR 190
+Garnis et enfourne > etaler:Garnis / enfourner:Enfourne > four 12 Croissants @190 > Ouvre {croissants}, tartine de {moutarde} et de {bechamel}. Ajoute {jambon-blanc}, {fromage-rape} et ~, et enfourne.
