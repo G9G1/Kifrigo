@@ -1,7 +1,7 @@
 import { useMemo, useRef, useState, type ReactNode } from 'react'
 import { motion, useScroll, useTransform } from 'motion/react'
 import { ALLERGENES, CUISSONS, EQUIPEMENTS, INGREDIENTS, PLATS, allergenesDe, court, platParId, sansViande, bellePhoto } from '../lib/donnees'
-import { disponibles, ecarter, ecartes, modifier, reprendrePlat, useEtat } from '../lib/etat'
+import { cuisine, disponibles, ecarter, ecartes, modifier, noter, reprendrePlat, useEtat } from '../lib/etat'
 import { autorisee, manquants, proposables } from '../lib/filtres'
 import { surTikTok, videoDe } from '../lib/videos'
 import { pour } from '../lib/portions'
@@ -15,7 +15,7 @@ import { aller, mouvementActif, retour } from '../ui/route'
 
 export const nomEquip = (id: string) => EQUIPEMENTS.find(x => x.id === id)!.nom.toLowerCase()
 const Etiquette = ({ a }: { a: boolean }) => <span className={`flex shrink-0 items-center gap-1 whitespace-nowrap text-sm font-semibold ${a ? 'text-basilic' : 'text-alerte'}`}>{a && <Icone nom="coche" t={16} />}{a ? 'j’ai' : 'il manque'}</span>
-const titreTaille = (n: number) => n < 18 ? 'text-[clamp(46px,12.5vw,104px)]' : n < 30 ? 'text-[clamp(38px,10vw,88px)]' : 'text-[clamp(32px,8.4vw,72px)]'
+const titreTaille = (n: number) => n < 18 ? 'text-[clamp(46px,12vw,84px)]' : n < 30 ? 'text-[clamp(38px,9.6vw,68px)]' : 'text-[clamp(32px,8.2vw,56px)]'
 
 export function Fiche({ r }: { r: Recette }) {
   const e = useEtat(), p = platParId(r.id)!, c = calculer(r, e.personnes), m = manquants(r, disponibles(e)), all = allergenesDe(r)
@@ -24,7 +24,7 @@ export function Fiche({ r }: { r: Recette }) {
   const temps = [['Préparation', r.temps.preparation], ['Cuisson', r.temps.cuisson], ['Repos', r.temps.repos]].filter(t => t[1]) as [string, number][]
   return <article>
     <Entete p={p}><dl className="flex flex-wrap gap-x-9 gap-y-3">{temps.map(([n, t]) => <div key={n}><dt className="text-sm opacity-85">{n}</dt><dd className="chiffre text-2xl">{duree(t)}</dd></div>)}<div><dt className="text-sm opacity-85">Difficulté</dt><dd className="chiffre text-2xl">{['Facile', 'Moyen', 'Exigeant'][r.difficulte - 1]}</dd></div></dl></Entete>
-    <div className="mx-auto max-w-[1300px] px-[var(--marge)]">
+    <div className="mx-auto max-w-[1600px] px-[var(--marge)]">
       {!autorisee(p, e) && <p className="mt-6 rounded-[20px] bg-alerte-clair p-4 font-semibold text-alerte">Attention : cette recette ne respecte pas tes réglages (allergie, aliment exclu ou équipement).</p>}
       <div className="grid gap-12 pt-8 min-[900px]:grid-cols-[1fr_1.15fr] min-[900px]:gap-20 min-[900px]:pt-14">
         <section>
@@ -46,8 +46,9 @@ export function Fiche({ r }: { r: Recette }) {
           {r.conseil && <p className="mt-3 rounded-[20px] bg-surface p-5"><strong>Bon à savoir.</strong> {r.conseil}</p>}
         </section>
       </div>
+      <CarnetPlat id={p.id} />
       <MemeEsprit p={p} />
-      <footer className="mt-14 text-sm leading-relaxed text-doux">{r.photo && <p>{r.photo.aliment ? 'Photo de l’aliment, pas du plat fini' : r.photo.de ? `Photo de la version simple (${r.photo.de})` : r.sources ? 'Photo' : 'Photo d’illustration'} : <a className="underline" target="_blank" rel="noreferrer" href={r.photo.page}>{r.photo.auteur}</a>, {r.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={r.photo.licenceUrl}>{r.photo.licence}</a>, recadrée.</p>}{r.sources ? <p className="mt-1">Proportions comparées avec : {r.sources.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}.</p> : <p className="mt-1">Recette composée par Kifrigo avec des proportions de cuisine courantes. Goûte et ajuste.</p>}</footer>
+      <footer className="mt-14 text-sm leading-relaxed text-doux">{r.photo && <p>{r.photo.semblable ? 'Photo d’un plat du même genre' : r.sources ? 'Photo' : 'Photo d’illustration'} : <a className="underline" target="_blank" rel="noreferrer" href={r.photo.page}>{r.photo.auteur}</a>, {r.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={r.photo.licenceUrl}>{r.photo.licence}</a>, recadrée.</p>}{r.sources ? <p className="mt-1">Proportions comparées avec : {r.sources.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}.</p> : <p className="mt-1">Recette composée par Kifrigo avec des proportions de cuisine courantes. Goûte et ajuste.</p>}</footer>
     </div>
     <div className="pointer-events-none fixed inset-x-0 bottom-[calc(var(--nav)+8px)] z-20 flex justify-center px-5 min-[1200px]:bottom-3 min-[1200px]:justify-end"><Bouton onClick={() => aller(`/cuisiner/${r.id}`)} className="pointer-events-auto !min-h-15 w-full max-w-md text-lg min-[1200px]:max-w-[300px] shadow-[0_12px_30px_-10px_rgb(30_0_0/.6)]">Cuisiner pour {e.personnes}</Bouton></div>
     <Feuille titre={tech?.nom ?? ''} ouvert={!!tech} fermer={() => setTech(undefined)}>{tech && <Explication t={tech} titre={false} />}</Feuille>
@@ -61,18 +62,19 @@ function Haut({ p }: { p: Plat }) {
 }
 /** Le haut de toutes les fiches : la photo du plat, son nom et sa vidéo, toujours au même endroit. */
 function Entete({ p, children }: { p: Plat; children: ReactNode }) {
-  const { scrollY } = useScroll(), bouge = mouvementActif(), y = useTransform(scrollY, [0, 700], [0, bouge ? 190 : 0])
+  const { scrollY } = useScroll(), bouge = mouvementActif(), y = useTransform(scrollY, [0, 700], [0, bouge && innerWidth < 900 ? 150 : 0])
   const v = videoDe(p), [ouvert, setOuvert] = useState(false), c = p.teinte
-  const bouton = 'inline-flex min-h-14 items-center gap-3 rounded-full bg-white pl-2 pr-6 text-lg font-bold text-[#1d1420] transition-transform active:scale-95 min-[900px]:hidden'
+  const bouton = 'inline-flex min-h-14 items-center gap-3 rounded-full bg-white pl-2 pr-6 text-lg font-bold text-[#12211b] transition-transform active:scale-95 min-[900px]:hidden'
   const rond = <span className="grid size-10 place-items-center rounded-full bg-tomate pl-0.5 text-white"><Icone nom="lecture" t={20} plein /></span>
-  return <header className="relative flex min-h-[74svh] flex-col justify-end overflow-hidden text-white [--haut:clamp(580px,84svh,820px)] min-[900px]:min-h-[var(--haut)]" style={{ background: c }}>
-    <motion.div style={{ y }} className="absolute inset-0"><Visuel p={p} taille={innerWidth > 700 ? 'immense' : 'grande'} charge="eager" className="h-full w-full" style={{ viewTransitionName: 'visuel' }} /></motion.div>
-    <div className="pointer-events-none absolute inset-0" style={{ background: `linear-gradient(to top, ${c} 12%, color-mix(in srgb, ${c} 72%, transparent) 38%, transparent 68%), linear-gradient(to bottom, rgb(0 0 0 / .4), transparent 24%)` }} />
+  return <header className="relative overflow-hidden text-white [--h:clamp(340px,50svh,560px)] min-[1250px]:[--h:clamp(400px,62svh,620px)]" style={{ background: c }}>
     <Haut p={p} />
-    <div className="relative mx-auto flex w-full max-w-[1300px] items-end justify-between gap-14 px-[var(--marge)] pb-7 pt-[88px]">
-      <div className="min-w-0"><h1 className={`max-w-[15ch] !leading-[.95] ${titreTaille(p.nom.length)}`}>{p.nom}</h1><div className="mt-5">{children}</div>
-        <div className="mt-5">{v ? <button className={bouton} onClick={() => setOuvert(true)}>{rond}Voir la vidéo</button> : <a className={bouton} target="_blank" rel="noreferrer" href={surTikTok(p.nom)}>{rond}Voir des vidéos sur TikTok</a>}</div></div>
-      <div className="hidden shrink-0 min-[900px]:block"><Lecteur p={p} v={v} /></div>
+    <div className="mx-auto max-w-[1600px] gap-x-6 gap-y-7 pb-8 min-[900px]:grid min-[900px]:grid-cols-[minmax(0,1fr)_auto] min-[900px]:px-[var(--marge)] min-[900px]:pb-12 min-[900px]:pt-[96px] min-[1250px]:grid-cols-[minmax(320px,.8fr)_minmax(0,1.2fr)_auto] min-[1250px]:items-start">
+      <div className="relative h-[54svh] min-h-[300px] overflow-hidden min-[900px]:h-[var(--h)] min-[900px]:rounded-[28px] min-[1250px]:order-2">
+        <motion.div style={{ y }} className="absolute inset-0"><Visuel p={p} taille={innerWidth > 700 ? 'immense' : 'grande'} charge="eager" className="h-full w-full" style={{ viewTransitionName: 'visuel' }} /></motion.div>
+        <div className="pointer-events-none absolute inset-0 min-[900px]:hidden" style={{ background: `linear-gradient(to top, ${c}, transparent 42%), linear-gradient(to bottom, rgb(0 0 0 / .4), transparent 26%)` }} /></div>
+      <div className="hidden min-[900px]:block min-[1250px]:order-3"><Lecteur p={p} v={v} /></div>
+      <div className="relative -mt-9 px-[var(--marge)] min-[900px]:col-span-2 min-[900px]:mt-0 min-[900px]:px-0 min-[1250px]:order-1 min-[1250px]:col-span-1 min-[1250px]:self-end min-[1250px]:pb-2"><h1 className={`max-w-[15ch] !leading-[.95] min-[900px]:max-w-[20ch] ${titreTaille(p.nom.length)}`}>{p.nom}</h1><div className="mt-5">{children}</div>
+        <div className="mt-5 min-[900px]:hidden">{v ? <button className={bouton} onClick={() => setOuvert(true)}>{rond}Voir la vidéo</button> : <a className={bouton} target="_blank" rel="noreferrer" href={surTikTok(p.nom)}>{rond}Voir des vidéos sur TikTok</a>}</div></div>
     </div>
     {v && <Feuille titre="La vidéo" ouvert={ouvert} fermer={() => setOuvert(false)}><Lecteur p={p} v={v} direct /></Feuille>}
   </header>
@@ -81,8 +83,8 @@ function Entete({ p, children }: { p: Plat; children: ReactNode }) {
 let accord = false
 function Lecteur({ p, v, direct }: { p: Plat; v: ReturnType<typeof videoDe>; direct?: boolean }) {
   const large = useMemo(() => matchMedia('(min-width: 900px)').matches, []), [lit, setLit] = useState(!!v && (direct || (accord && large)))
-  const cadre = `relative aspect-[9/16] overflow-hidden rounded-[26px] bg-black ${direct ? 'mx-auto h-[min(66svh,600px)]' : 'h-[calc(var(--haut)-170px)] shadow-[0_18px_50px_-14px_rgb(0_0_0/.6)]'}`
-  const affiche = (texte: string) => <><Visuel p={p} className="h-full w-full brightness-[.62]" /><span className="absolute inset-0 grid place-content-center justify-items-center gap-4 p-5 text-center text-lg font-bold leading-snug text-white"><motion.span animate={mouvementActif() ? { scale: [1, 1.12, 1] } : {}} transition={{ repeat: Infinity, duration: 1.8 }} className="grid size-20 place-items-center rounded-full bg-white pl-1 text-[#1d1420]"><Icone nom="lecture" t={36} plein /></motion.span>{texte}</span></>
+  const cadre = `relative aspect-[9/16] overflow-hidden rounded-[28px] bg-black ${direct ? 'mx-auto h-[min(66svh,600px)]' : 'h-[calc(var(--h)-52px)]'}`
+  const affiche = (texte: string) => <><Visuel p={p} className="h-full w-full brightness-[.62]" /><span className="absolute inset-0 grid place-content-center justify-items-center gap-4 p-5 text-center text-lg font-bold leading-snug text-white"><motion.span animate={mouvementActif() ? { scale: [1, 1.12, 1] } : {}} transition={{ repeat: Infinity, duration: 1.8 }} className="grid size-20 place-items-center rounded-full bg-white pl-1 text-[#12211b]"><Icone nom="lecture" t={36} plein /></motion.span>{texte}</span></>
   const note = `mt-3 text-center text-sm ${direct ? 'text-doux' : 'mx-auto w-0 min-w-full text-white/90'}`
   if (!v) return <div><a className={`${cadre} block`} target="_blank" rel="noreferrer" href={surTikTok(p.nom)}>{affiche('Voir des vidéos sur TikTok')}</a><p className={note}>S’ouvre dans TikTok.</p></div>
   return <div>
@@ -96,12 +98,13 @@ export function PageVideo({ p }: { p: Plat }) {
   const libre = p.type === 'plat' ? 'selon ton goût' : 'selon la vidéo'
   return <article>
     <Entete p={p}><p className="text-lg">La recette de <a className="font-bold underline" target="_blank" rel="noreferrer" href={`https://www.tiktok.com/@${p.tiktok!.auteur}/video/${p.id}`}>@{p.tiktok!.auteur}</a></p></Entete>
-    <div className="mx-auto max-w-[1300px] px-[var(--marge)]">
+    <div className="mx-auto max-w-[1600px] px-[var(--marge)]">
       {!autorisee(p, e) && <p className="mt-6 rounded-[20px] bg-alerte-clair p-4 font-semibold text-alerte">Attention : cette recette ne respecte pas tes réglages (allergie, aliment exclu ou équipement).</p>}
       <section className="pt-9"><h2 className="text-[34px] min-[900px]:text-5xl">Il te faut</h2>{c.ingredients.length > 0 && <div className="mt-4"><Compteur n={e.personnes} changer={n => modifier(() => ({ personnes: n }))} unite="personne" /></div>}
         {c.notes.map(n => <p key={n} className="mt-3 max-w-prose text-doux">{n}</p>)}<div className="mt-5"><Actions p={p} /></div>
         <ul className="mt-4 grid gap-x-12 min-[700px]:grid-cols-2">{[...c.ingredients, ...c.libres.map(id => ({ id, q: 0, u: 'g' as const }))].map(i => <li key={i.id} className="flex min-h-14 items-center gap-3 border-b border-trait py-2"><span aria-hidden="true" className="w-9 text-center text-[28px] leading-none">{INGREDIENTS[i.id].emoji}</span>{i.q ? <span className="flex-1 text-[17px]"><strong data-q={i.id}><Roule sens={sens}>{quantite(i.q, i.u)}</Roule></strong>{reste(i)}</span> : <span className="flex-1 text-[17px]"><span className="inline-block first-letter:uppercase">{court(i.id)}</span> <span className="text-sm text-doux">{libre}</span></span>}<Etiquette a={!m.includes(i.id)} /></li>)}</ul>
         <p className="mt-6 max-w-prose rounded-[20px] bg-surface p-5"><strong>Allergènes repérés :</strong> {all.length ? all.map(a => ALLERGENES[a].toLowerCase()).join(', ') : 'aucun'}. Cette liste vient de la description de la vidéo et peut être incomplète. En cas d’allergie, vérifie chaque ingrédient avant de cuisiner.</p></section>
+      <CarnetPlat id={p.id} />
       <MemeEsprit p={p} />
       <footer className="mt-14 text-sm leading-relaxed text-doux">Photo d’illustration : <a className="underline" target="_blank" rel="noreferrer" href={p.photo!.page}>{p.photo!.auteur}</a>, {p.photo!.source}, <a className="underline" target="_blank" rel="noreferrer" href={p.photo!.licenceUrl}>{p.photo!.licence}</a>, recadrée. Le résultat exact est celui de la vidéo.</footer>
     </div>
@@ -110,4 +113,12 @@ export function PageVideo({ p }: { p: Plat }) {
 function MemeEsprit({ p }: { p: Plat }) {
   const e = useEtat(), l = proposables(PLATS, e, ecartes(e)).filter(x => bellePhoto(x) && x.id !== p.id && x.type === p.type).map(x => ({ x, n: x.principal.filter(i => p.principal.includes(i)).length })).filter(x => x.n).sort((a, b) => b.n - a.n || Number(!!b.x.recette) - Number(!!a.x.recette)).slice(0, 4)
   return l.length ? <section className="mt-16"><h2 className="mb-5 text-[30px] min-[900px]:text-5xl">Dans le même esprit</h2><div className="grid grid-cols-2 gap-x-3.5 gap-y-7 min-[800px]:grid-cols-4 min-[900px]:gap-x-6">{l.map(({ x }) => <Carte key={x.id} p={x} />)}</div></section> : null
+}
+/** Notre avis à nous : étoiles, note libre et nombre de fois cuisiné. */
+function CarnetPlat({ id }: { id: string }) {
+  const c = useEtat().carnet[id] ?? {}, avis = useAvis()
+  return <section className="mt-16 rounded-[30px] bg-surface p-6 min-[900px]:p-9"><div className="flex flex-wrap items-center justify-between gap-4"><div><h2 className="text-[30px] min-[900px]:text-5xl">Votre carnet</h2><p className="mt-1.5 text-doux">{c.fois ? `Cuisiné ${c.fois} fois, la dernière le ${new Date(c.dernier + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}.` : 'Pas encore cuisiné.'}</p></div>
+      <Bouton genre="contour" className="!bg-fond" onClick={() => { cuisine(id); avis('Noté dans votre carnet', () => noter(id, { fois: c.fois, dernier: c.dernier })) }}><Icone nom="coche" t={20} />On l’a cuisiné</Bouton></div>
+    <div role="group" aria-label="Votre note" className="-ml-2 mt-4 flex">{[1, 2, 3, 4, 5].map(k => <motion.button key={k} whileTap={{ scale: .7 }} aria-label={`${k} étoile${k > 1 ? 's' : ''}`} aria-pressed={c.note === k} onClick={() => noter(id, { note: c.note === k ? undefined : k })} className={`grid size-13 place-items-center ${k <= (c.note ?? 0) ? 'text-tomate' : 'text-doux'}`}><Icone nom="etoile" t={34} plein={k <= (c.note ?? 0)} /></motion.button>)}</div>
+    <textarea defaultValue={c.texte} onBlur={x => { const texte = x.target.value.trim() || undefined; if (texte !== c.texte) noter(id, { texte }) }} rows={2} aria-label="Votre note sur ce plat" placeholder="Moins de sel la prochaine fois, 5 min de plus au four…" className="mt-3 w-full rounded-[20px] bg-fond p-4 text-base outline-none placeholder:text-doux focus-visible:outline-3 focus-visible:outline-tomate" /></section>
 }

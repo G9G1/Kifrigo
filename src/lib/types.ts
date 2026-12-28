@@ -20,8 +20,9 @@ export interface Recette {
   securite?: string; conseil?: string
 }
 export interface PhotoCreditee { petite: string; grande: string; immense: string; auteur: string; licence: string; licenceUrl: string; page: string; source: string;
-  /** Photo du plat de base (« Gratin de butternut » pour sa variante aux lardons). */ de?: string
-  /** Photo de l'aliment, faute de photo libre du plat. */ aliment?: boolean }
+  /** La photo montre un plat du même genre, pas exactement celui-ci. */ semblable?: boolean
+  /** Une des plus belles : peut passer en grand à l'accueil. */ vedette?: 1
+  /** L'original dépasse 1920 px. */ xl?: 1 }
 /** Recette d'un créateur : la vidéo donne les quantités et les gestes. */
 export interface Video { id: string; nom: string; type: TypeRecette; auteur: string; principal: string[]; ingredients: string[] }
 /** Ce que l'app propose, recette écrite ou vidéo. */

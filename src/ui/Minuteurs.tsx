@@ -12,7 +12,7 @@ export function BarreMinuteurs({ decalage, sauf }: { decalage: string; sauf?: st
   const montres = ouvert || liste.some(m => m.sonne) ? tri : tri.slice(0, 1)
   return (
     <section aria-label="Minuteurs" className="fixed inset-x-0 z-40 mx-auto max-w-xl px-3 min-[900px]:left-auto min-[900px]:right-6 min-[900px]:mx-0 min-[900px]:w-[400px]" style={{ bottom: `calc(${decalage} + 10px)` }}>
-      <div className="overflow-hidden rounded-2xl bg-[#1d1420] text-white shadow-[0_10px_30px_-8px_rgb(20_20_50/.6)] dark:ring-1 dark:ring-white/20">
+      <div className="overflow-hidden rounded-2xl bg-[#12211b] text-white shadow-[0_10px_30px_-8px_rgb(20_20_50/.6)] dark:ring-1 dark:ring-white/20">
         <AnimatePresence initial={false}>
           {montres.map(m => (
             <motion.div key={m.id} initial={{ height: 0 }} animate={{ height: 'auto' }} exit={{ height: 0 }} className={`overflow-hidden ${m.sonne ? 'sonne' : ''}`}>

@@ -1,9 +1,9 @@
 import { useState, type ReactNode } from 'react'
 import { ALLERGENES, EQUIPEMENTS, FAMILLES, INGREDIENTS, PLATS, platParId } from '../lib/donnees'
-import { bascule, ecartes, modifier, reprendrePlat, useEtat, type Etat } from '../lib/etat'
+import { bascule, ecartes, modifier, reprendrePlat, restaurer, sauvegarde, useEtat, type Etat } from '../lib/etat'
 import { nomIngredient, proposables } from '../lib/filtres'
 import { normaliser } from '../lib/liste-libre'
-import { Bouton, Chercher, Compteur, Puce } from '../ui/Commun'
+import { Bouton, Chercher, Compteur, Puce, useAvis } from '../ui/Commun'
 
 function Equip() { const e = useEtat(); return <div className="flex flex-wrap gap-2">{EQUIPEMENTS.map(x => <Puce key={x.id} actif={e.equipement.includes(x.id)} onClick={() => modifier(s => ({ equipement: bascule(s.equipement, x.id) }))}><span aria-hidden="true">{x.emoji}</span>{x.nom}</Puce>)}</div> }
 function Allergies() { const e = useEtat(); return <><div className="flex flex-wrap gap-2">{Object.entries(ALLERGENES).map(([k, n]) => <Puce danger key={k} actif={e.allergies.includes(k)} onClick={() => modifier(s => ({ allergies: bascule(s.allergies, k) }))}>{n}</Puce>)}</div><p className="mt-3 text-sm text-doux">Une recette qui contient un allergène coché n’apparaît nulle part. La composition varie selon les marques : vérifie toujours les étiquettes, surtout pour les traces.</p></> }
@@ -16,7 +16,7 @@ function Jamais() {
 const Bloc = ({ titre, aide, children }: { titre: string; aide?: string; children: ReactNode }) => <section><h2 className="text-[28px]">{titre}</h2>{aide && <p className="mt-1 text-doux">{aide}</p>}<div className="mt-3">{children}</div></section>
 
 export function Reglages() {
-  const e = useEtat(), n = proposables(PLATS, e).length
+  const e = useEtat(), avis = useAvis(), n = proposables(PLATS, e).length
   return <div className="mx-auto max-w-3xl px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
     <h1 className="text-[clamp(44px,12vw,96px)]">Réglages</h1>
     <p className="mt-2 font-semibold" aria-live="polite">{n} recette{n > 1 ? 's' : ''} sur {PLATS.length} {n > 1 ? 'conviennent' : 'convient'} à ces réglages.</p>
@@ -29,7 +29,9 @@ export function Reglages() {
       <Bloc titre="Animations" aide="Coupe les images qui bougent et le défilement automatique."><div className="flex gap-2"><Puce actif={e.mouvement} onClick={() => modifier(() => ({ mouvement: true }))}>Avec</Puce><Puce actif={!e.mouvement} onClick={() => modifier(() => ({ mouvement: false }))}>Sans</Puce></div></Bloc>
       {ecartes(e).length > 0 && <Bloc titre="Écartés aujourd’hui" aide="Ils reviendront demain. Touche un plat pour le revoir tout de suite."><div className="flex flex-wrap gap-2">{ecartes(e).map(id => { const p = platParId(id); return p && <Puce key={id} actif={false} onClick={() => reprendrePlat(id)}>{p.nom}</Puce> })}</div></Bloc>}
       <Bloc titre="Installer sur le téléphone"><p className="text-doux"><strong className="text-encre">iPhone ou iPad :</strong> dans Safari, touche Partager, puis « Sur l’écran d’accueil ».</p><p className="mt-2 text-doux"><strong className="text-encre">Android ou PC :</strong> dans Chrome, ouvre le menu, puis « Installer l’application ».</p></Bloc>
-      <p className="text-sm text-doux">Tout est enregistré sur cet appareil uniquement.</p>
+      <Bloc titre="Sauvegarde" aide="Tout est enregistré sur cet appareil uniquement. Garde une copie, ou passe tes favoris et tes réglages sur un autre téléphone."><div className="flex flex-wrap gap-2.5">
+        <Bouton genre="contour" onClick={() => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([sauvegarde()], { type: 'application/json' })); a.download = 'kifrigo-sauvegarde.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000) }}>Télécharger ma sauvegarde</Bouton>
+        <label className="inline-flex min-h-13 cursor-pointer items-center rounded-full bg-surface px-6 font-semibold focus-within:outline-3 focus-within:outline-tomate">Reprendre une sauvegarde<input type="file" accept="application/json,.json" className="sr-only" onChange={async x => { const f = x.target.files?.[0]; x.target.value = ''; if (f) avis(restaurer(await f.text()) ? 'Sauvegarde reprise' : 'Ce fichier ne vient pas de Kifrigo') }} /></label></div></Bloc>
     </div>
   </div>
 }
@@ -42,7 +44,7 @@ export function Bienvenue({ finir }: { finir: () => void }) {
     { t: 'Vous êtes combien à table ?', a: 'Les quantités seront prêtes pour ce nombre. Tu pourras le changer à chaque recette.', c: <Compteur n={e.personnes} changer={p => modifier(() => ({ personnes: p }))} unite="personne" /> },
   ]
   const s = ecrans[k]
-  return <main className="flex min-h-dvh flex-col bg-jaune text-[#1d1420]"><div className="mx-auto w-full max-w-2xl px-5 pb-6 pt-[calc(24px+env(safe-area-inset-top))]"><img src="./logo.svg" alt="" className="size-14 rounded-2xl" /><h1 className="mt-5 text-[clamp(36px,9.5vw,60px)]">{s.t}</h1><p className="mt-2 text-lg">{s.a}</p></div>
+  return <main className="flex min-h-dvh flex-col bg-heros text-white"><div className="mx-auto w-full max-w-2xl px-5 pb-6 pt-[calc(24px+env(safe-area-inset-top))]"><img src="./logo.svg" alt="" className="size-14 rounded-2xl" /><h1 className="mt-5 text-[clamp(36px,9.5vw,60px)]">{s.t}</h1><p className="mt-2 text-lg">{s.a}</p></div>
     <div className="flex flex-1 flex-col rounded-t-[30px] bg-fond text-encre"><div className="mx-auto w-full max-w-2xl flex-1 px-5 py-6">{s.c}</div>
       <div className="sticky bottom-0 mx-auto flex w-full max-w-2xl items-center gap-3 bg-fond px-5 pb-[calc(20px+env(safe-area-inset-bottom))] pt-3">{k > 0 && <Bouton genre="contour" onClick={() => setK(k - 1)}>Retour</Bouton>}<Bouton className="flex-1" onClick={() => k < ecrans.length - 1 ? setK(k + 1) : finir()}>{k < ecrans.length - 1 ? 'Continuer' : 'Voir les recettes'}</Bouton></div></div></main>
 }

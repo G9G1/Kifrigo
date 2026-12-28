@@ -12,7 +12,7 @@ export default defineConfig({
       name: 'Kifrigo', short_name: 'Kifrigo', lang: 'fr', dir: 'ltr',
       description: 'Des plats autour de ce que vous aimez, avec ce que vous avez.',
       start_url: './', scope: './', display: 'standalone',
-      background_color: '#ffc61a', theme_color: '#ffc61a', categories: ['food', 'lifestyle'],
+      background_color: '#0e4b3a', theme_color: '#0e4b3a', categories: ['food', 'lifestyle'],
       icons: [
         { src: 'logo-192.png', sizes: '192x192', type: 'image/png' },
         { src: 'logo-512.png', sizes: '512x512', type: 'image/png' },

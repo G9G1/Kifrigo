@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react'
-import { INGREDIENTS, PLATS, TYPES, lienPlat, tempsTotal, bellePhoto } from '../lib/donnees'
+import { INGREDIENTS, PLATS, TYPES, lienPlat, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
 import { bascule, datesParBase, disponibles, ecarter, ecartes, modifier, reprendrePlat, useEtat } from '../lib/etat'
 import { manquants, melanger, perime, proposables } from '../lib/filtres'
+import { nettoyer } from '../lib/semaine'
 import { duree } from '../lib/quantites'
 import type { Plat, TypeRecette } from '../lib/types'
 import { Bouton, Carte, Feuille, PastilleVideo, Visuel, noms, useAvis } from '../ui/Commun'
@@ -36,15 +37,18 @@ export function Accueil() {
   const faisables = mq.filter(x => !x.m.length).sort(jolis).slice(0, 16)
   const presque = mq.filter(x => x.m.length > 0 && x.m.length <= 2).sort((a, b) => a.m.length - b.m.length || jolis(a, b)).slice(0, 16)
   const de = (t: TypeRecette, n = 14) => alterner(beaux.filter(p => p.type === t)).slice(0, n)
+  const soirs = Object.keys(nettoyer(e.semaine)).length
+  const surprise = () => { const l = beaux.filter(p => p.type === memoire.type && p.recette); if (l.length) aller(lienPlat(l[Math.floor(Math.random() * l.length)])) }
   const aimes = ok.filter(p => e.aimes.includes(p.id))
   return <>
     <Vedette ok={beaux} />
     <div className="space-y-14 pt-10 min-[900px]:space-y-20 min-[900px]:pt-16">
       <section className="px-[var(--marge)]">
-        <button onClick={() => aller('/cuisine')} className="flex w-full items-center gap-4 rounded-[28px] bg-jaune p-5 text-left text-[#1d1420] transition-transform active:scale-[.98] min-[900px]:p-8">
+        <button onClick={() => aller('/cuisine')} className="flex w-full items-center gap-4 rounded-[28px] bg-heros p-5 text-left text-white transition-transform active:scale-[.98] min-[900px]:p-8">
           <span className="min-w-0 flex-1"><span className="block font-titre text-[28px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-5xl">{stocke ? 'Il reste quoi chez vous ?' : 'Dis-moi ce que tu as'}</span><span className="mt-2 block">{stocke ? `${Object.keys(e.stock).length} aliments notés. Touche pour les mettre à jour.` : 'Touche tes aliments, je te montre ce que vous pouvez cuisiner tout de suite.'}</span></span>
           <span className="flex shrink-0 text-[34px] leading-none min-[900px]:text-6xl" aria-hidden="true">{(stocke ? Object.keys(e.stock).slice(0, 3).map(i => INGREDIENTS[i].emoji) : ['🥚', '🥔', '🧀']).map((x, i) => <span key={i} className="flotte -ml-2" style={{ animationDelay: `${-i * 1.4}s` }}>{x}</span>)}</span>
         </button>
+        <div className="mt-3 grid grid-cols-2 gap-3">{([['de', 'Surprends-moi', 'Un plat au hasard, pour vous', surprise], ['semaine', 'La semaine', soirs ? `${soirs} dîner${soirs > 1 ? 's' : ''} prévu${soirs > 1 ? 's' : ''}` : '7 dîners, une seule liste', () => aller('/semaine')]] as [string, string, string, () => void][]).map(([i, t, d, f]) => <button key={t} onClick={f} className="group flex flex-col items-start gap-3 rounded-[28px] bg-surface p-4 text-left transition-transform active:scale-[.97] min-[900px]:flex-row min-[900px]:items-center min-[900px]:p-6"><span className="grid size-13 place-items-center rounded-full bg-menthe text-[#12211b] transition-transform duration-300 group-hover:rotate-12"><Icone nom={i} t={26} /></span><span><span className="block font-titre text-[21px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-3xl">{t}</span><span className="mt-1.5 block text-sm text-doux">{d}</span></span></button>)}</div>
       </section>
       {vite.length > 0 && <Rangee titre="À utiliser vite">{vite.map(({ p, d }) => <Haute key={p.id} p={p} detail={`${noms(d)} : ${textePeremption(dates[d[0]])}`} />)}</Rangee>}
       {stocke && faisables.length > 0 && <Rangee titre="Vous avez tout pour" vers="/recettes/stock">{faisables.map(({ p }) => <Haute key={p.id} p={p} detail="Tout est là" bon />)}</Rangee>}
@@ -53,13 +57,13 @@ export function Accueil() {
       <Rangee titre="Des plats qui tiennent chaud">{de('plat', 18).map(p => <Haute key={p.id} p={p} />)}</Rangee>
       <Rangee titre="Une envie de sucré" sens={-1}>{de('dessert', 16).map(p => <Assiette key={p.id} p={p} />)}</Rangee>
       <Rangee titre="Pour le goûter">{de('gouter', 16).map(p => <Haute key={p.id} p={p} large />)}</Rangee>
-      <Rangee titre="Les gestes à connaître" sens={-1}>{TECHNIQUES.map(t => <button key={t.id} onClick={() => setTech(t)} className="w-[230px] shrink-0 rounded-[26px] bg-surface p-3 text-left"><span className="block h-[130px] rounded-[18px] bg-jaune p-2"><Scene scene={t.scene} e={t.aliments} /></span><span className="mt-3 block min-h-[2.2em] px-1 font-titre text-[18px] font-bold leading-[1.1] [font-stretch:84%]">{t.nom}</span></button>)}</Rangee>
+      <Rangee titre="Les gestes à connaître" sens={-1}>{TECHNIQUES.map(t => <button key={t.id} onClick={() => setTech(t)} className="w-[230px] shrink-0 rounded-[26px] bg-surface p-3 text-left"><span className="block h-[130px] rounded-[18px] bg-menthe p-2"><Scene scene={t.scene} e={t.aliments} /></span><span className="mt-3 block min-h-[2.2em] px-1 font-titre text-[18px] font-bold leading-[1.1] [font-stretch:84%]">{t.nom}</span></button>)}</Rangee>
       <section className="px-[var(--marge)] pb-6"><Bouton className="w-full min-[600px]:w-auto" onClick={() => aller('/recettes')}>Choisir un aliment principal</Bouton></section>
     </div>
     <Feuille titre={tech?.nom ?? ''} ouvert={!!tech} fermer={() => setTech(undefined)}>{tech && <Explication t={tech} titre={false} />}</Feuille>
   </>
 }
-const Haute = ({ p, detail, bon, large }: { p: Plat; detail?: string; bon?: boolean; large?: boolean }) => <div className={`shrink-0 ${large ? 'w-[260px] min-[900px]:w-[340px]' : 'w-[196px] min-[900px]:w-[250px]'}`}><Carte p={p} detail={detail} bon={bon} forme={large ? 'aspect-[4/3]' : 'aspect-[3/4]'} /></div>
+const Haute = ({ p, detail, bon, large }: { p: Plat; detail?: string; bon?: boolean; large?: boolean }) => <div className={`shrink-0 ${large ? 'w-[260px] min-[900px]:w-[340px]' : 'w-[196px] min-[900px]:w-[250px]'}`}><Carte p={p} detail={detail} bon={bon} forme={large ? 'aspect-[4/3]' : 'aspect-[5/6]'} /></div>
 function Assiette({ p }: { p: Plat }) {
   const ref = useRef<HTMLDivElement>(null)
   return <a href={'#' + lienPlat(p)} draggable={false} onClick={x => { x.preventDefault(); aller(lienPlat(p), ref.current) }} className="block w-[178px] shrink-0 text-center min-[900px]:w-[230px]">
@@ -81,7 +85,7 @@ function Vedette({ ok }: { ok: Plat[] }) {
   const e = useEtat(), avis = useAvis()
   const [type, setType] = useState<TypeRecette>(memoire.type), [i, setI] = useState(memoire.i), [sens, setSens] = useState('suite'), [arret, setArret] = useState(false), [coeur, setCoeur] = useState(0)
   const [visible, setVisible] = useState(true), [tire, setTire] = useState(false)
-  const file = useMemo(() => alterner(ok.filter(p => p.type === type)), [ok, type])
+  const file = useMemo(() => { const vues = new Set<string>(); return ok.filter(p => p.type === type && p.photo?.vedette && !vues.has(p.photo.page) && vues.add(p.photo.page)) }, [ok, type])
   const p = file[i % Math.max(1, file.length)], ref = useRef<HTMLElement>(null), img = useRef<HTMLDivElement>(null)
   const aime = !!p && e.aimes.includes(p.id), auto = e.mouvement && mouvementActif()
   const marche = auto && !arret && visible && !tire && !coeur
@@ -89,37 +93,37 @@ function Vedette({ ok }: { ok: Plat[] }) {
   useEffect(() => { const io = new IntersectionObserver(([x]) => setVisible(x.intersectionRatio > .45 && !document.hidden), { threshold: [0, .45, .5] }); io.observe(ref.current!); const h = () => setVisible(!document.hidden); document.addEventListener('visibilitychange', h); return () => { io.disconnect(); document.removeEventListener('visibilitychange', h) } }, [])
   useEffect(() => { if (!marche || file.length < 2) return; const t = setTimeout(() => va((i + 1) % file.length), PAUSE_ENTRE); return () => clearTimeout(t) }, [marche, i, file.length])
   // La photo suivante est prête avant d'apparaître.
-  useEffect(() => { const s = file[(i + 1) % Math.max(1, file.length)]; if (s) { const im = new Image(); im.crossOrigin = 'anonymous'; im.src = s.photo![innerWidth > 700 ? 'immense' : 'grande'] } }, [i, file])
+  useEffect(() => { const s = file[(i + 1) % Math.max(1, file.length)]; if (s) { const im = new Image(); im.crossOrigin = 'anonymous'; im.src = innerWidth > 1300 ? tresGrande(s.photo) : s.photo![innerWidth > 700 ? 'immense' : 'grande'] } }, [i, file])
   const non = () => { const q = p; setSens('non'); setTimeout(() => ecarter(q.id), 0); avis('D’accord, il reviendra demain', () => reprendrePlat(q.id)) }
   const oui = () => { if (aime) { modifier(s => ({ aimes: bascule(s.aimes, p.id) })); return } modifier(s => ({ aimes: [...s.aimes, p.id] })); setCoeur(c => c + 1); avis('Ajouté aux favoris'); setTimeout(() => { setCoeur(0); va((i + 1) % file.length, 'oui') }, auto ? 750 : 300) }
   const x = useMotionValue(0), opNon = useTransform(x, [-110, -30], [1, 0]), opOui = useTransform(x, [30, 110], [0, 1])
   const lache = (_: unknown, d: PanInfo) => { setTire(false); if (d.offset.x < -90 || d.velocity.x < -600) non(); else if ((d.offset.x > 90 || d.velocity.x > 600) && !aime) oui() }
   const ouvrir = () => aller(lienPlat(p), img.current)
   return (
-    <section ref={ref} aria-label="Une idée à la fois" className="relative h-[calc(100svh-52px)] max-h-[1100px] min-h-[540px] overflow-hidden text-white" style={{ background: p?.teinte ?? '#1d1420' }}>
+    <section ref={ref} aria-label="Une idée à la fois" className="relative h-[calc(100svh-52px)] max-h-[1100px] min-h-[540px] overflow-hidden text-white" style={{ background: p?.teinte ?? '#12211b' }}>
       <AnimatePresence custom={sens} initial={false}>
         {p && <motion.div key={p.id + type} custom={sens} variants={sorties} initial="entre" animate="la" exit="sort" transition={{ duration: .85, ease: [.7, 0, .15, 1] }} className={`absolute inset-0 origin-bottom overflow-hidden ${marche ? '' : 'fige'}`} style={{ background: p.teinte }}
           drag="x" dragSnapToOrigin dragElastic={.9} dragConstraints={{ left: 0, right: 0 }} dragMomentum={false} onDragStart={() => setTire(true)} onDragEnd={lache} onUpdate={v => { if (typeof v.x === 'number') x.set(v.x) }}>
-          <div ref={img} className="absolute inset-0 overflow-hidden"><div className="zoom absolute inset-0 origin-[50%_40%]"><Visuel p={p} taille={innerWidth > 700 ? 'immense' : 'grande'} charge="eager" className="h-full w-full" /></div></div>
+          <div ref={img} className="absolute inset-0 overflow-hidden"><div className="zoom absolute inset-0 origin-[50%_40%]"><Visuel p={p} taille={innerWidth > 1300 ? 'ecran' : innerWidth > 700 ? 'immense' : 'grande'} charge="eager" className="h-full w-full" /></div></div>
           <div className="pointer-events-none absolute inset-0" style={{ background: `linear-gradient(to top, ${p.teinte} 14%, color-mix(in srgb, ${p.teinte} 72%, transparent) 40%, transparent 66%), linear-gradient(to bottom, rgb(0 0 0 / .5), transparent 22%)` }} />
           <div className="absolute inset-x-0 bottom-[calc(150px+env(safe-area-inset-bottom))] mx-auto max-w-[1500px] px-[var(--marge)] min-[900px]:bottom-[170px]"><Titre p={p} /></div>
-          <motion.span aria-hidden="true" style={{ opacity: opNon }} className="absolute right-8 top-1/3 grid size-24 place-items-center rounded-full bg-white text-[#1d1420]"><Icone nom="croix" t={50} /></motion.span>
+          <motion.span aria-hidden="true" style={{ opacity: opNon }} className="absolute right-8 top-1/3 grid size-24 place-items-center rounded-full bg-white text-[#12211b]"><Icone nom="croix" t={50} /></motion.span>
           <motion.span aria-hidden="true" style={{ opacity: opOui }} className="absolute left-8 top-1/3 grid size-24 place-items-center rounded-full bg-white text-[#db2b17]"><Icone nom="coeur" t={50} plein /></motion.span>
         </motion.div>}
       </AnimatePresence>
-      <header className="absolute inset-x-0 top-0 z-10 px-[var(--marge)] pt-[calc(14px+env(safe-area-inset-top))]"><div className="mx-auto flex max-w-[1500px] items-center justify-between gap-2">
-        <div role="group" aria-label="Type de plat" className="flex rounded-full bg-black/40 p-1">{Object.entries(TYPES).map(([k, t]) => <button key={k} aria-pressed={type === k} onClick={() => { memoire.type = k as TypeRecette; setType(k as TypeRecette); va(0) }} className="relative min-h-11 rounded-full px-3.5 font-semibold">{type === k && <motion.span layoutId="type" className="absolute inset-0 rounded-full bg-white" transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}<span className={`relative ${type === k ? 'text-[#1d1420]' : ''}`}>{k === MOMENT.type ? MOMENT.mots : t}</span></button>)}</div>
+      <header className="absolute inset-x-0 top-0 z-10 pt-[calc(14px+env(safe-area-inset-top))]"><div className="mx-auto flex max-w-[1500px] items-center px-[var(--marge)] justify-between gap-2">
+        <div role="group" aria-label="Type de plat" className="flex rounded-full bg-black/40 p-1">{Object.entries(TYPES).map(([k, t]) => <button key={k} aria-pressed={type === k} onClick={() => { memoire.type = k as TypeRecette; setType(k as TypeRecette); va(0) }} className="relative min-h-11 rounded-full px-3.5 font-semibold">{type === k && <motion.span layoutId="type" className="absolute inset-0 rounded-full bg-white" transition={{ type: 'spring', stiffness: 420, damping: 34 }} />}<span className={`relative ${type === k ? 'text-[#12211b]' : ''}`}>{k === MOMENT.type ? MOMENT.mots : t}</span></button>)}</div>
         {auto && file.length > 1 && <button aria-label={arret ? 'Relancer le défilement' : 'Arrêter le défilement'} onClick={() => setArret(!arret)} className="grid size-12 place-items-center rounded-full bg-black/40"><Icone nom={arret ? 'lecture' : 'pause'} t={20} /></button>}
       </div></header>
-      {p ? <div className="absolute inset-x-0 bottom-[calc(54px+env(safe-area-inset-bottom))] z-10 px-[var(--marge)] min-[900px]:bottom-[76px]"><div className="mx-auto max-w-[1500px]">
+      {p ? <div className="absolute inset-x-0 bottom-[calc(54px+env(safe-area-inset-bottom))] z-10 min-[900px]:bottom-[76px]"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
         <div className="mb-4 h-[3px] max-w-md overflow-hidden rounded-full bg-white/25">{auto && <div key={p.id} className={`jauge h-full bg-white ${marche ? '' : 'fige'}`} style={{ animationDuration: PAUSE_ENTRE + 'ms', animationPlayState: marche ? 'running' : 'paused' }} />}</div>
         <div className="flex max-w-xl gap-2.5">
           <button onClick={non} className="inline-flex min-h-14 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-black/40 px-4 font-semibold transition-transform active:scale-90"><Icone nom="croix" t={20} />Non<span className="-ml-1.5 max-[359px]:hidden">, pas ça</span></button>
           <button onClick={oui} aria-pressed={aime} aria-label={aime ? 'Retirer des favoris' : 'J’aime, mettre en favori'} className={`relative grid size-14 shrink-0 place-items-center rounded-full transition-transform active:scale-90 ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/40'}`}><Icone nom="coeur" t={26} plein={aime} />
             {auto && coeur > 0 && [...Array(9)].map((_, k) => <motion.span key={k} aria-hidden="true" className="absolute text-[#ff5a43]" initial={{ x: 0, y: 0, scale: .4, opacity: 1 }} animate={{ x: Math.cos(k * 2.4) * (50 + k * 9), y: -60 - k * 22, scale: [0.4, 1.4, .9], rotate: (k % 2 ? 1 : -1) * 30, opacity: [1, 1, 0] }} transition={{ duration: .75, ease: 'easeOut', delay: k * .015 }}><Icone nom="coeur" t={26} plein /></motion.span>)}</button>
-          <button onClick={ouvrir} className="min-h-14 min-w-0 flex-1 whitespace-nowrap rounded-full bg-white px-3 font-bold text-[#1d1420] transition-transform active:scale-95">{p.recette ? 'Voir la recette' : 'Voir la vidéo'}</button>
+          <button onClick={ouvrir} className="min-h-14 min-w-0 flex-1 whitespace-nowrap rounded-full bg-white px-3 font-bold text-[#12211b] transition-transform active:scale-95">{p.recette ? 'Voir la recette' : 'Voir la vidéo'}</button>
         </div></div></div>
-        : <div className="absolute inset-0 grid place-content-center justify-items-start gap-5 px-[var(--marge)]"><h1 className="text-5xl">Plus rien à proposer ici</h1><p className="max-w-md text-lg">Tu as écarté tous ces plats pour aujourd’hui, ou tes réglages les cachent.</p><button onClick={() => aller('/reglages')} className="min-h-14 rounded-full bg-white px-6 font-bold text-[#1d1420]">Revoir les réglages</button></div>}
+        : <div className="absolute inset-0 grid place-content-center justify-items-start gap-5 px-[var(--marge)]"><h1 className="text-5xl">Plus rien à proposer ici</h1><p className="max-w-md text-lg">Tu as écarté tous ces plats pour aujourd’hui, ou tes réglages les cachent.</p><button onClick={() => aller('/reglages')} className="min-h-14 rounded-full bg-white px-6 font-bold text-[#12211b]">Revoir les réglages</button></div>}
     </section>
   )
 }

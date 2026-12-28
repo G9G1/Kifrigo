@@ -3,7 +3,9 @@ import { RECETTES, recetteParId } from '../src/lib/donnees'
 import { calculer, composer, phrase } from '../src/lib/quantites'
 import { autorisee, contient, parIngredients, plusProches, recettesPour } from '../src/lib/filtres'
 import { lireListe } from '../src/lib/liste-libre'
-import { cleStock, deduire, disponibles, lireEtat } from '../src/lib/etat'
+import { cleStock, deduire, disponibles, lireEtat, restaurer, sauvegarde } from '../src/lib/etat'
+import { remplir, sept } from '../src/lib/semaine'
+import { allergenesDe as allergenesPlat, tempsTotal as dureePlat } from '../src/lib/donnees'
 const tout = { equipement: ['plaques', 'four'] as never[], allergies: [] as string[], jamais: [] as string[] }
 describe('filtre ET', () => {
   it('pâtes seul', () => { const l = parIngredients(RECETTES, ['pates']); expect(l.length).toBeGreaterThan(2); for (const r of l) expect(contient(r, 'pates')).toBe(true) })
@@ -116,4 +118,12 @@ describe('recherche cohérente', () => {
   it('la pâte à tarte n’est pas un plat de pâtes', () => { expect(noms('pates').join()).not.toMatch(/quiche|tarte|fruits|tartiner/i) })
   it('un aliment tapé seul montre aussi les plats qui en contiennent', () => { const l = chercher(PLATS, 'mascarpone'); expect(chercherDedans(PLATS, 'mascarpone', l).some(p => /tiramisu/i.test(p.nom))).toBe(true) })
   it('chaque vidéo proche existe', () => { for (const [r, n] of PROCHES) { expect(PLATS.some(p => p.nom === n && p.tiktok), n).toBe(true); expect(PLATS.some(p => !p.tiktok && r.test(p.nom)), String(r)).toBe(true) } })
+})
+describe('semaine et sauvegarde', () => {
+  const e = { ...lireEtat(), allergies: ['lait'], equipement: ['plaques', 'four'] as never[] }
+  it('remplit sept soirs variés, sans allergène, courts en semaine', () => {
+    for (let k = 0; k < 5; k++) { const s = remplir(e), l = sept().map(j => [j, platParId(s[j.cle])!] as const); expect(new Set(Object.values(s)).size).toBe(7)
+      for (const [j, p] of l) { expect(allergenesPlat(p)).not.toContain('lait'); expect(p.type).toBe('plat'); if (!j.repos) expect(dureePlat(p.recette!)).toBeLessThanOrEqual(60) } } })
+  it('garde ce qui est déjà choisi et oublie le passé', () => { const j = sept()[2].cle, s = remplir({ ...e, semaine: { [j]: 'pates-carbonara', '2020-01-01': 'crepes' } }); expect(s[j]).toBe('pates-carbonara'); expect(s['2020-01-01']).toBeUndefined() })
+  it('refuse un fichier étranger', () => { expect(restaurer('{}')).toBe(false); expect(restaurer('bla')).toBe(false); expect(restaurer(sauvegarde())).toBe(true) })
 })

@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { EMOJI_RAYON, RECETTES, platParId, lienPlat } from '../lib/donnees'
 import { copier, lignes, parRayon, terminer, texteListe, type LigneCourse } from '../lib/courses'
+import { nettoyer } from '../lib/semaine'
 import { pour } from '../lib/portions'
 import { bascule, modifier, useEtat } from '../lib/etat'
 import { Bouton, Feuille, PastilleVideo, Rond, Visuel, basculerCourse, useAvis } from '../ui/Commun'
@@ -16,9 +17,10 @@ export function Courses() {
   const l = lignes(e), acheter = l.filter(x => !x.deja), pris = acheter.filter(x => x.pris), reste = acheter.filter(x => !x.pris)
   const envoyer = async () => { const texte = texteListe(reste); try { if (navigator.share) { await navigator.share({ text: texte }); return } } catch (x) { if ((x as Error).name === 'AbortError') return } avis(await copier(texte) ? 'Liste copiée' : 'La copie n’a pas marché') }
   const ajouter = () => { const t = ajout.trim(); if (t && !e.ajouts.includes(t)) modifier(s => ({ ajouts: [...s.ajouts, t] })); setAjout('') }
-  const vide = !l.length
+  const vide = !l.length, prevus = Object.keys(nettoyer(e.semaine)).length
   return <div className="mx-auto max-w-[900px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
     <h1 className="text-[clamp(44px,12vw,96px)]">Les courses</h1>
+    <button onClick={() => aller('/semaine')} className="mt-5 flex w-full items-center gap-3 rounded-[22px] bg-heros p-4 text-left text-white transition-transform active:scale-[.98]"><Icone nom="semaine" t={28} /><span className="flex-1 font-semibold">{prevus ? `${prevus} dîner${prevus > 1 ? 's' : ''} prévu${prevus > 1 ? 's' : ''} cette semaine` : 'Prévoir les dîners de la semaine'}</span><Icone nom="suivant" t={22} /></button>
     {vide ? <><p className="mb-6 mt-4 max-w-prose text-lg text-doux">Choisis les plats de la semaine : Kifrigo réunit tous les ingrédients dans une seule liste.</p><Bouton onClick={() => setChoisir(true)}><Icone nom="plus" t={20} />Choisir des plats</Bouton></> : <>
       <section className="mt-6"><ul className="space-y-2.5"><AnimatePresence initial={false}>{e.courses.map(c => { const p = platParId(c.id); return p && <motion.li layout key={c.id} exit={{ opacity: 0, x: -60 }} className="flex items-center gap-3 rounded-[22px] bg-surface p-2 pr-1">
         <button onClick={() => aller(lienPlat(p))} aria-label={`Ouvrir ${p.nom}`} className="relative size-16 shrink-0 overflow-hidden rounded-[16px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></button>
@@ -27,7 +29,7 @@ export function Courses() {
         <Rond nom="croix" label={`Enlever ${p.nom} des courses`} onClick={() => modifier(s => ({ courses: s.courses.filter(x => x.id !== c.id) }))} /></motion.li> })}</AnimatePresence></ul>
         <Bouton genre="contour" className="mt-2.5 w-full" onClick={() => setChoisir(true)}><Icone nom="plus" t={20} />Ajouter des plats</Bouton></section>
       <div className="sticky top-0 z-20 -mx-[var(--marge)] mt-7 bg-fond px-[var(--marge)] pb-3 pt-[calc(10px+env(safe-area-inset-top))]">
-        <div role="group" aria-label="Étape" className="grid grid-cols-2 rounded-full bg-surface p-1.5">{([['maison', 'À la maison'], ['magasin', `Au magasin (${reste.length})`]] as const).map(([k, t]) => <button key={k} aria-pressed={onglet === k} onClick={() => setOnglet(k)} className="relative min-h-12 rounded-full font-semibold">{onglet === k && <motion.span layoutId="etape-courses" className="absolute inset-0 rounded-full bg-jaune" transition={{ type: 'spring', stiffness: 440, damping: 36 }} />}<span className={`relative ${onglet === k ? 'text-[#1d1420]' : ''}`}>{t}</span></button>)}</div>
+        <div role="group" aria-label="Étape" className="grid grid-cols-2 rounded-full bg-surface p-1.5">{([['maison', 'À la maison'], ['magasin', `Au magasin (${reste.length})`]] as const).map(([k, t]) => <button key={k} aria-pressed={onglet === k} onClick={() => setOnglet(k)} className="relative min-h-12 rounded-full font-semibold">{onglet === k && <motion.span layoutId="etape-courses" className="absolute inset-0 rounded-full bg-menthe" transition={{ type: 'spring', stiffness: 440, damping: 36 }} />}<span className={`relative ${onglet === k ? 'text-[#12211b]' : ''}`}>{t}</span></button>)}</div>
         {onglet === 'magasin' && acheter.length > 0 && <div className="mt-3 h-2 overflow-hidden rounded-full bg-surface" role="progressbar" aria-label="Courses faites" aria-valuemin={0} aria-valuemax={acheter.length} aria-valuenow={pris.length}><motion.div className="h-full origin-left rounded-full bg-basilic" initial={false} animate={{ scaleX: pris.length / acheter.length }} /></div>}
       </div>
       {onglet === 'maison' ? <>
@@ -61,7 +63,7 @@ function Case({ i, coche, barre, note, onClick }: { i: LigneCourse; coche: boole
 function ChoixPlats({ fermer }: { fermer: () => void }) {
   const e = useEtat(), fav = e.aimes.map(platParId).filter(p => !!p).reverse(), autres = RECETTES.map(r => platParId(r.id)!).filter(p => !e.aimes.includes(p.id))
   const n = e.courses.length
-  const rang = (p: Plat) => { const a = e.courses.some(c => c.id === p.id); return <button key={p.id} aria-pressed={a} onClick={() => basculerCourse(p.id)} className={`flex w-full items-center gap-3 rounded-[20px] p-2 pr-4 text-left transition-colors ${a ? 'bg-jaune text-[#1d1420]' : 'bg-surface'}`}><span className="relative size-14 shrink-0 overflow-hidden rounded-[14px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></span><span className="flex-1 font-semibold">{p.nom}</span><Icone nom={a ? 'coche' : 'plus'} /></button> }
+  const rang = (p: Plat) => { const a = e.courses.some(c => c.id === p.id); return <button key={p.id} aria-pressed={a} onClick={() => basculerCourse(p.id)} className={`flex w-full items-center gap-3 rounded-[20px] p-2 pr-4 text-left transition-colors ${a ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><span className="relative size-14 shrink-0 overflow-hidden rounded-[14px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></span><span className="flex-1 font-semibold">{p.nom}</span><Icone nom={a ? 'coche' : 'plus'} /></button> }
   return <><h3 className="mb-3 text-xl">Vos favoris</h3>{fav.length ? <div className="space-y-2">{fav.map(rang)}</div> : <p className="text-doux">Touche le cœur d’un plat pour le retrouver ici.</p>}
     <h3 className="mb-3 mt-7 text-xl">Des classiques</h3><div className="space-y-2">{autres.map(rang)}</div>
     <div className="sticky bottom-0 -mx-5 bg-fond px-5 pt-3"><Bouton className="w-full" onClick={fermer}>{n ? `Faire la liste pour ${n} plat${n > 1 ? 's' : ''}` : 'Fermer'}</Bouton></div></>

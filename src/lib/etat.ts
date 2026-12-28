@@ -12,9 +12,12 @@ export interface Etat {
   /** « Pas aujourd'hui » : identifiant du plat et jour où il a été écarté. */
   refus: Record<string, string>
   courses: { id: string; personnes: number }[]; deja: Record<string, boolean>; pris: string[]; ajouts: string[]
+  /** Dîners prévus : jour → plat. */ semaine: Record<string, string>
+  /** Notre avis sur les plats cuisinés. */ carnet: Record<string, Carnet>
 }
+export interface Carnet { note?: number; texte?: string; fois?: number; dernier?: string }
 const CLE = 'kifrigo'
-const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [] }
+const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {} }
 function charger(): Etat { try { const b = localStorage.getItem(CLE); if (!b) return DEFAUT; const e = { ...DEFAUT, ...JSON.parse(b) }; if (Array.isArray(e.refus)) e.refus = {}; return e } catch { return DEFAUT } }
 let etat = charger()
 const abonnes = new Set<() => void>()
@@ -33,6 +36,13 @@ export const jourDe = (d = new Date()) => `${d.getFullYear()}-${String(d.getMont
 export const ecartes = (e: Pick<Etat, 'refus'>, jour = jourDe()) => Object.keys(e.refus).filter(id => e.refus[id] === jour)
 export const ecarter = (id: string) => modifier(s => ({ refus: { ...Object.fromEntries(ecartes(s).map(x => [x, jourDe()])), [id]: jourDe() } }))
 export const reprendrePlat = (id: string) => modifier(s => { const r = { ...s.refus }; delete r[id]; return { refus: r } })
+export const noter = (id: string, x: Partial<Carnet>) => modifier(s => ({ carnet: { ...s.carnet, [id]: { ...s.carnet[id], ...x } } }))
+export const cuisine = (id: string) => modifier(s => ({ carnet: { ...s.carnet, [id]: { ...s.carnet[id], fois: (s.carnet[id]?.fois ?? 0) + 1, dernier: jourDe() } } }))
+/** Une copie de tout, pour changer de téléphone. Rend faux si le fichier ne vient pas de Kifrigo. */
+export const sauvegarde = () => JSON.stringify({ kifrigo: 1, etat })
+export function restaurer(texte: string) {
+  try { const x = JSON.parse(texte); if (x.kifrigo !== 1 || typeof x.etat !== 'object' || !Array.isArray(x.etat.aimes) || !Array.isArray(x.etat.allergies)) return false; modifier(() => ({ ...DEFAUT, ...x.etat })); return true } catch { return false }
+}
 export const disponibles = (e: Etat) => new Set([...Object.keys(e.stock), ...e.basiques].flatMap(i => [i, baseDe(i)]))
 /** Ce qui, dans le stock, correspond à l'ingrédient d'une recette (lui-même ou une variante). */
 export const cleStock = (stock: Record<string, Stock>, id: string) => stock[id] ? id : Object.keys(stock).find(k => INGREDIENTS[k]?.vaut === id)

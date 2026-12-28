@@ -72,10 +72,12 @@ for (const v of videos) {
   if (photos.has(p?.page) || recettes.some(r => r.photo.page === p?.page)) err({ id: v.nom }, 'photo déjà utilisée'); photos.add(p?.page)
   for (const i of v.ingredients) if (!ing[i]) err({ id: v.nom }, `ingrédient inconnu ${i}`)
 }
+const vuesPlats = new Set()
 for (const p of pp.photos) {
   if (!p.petite.startsWith('https://upload.wikimedia.org/') || !p.grande || !p.immense || !p.auteur || !p.licence || !p.licenceUrl) err({ id: p.page }, 'photo ou crédit incomplet')
-  if (photos.has(p.page) || recettes.some(r => r.photo.page === p.page)) err({ id: p.page }, 'photo déjà utilisée'); photos.add(p.page)
+  if (vuesPlats.has(p.page)) err({ id: p.page }, 'photo en double dans la table'); vuesPlats.add(p.page)
 }
+for (const [id, n] of Object.entries(pp.autres)) if (!pp.photos[n] || !(videos.some(v => v.id === id) || recettes.some(r => r.id === id))) err({ id }, 'photo de remplacement inconnue')
 for (const r of recettes) if (!r.principal?.length || r.principal.some(p => !r.ingredients.some(i => i.id === p))) err(r, 'aliment principal absent')
 // 60 photos des plats composés par jour : tout est revu en deux semaines, sans surcharger Wikimedia
 if (process.argv.includes('--photos')) verif: for (const r of [...recettes, ...videos.map(v => ({ id: v.nom, photo: photosVideos[v.id] })), ...pp.photos.filter((_, i) => i % 14 === Math.floor(Date.now() / 864e5) % 14).map(p => ({ id: p.page, photo: p }))]) for (const u of r.etapes ? [r.photo.petite, r.photo.grande] : [r.photo.petite]) {

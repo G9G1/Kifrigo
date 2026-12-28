@@ -12,6 +12,7 @@ import { Cuisine } from './pages/Cuisine'
 import { Courses } from './pages/Courses'
 import { Aimes, Recettes } from './pages/Recettes'
 import { Fiche, PageVideo } from './pages/Fiche'
+import { Semaine } from './pages/Semaine'
 import { Cuisiner } from './pages/Cuisiner'
 import { Bienvenue, Reglages } from './pages/Reglages'
 
@@ -37,16 +38,16 @@ export function App() {
   const contenu = () => {
     if (!etat.pret) return <Bienvenue finir={() => modifier(() => ({ pret: true }))} />
     if (page === 'cuisiner' && recette) return <><Cuisiner key={recette.id} r={recette} etape={Number(n) || 0} /><BarreMinuteurs sauf={`${recette.id}-${Number(n) || 0}`} decalage="calc(92px + env(safe-area-inset-bottom))" /></>
-    const actif = page === 'recette' || page === 'video' ? '/recettes' : '/' + page
+    const actif = page === 'recette' || page === 'video' ? '/recettes' : page === 'semaine' ? '/courses' : '/' + page
     return <>
       <main className="pb-[calc(var(--nav)+96px)]">
-        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'aimes' ? <Aimes /> : page === 'reglages' ? <Reglages /> : <Accueil />}
+        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'aimes' ? <Aimes /> : page === 'reglages' ? <Reglages /> : <Accueil />}
       </main>
       <BarreMinuteurs decalage={page === 'recette' ? 'calc(var(--nav) + 72px)' : 'var(--nav)'} />
-      <nav aria-label="Navigation" className="fixed inset-x-3 bottom-[calc(10px+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-[520px] rounded-[26px] bg-[#1d1420] p-1.5 text-white shadow-[0_14px_34px_-12px_rgb(20_0_20/.7)] [view-transition-name:nav] dark:ring-1 dark:ring-white/15">
+      <nav aria-label="Navigation" className="fixed inset-x-3 bottom-[calc(10px+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-[520px] rounded-[26px] bg-[#12211b] p-1.5 text-white shadow-[0_14px_34px_-12px_rgb(20_0_20/.7)] [view-transition-name:nav] dark:ring-1 dark:ring-white/15">
         {ONGLETS.map(o => { const a = actif === o.r; return (
-          <a key={o.r} href={'#' + o.r} onClick={x => { x.preventDefault(); if (a && page !== 'recette' && page !== 'video') scrollTo({ top: 0, behavior: 'smooth' }); else aller(o.r) }} aria-current={a ? 'page' : undefined} className={`relative flex min-h-13 flex-1 flex-col items-center justify-center gap-0.5 rounded-[20px] text-[11px] max-[350px]:text-[9.5px] font-semibold ${a ? 'text-[#1d1420]' : ''}`}>
-            {a && <motion.span layoutId="onglet" className="absolute inset-0 rounded-[20px] bg-[#ffc61a]" transition={{ type: 'spring', stiffness: 460, damping: 36 }} />}
+          <a key={o.r} href={'#' + o.r} onClick={x => { x.preventDefault(); if (a && page !== 'recette' && page !== 'video') scrollTo({ top: 0, behavior: 'smooth' }); else aller(o.r) }} aria-current={a ? 'page' : undefined} className={`relative flex min-h-13 flex-1 flex-col items-center justify-center gap-0.5 rounded-[20px] text-[11px] max-[350px]:text-[9.5px] font-semibold ${a ? 'text-[#12211b]' : ''}`}>
+            {a && <motion.span layoutId="onglet" className="absolute inset-0 rounded-[20px] bg-[#a5e8c3]" transition={{ type: 'spring', stiffness: 460, damping: 36 }} />}
             <span className="relative"><Icone nom={o.i} t={22} plein={a && o.i === 'coeur'} />{o.i === 'panier' && etat.courses.length > 0 && <span className="absolute -right-3 -top-1.5 grid h-[18px] min-w-[18px] place-items-center rounded-full bg-[#db2b17] px-1 text-[11px] font-bold leading-none text-white">{etat.courses.length}</span>}</span><span className="relative">{o.nom}</span>
           </a>) })}
       </nav></>

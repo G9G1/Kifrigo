@@ -9,7 +9,7 @@ export function Phrase({ morceaux, ouvrir, fort = '' }: { morceaux: Morceau[]; o
 }
 export function Explication({ t, titre = true }: { t: Technique; titre?: boolean }) {
   return <div>
-    <div className="h-[170px] rounded-[24px] bg-jaune p-3"><Scene scene={t.scene} e={t.aliments} /></div>
+    <div className="h-[170px] rounded-[24px] bg-menthe p-3"><Scene scene={t.scene} e={t.aliments} /></div>
     {titre && <h2 className="mt-5 text-[28px]">{t.nom}</h2>}
     <p className="mt-3 text-[17px]">{t.bref}</p>
     <ol className="mt-4 space-y-3">{t.etapes.map((x, i) => <li key={i} className="grid grid-cols-[34px_1fr] text-[17px] leading-snug"><span className="chiffre text-2xl leading-none text-tomate">{i + 1}</span>{x}</li>)}</ol>

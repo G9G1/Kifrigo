@@ -2,15 +2,15 @@
 @import '@fontsource-variable/anybody/standard.css';
 @import '@fontsource-variable/instrument-sans';
 :root {
-  --fond: #ffffff; --surface: #f4f3f7; --encre: #1d1420; --doux: #675f6e; --trait: #e3dfe8;
-  --tomate: #db2b17; --sur: #ffffff; --jaune: #ffc61a; --basilic: #1a7440; --basilic-clair: #dff2e4; --alerte: #b3200f; --alerte-clair: #fde5e1;
+  --fond: #ffffff; --surface: #eff4f1; --encre: #12211b; --doux: #55645d; --trait: #dbe4df; --heros: #0e4b3a;
+  --tomate: #db2b17; --sur: #ffffff; --menthe: #a5e8c3; --basilic: #1a7440; --basilic-clair: #dff2e4; --alerte: #b3200f; --alerte-clair: #fde5e1;
   color-scheme: light;
 }
-@media (prefers-color-scheme: dark) { :root:not([data-theme='clair']) { --fond: #161018; --surface: #241b28; --encre: #f7f3f8; --doux: #b9afbf; --trait: #3b2f41; --tomate: #ff5a43; --sur: #1d0b08; --basilic: #7fdca0; --basilic-clair: #1d3c29; --alerte: #ff9a88; --alerte-clair: #47201d; color-scheme: dark; } }
-:root[data-theme='sombre'] { --fond: #161018; --surface: #241b28; --encre: #f7f3f8; --doux: #b9afbf; --trait: #3b2f41; --tomate: #ff5a43; --sur: #1d0b08; --basilic: #7fdca0; --basilic-clair: #1d3c29; --alerte: #ff9a88; --alerte-clair: #47201d; color-scheme: dark; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme='clair']) { --fond: #0f1513; --surface: #1b2521; --encre: #f1f6f3; --doux: #a8b8b0; --trait: #2f3d37; --tomate: #ff5a43; --sur: #1d0b08; --basilic: #7fdca0; --basilic-clair: #1d3c29; --alerte: #ff9a88; --alerte-clair: #47201d; color-scheme: dark; } }
+:root[data-theme='sombre'] { --fond: #0f1513; --surface: #1b2521; --encre: #f1f6f3; --doux: #a8b8b0; --trait: #2f3d37; --tomate: #ff5a43; --sur: #1d0b08; --basilic: #7fdca0; --basilic-clair: #1d3c29; --alerte: #ff9a88; --alerte-clair: #47201d; color-scheme: dark; }
 @theme inline {
   --color-fond: var(--fond); --color-surface: var(--surface); --color-encre: var(--encre); --color-doux: var(--doux); --color-trait: var(--trait);
-  --color-tomate: var(--tomate); --color-sur: var(--sur); --color-jaune: var(--jaune); --color-basilic: var(--basilic); --color-basilic-clair: var(--basilic-clair); --color-alerte: var(--alerte); --color-alerte-clair: var(--alerte-clair);
+  --color-tomate: var(--tomate); --color-sur: var(--sur); --color-menthe: var(--menthe); --color-heros: var(--heros); --color-basilic: var(--basilic); --color-basilic-clair: var(--basilic-clair); --color-alerte: var(--alerte); --color-alerte-clair: var(--alerte-clair);
   --font-sans: 'Instrument Sans Variable', system-ui, sans-serif; --font-titre: 'Anybody Variable', 'Instrument Sans Variable', sans-serif;
 }
 :root { --marge: 20px; --nav: calc(82px + env(safe-area-inset-bottom)); }
@@ -92,6 +92,6 @@
 .s-trempe { animation: trempe 2s ease-in-out infinite; } @keyframes trempe { 0%, 100% { transform: translateY(-12px) } 40%, 55% { transform: translateY(20px) } }
 .s-goute { animation: goute 2.2s ease-in-out infinite; } @keyframes goute { 0%, 15%, 100% { transform: none } 50%, 70% { transform: translate(48px, -24px) } }
 .sonne { animation: alerte .7s ease-in-out infinite alternate; }
-@keyframes alerte { to { background-color: var(--jaune); color: #1d1420 } }
+@keyframes alerte { to { background-color: var(--menthe); color: #12211b } }
 [data-calme] *, [data-calme] *::before, [data-calme] *::after, [data-calme]::view-transition-group(*), [data-calme]::view-transition-old(*), [data-calme]::view-transition-new(*) { animation: none !important; transition-duration: .01ms !important; }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after, ::view-transition-group(*), ::view-transition-old(*), ::view-transition-new(*) { animation: none !important; transition-duration: .01ms !important; scroll-behavior: auto !important; } }

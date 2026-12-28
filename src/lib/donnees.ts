@@ -66,10 +66,16 @@ const PHOTOS = photosJson as Record<string, PhotoCreditee>
 export const VIDEOS = videosJson as Video[]
 const QUANTITES = quantitesJson as unknown as Record<string, QuantitesVideo>
 const teinteDe = (id: string, principal: string) => { const t = TEINTES[INGREDIENTS[principal].rayon] ?? TEINTES.Pâtisserie; let n = 0; for (const c of id) n = (n * 31 + c.charCodeAt(0)) % 9973; return t[n % t.length] }
-const pp = photosPlatsJson as unknown as { photos: Omit<PhotoCreditee, 'source'>[]; plats: Record<string, [number, (string | 1)?]> }
-const PHOTOS_PLATS: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.plats).map(([id, [n, x]]) => [id, { ...pp.photos[n], source: 'Wikimedia Commons', ...(x === 1 ? { aliment: true } : x ? { de: x } : {}) }]))
-/** Le plat a sa propre photo : ni celle du plat de base, ni celle de l'aliment. */
-export const bellePhoto = (p: { photo?: PhotoCreditee }) => !!p.photo && !p.photo.de && !p.photo.aliment
+const pp = photosPlatsJson as unknown as { photos: Omit<PhotoCreditee, 'source'>[]; plats: Record<string, [number, 1?]>; autres: Record<string, number> }
+const credit = (n: number, semblable?: boolean): PhotoCreditee => ({ ...pp.photos[n], source: 'Wikimedia Commons', ...(semblable ? { semblable } : {}) })
+const PHOTOS_PLATS: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.plats).map(([id, [n, x]]) => [id, credit(n, !!x)]))
+/** Les recettes et les vidéos dont une plus belle photo a été trouvée. */
+const PHOTOS_AUTRES: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.autres).map(([id, n]) => [id, credit(n)]))
+for (const r of RECETTES) if (PHOTOS_AUTRES[r.id]) r.photo = PHOTOS_AUTRES[r.id]
+/** Le plat a sa propre photo, ou une très belle photo d'un plat du même genre. */
+export const bellePhoto = (p: { photo?: PhotoCreditee }) => !!p.photo && (!p.photo.semblable || !!p.photo.vedette)
+/** En plein écran sur ordinateur, la version 1920 px quand elle existe. */
+export const tresGrande = (p?: PhotoCreditee) => !p ? '' : p.xl ? p.immense.replace('/1280px-', '/1920px-') : p.immense
 /** Recettes composées par Kifrigo : un aliment, une façon de le cuisiner, des proportions classiques. */
 export const COMPOSEES: Recette[] = (platsJson as unknown as Recette[]).map(r => ({ ...r, teinte: teinteDe(r.id, r.principal[0]), photo: PHOTOS_PLATS[r.id] }))
 const enPlat = (r: Recette): Plat => ({ id: r.id, nom: r.nom, type: r.type, teinte: r.teinte, principal: r.principal, ingredients: r.ingredients, equipement: r.equipement, photo: r.photo, recette: r, tiktok: r.tiktok })
@@ -78,7 +84,7 @@ export const PLATS: Plat[] = [
   ...VIDEOS.map(v => {
     const t = TEINTES[INGREDIENTS[v.principal[0]].rayon] ?? TEINTES.Pâtisserie
     const q = QUANTITES[v.id], ids = [...new Set([...v.ingredients, ...(q?.ingredients.map(i => i.id) ?? [])])]
-    return { id: v.id, nom: v.nom, type: v.type, teinte: t[Number(v.id.slice(-3)) % t.length], principal: v.principal, ingredients: ids.map(id => ({ id })), video: q, equipement: materiel(v), photo: PHOTOS[v.id], tiktok: { auteur: v.auteur, id: v.id } }
+    return { id: v.id, nom: v.nom, type: v.type, teinte: t[Number(v.id.slice(-3)) % t.length], principal: v.principal, ingredients: ids.map(id => ({ id })), video: q, equipement: materiel(v), photo: PHOTOS_AUTRES[v.id] ?? PHOTOS[v.id], tiktok: { auteur: v.auteur, id: v.id } }
   }),
   ...COMPOSEES.map(enPlat),
 ]

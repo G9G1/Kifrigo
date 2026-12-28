@@ -2,7 +2,7 @@ import { useId, type CSSProperties, type ReactNode } from 'react'
 import { INGREDIENTS } from '../lib/donnees'
 import type { Vignette } from '../lib/types'
 
-const K = '#1d1420', CHOCO = '#6b3a1f', CREME = '#fff1c9', JAUNE = '#ffa91f', EAU = '#7cc8ee', ROUGE = '#db2b17', PATE = '#efc98a'
+const K = '#12211b', CHOCO = '#6b3a1f', CREME = '#fff1c9', JAUNE = '#ffa91f', EAU = '#7cc8ee', ROUGE = '#db2b17', PATE = '#efc98a'
 const d = (s: number): CSSProperties => ({ animationDelay: `${s}s` })
 const Em = ({ c, x, y, t = 30, className, delai = 0 }: { c: string; x: number; y: number; t?: number; className?: string; delai?: number }) => <g className={className} style={d(delai)}><text x={x} y={y} fontSize={t} textAnchor="middle" dominantBaseline="central" stroke="none" fill={K}>{c}</text></g>
 /** Aliments qui tombent l'un après l'autre dans un récipient. */
@@ -87,4 +87,4 @@ export function Scene({ scene, e = [], className = 'h-full w-full' }: { scene: s
   return <svg viewBox="0 0 200 150" className={className} aria-hidden="true" stroke={K} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" fill="none">{(S[scene] ?? S.melanger)()}</svg>
 }
 /** L'enchaînement des gestes d'une étape, dans l'ordre. */
-export const Vignettes = ({ l }: { l: Vignette[] }) => <ol className="flex gap-2.5">{l.map((v, i) => <li key={i} className="min-w-0 flex-1 overflow-hidden rounded-[26px] bg-jaune text-[#1d1420]"><div className={l.length === 1 ? 'mx-auto h-[200px] max-w-[400px] p-4 min-[700px]:h-[280px]' : 'h-[118px] p-1.5 min-[700px]:h-[210px] min-[700px]:p-3'}><Scene scene={v.scene} e={v.aliments.map(a => INGREDIENTS[a].emoji)} /></div><p className="px-1.5 pb-3 text-center text-[13.5px] font-bold leading-tight min-[700px]:text-lg">{l.length > 1 && `${i + 1}. `}{v.mot}</p></li>)}</ol>
+export const Vignettes = ({ l }: { l: Vignette[] }) => <ol className="flex gap-2.5">{l.map((v, i) => <li key={i} className="min-w-0 flex-1 overflow-hidden rounded-[26px] bg-menthe text-[#12211b]"><div className={l.length === 1 ? 'mx-auto h-[200px] max-w-[400px] p-4 min-[700px]:h-[280px]' : 'h-[118px] p-1.5 min-[700px]:h-[210px] min-[700px]:p-3'}><Scene scene={v.scene} e={v.aliments.map(a => INGREDIENTS[a].emoji)} /></div><p className="px-1.5 pb-3 text-center text-[13.5px] font-bold leading-tight min-[700px]:text-lg">{l.length > 1 && `${i + 1}. `}{v.mot}</p></li>)}</ol>

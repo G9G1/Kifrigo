@@ -1,6 +1,6 @@
 import { useDeferredValue, useMemo, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { FAMILLES, INGREDIENTS, PLATS, RAYONS, court, platParId, sansPorc, sansViande, tempsTotal } from '../lib/donnees'
+import { FAMILLES, INGREDIENTS, PLATS, RAYONS, court, platParId, sansPorc, sansViande, tempsTotal, bellePhoto } from '../lib/donnees'
 import { bascule, disponibles, modifier, useEtat } from '../lib/etat'
 import { autourDe, contient, manquants, parIngredients, plusProches, proposables } from '../lib/filtres'
 import { FACONS, chercher, chercherDedans, compter, estFacon } from '../lib/chercher'
@@ -28,7 +28,7 @@ export function Recettes() {
   const base = useMemo(() => proposables(PLATS, e).filter(p => (!v.type || p.type === v.type) && (!v.rapide || (p.recette && tempsTotal(p.recette) <= 45)) && (!v.vege || sansViande(p)) && (!v.porc || sansPorc(p))), [e, v.type, v.rapide, v.vege, v.porc])
   const dispo = disponibles(e), nbAutour = useMemo(() => compter(base, 'principal'), [base])
   const texte = useDeferredValue(v.texte)
-  const rang = (p: Plat) => p.recette?.sources ? 0 : !p.photo || p.photo.aliment ? 4 : p.photo.de ? 3 : p.recette ? 1 : 2
+  const rang = (p: Plat) => p.recette?.sources ? 0 : !p.photo ? 4 : p.photo.vedette && !p.photo.semblable ? 1 : bellePhoto(p) ? 2 : 3
   const tri = (l: Plat[]) => { if (stock) { const m = new Map(l.map(p => [p.id, manquants(p, dispo).length])); return [...l].sort((a, b) => m.get(a.id)! - m.get(b.id)! || rang(a) - rang(b)) } return texte ? l : [...l].sort((a, b) => rang(a) - rang(b)) }
   const { avant, aussi } = useMemo(() => {
     const avecTout = chercher(parIngredients(base, v.avec), texte)
@@ -44,13 +44,13 @@ export function Recettes() {
   const mot = 'inline-flex max-w-full items-baseline gap-1.5 rounded-[.3em] px-[.28em] py-[.04em] text-left leading-[1.08] transition-transform active:scale-95'
   const recherche = encodeURIComponent(['recette', facon?.toLowerCase() ?? '', v.texte, v.type && v.type !== 'plat' ? TYPE_MOT[v.type] : '', ...voulus.map(seul)].filter(Boolean).join(' '))
   return <>
-    <header className="bg-jaune pb-6 pt-[calc(26px+env(safe-area-inset-top))] text-[#1d1420] min-[900px]:pb-10 min-[900px]:pt-14"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
-      <h1 className="max-w-[20ch] !leading-[1.28] text-[clamp(36px,9.6vw,68px)]">Je veux <button onClick={() => setChoix('type')} className={`${mot} bg-white`}><Mot>{v.type ? UN[v.type] : 'quelque chose'}</Mot></button> autour de <button onClick={() => setChoix('autour')} className={`${mot} ${v.autour ? 'bg-[#1d1420] text-white' : 'bg-white'}`}><Mot>{v.autour ? `${emoji(v.autour)} ${seul(v.autour)}` : '… choisis'}</Mot></button>
-        {v.avec.map(id => <span key={id}> + <button onClick={() => poser({ avec: v.avec.filter(x => x !== id) })} aria-label={`Retirer ${court(id)}`} className={`${mot} bg-white`}><Mot>{`${emoji(id)} ${seul(id)}`}</Mot><Icone nom="croix" t={18} className="self-center" /></button></span>)}{' '}
-        <button onClick={() => setChoix('avec')} aria-label="Ajouter un aliment" className="inline-grid size-[1.15em] place-items-center rounded-full bg-[#1d1420] align-middle text-white transition-transform active:scale-90"><Icone nom="plus" /></button></h1>
+    <header className="bg-heros pb-6 pt-[calc(26px+env(safe-area-inset-top))] text-white min-[900px]:pb-10 min-[900px]:pt-14"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
+      <h1 className="max-w-[20ch] !leading-[1.28] text-[clamp(36px,9.6vw,68px)]">Je veux <button onClick={() => setChoix('type')} className={`${mot} bg-white text-[#12211b]`}><Mot>{v.type ? UN[v.type] : 'quelque chose'}</Mot></button> autour de <button onClick={() => setChoix('autour')} className={`${mot} ${v.autour ? 'bg-menthe text-[#12211b]' : 'bg-white text-[#12211b]'}`}><Mot>{v.autour ? `${emoji(v.autour)} ${seul(v.autour)}` : '… choisis'}</Mot></button>
+        {v.avec.map(id => <span key={id}> + <button onClick={() => poser({ avec: v.avec.filter(x => x !== id) })} aria-label={`Retirer ${court(id)}`} className={`${mot} bg-white text-[#12211b]`}><Mot>{`${emoji(id)} ${seul(id)}`}</Mot><Icone nom="croix" t={18} className="self-center" /></button></span>)}{' '}
+        <button onClick={() => setChoix('avec')} aria-label="Ajouter un aliment" className="inline-grid size-[1.15em] place-items-center rounded-full bg-tomate align-middle text-white transition-transform active:scale-90"><Icone nom="plus" /></button></h1>
     </div>
-      <div className="mx-auto mt-6 max-w-[1500px] px-[var(--marge)] [&_label]:h-15 [&_label]:bg-white [&_label]:text-[#1d1420] [&_input]:text-lg [&_input]:placeholder:text-[#1d1420]/70"><div className="flex max-w-3xl"><Chercher valeur={v.texte} changer={t => poser({ texte: t })} texte="Une idée ? Gratin, wok, tarte aux figues…" /></div></div>
-      {!v.autour && !v.texte && <div className="onglets mt-5">{ENVIES.filter(id => nbAutour(id)).map(id => <button key={id} onClick={() => poser({ autour: id })} className="flex min-h-13 items-center gap-2 rounded-full bg-white/70 pl-2.5 pr-4 font-semibold transition-transform active:scale-95"><span aria-hidden="true" className="text-2xl">{emoji(id)}</span>{seul(id)}</button>)}</div>}
+      <div className="mx-auto mt-6 max-w-[1500px] px-[var(--marge)] [&_label]:h-15 [&_label]:bg-white [&_label]:text-[#12211b] [&_input]:text-lg [&_input]:placeholder:text-[#12211b]/70"><div className="flex max-w-3xl"><Chercher valeur={v.texte} changer={t => poser({ texte: t })} texte="Une idée ? Gratin, wok, tarte aux figues…" /></div></div>
+      {!v.autour && !v.texte && <div className="onglets mt-5">{ENVIES.filter(id => nbAutour(id)).map(id => <button key={id} onClick={() => poser({ autour: id })} className="flex min-h-13 items-center gap-2 rounded-full bg-white/15 pl-2.5 pr-4 font-semibold transition-transform active:scale-95"><span aria-hidden="true" className="text-2xl">{emoji(id)}</span>{seul(id)}</button>)}</div>}
     </header>
     <div className="onglets sticky top-0 z-20 bg-fond py-3">
       <Puce actif={stock} onClick={() => remplacer(stock ? '/recettes' : '/recettes/stock')}>Avec ce que j’ai</Puce>
@@ -71,7 +71,7 @@ export function Recettes() {
       {(voulus.length > 0 || v.texte) && <section className="mt-14 rounded-[28px] bg-surface p-6"><h2 className="text-[26px]">Encore plus d’idées</h2><p className="mt-2 text-doux">Cette recherche s’ouvre hors de Kifrigo. Vos allergies n’y sont pas prises en compte.</p>
         <div className="mt-4 flex flex-wrap gap-3">{[['Chercher sur TikTok', `https://www.tiktok.com/search?q=${recherche}`], ['Chercher sur Google', `https://www.google.com/search?q=${recherche}`]].map(([t, u]) => <a key={t} href={u} target="_blank" rel="noreferrer" className="inline-flex min-h-13 items-center gap-2 rounded-full bg-encre px-5 font-bold text-fond">{t}<Icone nom="lien" t={18} /></a>)}</div></section>}
     </div>
-    <Feuille titre="Tu as envie de" ouvert={choix === 'type'} fermer={() => setChoix(undefined)}><div className="grid gap-2.5">{([undefined, 'plat', 'dessert', 'gouter'] as (TypeRecette | undefined)[]).map(t => <button key={t ?? 'tout'} aria-pressed={v.type === t} onClick={() => { poser({ type: t }); setChoix(undefined) }} className={`min-h-16 rounded-[20px] px-5 text-left font-titre text-2xl font-bold ${v.type === t ? 'bg-jaune text-[#1d1420]' : 'bg-surface'}`}>{t ? UN[t] : 'n’importe quoi'}</button>)}</div></Feuille>
+    <Feuille titre="Tu as envie de" ouvert={choix === 'type'} fermer={() => setChoix(undefined)}><div className="grid gap-2.5">{([undefined, 'plat', 'dessert', 'gouter'] as (TypeRecette | undefined)[]).map(t => <button key={t ?? 'tout'} aria-pressed={v.type === t} onClick={() => { poser({ type: t }); setChoix(undefined) }} className={`min-h-16 rounded-[20px] px-5 text-left font-titre text-2xl font-bold ${v.type === t ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}>{t ? UN[t] : 'n’importe quoi'}</button>)}</div></Feuille>
     <Feuille titre="Aliment principal" ouvert={choix === 'autour'} fermer={() => setChoix(undefined)}><Choisir base={base} quoi="principal" actifs={v.autour ? [v.autour] : []} choisir={id => { poser({ autour: v.autour === id ? undefined : id, avec: v.avec.filter(x => x !== id) }); setChoix(undefined) }} /></Feuille>
     <Feuille titre="Avec aussi" ouvert={choix === 'avec'} fermer={() => setChoix(undefined)}><Choisir base={parIngredients(v.autour ? base.filter(p => contient(p, v.autour!)) : base, v.avec)} quoi="ingredients" actifs={v.avec} choisir={id => poser({ avec: bascule(v.avec, id) })} />
       <div className="sticky bottom-0 -mx-5 bg-fond px-5 pt-3"><Bouton className="w-full" onClick={() => setChoix(undefined)}>Voir {n} recette{n > 1 ? 's' : ''}</Bouton></div></Feuille>
