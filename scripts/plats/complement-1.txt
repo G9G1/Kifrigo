@@ -68,7 +68,7 @@ Laisse mijoter > verser:Mouille / mijoter:Couvre > bouillir 35 Mijoter > Verse {
 oie 4000 g, pomme 8 piece, oignon 2 piece, sauge 1 cs, miel 2 cs
 %FOUR 180
 Farcis > piquer:Pique la peau / frotter:Assaisonne > melanger > Pique la peau de {oie} sans toucher la chair, pour que la graisse sorte. Glisse dedans {oignon} en quartiers, {sauge} et la moitié de {pomme} en quartiers. Ajoute ~.
-Enfourne > enfourner:Enfourne > four 180 Oie @180 > Pose sur une grille au-dessus d’un plat. Retire la graisse régulièrement. Ajoute le reste des pommes 40 min avant la fin et badigeonne de {miel}. À cœur : 74 °C dans la cuisse.
+Enfourne > enfourner:Enfourne > four 165 Oie @180 > Compte environ 40 min par kilo et commence à vérifier à 2 h 30. Pose sur une grille au-dessus d’un plat. Retire la graisse régulièrement. Ajoute le reste des pommes 40 min avant la fin et badigeonne de {miel}. À cœur : 74 °C dans la cuisse.
 Laisse reposer > repos:Laisse reposer / servir:Découpe > repos 20 Repos > Couvre de papier alu avant de découper.
 @Gigot d’agneau rôti à l’ail|plat|8|gigot-d-agneau|15|1|roast leg of lamb
 gigot-d-agneau 2200 g, ail 8 piece, romarin 1 cs, thym 1 cs, huile-olive 3 cs
@@ -173,15 +173,15 @@ bison 500 g, pain-burger 4 piece, cheddar 100 g, oignon 2 piece, sauce-barbecue 
 Caramélise l’oignon > couper:Émince / poele:À feu doux > poele 15 Oignon > Émince {oignon} et fais fondre dans {beurre} jusqu’à ce qu’il soit bien brun.
 Cuis et monte > boules:Forme / poele:Fais dorer > poele 9 Steaks > Hache {bison} et forme 4 steaks. Cuis à cœur, sans partie rose, et pose {cheddar} à la fin. Monte dans {pain-burger} avec {sauce-barbecue}, {salade-verte}, l’oignon et ~.
 @Pavés d’autruche au poivre|plat|4|autruche|5|1|ostrich steak
-autruche 560 g, baies-roses 1 cc, creme 200 ml, cognac 2 cs, beurre 25 g, poivre 2 cc
-Saisis > frotter:Poivre / poele:À feu vif > poele 7 Autruche > Presse {poivre} concassé sur {autruche}. Saisis dans {beurre}, 3 min de chaque côté : la viande est très maigre et sèche vite. Réserve.
+autruche 560 g, baies-roses 1 cc, creme 200 ml, cognac 2 cs, beurre 25 g, poivre 2 cc, sel 0.75 cc
+Saisis > frotter:Poivre / poele:À feu vif > poele 7 Autruche > Presse {poivre} concassé sur {autruche} et ajoute {sel}. Saisis dans {beurre}, 3 min de chaque côté : la viande est très maigre et sèche vite. Réserve.
 Fais la sauce > verser:Verse / servir:Nappe > poele 5 Sauce > Hors du feu, verse {cognac}, puis {creme} et {baies-roses}. Laisse épaissir.
 @Roulés de dinde au fromage frais|entree|4|blanc-de-dinde-en-tranches fromage-a-tartiner|10|1|turkey roll ups cream cheese
 blanc-de-dinde-en-tranches 8 piece, fromage-a-tartiner 150 g, concombre 150 g, ciboulette 2 cs, jus-de-citron 1 cc
 Roule > etaler:Tartine / couper:En bâtonnets > melanger > Mélange {fromage-a-tartiner}, {ciboulette}, {jus-de-citron} et ~. Tartine {blanc-de-dinde-en-tranches}, pose un bâtonnet de {concombre} et roule.
 @Steak au poivre, sauce à la crème|plat|2|steak|5|1|steak au poivre
-steak 360 g, poivre 2 cc, creme 150 ml, cognac 2 cs, beurre 20 g, huile-neutre 1 cs, fond-de-veau 1 cc
-Saisis > frotter:Poivre / poele:À feu vif > poele 6 Steak > Presse {poivre} concassé sur {steak}. Saisis dans {huile-neutre} et {beurre}, 2 à 3 min de chaque côté, puis réserve.
+steak 360 g, poivre 2 cc, sel 0.5 cc, creme 150 ml, cognac 2 cs, beurre 20 g, huile-neutre 1 cs, fond-de-veau 1 cc
+Saisis > frotter:Poivre / poele:À feu vif > poele 6 Steak > Presse {poivre} concassé sur {steak} et ajoute {sel}. Saisis dans {huile-neutre} et {beurre}, 2 à 3 min de chaque côté, puis réserve.
 Fais la sauce > verser:Verse / servir:Nappe > poele 5 Sauce > Hors du feu, verse {cognac}. Remets sur le feu avec {creme} et {fond-de-veau}, et laisse épaissir.
 @Tartare de bœuf au couteau|plat|2|steak|15|1|steak tartare
 steak 320 g, capres 1 cs, cornichons 30 g, echalotes 1 piece, moutarde 1 cs, sauce-worcestershire 1 cc, huile-olive 2 cs, persil 1 cs
@@ -326,7 +326,7 @@ Dessable > repos:Eau salée > repos 60 Dessabler > Laisse {coques} dans l’eau 
 Cuis > couper:Hache / mijoter:Couvre > bouillir 9 Coques > Fais fondre {echalotes} hachées dans {beurre}, verse {cidre}, ajoute les coques et couvre. Quand elles sont ouvertes, ajoute {creme}, {persil} et ~. Jette celles qui restent fermées.
 @Bulots mayonnaise maison|entree|4|bulots|20|1|whelks mayonnaise
 bulots 1200 g, laurier 2 piece, thym 1 cc, oeuf 1 piece, moutarde 1 cs, huile-neutre 200 ml, vinaigre-de-vin 1 cc
-Cuis > egoutter:Rince / bouillir:Fais frémir > bouillir 25 Bulots > Rince {bulots} plusieurs fois. Couvre d’eau froide salée avec {laurier} et {thym}. Compte 25 min dès l’ébullition, puis laisse refroidir dans l’eau.
+Cuis > egoutter:Rince / bouillir:Fais frémir > bouillir 25 Bulots > Rince {bulots} plusieurs fois. Couvre d’eau froide salée, 30 g de gros sel par litre, avec {laurier} et {thym}. Compte 25 min dès l’ébullition, puis laisse refroidir dans l’eau.
 Monte la mayonnaise > casser:Le jaune / fouetter:Fouette > melanger > Fouette le jaune de {oeuf} avec {moutarde} et ~. Verse {huile-neutre} en filet sans cesser de fouetter, puis {vinaigre-de-vin}. Garde-la au frigo et mange-la le jour même.
 @Bigorneaux au court-bouillon|entree|4|bigorneaux|10|1|periwinkles
 bigorneaux 800 g, laurier 2 piece, thym 1 cc, piment-de-cayenne 1 pincee, mayonnaise 4 cs
@@ -342,7 +342,7 @@ Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > C
 Assemble > couper:En morceaux / verser:Assaisonne > melanger > Coupe le poulpe. Mélange avec {celeri} et {ail} hachés, {persil}, {huile-olive}, {jus-de-citron} et ~.
 @Poulpe à la galicienne|entree|4|poulpe|10|1|pulpo a la gallega
 poulpe 900 g, paprika-fume 2 cc, huile-olive 4 cs, pomme-de-terre 300 g, fleur-de-sel 1 cc
-Cuis > bouillir:Fais frémir > bouillir 50 Poulpe > Cuis {poulpe} dans l’eau frémissante, avec {pomme-de-terre} en rondelles pour les 15 dernières minutes.
+Cuis > bouillir:Fais frémir > bouillir 40 Poulpe > Cuis {poulpe} dans l’eau frémissante, environ 40 min par kilo, avec {pomme-de-terre} en rondelles pour les 15 dernières minutes. Un couteau doit entrer sans forcer.
 Sers > couper:En rondelles / parsemer:Paprika > melanger > Coupe le poulpe et pose sur les pommes de terre. Ajoute {huile-olive}, {paprika-fume} et {fleur-de-sel}.
 @Escargots au beurre persillé|entree|4|escargots|15|1|escargots garlic butter
 escargots 24 piece, beurre 100 g, ail 3 piece, persil 4 cs, echalotes 1 piece, pain 4 piece
@@ -374,16 +374,16 @@ rouget 400 g, merlan 400 g, tomate 3 piece, oignon 1 piece, ail 4 piece, concent
 Cuis > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 30 Soupe > Fais revenir {oignon} et la moitié de {ail} dans {huile-olive}. Ajoute {rouget} et {merlan} en morceaux, {tomate}, {concentre-tomate}, la moitié de {safran}, 1200 ml d’eau et ~.
 Mixe et sers > ecraser:Mixe et filtre / servir:Sers > melanger > Mixe et passe au tamis pour enlever les arêtes. Mélange {mayonnaise}, {piment-d-espelette}, le reste de l’ail râpé et du safran. Sers avec {croutons} et {fromage-rape}.
 @Makis au saumon et à l’avocat|plat|4|riz-a-sushi saumon algue-nori avocats|40|2|salmon avocado maki
-riz-a-sushi 300 g, saumon 250 g, avocats 1 piece, concombre 100 g, algue-nori 6 piece, vinaigre-de-riz 4 cs, sucre 1 cs, sauce-soja 4 cs, wasabi 1 cc
-Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} jusqu’à ce que l’eau soit claire. Cuis à couvert dans la même quantité d’eau. Mélange avec {vinaigre-de-riz}, {sucre} et ~, puis laisse tiédir.
+riz-a-sushi 300 g, saumon 250 g, avocats 1 piece, concombre 100 g, algue-nori 6 piece, vinaigre-de-riz 4 cs, sucre 2 cs, sauce-soja 4 cs, wasabi 1 cc
+Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} jusqu’à ce que l’eau soit claire. Cuis à couvert dans 360 ml d’eau, puis laisse 10 min hors du feu sans ouvrir. Mélange avec {vinaigre-de-riz}, {sucre} et ~, puis laisse tiédir.
 Roule > etaler:Étale le riz / couper:Coupe > melanger > Pose {algue-nori} sur une natte, étale le riz en laissant 2 cm. Ajoute {saumon}, {avocats} et {concombre} en bâtonnets. Roule serré, colle le bord avec de l’eau et coupe avec un couteau mouillé. Sers avec {sauce-soja} et {wasabi}.
 @Chirashi au saumon|plat|2|riz-a-sushi saumon|25|1|chirashi salmon
-riz-a-sushi 180 g, saumon 240 g, avocats 1 piece, vinaigre-de-riz 2 cs, sucre 1 cc, sauce-soja 2 cs, graines-de-sesame 1 cc, gingembre 1 cc
-Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} et cuis à couvert dans la même quantité d’eau. Mélange avec {vinaigre-de-riz} et {sucre}, puis laisse tiédir.
+riz-a-sushi 180 g, saumon 240 g, avocats 1 piece, vinaigre-de-riz 2 cs, sucre 1 cs, sauce-soja 2 cs, graines-de-sesame 1 cc, gingembre 1 cc
+Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} et cuis à couvert dans 215 ml d’eau, puis laisse 10 min hors du feu. Mélange avec {vinaigre-de-riz} et {sucre}, puis laisse tiédir.
 Dresse > couper:Tranche / servir:Dresse > melanger > Pose sur le riz {saumon} en tranches fines et {avocats}. Ajoute {graines-de-sesame}, {gingembre} râpé et {sauce-soja}.
 @Poke bowl au thon|plat|2|thon-frais riz-a-sushi|25|1|tuna poke bowl
 thon-frais 260 g, riz-a-sushi 160 g, avocats 1 piece, mangue 200 g, edamame 100 g, sauce-soja 3 cs, huile-de-sesame 1 cs, citrons-verts 1 piece, graines-de-sesame 1 cc
-Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} et cuis à couvert dans la même quantité d’eau. Laisse tiédir.
+Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} et cuis à couvert dans 190 ml d’eau, puis laisse 10 min hors du feu. Laisse tiédir.
 Assemble > couper:En dés / melanger:Assaisonne > melanger > Coupe {thon-frais}, {avocats} et {mangue} en dés. Mélange le thon avec {sauce-soja}, {huile-de-sesame} et le jus de {citrons-verts}. Dresse sur le riz avec {edamame} cuits et {graines-de-sesame}.
 @Burger de poisson pané|plat|4|poisson-pane|10|1|fish burger
 poisson-pane 4 piece, pain-burger 4 piece, salade-verte 60 g, fromage-a-burger 4 piece, mayonnaise 4 cs, cornichons 40 g, jus-de-citron 1 cc

@@ -63,14 +63,33 @@ def securite(ids):
     p = {i for i in ids if ING[i]['rayon'] == 'Poissons'} - {'thon-en-boite','anchois','saumon-fume','truite-fumee','surimi','tarama','oeufs-de-lump','oeufs-de-saumon','caviar','maquereaux-en-boite'}
     if p: s.append('Poisson et fruits de mer : cuis jusqu’à ce que la chair soit opaque, à 63 °C à cœur.')
     return ' '.join(s) or None
-# Une pincée de sel ne sale pas un kilo de pommes de terre : la dose suit ce qu'il y a déjà de salé dans le plat.
-TRES_SALE = set('sauce-soja nuoc-mam sauce-d-huitre bouillon bouillon-de-legumes bouillon-de-poulet bouillon-de-boeuf fond-de-veau lardons bacon chorizo jambon-cru jambon-blanc feta bleu roquefort reblochon anchois capres olives-noires olives-vertes saumon-fume morue-salee cornichons merguez saucisses-de-toulouse chipolatas pate-de-curry-rouge pate-de-tikka-masala sauce-pizza choucroute croutons speck pancetta guanciale salami saucisson mortadelle coppa viande-des-grisons rillettes pate-de-campagne saucisses-de-morteau andouillette boudin-noir confit-de-canard gesiers hareng truite-fumee surimi tarama oeufs-de-lump oeufs-de-saumon caviar huitres coques palourdes bulots bigorneaux tapenade kimchi miso dashi olives sauce-barbecue poisson-pane maroilles munster frites-surgelees soupe-en-brique ratatouille-en-boite chips haricots-a-la-tomate fromage-a-burger fleur-de-sel'.split())
-UN_PEU_SALE = set('parmesan fromage-rape comte emmental gruyere cheddar buche-de-chevre fromage-ail-et-fines-herbes moutarde moutarde-a-l-ancienne pate-brisee pate-feuilletee pate-a-pizza mayonnaise ketchup pesto pain-burger tortillas-de-ble epices-mexicaines gouda mimolette manchego ossau-iraty provolone scamorza cantal morbier saint-nectaire epoisses mont-d-or cancoillotte edam halloumi raviolis tortellinis gyozas tofu-fume steak-vegetal pain-de-mie croissants houmous'.split())
-def assaisonner(x, ids, L, p, type_):
+# Le sel : on compte celui que les ingrédients apportent déjà (g pour 100 g), on vise 5,5 g par kilo de plat, et on n'ajoute que ce qui manque.
+SALE = {k: float(v) for k, v in (x.split('=') for x in '''sauce-soja=14 nuoc-mam=22 sauce-d-huitre=11 sauce-hoisin=4 sauce-teriyaki=6 miso=11 dashi=.7 gochujang=6 kimchi=2 bouillon=.9 bouillon-de-legumes=.9 bouillon-de-poulet=.9 bouillon-de-boeuf=.9 fumet-de-poisson=.9 fond-de-veau=9 jus-de-viande=1.2
+lardons=2.8 bacon=3 pancetta=3.5 guanciale=3.5 speck=4 chorizo=4 jambon-cru=5 jambon-blanc=1.9 merguez=2 saucisses-de-toulouse=1.8 chipolatas=1.8 saucisses-de-morteau=2.3 saucisses-de-strasbourg=2 saucisses-de-francfort=2 andouillette=1.8 boudin-noir=1.7 boudin-blanc=1.4 salami=4 saucisson=5 mortadelle=2.3 coppa=5 viande-des-grisons=5 rillettes=1.4 pate-de-campagne=1.7 confit-de-canard=1.8 gesiers=1.5 kebab=1.5 nuggets-de-poulet=1.2 blanc-de-dinde-en-tranches=1.9
+anchois=14 morue-salee=2 saumon-fume=3 truite-fumee=3 hareng=4 thon-en-boite=1 surimi=1.8 tarama=1.8 oeufs-de-lump=5 oeufs-de-saumon=3 caviar=4 huitres=1 coques=2 palourdes=1.5 bulots=1.2 bigorneaux=1.2 moules=.8 crevettes=1 crabe=1 poisson-pane=1 maquereaux-en-boite=1
+feta=2.8 bleu=3 roquefort=3.5 gorgonzola=2.5 parmesan=1.7 pecorino=3 halloumi=2.7 reblochon=1.4 raclette=1.8 munster=1.7 maroilles=2.2 epoisses=2.2 morbier=1.6 saint-nectaire=1.5 cantal=1.8 comte=.9 gruyere=1 emmental=.6 fromage-rape=.8 cheddar=1.8 gouda=2 edam=2 mimolette=2 manchego=1.7 ossau-iraty=1.6 provolone=2 scamorza=1.5 cancoillotte=1.5 mont-d-or=1.3 camembert=1.5 brie=1.5 coulommiers=1.5 mozzarella=.6 mozzarella-rapee=1 burrata=.5 buche-de-chevre=1.6 chevre-frais=1 fromage-ail-et-fines-herbes=1.3 fromage-a-tartiner=.8 fromage-a-burger=3 fromage-fondu=2.5 cottage-cheese=.8 fromage-vegetal=2 beurre-demi-sel=2
+olives=3 olives-noires=3 olives-vertes=3.5 capres=6 cornichons=2 pickles=2 choucroute=1.4 tapenade=4 tomates-sechees=3 moutarde=5.5 moutarde-a-l-ancienne=5 mayonnaise=1.3 ketchup=2 sauce-barbecue=2 sauce-worcestershire=3 sriracha=6 harissa=3 pesto=2.5 vinaigrette=2 chimichurri=2 tzatziki=1 houmous=1 sauce-hollandaise=1.2 sauce-blanche=.9 bechamel=.9 sauce-pizza=1.1 coulis-de-tomates=.5 tomates-concassees=.2 pate-de-curry-rouge=8 pate-de-curry-vert=8 pate-de-tikka-masala=5 epices-mexicaines=10
+pois-chiches=.6 haricots-rouges=.6 haricots-blancs=.6 haricots-de-lima=.6 mais=.5 mais-en-boite=.5 ratatouille-en-boite=.8 haricots-a-la-tomate=.8 soupe-en-brique=.7 lupins=2
+pate-brisee=1.2 pate-feuilletee=1.2 pate-a-pizza=1.3 pate-filo=1.2 pain=1.3 pain-complet=1.2 pain-de-mie=1.2 pain-burger=1.1 pain-pita=1.2 naan=1.2 tortillas-de-ble=1.5 croissants=1 croutons=2 biscottes=1.3 chips=1.3 frites-surgelees=.2 gnocchis=1 raviolis=1 tortellinis=1.2 gyozas=1.4 tofu-fume=1.5 steak-vegetal=1.3 fleur-de-sel=95'''.split())}
+POIDS_P = dict(oeuf=55, oignon=110, carotte=100, tomate=120, pomme=150, courgette=220, aubergine=280, ail=4, anchois=4, olives=4, bacon=15, pain=40)
+POIDS_P.update({x.split('=')[0]: float(x.split('=')[1]) for x in 'poivron=160 poivron-rouge=160 poivron-vert=160 poivron-jaune=160 celeri=60 endives=130 artichauts=200 echalotes=30 oignons-nouveaux=20 oignons-rouges=110 avocats=170 citrons=0 citrons-verts=0 oranges=130 laurier=0 bouquet-garni=0 clous-de-girofle=0 citronnelle=0 piment-frais=5 jambon-cru=20 jambon-blanc=45 pate-brisee=230 pate-feuilletee=230 pate-a-pizza=260 pate-filo=20 pain-de-mie=30 pain-complet=40 pain-burger=60 pain-pita=70 naan=90 tortillas-de-ble=45 tortillas-de-mais=30 croissants=50 merguez=60 chipolatas=60 saucisses-de-toulouse=130 saucisses-de-morteau=350 saucisses-de-strasbourg=60 saucisses-de-francfort=60 andouillette=150 boudin-noir=125 boudin-blanc=125 confit-de-canard=200 cuisse-poulet=130 pilons-de-poulet=60 hauts-de-cuisse=100 poulet-entier=900 caille=110 pigeon=220 souris-d-agneau=230 homard=250 langouste=300 huitres=10 escargots=6 fromage-a-burger=20 fromage-fondu=20 algue-nori=0 iceberg=400 feuilles-de-vigne=5 cannellonis=8 steak-vegetal=90 gyozas=20 poisson-pane=100 nuggets-de-poulet=18 camembert=250 mont-d-or=400'.split()})
+OS = {'queue-de-boeuf': .5, 'travers-de-porc': .6, 'gigot-d-agneau': .75, 'osso-buco': .7, 'oie': .5, 'pintade': .6, 'poulet-entier': .6, 'ailes-de-poulet': .5, 'cuisse-poulet': .7, 'cotes-de-porc': .8, 'cotes-d-agneau': .7, 'lapin': .7, 'moules': .3, 'coques': .2, 'palourdes': .2, 'langoustines': .3, 'ecrevisses': .2, 'bulots': .4, 'bigorneaux': .3, 'cuisses-de-grenouille': .6, 'carpe': .5, 'brochet': .5, 'raie': .6, 'sole': .6, 'limande': .6, 'sardines': .7, 'anguille': .7}
+SECS = re.compile(r'^(?:riz|pates|spaghetti|tagliatelles|nouilles|soba|udon|vermicelles|semoule|boulgour|quinoa|ble-|epeautre|orge|millet|sarrasin|fonio|teff|polenta|coquillettes|macaronis|penne|fusilli|linguine|rigatoni|lentilles|pois-casses|haricots-mungo|farine|fecule|maizena|chapelure|huile|beurre$|sucre|miel|vinaigre|eau|biere|cidre$|jus-de-citron)')
+def grammes(id, q, u): return q * {'g': 1, 'ml': 1, 'cs': 14, 'cc': 5, 'pincee': .3}.get(u, POIDS_P.get(id, 90))
+def assaisonner(x, I, L, p, type_):
     if type_ in ('dessert', 'gouter'): return 1, 'pincee'
     if x == 'poivre': return max(1, round(p / 2)), 'pincee'
-    if ids & TRES_SALE: return 1, 'pincee'
-    return (.5 if ids & UN_PEU_SALE or type_ == 'entree' or p < 4 or any('eau salée' in l or 'bouillante salée' in l for l in L) else 1), 'cc'
+    poids = deja = 0
+    for id, q, u in I:
+        if id in ('sel', 'poivre'): continue
+        g = grammes(id, q, u); deja += g * SALE.get(id, 0) / 100
+        if SECS.search(id): continue
+        poids += g * OS.get(id, 1) * (.5 if re.match('bouillon|vin-|fumet|dashi|lait-coco', id) else 1)
+    # Des pommes de terre ou des légumes cuits dans l'eau salée ont déjà pris une partie du sel.
+    if any('eau salée' in l or 'bouillante salée' in l for l in L): poids *= .6
+    cc = min((poids * .0055 - deja) / 5, .4 * p)
+    if cc < .13: return 1, 'pincee'
+    return max(.25, round(cc * 4) / 4 if cc < 1 else int(cc * 2 + .01) / 2), 'cc'
 ENTIERS = 'Rôti de |Gigot|Oie |Pintade|Poule au pot|Terrine|Pastilla|Spanakopita|Pissaladière|Flamiche|Focaccia|Fougasse|Pain maison|Pain naan|Pâte à pizza|Mont d’or|Socca|Mille-feuille|Strudel|Pudding|Cassoulet'
 def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, pre=None, texteA='', extra=None, equip=None):
     I = [list(i) for i in I]
@@ -100,7 +119,7 @@ def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, 
         tx = re.sub(r'\s+', ' ', tx).replace(' .', '.').strip()
         if '~' in tx:
             v = [x for x in ('sel', 'poivre') if x not in ids]
-            for x in v: ids.append(x); I.append([x, *assaisonner(x, set(i[0] for i in I), L, p, type_)])
+            for x in v: ids.append(x); I.append([x, *assaisonner(x, I, L, p, type_)])
             tx = tx.replace('~', ' et '.join('{' + x + '}' for x in v))
             tx = re.sub(r'(?<!avec)(?<!ajoute) et \{sel\}', ', {sel}', tx); tx = re.sub(r'(\w|\}) et (\{[a-z-]+\}), \{sel\}', r'\1, \2, {sel}', tx) if len(v) > 1 else tx
         gm = re.match(r'(\w+)(?: (\[\w+\]|[\d.]+) ([^@]+?))?(?: ?@(\d+))?$', g)
@@ -252,7 +271,7 @@ for v in lignes('fruits.txt'):
         if f not in FF: err.append(f'façon {f} inconnue ({id})'); continue
         h, I, L = FF['crumble_acide' if (f, id) == ('crumble', 'rhubarbe') else f]
         if (f, id) in SUCRE: I = [['sucre', SUCRE[f, id], 'g'] if i[0] == 'sucre' else i for i in I]
-        def qx(c): x = float(qn) * c; return [id, x if u == 'piece' else arr(x), 'piece' if u == 'piece' else 'g']
+        def qx(c): x = float(qn) * c; x = min(x, 600) if f == 'clafoutis' and u != 'piece' else x; return [id, x if u == 'piece' else arr(x), 'piece' if u == 'piece' else 'g']
         X = [qx(i[1]) if i[0] == 'X' else i for i in I]
         k = fabriquer(f'{sl(f.replace("_k", ""))}-{id}', nom(h[1], n), h[2], int(h[3]), int(h[4]), int(h[5]), X, L, [id], {'X': id, 'le': a, 'CUT': cut, 'n': n}, {}, f'{h[6]}|{id}')
         if k: OUT.append(reperes(k, 'crumble_acide' if (f, id) == ('crumble', 'rhubarbe') else f + '-sucre' if f in ('crumble', 'clafoutis') else 'fruits-' + f if f in ('roti', 'gratin') else f, id))

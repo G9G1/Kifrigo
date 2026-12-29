@@ -57,7 +57,7 @@ boulgour 60 g, persil 16 cs, menthe 4 cs, tomate 300 g, oignons-nouveaux 2 piece
 Gonfle le boulgour > verser:Verse / repos:Laisse gonfler > repos 15 Boulgour > Couvre {boulgour} fin d’eau bouillante, laisse gonfler, puis égoutte et presse.
 Mélange > couper:Hache / melanger:Mélange > couper > Hache {persil} et {menthe} au couteau, coupe {tomate} et {oignons-nouveaux} en tout petits dés. Mélange avec le boulgour, {jus-de-citron}, {huile-olive} et ~.
 @Tzatziki|entree|4|concombre yaourt-grec|10|1|tzatziki
-concombre 300 g, yaourt-grec 400 g, ail 1 piece, huile-olive 2 cs, jus-de-citron 1 cs, menthe 2 cs, sel 1 pincee
+concombre 300 g, yaourt-grec 400 g, ail 1 piece, huile-olive 2 cs, jus-de-citron 1 cs, menthe 2 cs, sel 0.5 cc
 Prépare le concombre > couper:Râpe / egoutter:Presse > repos 10 Dégorger > Râpe {concombre}, ajoute {sel}, laisse rendre l’eau, puis presse-le fort dans tes mains.
 Mélange > ecraser:Écrase l’ail / melanger:Mélange > melanger > Mélange avec {yaourt-grec}, {ail} écrasé, {huile-olive}, {jus-de-citron} et {menthe}. Sers bien frais avec du pain.
 @Guacamole maison|entree|4|avocats|10|1|guacamole

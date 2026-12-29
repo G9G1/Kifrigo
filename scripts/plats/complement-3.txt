@@ -132,14 +132,14 @@ beurre-de-cacahuete 250 g, cassonade 130 g, oeuf 1 piece, farine 60 g, cacahuete
 %FOUR 180
 Prépare et enfourne > boules:Forme des boules / enfourner:Enfourne > four 11 Cookies @180 > Mélange {beurre-de-cacahuete}, {cassonade}, {oeuf} et {farine}. Forme 16 boules, écrase à la fourchette, ajoute {cacahuetes} et enfourne.
 @Paris-brest|dessert|8|praline|40|3|paris brest
-praline 150 g, farine 130 g, beurre 240 g, oeuf 8 piece, lait 500 ml, sucre 80 g, maizena 45 g, amandes-effilees 30 g, sel 1 pincee
+praline 150 g, farine 130 g, beurre 240 g, oeuf 8 piece, lait 500 ml, sucre 100 g, maizena 45 g, amandes-effilees 30 g, sel 1 pincee
 Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et un tiers de {beurre}. Verse {farine} d’un coup et remue sur le feu jusqu’à ce que la pâte se détache. Hors du feu, ajoute la moitié de {oeuf}, un œuf à la fois.
 %FOUR 180
 Enfourne > boules:Forme une couronne / parsemer:Amandes / enfourner:Enfourne > four 40 Couronne @180 > Forme une couronne, ajoute {amandes-effilees} et enfourne sans ouvrir le four.
 Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette le reste des œufs, {sucre} et {maizena}, verse {lait} chaud et fais épaissir jusqu’à ébullition. Laisse refroidir, puis fouette avec le reste du beurre mou et {praline}.
 Garnis > couper:En deux / frigo:Au frais > repos 60 Au frais > Coupe la couronne, garnis de crème et laisse au frigo.
 @Éclairs au chocolat|dessert|10|chocolat-noir|40|3|chocolate eclairs
-chocolat-noir 200 g, farine 130 g, beurre 90 g, oeuf 8 piece, lait 500 ml, sucre 80 g, maizena 40 g, sucre-glace 80 g, sel 1 pincee
+chocolat-noir 200 g, farine 130 g, beurre 90 g, oeuf 8 piece, lait 500 ml, sucre 100 g, maizena 40 g, sucre-glace 80 g, sel 1 pincee
 Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute la moitié de {oeuf}, un œuf à la fois.
 %FOUR 180
 Enfourne > boules:Forme des bâtons / enfourner:Enfourne > four 32 Éclairs @180 > Forme 10 bâtons et enfourne sans ouvrir le four.
@@ -298,7 +298,7 @@ coings 3 piece, sucre 150 g, vanille 1 piece, jus-de-citron 2 cs, cannelle 1 cc
 Cuis > eplucher:Épluche / mijoter:À feu doux > bouillir 60 Coings > Épluche {coings}, coupe en quartiers et retire le cœur. Cuis dans 800 ml d’eau avec {sucre}, {vanille}, {jus-de-citron} et {cannelle}, jusqu’à ce qu’ils soient roses et tendres.
 @Gelée de coings|gouter|20|coings|20|1|quince jelly
 coings 1500 g, sucre 800 g, jus-de-citron 3 cs
-Extrais le jus > couper:En morceaux / egoutter:Filtre > bouillir 45 Coings > Lave {coings}, coupe avec la peau et cuis couverts d’eau. Filtre dans un linge sans presser.
+Extrais le jus > couper:En morceaux / egoutter:Filtre > bouillir 45 Coings > Lave {coings}, coupe avec la peau et cuis couverts d’eau. Filtre dans un linge sans presser. Pèse le jus : il faut environ 800 g de sucre par litre.
 Cuis > bouillir:À gros bouillons / verser:En pots > bouillir 30 Gelée > Ajoute {sucre} et {jus-de-citron} au jus, et fais bouillir jusqu’à ce qu’une goutte fige. Verse brûlante dans des pots ébouillantés et ferme.
 @Tajine d’agneau aux coings|plat|4|epaule-d-agneau coings|20|1|lamb quince tagine
 epaule-d-agneau 1000 g, coings 2 piece, oignon 2 piece, miel 2 cs, ras-el-hanout 1 cs, cannelle 1 cc, huile-olive 2 cs, coriandre-fraiche 2 cs

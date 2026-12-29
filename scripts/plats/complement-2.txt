@@ -127,7 +127,7 @@ Réhydrate > repos:Fais tremper / egoutter:Égoutte > repos 10 Trempage > Fais t
 Mélange > couper:En rondelles / verser:Assaisonne > melanger > Mélange avec {concombre} en fines rondelles, {sauce-soja}, {vinaigre-de-riz}, {sucre}, {huile-de-sesame} et {graines-de-sesame}. Une petite portion suffit : les algues sont très riches en iode.
 @Onigiris au thon|plat|4|riz-a-sushi algue-nori thon-en-boite|30|1|onigiri
 riz-a-sushi 320 g, thon-en-boite 140 g, mayonnaise 2 cs, sauce-soja 1 cs, algue-nori 4 piece, graines-de-sesame 1 cs
-Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} et cuis à couvert dans la même quantité d’eau. Laisse tiédir.
+Cuis le riz > egoutter:Rince / bouillir:Fais cuire > bouillir 14 Riz > Rince {riz-a-sushi} et cuis à couvert dans 380 ml d’eau, puis laisse 10 min hors du feu. Laisse tiédir.
 Forme > boules:Forme des triangles / servir:Entoure d’algue > melanger > Mélange {thon-en-boite}, {mayonnaise} et {sauce-soja}. Avec les mains mouillées et salées, forme 8 triangles autour du thon. Entoure de {algue-nori} et parsème de {graines-de-sesame}. Mange-les le jour même.
 @Margose sautée à l’œuf et au tofu|plat|4|margose tofu|15|1|goya champuru
 margose 350 g, tofu 300 g, oeuf 3 piece, poitrine-de-porc 150 g, sauce-soja 2 cs, huile-de-sesame 1 cs
@@ -410,8 +410,8 @@ gyozas 14 piece, huile-neutre 1 cs, sauce-soja 2 cs, vinaigre-de-riz 1 cs, huile
 Cuis > poele:Fais dorer / mijoterpoele:Couvre > poele 9 Gyozas > Dore le dessous de {gyozas} dans {huile-neutre}, verse un petit verre d’eau, couvre 5 min, puis laisse croustiller. Vérifie que le centre est brûlant.
 Sers > melanger:Mélange la sauce > melanger > Mélange {sauce-soja}, {vinaigre-de-riz}, {huile-de-sesame} et {oignons-nouveaux} émincé.
 @Socca niçoise|plat|4|farine-de-pois-chiche|5|1|socca nice
-farine-de-pois-chiche 250 g, huile-olive 4 cs, cumin 1 pincee, poivre 1 cc
-Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 60 Pâte > Fouette {farine-de-pois-chiche}, 500 ml d’eau, {huile-olive}, {cumin} et une demi-cuillère à café de sel.
+farine-de-pois-chiche 250 g, huile-olive 4 cs, cumin 1 pincee, poivre 1 cc, sel 1.5 cc
+Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 60 Pâte > Fouette {farine-de-pois-chiche}, 500 ml d’eau, {huile-olive}, {cumin} et {sel}.
 %FOUR 240
 Enfourne > verserplat:En couche fine / enfourner:Enfourne > four 14 Socca @240 > Chauffe une plaque huilée au four, verse en couche fine et enfourne tout en haut, jusqu’à ce que le bord soit bien brun. Ajoute {poivre}.
 @Galettes de sarrasin maison|plat|4|farine-de-sarrasin|10|1|buckwheat galette batter crepe
@@ -440,7 +440,7 @@ Mélange > melanger:Mélange / repos:Laisse lever > repos 720 Levée > Mélange 
 Enfourne > boules:Forme une boule / enfourner:Cocotte fermée > four 45 Pain @240 > Forme une boule farinée, pose dans une cocotte et enfourne 30 min couvert, puis 15 min sans couvercle. Le pain doit sonner creux.
 @Panisses frites|plat|4|farine-de-pois-chiche|10|1|panisse chickpea fries
 farine-de-pois-chiche 250 g, huile-olive 6 cs, fleur-de-sel 1 cc, poivre 1 cc
-Cuis > bouillir:Remue sans arrêt > bouillir 12 Pâte > Fais bouillir 800 ml d’eau avec une cuillère de {huile-olive}. Verse {farine-de-pois-chiche} en fouettant et remue à feu doux jusqu’à ce que ce soit très épais. Étale dans un plat.
+Cuis > bouillir:Remue sans arrêt > bouillir 12 Pâte > Fais bouillir 1000 ml d’eau avec une cuillère de {huile-olive}. Verse {farine-de-pois-chiche} en fouettant et remue à feu doux jusqu’à ce que ce soit très épais. Étale dans un plat.
 Fais prendre > frigo:Au frais > repos 120 Au frais > Laisse durcir au frigo.
 Fais dorer > couper:En bâtonnets / poele:Fais dorer > poele 14 Panisses > Coupe en bâtonnets et dore dans le reste de l’huile. Ajoute {fleur-de-sel} et {poivre}.
 @Crêpes salées jambon et fromage|plat|4|oeuf jambon-blanc|15|1|ham cheese crepes

@@ -195,7 +195,7 @@ Fais la pâte > melanger:Mélange / frigo:Au frais > repos 60 Au frais > Mélang
 Cuis > etaler:Étale / enfourner:Enfourne > four 11 Sablés @175 > Étale, découpe des formes et enfourne jusqu’à ce que les bords blondissent. Laisse refroidir.
 Décore > melanger:Mélange / verser:Décore > melanger > Mélange {sucre-glace}, {jus-de-citron} et {colorant-alimentaire}, puis décore.
 @Marshmallows maison au sirop de glucose|gouter|20|sirop-de-glucose gelatine|20|3|homemade marshmallows
-sirop-de-glucose 100 g, sucre 250 g, gelatine 8 piece, oeuf 2 piece, vanille 1 piece, sucre-glace 50 g, maizena 50 g
+sirop-de-glucose 25 g, sucre 250 g, gelatine 6 piece, oeuf 3 piece, vanille 1 piece, sucre-glace 50 g, maizena 50 g
 Cuis le sirop > bouillir:Fais bouillir > bouillir 10 Sirop > Ramollis {gelatine} dans l’eau froide. Cuis {sucre}, {sirop-de-glucose} et 80 ml d’eau à 125 °C au thermomètre, puis ajoute la gélatine hors du feu.
 Monte > neige:En neige / verser:Verse en filet > repos 240 Repos > Verse le sirop brûlant en filet sur les blancs de {oeuf} en neige, avec {vanille}, et fouette jusqu’à tiédir. Étale et laisse prendre.
 Coupe > couper:En cubes / parsemer:Enrobe > melanger > Coupe en cubes et enrobe de {sucre-glace} mélangé à {maizena}.
