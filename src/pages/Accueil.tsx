@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react'
-import { INGREDIENTS, PLATS, accompagnement, estType, lienPlat, platParId, tempsTotal, bellePhoto, tresGrande } from '../lib/donnees'
+import { INGREDIENTS, PLATS, accompagnement, estType, lienPlat, platParId, tempsTotal, beaute, bellePhoto, tresGrande } from '../lib/donnees'
 import { bascule, datesParBase, disponibles, ecarter, ecartes, jourDe, modifier, reprendrePlat, useEtat } from '../lib/etat'
 import { manquants, melanger, perime, proposables } from '../lib/filtres'
 import { nettoyer } from '../lib/semaine'
@@ -32,7 +32,7 @@ const ONGLETS: [Onglet, string][] = [['tout', 'Accueil'], ['entree', 'Entrées']
 /** Photos et vidéos alternées, pour qu'on ne voie pas deux affiches de suite tant qu'il reste des photos. */
 function alterner(l: Plat[]) { const a = l.filter(p => p.recette), b = l.filter(p => !p.recette), r: Plat[] = []; while (a.length || b.length) { if (a.length) r.push(a.shift()!); if (b.length) r.push(b.shift()!) } return r }
 
-const jolis = (a: { p: Plat }, b: { p: Plat }) => Number(bellePhoto(b.p)) - Number(bellePhoto(a.p))
+const jolis = (a: { p: Plat }, b: { p: Plat }) => beaute(b.p) - beaute(a.p)
 export function Accueil() {
   const e = useEtat(), [onglet, setOnglet] = useState<Onglet>(memoire.onglet)
   const changer = (o: Onglet) => { memoire.onglet = o; memoire.i = 0; setOnglet(o) }
@@ -41,7 +41,7 @@ export function Accueil() {
   const beaux = useMemo(() => ok.filter(bellePhoto), [ok])
   const dispo = disponibles(e), dates = datesParBase(e.stock), stocke = Object.keys(e.stock).length > 0
   const mq = useMemo(() => ok.map(p => ({ p, m: manquants(p, dispo) })), [ok, e.stock, e.basiques])
-  const vite = ok.map(p => ({ p, d: perime(p, dates) })).filter(x => x.d.length).sort((a, b) => b.d.length - a.d.length || Number(bellePhoto(b.p)) - Number(bellePhoto(a.p))).slice(0, 12)
+  const vite = ok.map(p => ({ p, d: perime(p, dates) })).filter(x => x.d.length).sort((a, b) => b.d.length - a.d.length || beaute(b.p) - beaute(a.p)).slice(0, 12)
   const frigo = useMemo(() => [...mq].filter(x => x.m.length <= 2).sort((a, b) => a.m.length - b.m.length || jolis(a, b)).slice(0, 18), [mq])
   const soirs = Object.keys(nettoyer(e.semaine)).length
   const surprise = () => { const l = beaux.filter(p => p.type === MOMENT && p.recette && !accompagnement(p)); if (l.length) aller(lienPlat(l[Math.floor(Math.random() * l.length)])) }
@@ -92,7 +92,7 @@ let familleOuverte: string | undefined
 /** Les plats : six familles en photo, et le détail de celle qu'on touche. */
 function Familles({ l }: { l: Plat[] }) {
   const [f, setF] = useState(familleOuverte), suite = useRef<HTMLDivElement>(null)
-  const familles = useMemo(() => { const tri = [...l].sort((a, b) => Number(!!b.photo?.vedette && !b.photo.semblable) - Number(!!a.photo?.vedette && !a.photo.semblable) || Number(bellePhoto(b)) - Number(bellePhoto(a))), pris = new Set<string>(); return parFamille(tri).map(([nom, x]) => { const image = x.find(p => p.photo && !pris.has(p.photo.page))!; pris.add(image.photo!.page); return { nom, x, image } }) }, [l])
+  const familles = useMemo(() => { const tri = [...l].sort((a, b) => Number(!!b.photo?.vedette && !b.photo.semblable) - Number(!!a.photo?.vedette && !a.photo.semblable) || beaute(b) - beaute(a)), pris = new Set<string>(); return parFamille(tri).map(([nom, x]) => { const image = x.find(p => p.photo && !pris.has(p.photo.page))!; pris.add(image.photo!.page); return { nom, x, image } }) }, [l])
   const ouverte = familles.find(x => x.nom === f), total = familles.reduce((s, x) => s + x.x.length, 0)
   const ouvrir = (nom: string) => { const n = nom === f ? undefined : nom; familleOuverte = n; setF(n); if (n) requestAnimationFrame(() => suite.current?.scrollIntoView({ behavior: mouvementActif() ? 'smooth' : 'auto', block: 'start' })) }
   return <div className="pb-6 pt-8 min-[900px]:pt-14" data-rubriques="plat">
@@ -107,7 +107,7 @@ function Familles({ l }: { l: Plat[] }) {
 }
 /** Un onglet ne montre que son type, rangé par spécialité, avec toutes ses recettes. */
 function Rubriques({ l, t }: { l: Plat[]; t: TypeRecette }) {
-  const r = useMemo(() => ranger([...l].sort((a, b) => Number(b.type === t) - Number(a.type === t) || Number(bellePhoto(b)) - Number(bellePhoto(a))), t), [l, t]), n = r.reduce((s, x) => s + x[1].length, 0)
+  const r = useMemo(() => ranger([...l].sort((a, b) => Number(b.type === t) - Number(a.type === t) || beaute(b) - beaute(a)), t), [l, t]), n = r.reduce((s, x) => s + x[1].length, 0)
   return <div className="space-y-12 pb-6 pt-8 min-[900px]:space-y-16 min-[900px]:pt-14" data-rubriques={t}>
     <section className="px-[var(--marge)]"><h2 className="text-[38px] !leading-none min-[900px]:text-6xl">{TOUS[t]}</h2><p className="mt-2 text-lg text-doux">{n} recettes, rangées par genre.</p></section>
     <div className="onglets !-mt-8 min-[900px]:flex-wrap min-[900px]:!-mt-10" role="group" aria-label="Aller à un genre">{r.map(([nom, x]) => <Puce key={nom} actif={false} onClick={() => voirType(t, nom)}>{nom} <span className="text-doux">{x.length}</span></Puce>)}</div>

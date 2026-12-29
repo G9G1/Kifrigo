@@ -6,6 +6,7 @@ import photosJson from '../data/photos-videos.json'
 import platsJson from '../data/leger/plats.json'
 import cadrageJson from '../data/leger/cadrage.json'
 import photosPlatsJson from '../data/leger/photos.json'
+import beauteJson from '../data/beaute.json'
 import quantitesJson from '../data/quantites-videos.json'
 import type { Equipement, Etape, Famille, Ingredient, LigneIngredient, Vignette, PhotoCreditee, Plat, QuantitesVideo, Recette, Video, Unite } from './types'
 
@@ -83,6 +84,17 @@ for (const [id, c] of Object.entries(cadrageJson as Record<string, number>)) { c
 for (const r of RECETTES) if (PHOTOS_AUTRES[r.id]) r.photo = PHOTOS_AUTRES[r.id]
 /** Le plat a sa propre photo, ou une très belle photo d'un plat du même genre. */
 export const bellePhoto = (p: { photo?: PhotoCreditee }) => !!p.photo && (!p.photo.semblable || !!p.photo.vedette)
+const NOTES = beauteJson as Record<string, number>
+/**
+ * À quel point la photo donne envie, de 0 (à cacher en fin de liste) à 5. Notes données à l'œil dans src/data/beaute.json,
+ * par nom de fichier Commons ; sans note, on se fie à ce qu'on sait de la photo. Une photo d'un plat voisin perd un point.
+ */
+export function beaute(p: { photo?: PhotoCreditee; recette?: Recette }): number {
+  if (p.recette?.perso) return 5
+  if (!p.photo) return 0
+  const n = NOTES[p.photo.page.split('File:')[1]] ?? (p.photo.vedette ? 4 : 3)
+  return Math.max(0, n - (p.photo.semblable ? 1 : 0))
+}
 /** En plein écran sur ordinateur, la version 1920 px quand elle existe. */
 export const tresGrande = (p?: PhotoCreditee) => !p ? '' : p.xl ? p.immense.replace('/1280px-', '/1920px-') : p.immense
 /** Recettes composées par Kifrigo : un aliment, une façon de le cuisiner, des proportions classiques. */

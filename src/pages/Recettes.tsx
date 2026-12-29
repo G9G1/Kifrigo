@@ -1,6 +1,6 @@
 import { useDeferredValue, useMemo, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
-import { FAMILLES, INGREDIENTS, PLATS, RAYONS, TYPES, court, estType, platParId, sansPorc, sansViande, tempsTotal, bellePhoto } from '../lib/donnees'
+import { FAMILLES, INGREDIENTS, PLATS, RAYONS, TYPES, court, estType, platParId, sansPorc, sansViande, tempsTotal, beaute } from '../lib/donnees'
 import { bascule, disponibles, modifier, useEtat } from '../lib/etat'
 import { autourDe, contient, manquants, parIngredients, plusProches, proposables } from '../lib/filtres'
 import { FACONS, chercher, chercherDedans, compter, estFacon } from '../lib/chercher'
@@ -38,7 +38,7 @@ export function Recettes() {
   const base = useMemo(() => proposables(PLATS, e).filter(p => estType(p, v.type) && (!v.famille || v.type !== 'plat' || familleDe(p) === v.famille) && (!v.minutes || (p.recette && tempsTotal(p.recette) > 0 && tempsTotal(p.recette) <= v.minutes)) && (!v.vege || sansViande(p)) && (!v.porc || sansPorc(p))), [e, v.type, v.famille, v.minutes, v.vege, v.porc])
   const dispo = disponibles(e), nbAutour = useMemo(() => compter(base, 'principal'), [base])
   const texte = useDeferredValue(v.texte)
-  const rang = (p: Plat) => p.recette?.perso ? -1 : p.recette?.basique && (v.autour || v.avec.length) ? -.5 : p.recette?.sources ? 0 : !p.photo ? 4 : p.photo.vedette && !p.photo.semblable ? 1 : bellePhoto(p) ? 2 : 3
+  const rang = (p: Plat) => p.recette?.perso ? -1 : p.recette?.basique && (v.autour || v.avec.length) ? -.5 : 5 - beaute(p)
   const tri = (l: Plat[]) => { if (stock) { const m = new Map(l.map(p => [p.id, manquants(p, dispo).length])); return [...l].sort((a, b) => m.get(a.id)! - m.get(b.id)! || rang(a) - rang(b)) } return texte ? l : [...l].sort((a, b) => Number(!!v.type && a.type !== v.type) - Number(!!v.type && b.type !== v.type) || rang(a) - rang(b)) }
   const { avant, aussi } = useMemo(() => {
     const avecTout = chercher(parIngredients(base, v.avec), texte)

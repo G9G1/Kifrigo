@@ -1,4 +1,4 @@
-import { FAMILLES, INGREDIENTS, baseDe, court } from './donnees'
+import { FAMILLES, INGREDIENTS, baseDe, beaute, court } from './donnees'
 import { normaliser } from './liste-libre'
 import type { Plat } from './types'
 
@@ -34,7 +34,9 @@ export function chercher(liste: Plat[], texte: string): Plat[] {
   if (!q.length) return liste
   // « patates » veut dire pommes de terre, sauf si on précise douces.
   if (q.some(m => /^(patate|potatoe?|pdt)$/.test(m)) && !q.some(m => m.startsWith('douc'))) { const l = chercher(liste, texte.replace(/\b(patates?|potatoe?s?|pdt)\b/gi, 'pommes de terre')), n = /potato/i.test(texte) ? liste.filter(p => /potatoes/i.test(p.nom)) : []; return [...n, ...l.filter(p => !n.includes(p))] }
-  const tri = (garde: (i: Index) => boolean) => liste.map(p => { const i = index(p); return { p, ok: garde(i), n: q.reduce((s, m) => s + (i.nom.includes(m) ? 14 : debut(i.nom, m) ? 10 : 0), 0) + (debut(i.nom.slice(0, 1), q[0]) ? 4 : 0) - i.nom.length + (p.recette?.basique ? 9 : 0) } }).filter(x => x.ok).sort((a, b) => b.n - a.n).map(x => x.p)
+  // Le plat qui porte exactement ce nom d'abord ; ensuite, à sujet égal, les plus appétissants.
+  const exact = (i: Index) => q.length > 1 && i.nom.length === q.length && q.every(m => debut(i.nom, m))
+  const tri = (garde: (i: Index) => boolean) => liste.map(p => { const i = index(p); return { p, ok: garde(i), n: q.reduce((s, m) => s + (i.nom.includes(m) ? 14 : debut(i.nom, m) ? 10 : 0), 0) + (debut(i.nom.slice(0, 1), q[0]) ? 4 : 0) - i.nom.length + (p.recette?.basique ? 9 : 0) + (exact(i) ? 40 : 0) + 4 * beaute(p) } }).filter(x => x.ok).sort((a, b) => b.n - a.n).map(x => x.p)
   const sujet = () => tri(i => q.every(m => debut(i.nom, m) || debut(i.sujet, m)) && (q.length === 1 || q.some(m => debut(i.nom, m))))
   let l = sujet()
   if (l.length) return l
