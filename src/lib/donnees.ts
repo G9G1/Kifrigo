@@ -76,7 +76,7 @@ const adresses = pp.photos.map(({ f, v, g, i, ...p }) => {
   const fichier = f.slice(5), url = (w: number) => `${COMMONS}thumb/${f}/${w}px-${v ?? fichier}`
   return { ...p, petite: url(500), grande: g === 0 ? COMMONS + f : url(960), immense: i === 0 ? COMMONS + f : url(1280), page: 'https://commons.wikimedia.org/wiki/File:' + fichier }
 })
-const credit = (n: number, semblable?: boolean): PhotoCreditee => ({ ...adresses[n], source: 'Wikimedia Commons', ...(semblable ? { semblable } : {}) })
+const credit = (n: number, semblable?: boolean): PhotoCreditee => ({ ...adresses[n], source: adresses[n].page!.startsWith('https://unsplash.com/') ? 'Unsplash' : 'Wikimedia Commons', ...(semblable ? { semblable } : {}) })
 const PHOTOS_PLATS: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.plats).map(([id, [n, x]]) => [id, credit(n, !!x)]))
 /** Les recettes et les vidéos dont une plus belle photo a été trouvée. */
 const PHOTOS_AUTRES: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.autres).map(([id, n]) => [id, credit(n)]))
@@ -87,13 +87,19 @@ export const bellePhoto = (p: { photo?: PhotoCreditee }) => !!p.photo && (!p.pho
 const NOTES = beauteJson as Record<string, number>
 /**
  * À quel point la photo donne envie, de 0 (à cacher en fin de liste) à 5. Notes données à l'œil dans src/data/beaute.json,
- * par nom de fichier Commons ; sans note, on se fie à ce qu'on sait de la photo. Une photo d'un plat voisin perd un point.
+ * par page de la photo ; sans note, on se fie à ce qu'on sait de la photo. Une photo d'un plat voisin perd un point.
  */
 export function beaute(p: { photo?: PhotoCreditee; recette?: Recette }): number {
   if (p.recette?.perso) return 5
   if (!p.photo) return 0
-  const n = NOTES[p.photo.page.split('File:')[1]] ?? (p.photo.vedette ? 4 : 3)
+  const n = NOTES[p.photo.page] ?? (p.photo.vedette ? 4 : 3)
   return Math.max(0, n - (p.photo.semblable ? 1 : 0))
+}
+/** Les plus belles d'abord. Une photo déjà vue plus haut recule d'un cran à chaque fois, pour que la page reste variée. */
+export function lesPlusBelles<T extends { photo?: PhotoCreditee; recette?: Recette }>(l: T[], score: (p: T) => number = () => 0): T[] {
+  const vues = new Map<string, number>()
+  return l.map(p => ({ p, n: score(p) + 4 * beaute(p) })).sort((a, b) => b.n - a.n)
+    .map(x => { const k = x.p.photo?.page ?? '', v = vues.get(k) ?? 0; vues.set(k, v + 1); return { p: x.p, n: x.n - 4 * v } }).sort((a, b) => b.n - a.n).map(x => x.p)
 }
 /** En plein écran sur ordinateur, la version 1920 px quand elle existe. */
 export const tresGrande = (p?: PhotoCreditee) => !p ? '' : p.xl ? p.immense.replace('/1280px-', '/1920px-') : p.immense
