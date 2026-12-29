@@ -1,5 +1,6 @@
 // Contrôle les recettes avant chaque mise en ligne. Une seule erreur bloque la publication.
 import fs from 'node:fs'
+const SITE = /^https:\/\/(upload\.wikimedia\.org|images\.unsplash\.com)\//
 const lire = f => JSON.parse(fs.readFileSync(new URL('../src/data/' + f, import.meta.url), 'utf8'))
 const recettes = lire('recettes.json'), ing = lire('ingredients.json'), familles = lire('familles.json')
 const erreurs = [], err = (r, m) => erreurs.push(`${r.id ?? r} : ${m}`)
@@ -56,7 +57,7 @@ for (const r of [...recettes, ...plats]) {
   if (compose) { if (!pp.photos[pp.plats[r.id]?.[0]]) err(r, 'photo absente'); if (!r.principal?.length || r.principal.some(p => !ids.includes(p))) err(r, 'aliment principal absent'); continue }
   if ((r.sources?.length ?? 0) < 2) err(r, 'moins de deux sources')
   const p = r.photo
-  if (!p?.petite?.startsWith('https://upload.wikimedia.org/') || !p.grande || !p.auteur || !p.licence || !p.page) err(r, 'photo ou crédit incomplet')
+  if (!SITE.test(p?.petite) || !p.grande || !p.auteur || !p.licence || !p.page) err(r, 'photo ou crédit incomplet')
   if (photos.has(p?.grande)) err(r, 'photo déjà utilisée'); photos.add(p?.grande)
   if (r.tiktok && !/^\d{15,20}$/.test(r.tiktok.id)) err(r, 'vidéo invalide')
 }
@@ -68,13 +69,13 @@ for (const v of videos) {
   if (!/^\d{15,20}$/.test(v.id) || idsVideos.has(v.id)) err({ id: v.nom }, 'vidéo invalide ou en double'); idsVideos.add(v.id)
   if (!v.principal.length || v.principal.some(p => !v.ingredients.includes(p))) err({ id: v.nom }, 'aliment principal absent')
   const p = photosVideos[v.id]
-  if (!p?.petite?.startsWith('https://upload.wikimedia.org/') || !p.grande || !p.immense || !p.auteur || !p.licence || !p.page) err({ id: v.nom }, 'photo ou crédit incomplet')
+  if (!SITE.test(p?.petite) || !p.grande || !p.immense || !p.auteur || !p.licence || !p.page) err({ id: v.nom }, 'photo ou crédit incomplet')
   if (photos.has(p?.page) || recettes.some(r => r.photo.page === p?.page)) err({ id: v.nom }, 'photo déjà utilisée'); photos.add(p?.page)
   for (const i of v.ingredients) if (!ing[i]) err({ id: v.nom }, `ingrédient inconnu ${i}`)
 }
 const vuesPlats = new Set()
 for (const p of pp.photos) {
-  if (!p.petite.startsWith('https://upload.wikimedia.org/') || !p.grande || !p.immense || !p.auteur || !p.licence || !p.licenceUrl) err({ id: p.page }, 'photo ou crédit incomplet')
+  if (!SITE.test(p.petite) || !p.grande || !p.immense || !p.auteur || !p.licence || !p.licenceUrl) err({ id: p.page }, 'photo ou crédit incomplet')
   if (vuesPlats.has(p.page)) err({ id: p.page }, 'photo en double dans la table'); vuesPlats.add(p.page)
 }
 for (const [id, n] of Object.entries(pp.autres)) if (!pp.photos[n] || !(videos.some(v => v.id === id) || recettes.some(r => r.id === id))) err({ id }, 'photo de remplacement inconnue')

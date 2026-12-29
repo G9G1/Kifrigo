@@ -26,7 +26,7 @@ export default defineConfig({
       globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
       importScripts: ['notif.js'],
       runtimeCaching: [{
-        urlPattern: /^https:\/\/upload\.wikimedia\.org\//, handler: 'CacheFirst',
+        urlPattern: /^https:\/\/(upload\.wikimedia\.org|images\.unsplash\.com)\//, handler: 'CacheFirst',
         options: { cacheName: 'photos', cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 1200, maxAgeSeconds: 60 * 60 * 24 * 180 } },
       }],
     },
