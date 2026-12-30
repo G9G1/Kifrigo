@@ -7,6 +7,7 @@ export default defineConfig({
   base: './',
   plugins: [react(), tailwindcss(), VitePWA({
     registerType: 'autoUpdate',
+    injectRegister: false, // fait par src/lib/version.ts
     includeAssets: ['logo.svg', 'logo-apple.png'],
     manifest: {
       name: 'Kifrigo', short_name: 'Kifrigo', lang: 'fr', dir: 'ltr',
@@ -22,9 +23,11 @@ export default defineConfig({
       ],
     },
     workbox: {
+      skipWaiting: true, // la nouvelle version remplace l'ancienne sans attendre (indispensable avec injectRegister: false)
+      clientsClaim: true,
       maximumFileSizeToCacheInBytes: 8_000_000,
       globPatterns: ['**/*.{js,css,html,svg,png,woff2}'],
-      importScripts: ['notif.js'],
+      importScripts: ['service.js'],
       runtimeCaching: [{
         urlPattern: /^https:\/\/(upload\.wikimedia\.org|images\.unsplash\.com)\//, handler: 'CacheFirst',
         options: { cacheName: 'photos', cacheableResponse: { statuses: [200] }, expiration: { maxEntries: 1200, maxAgeSeconds: 60 * 60 * 24 * 180 } },

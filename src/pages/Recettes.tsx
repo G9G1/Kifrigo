@@ -1,3 +1,4 @@
+import { garderPourReprise, reprise } from '../lib/version'
 import { useDeferredValue, useMemo, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { FAMILLES, INGREDIENTS, PLATS, RAYONS, TYPES, court, estType, platParId, sansPorc, sansViande, tempsTotal, beaute, lesPlusBelles } from '../lib/donnees'
@@ -18,7 +19,8 @@ import { Emo } from '../ui/Emo'
 interface Envie { type?: TypeRecette; autour?: string; avec: string[]; texte: string; facon?: string; famille?: string; minutes?: number; vege?: boolean; porc?: boolean; montre: number }
 const VIDE: Envie = { avec: [], texte: '', montre: 24 }
 // Gardée en mémoire pour retrouver sa recherche en revenant d'une recette.
-let memoire: Envie = VIDE
+let memoire: Envie = { ...VIDE, ...reprise<Envie>() }
+garderPourReprise(() => memoire)
 const UN: Record<TypeRecette, string> = { entree: 'une entrée', plat: 'un plat', dessert: 'un dessert', gouter: 'un goûter' }
 const ALIMENTS = [...Object.entries(FAMILLES).map(([id, f]) => ({ id, nom: f.nom, emoji: f.emoji, rayon: f.rayon, mots: [normaliser(f.nom), id] })), ...Object.entries(INGREDIENTS).map(([id, i]) => ({ id, nom: court(id), emoji: i.emoji, rayon: i.rayon, mots: [i.nom, i.pluriel, ...i.synonymes].map(normaliser) }))]
 const seul = (id: string) => FAMILLES[id] ? FAMILLES[id].nom.replace(/ \(.*/, '') : court(id).toLowerCase()
@@ -56,7 +58,7 @@ export function Recettes() {
   const mot = 'inline-flex max-w-full items-baseline gap-1.5 rounded-[.3em] px-[.28em] py-[.04em] text-left leading-[1.08] transition-transform active:scale-95'
   // Un type choisi cache le reste : on le dit, et on l'enlève d'une touche.
   const ailleurs = useMemo(() => !v.type || (!texte && !voulus.length) ? 0 : chercher(parIngredients(proposables(PLATS, e).filter(p => !estType(p, v.type)), v.avec), texte).filter(p => !v.autour || autourDe(p, v.autour)).length, [e, v.type, v.avec, v.autour, texte])
-  const recherche = encodeURIComponent(['recette', facon?.toLowerCase() ?? '', v.texte, v.type && v.type !== 'plat' ? TYPE_MOT[v.type] : '', ...voulus.map(seul)].filter(Boolean).join(' '))
+  const recherche = encodeURIComponent(['recette', facon?.toLowerCase() ?? '', v.texte.trim(), v.type && v.type !== 'plat' ? TYPE_MOT[v.type] : '', ...voulus.map(seul)].filter(Boolean).join(' '))
   return <>
     <header className="bg-heros pb-6 pt-[calc(26px+env(safe-area-inset-top))] text-white min-[900px]:pb-10 min-[900px]:pt-14"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
       <Roue className="bg-white/15 text-white" /><h1 className="min-[900px]:max-w-[20ch] !leading-[1.28] text-[clamp(36px,9.6vw,68px)]">Je veux <button onClick={() => setChoix('type')} className={`${mot} bg-white text-[#12211b]`}><Mot>{v.type ? UN[v.type] : 'quelque chose'}</Mot></button> autour de <button onClick={() => setChoix('autour')} className={`${mot} ${v.autour ? 'bg-menthe text-[#12211b]' : 'bg-white text-[#12211b]'}`}><Mot dessin={v.autour ? emoji(v.autour) : undefined}>{v.autour ? seul(v.autour) : '… choisis'}</Mot></button>
@@ -78,7 +80,7 @@ export function Recettes() {
       <Grille l={coeur.slice(0, v.montre)} detail={detail} />
       {coeur.length > v.montre && <Bouton genre="contour" className="mt-8 w-full" onClick={() => poser({ montre: v.montre + 24 })}>En voir {Math.min(24, coeur.length - v.montre)} de plus</Bouton>}
       {!facon && aussi.length > 0 && <section className={coeur.length ? 'mt-14' : ''}><h2 className="mb-5 text-[28px] min-[900px]:text-4xl">Il y en a aussi dedans</h2><Grille l={aussi.slice(0, 24)} detail={detail} /></section>}
-      {!n && <p className="mb-8 max-w-prose text-lg">{voulus.length || v.texte ? `Kifrigo n’a pas encore de recette avec ${[v.texte, ...voulus.map(seul)].filter(Boolean).join(' et ')}. Les boutons plus bas en cherchent pour toi.` : 'Aucune recette ne passe ces filtres. Enlève-en un pour en revoir.'}</p>}
+      {!n && <p className="mb-8 max-w-prose text-lg">{voulus.length || v.texte ? `Kifrigo n’a pas encore de recette avec ${[v.texte.trim(), ...voulus.map(seul)].filter(Boolean).join(' et ')}. Les boutons plus bas en cherchent pour toi.` : 'Aucune recette ne passe ces filtres. Enlève-en un pour en revoir.'}</p>}
       {proches.length > 0 && <section><h2 className="mb-5 text-[28px]">Les plus proches</h2><div className={grille}>{proches.map(x => <Carte key={x.recette.id} p={x.recette} detail={`Sans : ${noms(x.absents)}`} />)}</div></section>}
       {(voulus.length > 0 || v.texte) && <section className="mt-14 rounded-[28px] bg-surface p-6"><h2 className="text-[26px]">Encore plus d’idées</h2><p className="mt-2 text-doux">Cette recherche s’ouvre hors de Kifrigo. Vos allergies n’y sont pas prises en compte.</p>
         <div className="mt-4 flex flex-wrap gap-3">{[['Chercher sur TikTok', `https://www.tiktok.com/search?q=${recherche}`], ['Chercher sur Google', `https://www.google.com/search?q=${recherche}`]].map(([t, u]) => <a key={t} href={u} target="_blank" rel="noreferrer" className="inline-flex min-h-13 items-center gap-2 rounded-full bg-encre px-5 font-bold text-fond">{t}<Icone nom="lien" t={18} /></a>)}</div></section>}
