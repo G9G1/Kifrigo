@@ -10,16 +10,17 @@ const volaille = (p: Plat) => p.principal.some(i => /poulet|dinde|canard|cuisse|
  */
 const RUBRIQUES: Record<TypeRecette, [string, Test][]> = {
   entree: [
-    ['Veloutés et soupes', /velouté|soupe|minestrone|gaspacho/i], ['À tartiner et à partager', /houmous|caviar|rillettes|tzatziki|guacamole|toast|bruschetta|pan con|camembert|terrine|biscottes|trempette|planche|anchoïade|tarama/i],
-    ['Croustillants', /bricks?|beignets|croquettes|accras|falafel|briouates|samoussas|gougères|rouleaux/i], ['Soufflés et œufs', /soufflé|^œufs/i],
+    ['Veloutés et soupes', /velouté|soupe|minestrone|gaspacho/i], ['À tartiner et à partager', /houmous|caviar|rillettes|tzatziki|guacamole|toast|bruschetta|pan con|camembert|terrine|biscottes|trempette|dip crémeux|feta fouettée|pain à l’ail|planche|anchoïade|tarama/i],
+    ['Croustillants', /croustillan|sticks|corn dogs|chips d|accordéon|bricks?|beignets|croquettes|accras|falafel|briouates|samoussas|gougères|rouleaux/i], ['Soufflés et œufs', /soufflé|^œufs/i],
     ['Poisson, viande et jambon', /carpaccio de bœuf|tartare|ceviche|saumon|crevettes|jambon cru|thon|huîtres|bulots|bigorneaux|poulpe|crabe|escargots|surimi|harengs|tahitienne|grisons|roulés de dinde/i], ['Fromages et petites bouchées', /^(brie|burrata|provolone|manchego|sablés|dattes|pruneaux|champignons farcis|dolmas|edamame|asperges sauce)/i], ['Salades et crudités', () => true],
   ],
   plat: [
     ['Pains et pâtes maison', /^(pain (maison|naan)|focaccia|fougasse|socca|pâte à pizza|galettes de sarrasin maison|injeras)/i],
-    ['Soupes et veloutés', /velouté|soupe|minestrone|harira|gaspacho|\bpho\b|^bouill/i], ['Pizzas', /pizza|flammekueche|lahmacun/i], ['Quiches et tartes salées', /quiche|tarte|feuilleté|vol-au-vent|empanadas|flamiche|pissaladière|pastilla/i], ['Cakes, crumbles et flans salés', /cake (salé|au)|crumble|clafoutis|^flan|muffins|cookies|brioche/i],
+    ['Wraps et cornets', /\bwraps?\b|^cornets|^temaki|^burritos|^fajitas|^galette kebab|^tortilla croustillante/i],
+    ['Soupes et veloutés', /velouté|soupe (?!à l’oignon$)|soupe à l’oignon gratinée|minestrone|harira|gaspacho|\bpho\b|^bouill/i], ['Pizzas', /pizza|flammekueche|lahmacun/i], ['Quiches et tartes salées', /quiche|tarte|feuilleté|vol-au-vent|empanadas|flamiche|pissaladière|pastilla/i], ['Cakes, crumbles et flans salés', /cake (salé|au)|crumble|clafoutis|^flan|muffins|cookies|brioche/i],
     ['Gratins et lasagnes', /gratin|parmentier|lasagne|tartiflette|cannelloni|moussaka|brandade|raclette|^fondue|truffade|welsh|morbiflette|mont d’or/i], ['Pâtes et gnocchis', /pâtes|pasta|spaghetti|linguine|penne|tagliatelle|carbonara|coquillettes|gnocchi|mac and|raviol|tortellinis|bolognaise/i],
-    ['Burgers, tacos et sandwichs', /burger|tacos|wrap|fajitas|quesadilla|burrito|croques?\b|sandwich|pita|kebab|enchilada|toast|bagel|hot-dog|nachos|arepas|bruschetta|pan (con|bagnat)|^croissants|poutine|effiloché/i], ['Nouilles et woks', /nouilles|wok|pad thaï|udon|ramen|tteokbokki|bò bún|^vermicelles/i],
-    ['Currys et dahls', /^curry|dahl|tikka|masala|colombo|massaman|keema|korma|indienne|palak|aloo/i], ['Riz, risottos et bowls', /\briz\b|risotto|paella|biryani|jambalaya|bibimbap|bowl|omurice|makis|chirashi|onigiris|nasi/i],
+    ['Burgers, tacos et sandwichs', /burger|tacos|wrap|fajitas|quesadilla|burrito|croques?\b|sandwich|pita|kebab|enchilada|toast|bagel|hot-dog|nachos|arepas|bruschetta|pan (con|bagnat)|^croissants|poutine|effiloché|panini|naans farcis|^frites chargées/i], ['Nouilles et woks', /nouilles|wok|pad thaï|udon|ramen|tteokbokki|bò bún|^vermicelles/i],
+    ['Currys et dahls', /^curry|dahl|tikka|masala|colombo|massaman|keema|korma|indienne|palak|aloo/i], ['Riz, risottos et bowls', /\briz\b|risotto|paella|biryani|jambalaya|bibimbap|bowl|omurice|makis|sushi bake|chirashi|onigiris|nasi/i],
     ['Salades', /salade|taboulé|coleslaw/i], ['Œufs et omelettes', /omelette|œufs|chakchouka|shakshuka|soufflé|tortilla esp/i],
     ['Plats mijotés', /tajine|bourguignon|goulash|daube|mijoté|blanquette|navarin|à la bière|cidre|pot-au-feu|coq au vin|poule au|chili|chasseur|marengo|basquaise|mafé|yassa|braisé|potée|couscous|choucroute|petit salé|rougail|feijoada|thieb|osso|souris d|civet|cassoulet|matelote|poule au pot|coques|joues|korma/i],
     ['Poêlées et galettes', /poêlée|galettes/i], ['Purées, frites et pommes de terre', /purée|frites|^pommes de terre|^patates|rösti|aligot/i], ['À partager', /bricks|beignets|croquettes|houmous|caviar|accras|gougères|falafel|rillettes|camembert|rouleaux|briouates|halloumi/i],
@@ -30,8 +31,8 @@ const RUBRIQUES: Record<TypeRecette, [string, Test][]> = {
     ['Mousses, crèmes et verrines', /mousse|panna|verrine|crème|îles|riz au lait|semoule|fromage blanc|petits pots|tapioca|chantilly|œufs au lait|mont-blanc|banoffee|coulis/i], ['Fruits', /compote|poch|confit|papaye|kakis|sticky|bananes|pommes au four|figues|mangoustans|poêlé|rôti|gratin|salade|poire belle/i], ['Grandes pâtisseries', /fraisier|charlotte|pavlova|brest|feuille|opéra|forêt|strudel|galette/i], ['Gâteaux et crêpes', () => true],
   ],
   gouter: [
-    ['Crêpes, gaufres et pains perdus', /crêpe|gaufre|pancake|churros|beignet|perdu/i], ['Cookies et biscuits', /cookies|biscuit|sablé|madeleine|financier|rochers|barres/i], ['Banana breads et cakes', /banana bread|cake|quatre-quarts|pain d.épices|marbré|pain à la banane/i],
-    ['Muffins', /muffin/i], ['Smoothies et boissons', /smoothie|milk-shake|lassi|chocolat chaud|latte|^thé |citronnade|frappé|vin chaud|colada|punch|infusion|jus de/i], ['Pains et brioches', /^brioche|pain au lait|roulés|chouquettes|pudding au pain/i], ['Confitures et douceurs', /confiture|gelée|tartiner|caramel|nougat|halva|brigadeiro|marshmallow|guimauve|macaron|meringue|mochi|physalis|dattes|energy|boules d|truffes|saucisson|curd/i], ['Gâteaux et moelleux', /gâteau|moelleux|fondant|brownie/i], ['Porridges et gourmandises', () => true],
+    ['Crêpes, gaufres et pains perdus', /crêpe|gaufre|pancake|churros|beignet|perdu/i], ['Cookies et biscuits', /cookies?\b|brookies|biscuit|sablé|madeleine|financier|rochers|barres/i], ['Banana breads et cakes', /banana bread|cake|quatre-quarts|pain d.épices|marbré|pain à la banane/i],
+    ['Muffins', /muffin/i], ['Smoothies et boissons', /smoothie|milk-shake|lassi|chocolat chaud|latte|^thé |citronnade|frappé|dalgona|bubble tea|lait à la fraise|vin chaud|colada|punch|infusion|jus de/i], ['Pains et brioches', /^brioche|pain au lait|roulés|chouquettes|pudding au pain/i], ['Confitures et douceurs', /confiture|gelée|tartiner|caramel|nougat|halva|brigadeiro|marshmallow|guimauve|macaron|meringue|mochi|physalis|dattes|energy|boules d|truffes|saucisson|curd/i], ['Gâteaux et moelleux', /gâteau|moelleux|fondant|brownie/i], ['Porridges et gourmandises', () => true],
   ],
 }
 export const nomsRubriques = (t: TypeRecette) => RUBRIQUES[t].map(r => r[0])
@@ -48,7 +49,7 @@ const FAMILLE_DE: Record<string, string> = {
   'Soupes et veloutés': 'Soupes, salades et légumes', Salades: 'Soupes, salades et légumes', 'Purées, frites et pommes de terre': 'Soupes, salades et légumes', 'Légumes et plats végétariens': 'Soupes, salades et légumes',
   'Pains et pâtes maison': 'Plats au four', Pizzas: 'Plats au four', 'Quiches et tartes salées': 'Plats au four', 'Cakes, crumbles et flans salés': 'Plats au four', 'Gratins et lasagnes': 'Plats au four',
   'Pâtes et gnocchis': 'Pâtes et riz', 'Nouilles et woks': 'Pâtes et riz', 'Riz, risottos et bowls': 'Pâtes et riz',
-  'Burgers, tacos et sandwichs': 'Sur le pouce', 'Œufs et omelettes': 'Sur le pouce', 'À partager': 'Sur le pouce',
+  'Wraps et cornets': 'Sur le pouce', 'Burgers, tacos et sandwichs': 'Sur le pouce', 'Œufs et omelettes': 'Sur le pouce', 'À partager': 'Sur le pouce',
   'Poulet et volaille': 'Viandes et volailles', Viandes: 'Viandes et volailles', 'Poissons et fruits de mer': 'Poissons',
 }
 /** Un curry, un mijoté ou une poêlée va avec sa viande ou son poisson, sinon avec les légumes. */
