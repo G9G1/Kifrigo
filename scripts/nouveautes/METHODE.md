@@ -20,7 +20,10 @@ But : à chaque passage, ajouter à Kifrigo les plats qui tournent sur TikTok et
 9. Photos : une belle photo par plat, regardée à l'œil. Réutiliser `scripts/photos-unsplash.txt` ou y ajouter une photo Unsplash. Ranger le plat dans EXACTES (c'est ce plat) ou VOISINES (un plat proche) de `scripts/photos_unsplash.py`, puis :
    `git show c09f155:src/data/photos-plats.json > src/data/photos-plats.json && python3 scripts/photos_unsplash.py`
 10. Noter les produits regardés : `python3 scripts/nouveautes.py vus <produit> …` (seulement ceux vraiment cherchés).
-11. `npm run valider`, `npm test`, `npm run build`, puis regarder les nouvelles fiches dans un navigateur, pour 2 et pour 4 personnes.
-12. Ouvrir une pull request avec la liste des plats et leurs sources.
-
-La mise en ligne se fait en fusionnant dans `main`.
+11. Vérifier chaque recette avant de publier. Gaëtan l'a demandé : une belle photo, une recette et des ingrédients justes.
+    - Ingrédients : comparer à au moins une légende TikTok ou un article qui les donne. Rien d'essentiel ne manque, rien d'inventé. Sans source lisible, ne pas publier ce plat.
+    - `npm run valider`, `npm test` et `npm run build`, sans erreur.
+    - `npx vite preview --port 4399`, puis `NODE_PATH=$(npm root -g) node scripts/nouveautes/regarder.cjs <dossier> <id> …` : regarder chaque capture (photo belle, nette, du bon plat ou d'un plat vraiment proche) et lire le texte entier pour 2 personnes. Pièges : « Forme 20 boulettes » ou « 120 g de {beurre} » ne suivent pas les portions, et {gingembre} s'affiche déjà « gingembre râpé ».
+    - Un plat qui échoue à un contrôle est retiré, les autres sortent quand même.
+12. Ouvrir une pull request avec la liste des plats et leurs sources, puis la fusionner dans `main` quand tout est bon. Gaëtan a choisi la mise en ligne directe, sans lui demander (31 décembre 2026).
+13. Attendre la fin de « Publier Kifrigo » dans GitHub Actions et vérifier qu'un nouveau plat est bien en ligne sur https://g9g1.github.io/Kifrigo/.

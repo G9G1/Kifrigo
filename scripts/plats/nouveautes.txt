@@ -3,7 +3,7 @@ Plats ajoutés par le passage régulier « nouvelles recettes TikTok » (méthod
 @Bol de bœuf haché au bouillon crémeux|plat|4|boeuf-hache riz|15|1|beef broth bowl
 riz 280 g, boeuf-hache 500 g, bouillon-de-boeuf 600 ml, creme 100 ml, sauce-soja 3 cs, miel 1 cs, ail 3 piece, gingembre 15 g, sriracha 2 cc, carotte 2 piece, concombre 200 g, oignons-nouveaux 3 piece, huile-neutre 1 cs
 Cuis le riz > bouillir:Cuis le riz / egoutter:Égoutte > bouillir 11 Riz > Cuis {riz} dans l’eau bouillante salée, puis égoutte et répartis dans les bols.
-Saisis le bœuf > couper:Hache / poele:Fais caraméliser > poele 9 Bœuf > Émiette {boeuf-hache} dans {huile-neutre} bien chaude, jusqu’à ce qu’il n’y ait plus de rose. Ajoute {ail} et {gingembre} râpés, {sauce-soja} et {miel}, puis laisse caraméliser.
+Saisis le bœuf > couper:Hache / poele:Fais caraméliser > poele 9 Bœuf > Émiette {boeuf-hache} dans {huile-neutre} bien chaude, jusqu’à ce qu’il n’y ait plus de rose. Ajoute {ail} haché, {gingembre}, {sauce-soja} et {miel}, puis laisse caraméliser.
 Verse le bouillon > mijoter:Chauffe le bouillon / verser:Verse > bouillir 4 Bouillon > Chauffe {bouillon-de-boeuf} avec {creme} et {sriracha}. Pose le bœuf sur le riz, avec {carotte} râpée, {concombre} en rondelles et {oignons-nouveaux}, puis verse le bouillon chaud.
 @Spaghetti au bœuf et aux poivrons façon « dirty rice »|plat|4|spaghetti boeuf-hache|15|1|dirty spaghetti cajun
 spaghetti 350 g, boeuf-hache 400 g, poivron-vert 1 piece, oignon 1 piece, celeri 2 piece, ail 3 piece, concentre-tomate 2 cs, bouillon-de-boeuf 250 ml, creme 100 ml, paprika-fume 1 cs, thym 1 cc, piment-de-cayenne 0.5 cc, parmesan 40 g, huile-olive 2 cs
@@ -17,13 +17,13 @@ Ajoute le chou > couper:Émince / mijoterpoele:Couvre > poele 16 Chou > Ajoute {
 @Boulettes de porc sous voile de pâte (blanket dumplings)|plat|4|porc-hache|40|2|blanket dumplings lazy
 farine 200 g, porc-hache 400 g, oignons-nouveaux 4 piece, ail 2 piece, gingembre 15 g, sauce-soja 3 cs, huile-de-sesame 1 cs, huile-neutre 2 cs, vinaigre-de-riz 2 cs, sriracha 2 cc
 Fais la pâte > verser:Verse l’eau / melanger:Pétris / repos:Laisse reposer > repos 30 Repos > Mélange {farine} et 110 ml d’eau chaude, puis pétris 5 min, jusqu’à ce que la pâte soit lisse. Couvre et laisse reposer.
-Forme les boulettes > couper:Hache / boules:Roule > melanger > Mélange {porc-hache}, {oignons-nouveaux} hachés, {ail} et {gingembre} râpés, {sauce-soja} et {huile-de-sesame}. Forme 20 petites boulettes.
-Couvre-les > etaler:Étale très fin / couper:Coupe des carrés > couper > Étale la pâte le plus finement possible et coupe 20 carrés de 8 cm. Mouille-les à peine et pose-en un sur chaque boulette, comme une couverture.
+Forme les boulettes > couper:Hache / boules:Roule > melanger > Mélange {porc-hache}, {oignons-nouveaux} et {ail} hachés, {gingembre}, {sauce-soja} et {huile-de-sesame}. Forme des boulettes de la taille d’une grosse noix.
+Couvre-les > etaler:Étale très fin / couper:Coupe des carrés > couper > Étale la pâte le plus finement possible et coupe un carré de 8 cm par boulette. Mouille-les à peine et pose-les dessus, comme une couverture.
 Cuis > poele:Dore le dessous / mijoterpoele:Couvre > poele 12 Dumplings > Pose les boulettes dans {huile-neutre} chaude, pâte vers le haut, et dore 3 min. Verse 100 ml d’eau et couvre 8 min, jusqu’à cuisson à cœur. Découvre pour sécher le fond, puis trempe dans {vinaigre-de-riz} mélangé à {sriracha}.
 @Chou fondant rôti, crème aux tomates séchées|plat|4|chou-vert|15|1|marry me cabbage melting
 chou-vert 1000 g, huile-olive 3 cs, paprika-fume 1 cc, ail 3 piece, tomates-sechees 80 g, bouillon-de-legumes 150 ml, creme 250 ml, parmesan 50 g, basilic 2 cs
 %FOUR 200
-Rôtis le chou > couper:En quartiers / enfourner:Enfourne > four 45 Chou @200 > Coupe {chou-vert} en 8 quartiers en gardant le trognon, pour qu’ils se tiennent. Frotte avec {huile-olive}, {paprika-fume} et ~, puis enfourne. Retourne à mi-cuisson : les bords doivent être bien bruns.
+Rôtis le chou > couper:En quartiers / enfourner:Enfourne > four 45 Chou @200 > Coupe {chou-vert} en gros quartiers en gardant le trognon, pour qu’ils se tiennent. Frotte avec {huile-olive}, {paprika-fume} et ~, puis enfourne. Retourne à mi-cuisson : les bords doivent être bien bruns.
 Fais la crème > couper:Émince / mijoterpoele:Laisse épaissir > poele 7 Crème > Fais revenir {ail} haché et {tomates-sechees} émincées. Verse {bouillon-de-legumes} et {creme}, laisse épaissir, puis ajoute {parmesan}. Nappe le chou et parsème de {basilic}.
 @Saumon crémeux aux tomates séchées et épinards (marry me salmon)|plat|4|saumon epinards|10|1|marry me salmon tuscan
 saumon 600 g, epinards 200 g, tomates-sechees 80 g, ail 3 piece, creme 250 ml, parmesan 50 g, paprika 1 cc, origan 1 cc, huile-olive 2 cs, jus-de-citron 1 cs
@@ -35,16 +35,16 @@ boeuf-hache 600 g, oignon 1 piece, ail 2 piece, concentre-tomate 1 cs, paprika 1
 Fais la farce > ecraser:Mixe / melanger:Pétris > melanger > Mixe {boeuf-hache}, {oignon}, {ail}, {concentre-tomate}, {paprika}, {cumin}, {coriandre-en-poudre} et ~, jusqu’à une pâte bien collante.
 Roule et enfourne > etaler:Étale très fin / enfourner:Enfourne > four 25 Kebab @200 > Étale la viande sur 3 mm entre deux feuilles de papier cuisson, puis roule le tout bien serré. Enfourne sur une plaque à bord, jusqu’à cuisson à cœur.
 Fais griller > enfourner:Sous le gril > four 5 Gril @200 > Déroule : la viande se casse en lanières. Allume le gril et passe-la dessous, pour dorer les bords.
-Garnis > couper:Émince / servir:Garnis > melanger > Mélange {yaourt-grec} et {jus-de-citron}. Garnis {pain-pita} chauds de viande, de {tomate} en rondelles, de {oignons-rouges} émincés et de {salade-verte}, puis nappe de sauce.
+Garnis > couper:Émince / servir:Garnis > melanger > Mélange {yaourt-grec} et {jus-de-citron}. Garnis {pain-pita} chauds de viande, de {tomate} en rondelles, de {oignons-rouges} émincé et de {salade-verte}, puis nappe de sauce.
 @Poulet velours sauté à l’ail et au piment|plat|4|blanc-poulet|25|1|velvet chicken chilli oil
 blanc-poulet 600 g, maizena 2 cs, bicarbonate 0.5 cc, sauce-soja 3 cs, sauce-d-huitre 2 cs, ail 4 piece, gingembre 15 g, piment 1 cc, huile-neutre 4 cs, oignons-nouveaux 4 piece, graines-de-sesame 1 cs
 %RIZ riz-thai
 Rends-le tendre > couper:En fines tranches / repos:Laisse reposer > repos 15 Repos > Coupe {blanc-poulet} en tranches de 4 mm et mélange-les avec {maizena}, {bicarbonate} et 2 cuillères à soupe d’eau. Laisse reposer.
 Poche > pocher:Poche / egoutter:Égoutte > bouillir 3 Poulet > Plonge les tranches une à une dans l’eau frémissante. Elles doivent être blanches jusqu’au centre. Égoutte bien.
-Parfume > poele:Chauffe l’huile / verser:Verse > poele 4 Sauce > Chauffe {huile-neutre} et fais-y grésiller {ail} haché, {gingembre} râpé et {piment}, sans les brûler. Ajoute {sauce-soja}, {sauce-d-huitre} et le poulet, mélange, puis parsème de {oignons-nouveaux} et {graines-de-sesame}.
+Parfume > poele:Chauffe l’huile / verser:Verse > poele 4 Sauce > Chauffe {huile-neutre} et fais-y grésiller {ail} haché, {gingembre} et {piment}, sans les brûler. Ajoute {sauce-soja}, {sauce-d-huitre} et le poulet, mélange, puis parsème de {oignons-nouveaux} et {graines-de-sesame}.
 @Poulet dynamite croustillant|plat|4|blanc-poulet|20|2|dynamite chicken spicy mayo
 blanc-poulet 600 g, oeuf 2 piece, maizena 80 g, farine 60 g, paprika 1 cc, huile-neutre 8 cs, mayonnaise 5 cs, sriracha 2 cs, ketchup 1 cs, miel 1 cs, salade-verte 80 g, oignons-nouveaux 2 piece
-Enrobe > couper:En bouchées / tremper:Enrobe > melanger > Coupe {blanc-poulet} en bouchées. Passe-les dans {oeuf} battus, puis dans {maizena} mélangée à {farine}, {paprika} et ~.
+Enrobe > couper:En bouchées / tremper:Enrobe > melanger > Coupe {blanc-poulet} en bouchées. Fouette {oeuf}, trempe les bouchées dedans, puis passe-les dans {maizena} mélangée à {farine}, {paprika} et ~.
 Fais croustiller > poele:Fais dorer / egoutter:Égoutte > poele 12 Poulet > Dore dans {huile-neutre} bien chaude, en plusieurs fois, jusqu’à cuisson à cœur. Égoutte sur une grille.
 Nappe > melanger:Mélange la sauce / servir:Sers aussitôt > melanger > Mélange {mayonnaise}, {sriracha}, {ketchup} et {miel}. Enrobe le poulet au dernier moment et sers sur {salade-verte}, avec {oignons-nouveaux}.
 @Tarte invisible aux courgettes en spirale|plat|4|courgette ricotta|25|2|invisible zucchini spiral
@@ -57,7 +57,7 @@ pommes-de-terre-grenaille 800 g, huile-olive 3 cs, thon-en-boite 185 g, concombr
 %FOUR 210
 Précuis > bouillir:Cuis à l’eau / egoutter:Égoutte > bouillir 18 Pommes de terre > Cuis {pommes-de-terre-grenaille} dans l’eau bouillante salée, jusqu’à ce qu’une lame y entre sans effort. Égoutte.
 Écrase et enfourne > ecraser:Écrase au verre / enfourner:Enfourne > four 30 Pommes de terre @210 > Écrase-les avec le fond d’un verre sur une plaque, arrose de {huile-olive} et enfourne jusqu’à ce que les bords soient bien croustillants.
-Mélange > couper:En petits dés / melanger:Mélange > melanger > Mélange {fromage-blanc}, {mayonnaise}, {jus-de-citron}, {ciboulette} et ~. Ajoute {concombre} en dés, {oignons-rouges} émincés et {thon-en-boite} émietté, puis les pommes de terre juste avant de servir.
+Mélange > couper:En petits dés / melanger:Mélange > melanger > Mélange {fromage-blanc}, {mayonnaise}, {jus-de-citron}, {ciboulette} et ~. Ajoute {concombre} en dés, {oignons-rouges} émincé et {thon-en-boite} émietté, puis les pommes de terre juste avant de servir.
 @Œufs à la feta croustillante et au miel pimenté|plat|2|oeuf feta|5|1|crispy feta fried eggs hot honey
 feta 120 g, oeuf 4 piece, huile-olive 1 cs, pain 4 piece, miel 1 cs, piment 0.5 cc
 Fais croustiller la feta > parsemer:Émiette / poele:Laisse dorer > poele 3 Feta > Émiette {feta} dans une poêle antiadhésive avec {huile-olive} et laisse-la fondre, jusqu’à ce que le dessous dore.
@@ -85,7 +85,7 @@ Enfourne > boules:Forme des boules / enfourner:Enfourne > four 11 Cookies @180 >
 @Dot cakes, mini-gâteaux aux vermicelles colorés|gouter|8|vermicelles-colores|30|2|dot cake sprinkle confetti birthday viral
 beurre 220 g, sucre 150 g, oeuf 2 piece, farine 200 g, levure-chimique 6 g, lait 100 ml, vanille 1 cc, fromage-a-tartiner 150 g, sucre-glace 120 g, vermicelles-colores 150 g
 %FOUR 175
-Cuis les gâteaux > fouetter:Fouette / moule:Répartis / enfourner:Enfourne > four 20 Gâteaux @175 > Fouette 120 g de {beurre} mou et {sucre}, puis {oeuf}, {farine}, {levure-chimique}, {lait} et {vanille}. Répartis dans 8 moules à muffins beurrés et enfourne, jusqu’à ce qu’une lame ressorte sèche.
+Cuis les gâteaux > fouetter:Fouette / moule:Répartis / enfourner:Enfourne > four 20 Gâteaux @175 > Fouette un peu plus de la moitié de {beurre} mou avec {sucre}, puis {oeuf}, {farine}, {levure-chimique}, {lait} et {vanille}. Répartis dans 8 moules à muffins beurrés et enfourne, jusqu’à ce qu’une lame ressorte sèche.
 Fais la crème > refroidir:Laisse refroidir / fouetter:Fouette > repos 45 Refroidir > Démoule et laisse refroidir complètement. Fouette le reste du beurre mou avec {fromage-a-tartiner} et {sucre-glace}, jusqu’à une crème lisse.
 Roule-les > spatule:Couvre de crème / parsemer:Roule dedans > melanger > Couvre chaque gâteau de crème, dessus et côtés, puis roule-le dans {vermicelles-colores} pour qu’il en soit entièrement recouvert.
 @Latte glacé framboise et crème au fromage frais|gouter|2|cafe framboises|10|1|raspberry danish latte iced
