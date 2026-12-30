@@ -470,3 +470,130 @@ Mélange > verser:Lait de coco / servir:Sers > melanger > Ajoute {concombre} et 
 @Gnocchis au pesto et aux tomates cerises|plat|4|gnocchis pesto|5|1|gnocchi pesto cherry tomatoes
 gnocchis 800 g, pesto 5 cs, tomates-cerises 300 g, mozzarella 125 g, huile-olive 1 cs
 Cuis > poele:Fais dorer / fondre:Fais fondre > poele 12 Gnocchis > Dore {gnocchis} dans {huile-olive}. Ajoute {tomates-cerises} en deux et laisse 4 min. Hors du feu, ajoute {pesto}, {mozzarella} en dés et ~.
+@Raviolis sauce tomate et basilic|plat|4|raviolis|10|1|ravioli tomato basil
+raviolis 500 g, coulis-de-tomates 400 ml, ail 2 piece, basilic 2 cs, parmesan 40 g, huile-olive 2 cs
+Fais la sauce > couper:Hache l’ail / mijoterpoele:Laisse mijoter > poele 10 Sauce > Fais revenir {ail} haché 1 min dans {huile-olive}. Ajoute {coulis-de-tomates} et ~, puis laisse mijoter.
+Cuis et mélange > bouillir:Fais cuire / parsemer:Parsème > bouillir 4 Raviolis > Cuis {raviolis} frais dans l’eau frémissante salée, selon le temps du paquet. Égoutte, enrobe de sauce, puis ajoute {basilic} et {parmesan}.
+@Raviolis à la crème, champignons et parmesan|plat|4|raviolis champignon|10|1|ravioli mushroom cream
+raviolis 500 g, champignon 300 g, creme 200 ml, ail 1 piece, parmesan 40 g, beurre 20 g
+Fais la sauce > couper:Émince / poele:Fais dorer > poele 11 Champignons > Fais dorer {champignon} émincés dans {beurre} avec {ail} haché. Quand il n’y a plus d’eau, verse {creme}, ajoute ~ et laisse épaissir 3 min.
+Cuis et mélange > bouillir:Fais cuire / parsemer:Parsème > bouillir 4 Raviolis > Cuis {raviolis} frais dans l’eau frémissante salée, selon le temps du paquet. Égoutte, mélange à la sauce et ajoute {parmesan}.
+@Raviolis aux tomates cerises et à la burrata|plat|4|raviolis burrata|10|1|ravioli cherry tomatoes burrata
+raviolis 500 g, tomates-cerises 400 g, burrata 200 g, ail 1 piece, basilic 2 cs, huile-olive 3 cs
+Fais fondre les tomates > couper:En deux / poele:Fais fondre > poele 9 Tomates > Fais revenir {tomates-cerises} coupées en deux et {ail} haché dans {huile-olive}, jusqu’à ce qu’elles rendent leur jus. Ajoute ~.
+Cuis et dresse > bouillir:Fais cuire / servir:Dresse > bouillir 4 Raviolis > Cuis {raviolis} frais dans l’eau frémissante salée, selon le temps du paquet. Égoutte, mélange aux tomates, puis pose {burrata} ouverte dessus avec {basilic}.
+@Raviolis au pesto et aux pignons|plat|4|raviolis pesto|5|1|ravioli pesto
+raviolis 500 g, pesto 5 cs, pignons-de-pin 30 g, parmesan 30 g
+Cuis > bouillir:Fais cuire / egoutter:Garde un peu d’eau > bouillir 4 Raviolis > Cuis {raviolis} frais dans l’eau frémissante salée, selon le temps du paquet. Garde un petit verre d’eau de cuisson et égoutte.
+Mélange > poele:Fais griller / melanger:Mélange > poele 2 Pignons > Fais griller {pignons-de-pin} à sec. Hors du feu, ajoute {pesto}, un peu d’eau de cuisson et les raviolis. Termine avec {parmesan} et ~.
+@Raviolis sauce gorgonzola et noix|plat|4|raviolis gorgonzola|5|1|ravioli gorgonzola walnuts
+raviolis 500 g, gorgonzola 120 g, creme 150 ml, noix 40 g
+Fais la sauce > fondre:Fais fondre > poele 5 Sauce > Fais fondre {gorgonzola} en morceaux dans {creme} à feu doux, en remuant. Ajoute ~.
+Cuis et mélange > bouillir:Fais cuire / parsemer:Ajoute les noix > bouillir 4 Raviolis > Cuis {raviolis} frais dans l’eau frémissante salée, selon le temps du paquet. Égoutte, enrobe de sauce et ajoute {noix} concassées.
+@Raviolis au saumon fumé et à l’aneth|plat|4|raviolis saumon-fume|5|1|ravioli smoked salmon dill
+raviolis 500 g, saumon-fume 150 g, creme 200 ml, aneth 2 cs, jus-de-citron 1 cs
+Fais la sauce > mijoterpoele:Fais frémir > poele 4 Sauce > Fais frémir {creme} avec {jus-de-citron} et ~.
+Cuis et mélange > bouillir:Fais cuire / servir:Ajoute le saumon > bouillir 4 Raviolis > Cuis {raviolis} frais dans l’eau frémissante salée, selon le temps du paquet. Égoutte, mélange à la sauce, puis ajoute {saumon-fume} en lanières et {aneth}.
+@Raviolis gratinés à la bolognaise|plat|4|raviolis boeuf-hache|15|1|baked ravioli bolognese
+raviolis 500 g, boeuf-hache 300 g, oignon 1 piece, coulis-de-tomates 500 ml, mozzarella-rapee 120 g, huile-olive 1 cs
+%FOUR 200
+Fais la sauce > couper:Hache / poele:Cuis la viande > poele 15 Sauce > Fais revenir {oignon} haché dans {huile-olive}. Ajoute {boeuf-hache} et cuis en l’émiettant, jusqu’à ce qu’il n’y ait plus de rose. Verse {coulis-de-tomates}, ajoute ~ et laisse mijoter.
+Enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 22 Gratin @200 > Mélange {raviolis} frais, sans les cuire avant, avec la sauce et un petit verre d’eau dans un plat. Couvre de {mozzarella-rapee} et enfourne. Les raviolis doivent être tendres.
+@Raviolis croustillants au four, sauce tomate|plat|4|raviolis|15|1|toasted ravioli
+raviolis 400 g, oeuf 2 piece, chapelure 100 g, parmesan 40 g, coulis-de-tomates 250 ml, origan 1 cc, huile-olive 2 cs
+%FOUR 200
+Pane > fouetter:Bats les œufs / melanger:Pane > melanger > Bats {oeuf}. Mélange {chapelure}, {parmesan} et {origan}. Passe {raviolis} frais dans l’œuf, puis dans la chapelure.
+Enfourne > enfourner:Enfourne > four 18 Raviolis @200 > Pose sur une plaque, arrose de {huile-olive} et enfourne. Retourne à mi-cuisson : ils doivent être bien dorés.
+Fais la sauce > mijoter:Réchauffe > bouillir 5 Sauce > Chauffe {coulis-de-tomates} avec ~, et sers-le à côté pour tremper.
+@Raviolis poêlés aux épinards et à l’ail|plat|4|raviolis epinards|10|1|pan fried ravioli spinach
+raviolis 500 g, epinards 300 g, ail 2 piece, beurre 40 g, parmesan 40 g
+Cuis > bouillir:Fais cuire / egoutter:Égoutte > bouillir 3 Raviolis > Cuis {raviolis} frais dans l’eau frémissante salée, 1 min de moins que sur le paquet. Égoutte bien.
+Fais dorer > poele:Fais dorer / parsemer:Parsème > poele 7 Poêlée > Fais dorer les raviolis dans {beurre}. Ajoute {ail} haché et {epinards}, laisse-les tomber 2 min, puis ajoute {parmesan} et ~.
+@Ravioles à la crème et à la ciboulette|plat|4|raviolis|5|1|ravioles dauphine cream chives
+raviolis 480 g, creme 250 ml, ciboulette 3 cs, comte 60 g, muscade 1 pincee
+Fais la sauce > mijoterpoele:Fais réduire > poele 5 Crème > Fais frémir {creme} avec {muscade} et ~ jusqu’à ce qu’elle nappe la cuillère.
+Cuis et mélange > bouillir:Fais cuire / parsemer:Parsème > bouillir 2 Ravioles > Plonge {raviolis} du Dauphiné, en plaques, dans l’eau frémissante salée. Elles sont prêtes dès qu’elles remontent. Mélange à la crème, puis ajoute {comte} râpé et {ciboulette}.
+@Gratin de ravioles aux courgettes|plat|4|raviolis courgette|15|1|ravioles gratin zucchini
+raviolis 360 g, courgette 500 g, creme 300 ml, ail 1 piece, gruyere 60 g, muscade 1 pincee, huile-olive 1 cs
+%FOUR 190
+Cuis les courgettes > couper:En rondelles / poele:Fais dorer > poele 10 Courgettes > Fais revenir {courgette} en fines rondelles et {ail} haché dans {huile-olive}, jusqu’à ce que l’eau soit partie.
+Monte et enfourne > couches:Alterne / enfourner:Enfourne > four 25 Gratin @190 > Alterne les courgettes et {raviolis} du Dauphiné, encore en plaques, dans un plat. Verse {creme} mélangée à {muscade} et ~, couvre de {gruyere} râpé et enfourne.
+@Tortellinis aux tomates cerises et au parmesan|plat|4|tortellinis|10|1|tortellini cherry tomatoes parmesan
+tortellinis 500 g, tomates-cerises 400 g, ail 2 piece, parmesan 50 g, basilic 2 cs, huile-olive 3 cs
+Fais fondre les tomates > couper:En deux / poele:Fais fondre > poele 10 Tomates > Fais revenir {ail} haché et {tomates-cerises} coupées en deux dans {huile-olive}. Écrases-en quelques-unes pour faire une sauce et ajoute ~.
+Cuis et mélange > bouillir:Fais cuire / parsemer:Parsème > bouillir 5 Tortellinis > Cuis {tortellinis} frais dans l’eau salée, selon le temps du paquet. Égoutte, mélange aux tomates et ajoute {basilic} et {parmesan} râpé.
+@Tortellinis à la crème et au parmesan|plat|4|tortellinis|5|1|tortellini parmesan cream
+tortellinis 500 g, creme 200 ml, parmesan 70 g, beurre 20 g, muscade 1 pincee
+Fais la sauce > fondre:Fais fondre > poele 5 Sauce > Fais frémir {creme} et {beurre} avec {muscade}. Hors du feu, ajoute {parmesan} et ~, puis remue jusqu’à ce que ce soit lisse.
+Cuis et mélange > bouillir:Fais cuire / verser:Nappe > bouillir 5 Tortellinis > Cuis {tortellinis} frais dans l’eau salée, selon le temps du paquet. Égoutte et enrobe de sauce.
+@Tortellinis au pesto et aux épinards|plat|4|tortellinis pesto epinards|10|1|tortellini pesto spinach
+tortellinis 500 g, pesto 4 cs, epinards 200 g, creme 100 ml, parmesan 30 g
+Cuis > bouillir:Fais cuire / egoutter:Égoutte > bouillir 5 Tortellinis > Cuis {tortellinis} frais dans l’eau salée, selon le temps du paquet. Ajoute {epinards} pour la dernière minute, puis égoutte.
+Mélange > fondre:Réchauffe / melanger:Mélange > poele 2 Sauce > Chauffe {creme}, puis ajoute {pesto} hors du feu. Mélange avec les pâtes, {parmesan} et ~.
+@Tortellinis à la carbonara|plat|4|tortellinis|10|2|tortellini carbonara
+tortellinis 500 g, pancetta 150 g, oeuf 3 piece, pecorino 60 g
+Prépare > poele:Fais dorer / fouetter:Fouette > poele 7 Pancetta > Fais dorer {pancetta} en dés à sec. Dans un saladier, fouette {oeuf}, {pecorino} râpé et ~.
+Cuis et lie > bouillir:Fais cuire / melanger:Lie hors du feu > bouillir 5 Tortellinis > Cuis {tortellinis} frais dans l’eau salée, selon le temps du paquet. Hors du feu, mélange avec la pancetta, les œufs et un peu d’eau de cuisson. Remue vite pour que ça nappe. Œufs peu cuits : déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.
+@Tortellinis au poulet, crème et champignons|plat|4|tortellinis blanc-poulet|15|1|tortellini chicken mushroom
+tortellinis 400 g, blanc-poulet 300 g, champignon 200 g, creme 200 ml, ail 1 piece, parmesan 30 g, huile-olive 1 cs
+Fais la sauce > couper:En dés / poele:Fais dorer > poele 14 Poulet > Fais dorer {blanc-poulet} en petits dés dans {huile-olive}. Ajoute {champignon} émincés et {ail} haché, et cuis jusqu’à ce que le poulet soit cuit à cœur. Verse {creme}, ajoute ~ et laisse épaissir.
+Cuis et mélange > bouillir:Fais cuire / parsemer:Parsème > bouillir 5 Tortellinis > Cuis {tortellinis} frais dans l’eau salée, selon le temps du paquet. Égoutte, mélange à la sauce et ajoute {parmesan}.
+@Soupe de tortellinis aux légumes|plat|4|tortellinis|15|1|tortellini soup vegetables
+tortellinis 300 g, carotte 2 piece, celeri 1 piece, oignon 1 piece, tomates-concassees 400 g, bouillon-de-legumes 1000 ml, parmesan 40 g, huile-olive 2 cs
+Fais la base > couper:En petits dés / cocotte:Fais revenir > poele 8 Légumes > Fais revenir {oignon}, {carotte} et {celeri} en petits dés dans {huile-olive}.
+Laisse mijoter > verser:Verse / mijoter:Laisse mijoter > bouillir 15 Soupe > Ajoute {tomates-concassees}, {bouillon-de-legumes} et ~. Les légumes doivent être tendres.
+Ajoute les pâtes > bouillir:Fais cuire / servir:Sers > bouillir 5 Tortellinis > Plonge {tortellinis} frais dans la soupe et cuis selon le temps du paquet. Sers aussitôt avec {parmesan}.
+@Salade de tortellinis, tomates et jambon|plat|4|tortellinis jambon-blanc|15|1|tortellini salad ham tomatoes
+tortellinis 400 g, tomates-cerises 300 g, jambon-blanc 3 piece, mozzarella 125 g, basilic 3 cs, huile-olive 3 cs, vinaigre-balsamique 1 cs
+Cuis > bouillir:Fais cuire / egoutter:Refroidis > bouillir 5 Tortellinis > Cuis {tortellinis} frais dans l’eau salée, selon le temps du paquet. Égoutte et passe sous l’eau froide.
+Mélange > couper:Coupe / melanger:Mélange > melanger > Ajoute {tomates-cerises} en deux, {jambon-blanc} et {mozzarella} en dés. Assaisonne avec {huile-olive}, {vinaigre-balsamique} et ~, puis parsème de {basilic}. Garde au frigo si tu ne manges pas tout de suite.
+@Gratin de tortellinis à la tomate et mozzarella|plat|4|tortellinis mozzarella|10|1|baked tortellini mozzarella
+tortellinis 500 g, coulis-de-tomates 500 ml, mozzarella 200 g, parmesan 40 g, origan 1 cc, ail 1 piece
+%FOUR 200
+Monte et enfourne > verserplat:Dans le plat / enfourner:Enfourne > four 25 Gratin @200 > Mélange dans un plat {tortellinis} frais, sans les cuire avant, {coulis-de-tomates}, {ail} haché, {origan}, ~ et un petit verre d’eau. Couvre de {mozzarella} en tranches et de {parmesan}, puis enfourne. Les pâtes doivent être tendres.
+@Raviolis maison ricotta et épinards|plat|4|ricotta epinards|60|3|homemade ravioli ricotta spinach
+farine 300 g, oeuf 3 piece, epinards 400 g, ricotta 250 g, parmesan 60 g, muscade 1 pincee, beurre 50 g, sauge 2 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} et {oeuf} 10 min, jusqu’à une pâte lisse. Emballe et laisse reposer.
+Fais la farce > poele:Fais tomber / melanger:Mélange > poele 5 Épinards > Fais tomber {epinards} à la poêle, laisse refroidir, presse très fort et hache. Mélange avec {ricotta}, {parmesan}, {muscade} et ~.
+Garnis > etaler:Étale et garnis / couper:Découpe > melanger > Étale la pâte très fine, au laminoir ou au rouleau. Pose des petits tas de farce, mouille autour, couvre d’une autre bande, chasse l’air et découpe à la roulette ou au couteau.
+Cuis et nappe > bouillir:Fais cuire / fondre:Beurre de sauge > bouillir 4 Raviolis > Cuis dans l’eau frémissante salée jusqu’à ce qu’ils remontent et que le bord soit tendre. Nappe de {beurre} fondu avec {sauge}.
+@Raviolis maison au bœuf, sauce tomate|plat|4|boeuf-hache|60|3|homemade beef ravioli
+farine 300 g, oeuf 3 piece, boeuf-hache 300 g, oignon 1 piece, ail 1 piece, parmesan 50 g, coulis-de-tomates 500 ml, huile-olive 2 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} et {oeuf} 10 min, jusqu’à une pâte lisse. Emballe et laisse reposer.
+Fais la farce > couper:Hache / poele:Cuis la viande > poele 12 Farce > Fais revenir {oignon} et {ail} hachés dans {huile-olive}. Ajoute {boeuf-hache} et cuis jusqu’à ce qu’il n’y ait plus de rose. Laisse refroidir, puis mixe un peu avec {parmesan} et ~.
+Garnis > etaler:Étale et garnis / couper:Découpe > melanger > Étale la pâte très fine, au laminoir ou au rouleau. Pose des petits tas de farce, mouille autour, couvre d’une autre bande, chasse l’air et découpe à la roulette ou au couteau.
+Cuis > bouillir:Fais cuire / verser:Nappe > bouillir 4 Raviolis > Chauffe {coulis-de-tomates}. Cuis les raviolis dans l’eau frémissante salée jusqu’à ce qu’ils remontent et que le bord soit tendre, puis nappe de sauce.
+@Raviolis maison aux champignons|plat|4|champignon|60|3|homemade mushroom ravioli
+farine 300 g, oeuf 3 piece, champignon 500 g, echalotes 2 piece, ricotta 150 g, parmesan 60 g, beurre 60 g, persil 2 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} et {oeuf} 10 min, jusqu’à une pâte lisse. Emballe et laisse reposer.
+Fais la farce > couper:Hache / poele:Fais dorer > poele 13 Farce > Hache finement {champignon} et {echalotes}. Fais-les revenir à sec jusqu’à ce qu’il n’y ait plus d’eau. Laisse refroidir et mélange avec {ricotta}, {parmesan} et ~.
+Garnis > etaler:Étale et garnis / couper:Découpe > melanger > Étale la pâte très fine, au laminoir ou au rouleau. Pose des petits tas de farce, mouille autour, couvre d’une autre bande, chasse l’air et découpe à la roulette ou au couteau.
+Cuis et nappe > bouillir:Fais cuire / fondre:Nappe de beurre > bouillir 4 Raviolis > Cuis dans l’eau frémissante salée jusqu’à ce qu’ils remontent et que le bord soit tendre. Nappe de {beurre} fondu et de {persil}.
+@Raviolis maison au potimarron et à la sauge|plat|4|potimarron|60|3|homemade pumpkin ravioli sage
+farine 300 g, oeuf 3 piece, potimarron 500 g, ricotta 100 g, parmesan 60 g, muscade 1 pincee, beurre 60 g, sauge 2 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} et {oeuf} 10 min, jusqu’à une pâte lisse. Emballe et laisse reposer.
+Fais la farce > couper:En dés / ecraser:Écrase > bouillir 15 Potimarron > Cuis {potimarron} en dés à la vapeur, puis écrase-le et dessèche-le 2 min à la poêle. Laisse refroidir et mélange avec {ricotta}, {parmesan}, {muscade} et ~.
+Garnis > etaler:Étale et garnis / couper:Découpe > melanger > Étale la pâte très fine, au laminoir ou au rouleau. Pose des petits tas de farce, mouille autour, couvre d’une autre bande, chasse l’air et découpe à la roulette ou au couteau.
+Cuis et nappe > bouillir:Fais cuire / fondre:Beurre de sauge > bouillir 4 Raviolis > Cuis dans l’eau frémissante salée jusqu’à ce qu’ils remontent et que le bord soit tendre. Nappe de {beurre} mousseux avec {sauge}.
+@Raviolis maison au saumon et au citron|plat|4|saumon|60|3|homemade salmon ravioli lemon
+farine 300 g, oeuf 3 piece, saumon 300 g, ricotta 150 g, citrons 1 piece, aneth 2 cs, creme 200 ml
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} et {oeuf} 10 min, jusqu’à une pâte lisse. Emballe et laisse reposer.
+Fais la farce > poele:Cuis le saumon / melanger:Mélange > poele 8 Saumon > Cuis {saumon} sans peau ni arêtes à la poêle, jusqu’à ce que la chair soit opaque. Émiette, laisse refroidir et mélange avec {ricotta}, le zeste de {citrons} et ~.
+Garnis > etaler:Étale et garnis / couper:Découpe > melanger > Étale la pâte très fine, au laminoir ou au rouleau. Pose des petits tas de farce, mouille autour, couvre d’une autre bande, chasse l’air et découpe à la roulette ou au couteau.
+Cuis et nappe > bouillir:Fais cuire / verser:Nappe > bouillir 4 Raviolis > Cuis dans l’eau frémissante salée jusqu’à ce qu’ils remontent et que le bord soit tendre. Nappe de {creme} chaude avec un trait de jus du citron et {aneth}.
+@Raviolis maison chèvre, miel et noix|plat|4|chevre-frais|50|3|homemade goat cheese ravioli honey walnut
+farine 300 g, oeuf 3 piece, chevre-frais 300 g, miel 2 cs, noix 50 g, beurre 50 g, thym 1 cc
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} et {oeuf} 10 min, jusqu’à une pâte lisse. Emballe et laisse reposer.
+Garnis > etaler:Étale et garnis / couper:Découpe > melanger > Mélange {chevre-frais}, {miel} et ~. Étale la pâte très fine, au laminoir ou au rouleau. Pose des petits tas de farce, mouille autour, couvre d’une autre bande, chasse l’air et découpe à la roulette ou au couteau.
+Cuis et nappe > bouillir:Fais cuire / fondre:Nappe de beurre > bouillir 4 Raviolis > Cuis dans l’eau frémissante salée jusqu’à ce qu’ils remontent et que le bord soit tendre. Nappe de {beurre} fondu avec {thym} et {noix} concassées.
+@Tortellinis maison à la viande|plat|4|porc-hache|90|3|homemade tortellini meat
+farine 300 g, oeuf 3 piece, porc-hache 150 g, jambon-cru 80 g, mortadelle 80 g, parmesan 100 g, muscade 1 pincee, creme 200 ml, beurre 20 g
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} et {oeuf} 10 min, jusqu’à une pâte lisse. Emballe et laisse reposer.
+Fais la farce > poele:Cuis la viande / ecraser:Mixe > poele 8 Farce > Cuis {porc-hache} dans {beurre} jusqu’à ce qu’il n’y ait plus de rose. Laisse refroidir, puis mixe avec {jambon-cru}, {mortadelle}, {parmesan} et {muscade}.
+Garnis et plie > etaler:Garnis / couper:En carrés > melanger > Étale la pâte très fine, au laminoir ou au rouleau, et coupe des carrés de 4 cm. Pose une noisette de farce, plie en triangle, puis rejoins les deux pointes autour du doigt en pinçant.
+Cuis > bouillir:Fais cuire / verser:Nappe > bouillir 4 Tortellinis > Cuis dans l’eau frémissante salée jusqu’à ce qu’ils remontent et que la pâte soit tendre. Nappe de {creme} chaude avec ~.
+@Tortellinis maison ricotta et citron|plat|4|ricotta|75|3|homemade tortellini ricotta lemon
+farine 300 g, oeuf 3 piece, ricotta 350 g, parmesan 70 g, citrons 1 piece, beurre 50 g, basilic 2 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} et {oeuf} 10 min, jusqu’à une pâte lisse. Emballe et laisse reposer.
+Garnis et plie > etaler:Garnis / couper:En ronds > melanger > Mélange {ricotta} bien égouttée, {parmesan}, le zeste de {citrons} et ~. Étale la pâte très fine, au laminoir ou au rouleau, et coupe des ronds de 6 cm avec un verre. Garnis, plie en deux, puis rejoins les deux pointes en pinçant.
+Cuis et nappe > bouillir:Fais cuire / fondre:Nappe de beurre > bouillir 4 Tortellinis > Cuis dans l’eau frémissante salée jusqu’à ce qu’ils remontent et que la pâte soit tendre. Nappe de {beurre} fondu, d’un trait de jus du citron et de {basilic}.
