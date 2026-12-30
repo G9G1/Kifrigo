@@ -90,7 +90,7 @@ def assaisonner(x, I, L, p, type_):
     cc = min((poids * .0055 - deja) / 5, .4 * p)
     if cc < .13: return 1, 'pincee'
     return max(.25, round(cc * 4) / 4 if cc < 1 else int(cc * 2 + .01) / 2), 'cc'
-ENTIERS = 'Rôti de |Gigot|Oie |Pintade|Poule au pot|Terrine|Pastilla|Spanakopita|Pissaladière|Flamiche|Focaccia|Fougasse|Pain maison|Pain naan|Pâte à pizza|Mont d’or|Socca|Mille-feuille|Strudel|Pudding|Cassoulet'
+ENTIERS = 'Rôti de |Gigot|Oie |Pintade|Poule au pot|Terrine|Pastilla|Spanakopita|Pissaladière|Flamiche|Focaccia|Fougasse|Pain maison|Pain naan|Pâte à pizza|Mont d’or|Socca|Mille-feuille|Strudel|Pudding|Cassoulet|Pizza rolls|Pain hérisson|Pulled beef|Rigatoni gratinés debout'
 def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, pre=None, texteA='', extra=None, equip=None):
     I = [list(i) for i in I]
     L = []
@@ -158,7 +158,7 @@ def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, 
     if pate and un == 1 and type_ != 'gouter': ech = {'mode': 'entier', 'piece': 'quiche' if 'Quiche' in titre else 'tarte'}
     elif 'four' in G and oe >= 2 and (moule or re.match('Cake|Flan|Clafoutis|Soufflé|Muffins|Gougères|Financiers|Madeleines|Pain d|Gâteau|Moelleux', titre)): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}
     elif oe >= 2 and (p >= 10 or re.match('Meringues|Raviolis maison|Tortellinis maison|Nougats|Brioche|Éclairs|Macarons|Chouquettes', titre)): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}
-    elif oe >= 1 and re.match('Crookie|Corn dogs|Cloud bread|Pancakes soufflés|Mini-pancakes|Pancake géant|Porridge au four façon|Crème brûlée minute', titre): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}
+    elif oe >= 1 and re.match('Crookie|Corn dogs|Cloud bread|Pancakes soufflés|Mini-pancakes|Pancake géant|Porridge au four façon|Crème brûlée minute|Skillet cookie|Pão de queijo|Bretzels', titre): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}
     # Deux macarons ou 550 g de gigot, ça ne se prépare pas : un gâteau, un pain, une fournée ou un rôti se font en entier.
     elif (type_ in ('dessert', 'gouter') and p >= 8 and not re.match('Vin chaud', titre)) or re.match(ENTIERS, titre): ech = {'mode': 'entier'}
     else: ech = {'mode': 'lineaire'}
@@ -280,7 +280,7 @@ for v in lignes('fruits.txt'):
 # --- plats du monde
 CRU = 'Poisson cru : prends-le très frais et congèle-le d’abord 7 jours au congélateur, à cause des parasites. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
 BASES = set('''Pommes de terre sautées à l’ail|Œufs brouillés crémeux|Rôti de bœuf au four|Gigot d’agneau rôti à l’ail|Rôti de dinde au four|Sole meunière|Sardines grillées au citron|Burger maison classique|Pâtes au pesto maison|Sandwich jambon-beurre|Sandwich grillé au cheddar|Purée express au fromage|Frites surgelées au four bien croustillantes|Crêpes au sucre|Gâteau au yaourt nature|Cookies aux pépites de chocolat|Tiramisu au café|Pommes au four au miel|Radis au beurre et à la fleur de sel|Pain à la banane|Pain maison en cocotte|Pâte à pizza maison|Galettes de sarrasin maison|Edamame à la fleur de sel'''.split('|'))
-for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [b for f in ('complement-1.txt','complement-2.txt','complement-3.txt','complement-4.txt','tiktok.txt') for b in R(f).split('\n@')[1:]] + [('B', b) for b in R('basiques.txt').split('\n@')[1:]]:
+for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [b for f in ('complement-1.txt','complement-2.txt','complement-3.txt','complement-4.txt','tiktok.txt','tiktok-2.txt') for b in R(f).split('\n@')[1:]] + [('B', b) for b in R('basiques.txt').split('\n@')[1:]]:
     basique = isinstance(b, tuple); b = b[1] if basique else b
     L = b.strip().split('\n'); h = L[0].split('|')
     if len(h) != 7: err.append('monde ' + L[0]); continue
