@@ -7,13 +7,16 @@ const VIDES = new Set(['de', 'du', 'des', 'd', 'l', 'la', 'le', 'les', 'a', 'au'
 const PATE = /\bpate (?=brisee|feuillete|sable|filo|a pizza|a tartiner|d.amande|de curry|de tikka)|\bpates? (?=de fruit)|sans pate\b/g
 /** « gratins » et « gratin » se valent. */
 const mots = (s: string) => normaliser(s).replace(/['’-]/g, ' ').replace(PATE, 'lapate ').split(/[^a-z0-9]+/).filter(m => m && !VIDES.has(m)).map(m => m.length > 3 ? m.replace(/[sx]$/, '') : m)
+/** Raviolis, tortellinis… : achetés tout faits ou maison, ce sont des pâtes fourrées. */
+export const FOURREES = /raviol|tortellini|cannelloni/i
 type Index = { nom: string[]; sujet: string[]; dedans: string[] }
 const cache = new Map<string, Index>()
 export const oublierIndex = (id: string) => cache.delete(id)
 function index(p: Plat) {
   let x = cache.get(p.id)
   if (!x) {
-    x = { nom: mots(p.nom.replace(/cheeseburger/i, 'cheeseburger burger')), sujet: [...p.principal.flatMap(i => mots([court(i), INGREDIENTS[i].nom, ...INGREDIENTS[i].synonymes].join(' , '))), ...(p.principal.some(i => baseDe(i) === 'pates') ? ['pate', 'pasta', 'spaghetti', 'tagliatelle', 'penne'] : []), ...(p.tiktok && !p.recette ? [p.tiktok.auteur.toLowerCase()] : [])], dedans: p.ingredients.flatMap(i => mots(court(i.id))) }
+    const fourre = FOURREES.test(p.nom)
+    x = { nom: [...mots(p.nom.replace(/cheeseburger/i, 'cheeseburger burger')), ...(fourre ? ['pate', 'fourree', 'farcie'] : [])], sujet: [...p.principal.flatMap(i => mots([court(i), INGREDIENTS[i].nom, ...INGREDIENTS[i].synonymes].join(' , '))), ...(p.principal.some(i => baseDe(i) === 'pates') ? ['pate', 'pasta', 'spaghetti', 'tagliatelle', 'penne'] : []), ...(p.tiktok && !p.recette ? [p.tiktok.auteur.toLowerCase()] : [])], dedans: p.ingredients.flatMap(i => mots(court(i.id))) }
     cache.set(p.id, x)
   }
   return x
@@ -32,14 +35,19 @@ function presque(a: string, b: string) {
 export function chercher(liste: Plat[], texte: string): Plat[] {
   let q = mots(texte)
   if (!q.length) return liste
+  // L'iPhone corrige « pâte » en « mate » : les pâtes d'abord, puis ce qui s'appelle vraiment comme ça (matelote).
+  if (q.some(m => /^mates?$/.test(m))) { const l = chercher(liste, normaliser(texte).replace(/(?<![a-z0-9])mate[sx]?(?![a-z0-9])/g, 'pates')), n = q.length > 1 ? [] : liste.filter(p => debut(index(p).nom, 'mate')); return [...l, ...n.filter(p => !l.includes(p))] }
   // « patates » veut dire pommes de terre, sauf si on précise douces.
   if (q.some(m => /^(patate|potatoe?|pdt)$/.test(m)) && !q.some(m => m.startsWith('douc'))) { const l = chercher(liste, texte.replace(/\b(patates?|potatoe?s?|pdt)\b/gi, 'pommes de terre')), n = /potato/i.test(texte) ? liste.filter(p => /potatoes/i.test(p.nom)) : []; return [...n, ...l.filter(p => !n.includes(p))] }
   // Le plat qui porte exactement ce nom d'abord ; ensuite, à sujet égal, les plus appétissants.
   const exact = (i: Index) => q.length > 1 && i.nom.length === q.length && q.every(m => debut(i.nom, m))
-  const score = (p: Plat) => { const i = index(p); return q.reduce((s, m) => s + (i.nom.includes(m) ? 14 : debut(i.nom, m) ? 10 : 0), 0) + (debut(i.nom.slice(0, 1), q[0]) ? 4 : 0) - i.nom.length + (p.recette?.basique ? 9 : 0) + (exact(i) ? 40 : 0) }
+  const faitMaison = /maison/i.test(texte)
+  const score = (p: Plat) => { const i = index(p); return q.reduce((s, m) => s + (i.nom.includes(m) ? 14 : debut(i.nom, m) ? 10 : 0), 0) + (debut(i.nom.slice(0, 1), q[0]) ? 4 : 0) - i.nom.length + (p.recette?.basique ? 9 : 0) + (exact(i) ? 40 : 0) + (faitMaison && /maison/i.test(p.nom) ? 30 : 0) }
   const tri = (garde: (i: Index) => boolean) => lesPlusBelles(liste.filter(p => garde(index(p))), score)
   const sujet = () => tri(i => q.every(m => debut(i.nom, m) || debut(i.sujet, m)) && (q.length === 1 || q.some(m => debut(i.nom, m))))
   let l = sujet()
+  // « pâtes » tout court : une fourrée toutes les trois, sinon les raviolis arrivent après cent plats de spaghetti.
+  if (q.join() === 'pate' && !faitMaison) { const f = l.filter(p => FOURREES.test(p.nom)), s = l.filter(p => !FOURREES.test(p.nom)); return s.flatMap((p, i) => i % 2 ? [p, ...f.splice(0, 1)] : [p]).concat(f) }
   if (l.length) return l
   // Rien de ce nom : une faute de frappe ?
   const connus = new Set(liste.flatMap(p => { const i = index(p); return [...i.nom, ...i.sujet] }))
@@ -70,7 +78,7 @@ export function compter(liste: Plat[], quoi: 'principal' | 'ingredients') {
 export const SUCREES = new Set(['Tartes et crumbles', 'Gâteaux', 'Crêpes et pains perdus', 'Frais et crémeux', 'À boire', 'Fruits cuits'])
 export const estFacon = (nom: string, r: RegExp, p: Plat) => (p.type === 'plat' || p.type === 'entree') !== SUCREES.has(nom) && r.test(p.nom)
 export const FACONS: [string, RegExp][] = [
-  ['Soupes', /velouté|soupe|minestrone|harira|gaspacho|ramen|pho /i], ['Gratins', /gratin|parmentier|lasagne|tartiflette|cannelloni|moussaka/i], ['Pâtes', /pâtes|spaghetti|lasagne|linguine|penne|tagliatelle|carbonara|coquillettes|gnocchi|cannelloni|mac and/i],
+  ['Soupes', /velouté|soupe|minestrone|harira|gaspacho|ramen|pho /i], ['Gratins', /gratin|parmentier|lasagne|tartiflette|cannelloni|moussaka/i], ['Pâtes fourrées', FOURREES], ['Pâtes', /pâtes|raviol|tortellini|spaghetti|lasagne|linguine|penne|tagliatelle|carbonara|coquillettes|gnocchi|cannelloni|mac and/i],
   ['Riz', /\briz\b|risotto|paella|biryani|jambalaya|bibimbap|bowl/i], ['Currys et dahls', /curry|dahl|tikka|masala|colombo|massaman|keema|indienne/i], ['Quiches, tartes, cakes salés', /quiche|tarte fine|cake salé|cake au thon|crumble salé|clafoutis salé|flan de|flammekueche/i], ['Pizzas', /pizza/i],
   ['Mijotés', /tajine|bourguignon|goulash|daube|mijoté|blanquette|navarin|à la bière|cidre|pot-au-feu|coq au vin|chili|chasseur|marengo|basquaise|mafé|yassa|braisé|potée/i], ['Au four', /au four|rôti|farci|papillote|en croûte|nuggets|steak de/i], ['À la poêle', /poêlée|poêlé|à la crème|à l’ail|moutarde|milanaise|cordon|miel|galettes|teriyaki|sésame|aigre-doux|caramel/i],
   ['Nouilles et woks', /nouilles|wok|pad thaï|udon|ramen/i], ['Burgers, tacos, wraps', /burger|tacos|wrap|fajitas|quesadilla|burrito|croque|sandwich|pita|kebab|enchilada|toast|croques/i], ['Salades', /salade|taboulé|coleslaw/i], ['Purées et frites', /purée|frites|aligot/i], ['Œufs', /omelette|œufs|chakchouka|soufflé|tortilla esp/i], ['À partager', /houmous|bricks|beignets|cake|falafel|nachos|accras|gougères|bruschetta|caviar|empanadas|rillettes|croquettes/i],

@@ -75,3 +75,7 @@ couscous couscous-tendre couscous-v|Ville de Paris|https://www.paris.fr/pages/on
 couscous couscous-tendre couscous-v|Mango Éditions|https://www.mangoeditions.com/media/wysiwyg/couscous1.pdf
 roti-pdt|Darty, potatoes maison|https://www.darty.com/darty-et-vous/cuisine/idees-recettes/plats-principaux/potatoes
 roti-pdt|E.Leclerc, potatoes maison|https://www.mesrecettes.leclerc/fr/pdf/recette/745
+raviolis-maison-ricotta-et-epinards|Visit Tuscany|https://www.visittuscany.com/fr/recette/recette-des-raviolis-aux-epinards-et-a-la-ricotta/
+tortellinis-maison-a-la-viande|Giallo Zafferano|https://giallozafferano.com/recipes/Tortellini.html
+gratin-de-ravioles-aux-courgettes|Croq’Kilos|https://www.croq-kilos.com/actus/recette-de-gratin-de-courgettes-et-ravioles
+gratin-de-ravioles-aux-courgettes|Tupperware|https://tupperware-eu.com/en/blogs/recettes/gratin-de-courgettes-et-ravioles

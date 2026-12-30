@@ -3347,9 +3347,15 @@
 "rayon": "Frais",
 "allergenes": [
 "gluten",
-"oeufs"
+"oeufs",
+"lait"
 ],
-"synonymes": []
+"synonymes": [
+"ravioles",
+"agnolotti",
+"mezzelune",
+"pâtes fourrées"
+]
 },
 "tortellinis": {
 "nom": "tortellinis",
@@ -3361,7 +3367,10 @@
 "oeufs",
 "lait"
 ],
-"synonymes": []
+"synonymes": [
+"tortelloni",
+"cappelletti"
+]
 },
 "gyozas": {
 "nom": "gyozas",

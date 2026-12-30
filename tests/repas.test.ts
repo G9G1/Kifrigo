@@ -96,9 +96,9 @@ it('les six familles couvrent tous les plats', () => { const f = parFamille(PLAT
   [
     260,
     169,
-    315,
-    425,
-    529,
+    338,
+    428,
+    530,
     200,
   ]
 `); expect(f).toHaveLength(6); expect(f.reduce((s, x) => s + x[1].length, 0)).toBe(PLATS.filter(p => p.type === 'plat').length); expect(familleDe(PLATS.find(p => /^Curry de crevettes/.test(p.nom))!)).toBe('Poissons') })
