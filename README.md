@@ -13,3 +13,5 @@ Les recettes sont dans `src/data/recettes.json`, avec leurs sources. Les photos 
 
 - `src/data/videos.json` est produit par `scripts/videos.py`, `ingredients.json` par `scripts/catalogue.py` et les dessins des étapes sont associés par `scripts/scenes.py`.
 - Les techniques expliquées sont dans `src/lib/techniques.ts`, la liste de courses dans `src/lib/courses.ts`.
+
+- Le passage régulier « nouvelles recettes TikTok » suit `scripts/nouveautes/METHODE.md`, avec l’aide de `scripts/nouveautes.py`.
