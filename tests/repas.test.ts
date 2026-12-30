@@ -17,7 +17,7 @@ describe('entrées', () => {
   it('a une section fournie, sans grosse salade-repas', () => {
     const l = PLATS.filter(p => estType(p, 'entree'))
     expect(l.length).toBeGreaterThan(80)
-    expect(PLATS.filter(p => p.type === 'entree')).toHaveLength(105)
+    expect(PLATS.filter(p => p.type === 'entree')).toHaveLength(120)
     for (const p of PLATS.filter(p => p.type === 'entree')) expect(p.photo, p.nom).toBeTruthy()
     if (VOIR) console.log(l.map(p => p.nom).join(" | "))
   })
@@ -94,12 +94,12 @@ describe('onglets', () => { for (const t of ['entree', 'plat', 'dessert', 'goute
 import { familleDe, parFamille } from '../src/lib/rubriques'
 it('les six familles couvrent tous les plats', () => { const f = parFamille(PLATS); expect(f.map(x => x[1].length)).toMatchInlineSnapshot(`
   [
-    266,
-    171,
-    353,
-    429,
-    535,
-    243,
+    277,
+    175,
+    367,
+    439,
+    541,
+    256,
   ]
 `); expect(f).toHaveLength(6); expect(f.reduce((s, x) => s + x[1].length, 0)).toBe(PLATS.filter(p => p.type === 'plat').length); expect(familleDe(PLATS.find(p => /^Curry de crevettes/.test(p.nom))!)).toBe('Poissons') })
 import { chercher } from '../src/lib/chercher'
@@ -123,5 +123,6 @@ describe('recettes qui tournent sur TikTok', () => {
     for (const q of ['tiktok', 'tik tok']) expect(noms(q).length, q).toBeGreaterThan(100)
     for (const [q, n] of [['poulet crispy', /Poulet croustillant/], ['dubai', /Dubaï/], ['french tacos', /Tacos français/], ['smash potatoes', /écrasées/], ['butter chicken', /beurre à l’indienne/]] as const) expect(noms(q).slice(0, 5).join(), q).toMatch(n)
   })
+  it('les plats du monde vus sur TikTok sont là', () => { for (const q of ['nems', 'bao', 'donuts', 'calzone', 'kimbap', 'général tao', 'cheesecake basque', 'msemen', 'cinnamon rolls', 'chicken wings', 'milkshake', 'seafood boil', 'poulet tandoori']) expect(noms(q).length, q).toBeGreaterThan(0) })
   it('chaque autre nom correspond à un plat qui existe', () => { const ids = new Set(PLATS.map(p => p.id)); expect(Object.keys(VIRAUX).filter(i => !ids.has(i))).toEqual([]) })
 })
