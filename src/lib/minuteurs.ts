@@ -23,6 +23,7 @@ export const pause = (id: string) => maj(id, m => ({ ...m, reste: resteDe(m), fi
 export const reprendre = (id: string) => { preparerSon(); maj(id, m => ({ ...m, fin: Date.now() + (m.reste ?? 0) * 1000, reste: undefined })) }
 export const plusUne = (id: string) => maj(id, m => m.sonne ? { ...m, sonne: false, total: m.total + 60, fin: Date.now() + 60000 } : m.fin !== undefined ? { ...m, total: m.total + 60, fin: m.fin + 60000 } : { ...m, total: m.total + 60, reste: (m.reste ?? 0) + 60 })
 export const arreter = (id: string) => poser(liste.filter(m => m.id !== id))
+export const minuteurEnCours = () => liste.some(m => m.fin !== undefined || m.sonne)
 export const useMinuteurs = () => useSyncExternalStore(f => { abonnes.add(f); return () => { abonnes.delete(f) } }, () => liste)
 export function useTic(actif: boolean) {
   const [, s] = useState(0)

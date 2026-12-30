@@ -7,6 +7,8 @@ import { lignes } from '../src/lib/courses'
 import { assainir, jourDe } from '../src/lib/etat'
 import { composer, calculer } from '../src/lib/quantites'
 import { heureA, planifier, recetteMenu, tropTard, type Choix } from '../src/lib/menu'
+import { chercher } from '../src/lib/chercher'
+import { peutAfficher } from '../src/lib/version'
 import type { Recette } from '../src/lib/types'
 
 const VOIR = false
@@ -102,7 +104,6 @@ it('les six familles couvrent tous les plats', () => { const f = parFamille(PLAT
     256,
   ]
 `); expect(f).toHaveLength(6); expect(f.reduce((s, x) => s + x[1].length, 0)).toBe(PLATS.filter(p => p.type === 'plat').length); expect(familleDe(PLATS.find(p => /^Curry de crevettes/.test(p.nom))!)).toBe('Poissons') })
-import { chercher } from '../src/lib/chercher'
 describe('plats simples', () => {
   const noms = (q: string, n: number) => chercher(PLATS, q).slice(0, n).map(p => p.nom)
   it('« pommes de terre » montre d’abord les cuissons simples', () => {
@@ -125,4 +126,17 @@ describe('recettes qui tournent sur TikTok', () => {
   })
   it('les plats du monde vus sur TikTok sont là', () => { for (const q of ['nems', 'bao', 'donuts', 'calzone', 'kimbap', 'général tao', 'cheesecake basque', 'msemen', 'cinnamon rolls', 'chicken wings', 'milkshake', 'seafood boil', 'poulet tandoori']) expect(noms(q).length, q).toBeGreaterThan(0) })
   it('chaque autre nom correspond à un plat qui existe', () => { const ids = new Set(PLATS.map(p => p.id)); expect(Object.keys(VIRAUX).filter(i => !ids.has(i))).toEqual([]) })
+})
+
+describe('nouvelle version de l’app', () => {
+  const m = { visible: true, touchee: false, route: '/recettes', saisie: false, feuille: false, minuteur: false }
+  it('s’affiche seule quand personne ne s’en sert', () => { expect(peutAfficher(m)).toBe(true); expect(peutAfficher({ ...m, route: '' })).toBe(true) })
+  it('ne coupe rien en cours', () => {
+    for (const x of [{ visible: false }, { touchee: true }, { saisie: true }, { feuille: true }, { minuteur: true }, { route: '/cuisiner/x/2' }, { route: '/ajouter' }]) expect(peutAfficher({ ...m, ...x })).toBe(false)
+  })
+  it('trouve pareil avec l’espace ajoutée par le clavier', () => {
+    const n = chercher(PLATS, 'wrap grillé').length
+    expect(n).toBeGreaterThan(15)
+    for (const t of ['Wrap grillé ', ' Wrap  grillé', 'Wrap grillé\u00a0', 'Wrap grille\u0301 ']) expect(chercher(PLATS, t)).toHaveLength(n)
+  })
 })

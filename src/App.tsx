@@ -4,6 +4,7 @@ import { RECETTES, chargerEtapes, platParId, recetteParId } from './lib/donnees'
 import { modifier, useEtat } from './lib/etat'
 import { demarrerSurveillance, useMinuteurs } from './lib/minuteurs'
 import { useEcranAllume } from './lib/alarme'
+import { afficherVersion, useVersionPrete } from './lib/version'
 import { Avis } from './ui/Commun'
 import { Icone } from './ui/Icones'
 import { BarreMinuteurs } from './ui/Minuteurs'
@@ -23,7 +24,7 @@ import { Bienvenue, Reglages } from './pages/Reglages'
 const ONGLETS = [{ r: '/', nom: 'Accueil', i: 'maison' }, { r: '/recettes', nom: 'Recettes', i: 'livre' }, { r: '/courses', nom: 'Courses', i: 'panier' }, { r: '/cuisine', nom: 'Cuisine', i: 'frigo' }, { r: '/aimes', nom: 'Favoris', i: 'coeur' }]
 
 export function App() {
-  const route = useRoute(), etat = useEtat()
+  const route = useRoute(), etat = useEtat(), nouvelle = useVersionPrete()
   const [, page, id, n] = route.split('/')
   useEffect(() => demarrerSurveillance(), [])
   useEcranAllume(useMinuteurs().some(m => m.fin !== undefined || m.sonne))
@@ -53,6 +54,7 @@ export function App() {
         {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'menu' ? <Menu /> : page === 'aimes' ? <Aimes /> : page === 'ajouter' ? <Ajouter key={route} id={id} lien={n && decodeURIComponent(n)} /> : page === 'reglages' ? <Reglages /> : page === 'aide' ? <Aide /> : <Accueil />}
       </main>
       <BarreMinuteurs decalage={page === 'recette' ? 'calc(var(--nav) + 72px)' : 'var(--nav)'} />
+      {nouvelle && page !== 'ajouter' && <button onClick={afficherVersion} className="fixed inset-x-0 top-[calc(10px+env(safe-area-inset-top))] z-40 mx-auto min-h-12 w-fit rounded-full bg-menthe px-5 font-bold text-[#12211b] shadow-[0_14px_34px_-12px_rgb(0_0_0/.7)]">Du nouveau dans Kifrigo : afficher</button>}
       <nav aria-label="Navigation" className="fixed inset-x-3 bottom-[calc(10px+env(safe-area-inset-bottom))] z-30 mx-auto flex max-w-[520px] rounded-[26px] bg-[#12211b] p-1.5 text-white shadow-[0_14px_34px_-12px_rgb(20_0_20/.7)] [view-transition-name:nav] dark:ring-1 dark:ring-white/15">
         {ONGLETS.map(o => { const a = actif === o.r; return (
           <a key={o.r} href={'#' + o.r} onClick={x => { x.preventDefault(); if (a && '/' + page === o.r) scrollTo({ top: 0, behavior: 'smooth' }); else { if (o.r === '/recettes' && page !== 'recette' && page !== 'video') recommencer(); aller(o.r) } }} aria-current={a ? 'page' : undefined} className={`relative flex min-h-13 flex-1 flex-col items-center justify-center gap-0.5 rounded-[20px] text-[11px] max-[350px]:text-[9.5px] font-semibold ${a ? 'text-[#12211b]' : ''}`}>
