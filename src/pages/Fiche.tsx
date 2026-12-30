@@ -22,7 +22,8 @@ import { useEtapes } from '../ui/etapes'
 
 export const nomEquip = (id: string) => EQUIPEMENTS.find(x => x.id === id)!.nom.toLowerCase()
 const Etiquette = ({ a }: { a: boolean }) => <span className={`flex shrink-0 items-center gap-1 whitespace-nowrap text-sm font-semibold ${a ? 'text-basilic' : 'text-alerte'}`}>{a && <Icone nom="coche" t={16} />}{a ? 'j’ai' : 'il manque'}</span>
-const titreTaille = (n: number) => n < 18 ? 'text-[clamp(46px,12vw,84px)]' : n < 30 ? 'text-[clamp(38px,9.6vw,68px)]' : 'text-[clamp(32px,8.2vw,56px)]'
+/** Le mot le plus long tient toujours dans la colonne : « cheeseburger » passait sur la photo d'un grand iPad. */
+const titreTaille = (nom: string) => `min(${nom.length < 18 ? 'clamp(46px,12vw,84px)' : nom.length < 30 ? 'clamp(38px,9.6vw,68px)' : 'clamp(32px,8.2vw,56px)'}, ${(100 / (.6 * Math.max(...nom.split(/[ -]/).map(m => m.length)))).toFixed(1)}cqw)`
 
 export function Fiche({ r: origine }: { r: Recette }) {
   const e = useEtat(), r = aNotreFacon(origine, e), p = platANotreFacon(platParId(origine.id)!, e), n = pourCombien(e, r.id), c = calculer(r, n), m = manquants(r, disponibles(e)), all = allergenesDe(r)
@@ -64,7 +65,7 @@ export function Fiche({ r: origine }: { r: Recette }) {
       <MemeEsprit p={p} />
       {!r.perso && <footer className="mt-14 text-sm leading-relaxed text-doux">{r.photo && <p>{r.photo.semblable ? 'Photo d’un plat du même genre' : r.sources ? 'Photo' : 'Photo d’illustration'} : <a className="underline" target="_blank" rel="noreferrer" href={r.photo.page}>{r.photo.auteur}</a>, {r.photo.source}, <a className="underline" target="_blank" rel="noreferrer" href={r.photo.licenceUrl}>{r.photo.licence}</a>, recadrée.</p>}{r.sources ? <p className="mt-1">Proportions comparées avec : {r.sources.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}.</p> : <p className="mt-1">Recette composée par Kifrigo{r.reperes ? <>, quantités et temps comparés avec des plats du même genre : {r.reperes.map((s, k) => <span key={s.url}>{k > 0 && ', '}<a className="underline" target="_blank" rel="noreferrer" href={s.url}>{s.nom}</a></span>)}. Ce plat précis n’a pas été testé en cuisine : goûte et ajuste.</> : ' avec des proportions de cuisine courantes. Goûte et ajuste.'}</p>}</footer>}
     </div>
-    {r.etapes.length > 0 && <div className="pointer-events-none fixed inset-x-0 bottom-[calc(var(--nav)+8px)] z-20 flex justify-center px-5 min-[1200px]:bottom-3 min-[1200px]:justify-end"><Bouton onClick={() => aller(`/cuisiner/${r.id}`)} className="pointer-events-auto !min-h-15 w-full max-w-md text-lg min-[1200px]:max-w-[300px] shadow-[0_12px_30px_-10px_rgb(30_0_0/.6)]">{n > e.personnes ? `Cuisiner pour ${n}, midi compris` : `Cuisiner pour ${n}`}</Bouton></div>}
+    {r.etapes.length > 0 && <div className="pointer-events-none fixed inset-x-0 bottom-[calc(var(--nav)+8px)] z-20 flex justify-center px-5 min-[1200px]:bottom-3 min-[1200px]:justify-end couche:justify-start! couche:px-[calc(var(--marge)+10px)]!"><Bouton onClick={() => aller(`/cuisiner/${r.id}`)} className="pointer-events-auto !min-h-15 couche:min-h-12! couche:w-auto! couche:px-7! w-full max-w-md text-lg min-[1200px]:max-w-[300px] shadow-[0_12px_30px_-10px_rgb(30_0_0/.6)]">{n > e.personnes ? `Cuisiner pour ${n}, midi compris` : `Cuisiner pour ${n}`}</Bouton></div>}
     <Remplacer r={origine} ligne={origine.ingredients.find(i => i.id === change)} facteur={n / r.portions} fermer={() => setChange(undefined)} />
     <Feuille titre={tech?.nom ?? ''} ouvert={!!tech} fermer={() => setTech(undefined)}>{tech && <Explication t={tech} titre={false} />}</Feuille>
   </article>
@@ -79,17 +80,17 @@ function Haut({ p }: { p: Plat }) {
 function Entete({ p, children }: { p: Plat; children: ReactNode }) {
   const { scrollY } = useScroll(), bouge = mouvementActif(), y = useTransform(scrollY, [0, 700], [0, bouge && innerWidth < 900 ? 150 : 0])
   const v = videoDe(p), [ouvert, setOuvert] = useState(false), c = p.teinte
-  const bouton = 'inline-flex min-h-14 items-center gap-3 rounded-full bg-white pl-2 pr-6 text-lg font-bold text-[#12211b] transition-transform active:scale-95 min-[900px]:hidden'
+  const bouton = 'inline-flex min-h-14 items-center gap-3 rounded-full bg-white pl-2 pr-6 text-lg font-bold text-[#12211b] transition-transform active:scale-95 min-[900px]:hidden couche:inline-flex!'
   const rond = <span className="grid size-10 place-items-center rounded-full bg-tomate pl-0.5 text-white"><Icone nom="lecture" t={20} plein /></span>
   return <header className="relative overflow-hidden text-white [--h:clamp(340px,50svh,560px)] min-[1250px]:[--h:clamp(400px,62svh,620px)]" style={{ background: c }}>
     <Haut p={p} />
-    <div className="mx-auto max-w-[1600px] gap-x-6 gap-y-7 pb-8 min-[900px]:grid min-[900px]:grid-cols-[minmax(0,1fr)_auto] min-[900px]:px-[var(--marge)] min-[900px]:pb-12 min-[900px]:pt-[96px] min-[1250px]:grid-cols-[minmax(320px,.8fr)_minmax(0,1.2fr)_auto] min-[1250px]:items-start">
-      <div className="relative h-[54svh] min-h-[300px] overflow-hidden min-[900px]:h-[var(--h)] min-[900px]:rounded-[28px] min-[1250px]:order-2">
+    <div className="mx-auto max-w-[1600px] gap-x-6 gap-y-7 pb-8 min-[900px]:grid min-[900px]:grid-cols-[minmax(0,1fr)_auto] min-[900px]:px-[var(--marge)] min-[900px]:pb-12 min-[900px]:pt-[96px] min-[1250px]:grid-cols-[minmax(320px,.8fr)_minmax(0,1.2fr)_auto] min-[1250px]:items-start couche:grid! couche:grid-cols-[46%_minmax(0,1fr)]! couche:gap-x-6! couche:px-[var(--marge)]! couche:pt-[calc(68px+env(safe-area-inset-top))]! couche:pb-5!">
+      <div className="relative h-[54svh] min-h-[300px] couche:h-[62svh]! couche:min-h-0! couche:rounded-[24px]! overflow-hidden min-[900px]:h-[var(--h)] min-[900px]:rounded-[28px] min-[1250px]:order-2">
         <motion.div style={{ y }} className="absolute inset-0"><Visuel p={p} taille={innerWidth > 700 ? 'immense' : 'grande'} charge="eager" className="h-full w-full" style={{ viewTransitionName: 'visuel' }} /></motion.div>
         <div className="pointer-events-none absolute inset-0 min-[900px]:hidden" style={{ background: `linear-gradient(to top, ${c}, transparent 42%), linear-gradient(to bottom, rgb(0 0 0 / .4), transparent 26%)` }} /></div>
-      <div className="hidden min-[900px]:block min-[1250px]:order-3"><Lecteur p={p} v={v} /></div>
-      <div className="relative -mt-9 px-[var(--marge)] min-[900px]:col-span-2 min-[900px]:mt-0 min-[900px]:px-0 min-[1250px]:order-1 min-[1250px]:col-span-1 min-[1250px]:self-end min-[1250px]:pb-2"><h1 className={`max-w-[15ch] !leading-[.95] min-[900px]:max-w-[20ch] ${titreTaille(p.nom.length)}`}>{p.nom}</h1><div className="mt-5">{children}</div>
-        <div className="mt-5 min-[900px]:hidden">{v ? <button className={bouton} onClick={() => setOuvert(true)}>{rond}{v.proche ? 'Voir une vidéo proche' : 'Voir la vidéo'}</button> : <a className={bouton} target="_blank" rel="noreferrer" href={p.recette?.lien ?? surTikTok(p.nom)}>{rond}{p.recette?.lien ? /tiktok/.test(p.recette.lien) ? 'Voir la vidéo sur TikTok' : 'Ouvrir le lien' : 'Voir des vidéos sur TikTok'}</a>}</div></div>
+      <div className="hidden min-[900px]:block min-[1250px]:order-3 couche:hidden!"><Lecteur p={p} v={v} /></div>
+      <div className="relative -mt-9 px-[var(--marge)] min-[900px]:col-span-2 min-[900px]:mt-0 min-[900px]:px-0 min-[1250px]:order-1 min-[1250px]:col-span-1 min-[1250px]:self-end min-[1250px]:pb-2 [container-type:inline-size] couche:col-span-1! couche:mt-0! couche:px-0! couche:self-center!"><h1 className="max-w-[15ch] !leading-[.95] min-[900px]:max-w-[20ch]" style={{ fontSize: titreTaille(p.nom) }}>{p.nom}</h1><div className="mt-5">{children}</div>
+        <div className="mt-5 min-[900px]:hidden couche:block!">{v ? <button className={bouton} onClick={() => setOuvert(true)}>{rond}{v.proche ? 'Voir une vidéo proche' : 'Voir la vidéo'}</button> : <a className={bouton} target="_blank" rel="noreferrer" href={p.recette?.lien ?? surTikTok(p.nom)}>{rond}{p.recette?.lien ? /tiktok/.test(p.recette.lien) ? 'Voir la vidéo sur TikTok' : 'Ouvrir le lien' : 'Voir des vidéos sur TikTok'}</a>}</div></div>
     </div>
     {v && <Feuille titre="La vidéo" ouvert={ouvert} fermer={() => setOuvert(false)}><Lecteur p={p} v={v} direct /></Feuille>}
   </header>
