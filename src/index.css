@@ -8,13 +8,21 @@
 }
 @media (prefers-color-scheme: dark) { :root:not([data-theme='clair']) { --fond: #0f1513; --surface: #1b2521; --encre: #f1f6f3; --doux: #a8b8b0; --trait: #2f3d37; --tomate: #ff5a43; --sur: #1d0b08; --basilic: #7fdca0; --basilic-clair: #1d3c29; --alerte: #ff9a88; --alerte-clair: #47201d; color-scheme: dark; } }
 :root[data-theme='sombre'] { --fond: #0f1513; --surface: #1b2521; --encre: #f1f6f3; --doux: #a8b8b0; --trait: #2f3d37; --tomate: #ff5a43; --sur: #1d0b08; --basilic: #7fdca0; --basilic-clair: #1d3c29; --alerte: #ff9a88; --alerte-clair: #47201d; color-scheme: dark; }
+/* téléphone tenu couché : peu de hauteur, on range côte à côte */
+@custom-variant couche {
+  @media (orientation: landscape) and (max-height: 500px) { @slot; }
+}
 @theme inline {
   --color-fond: var(--fond); --color-surface: var(--surface); --color-encre: var(--encre); --color-doux: var(--doux); --color-trait: var(--trait);
   --color-tomate: var(--tomate); --color-sur: var(--sur); --color-menthe: var(--menthe); --color-heros: var(--heros); --color-basilic: var(--basilic); --color-basilic-clair: var(--basilic-clair); --color-alerte: var(--alerte); --color-alerte-clair: var(--alerte-clair);
   --font-sans: 'Instrument Sans Variable', system-ui, sans-serif; --font-titre: 'Anybody Variable', 'Instrument Sans Variable', sans-serif;
 }
-:root { --marge: 20px; --nav: calc(82px + env(safe-area-inset-bottom)); }
-@media (min-width: 900px) { :root { --marge: 48px; } }
+:root { --cotes: max(env(safe-area-inset-left), env(safe-area-inset-right)); --marge: max(20px, var(--cotes)); --nav: calc(82px + env(safe-area-inset-bottom)); }
+@media (min-width: 900px) { :root { --marge: max(48px, var(--cotes)); } }
+@media (orientation: landscape) and (max-height: 500px) {
+  :root { --marge: max(20px, var(--cotes)); --nav: calc(58px + env(safe-area-inset-bottom)); }
+  h1 { font-size: clamp(26px, 9.5svh, 38px) !important; }
+}
 @layer base {
   html { background: var(--fond); -webkit-text-size-adjust: 100%; }
   body { color: var(--encre); font-family: var(--font-sans); min-height: 100dvh; -webkit-tap-highlight-color: transparent; overflow-x: hidden; }
