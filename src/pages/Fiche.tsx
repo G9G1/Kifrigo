@@ -132,9 +132,9 @@ function MemeEsprit({ p }: { p: Plat }) {
 }
 /** Notre avis à nous : étoiles, note libre et nombre de fois cuisiné. */
 function CarnetPlat({ id }: { id: string }) {
-  const c = useEtat().carnet[id] ?? {}, avis = useAvis()
+  const e = useEtat(), c = e.carnet[id] ?? {}, avis = useAvis()
   return <section className="mt-16 rounded-[30px] bg-surface p-6 min-[900px]:p-9"><div className="flex flex-wrap items-center justify-between gap-4"><div><h2 className="text-[30px] min-[900px]:text-5xl">Votre carnet</h2><p className="mt-1.5 text-doux">{c.fois ? `Cuisiné ${c.fois} fois, la dernière le ${new Date(c.dernier + 'T12:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long' })}.` : 'Pas encore cuisiné.'}</p></div>
-      <Bouton genre="contour" className="!bg-fond" onClick={() => { cuisine(id); avis('Noté dans votre carnet', () => noter(id, { fois: c.fois, dernier: c.dernier })) }}><Icone nom="coche" t={20} />On l’a cuisiné</Bouton></div>
+      <Bouton genre="contour" className="!bg-fond" onClick={() => { const avant = { carnet: e.carnet, afaire: e.afaire }; cuisine(id); avis('Noté dans votre carnet', () => modifier(() => avant)) }}><Icone nom="coche" t={20} />On l’a cuisiné</Bouton></div>
     <div role="group" aria-label="Votre note" className="-ml-2 mt-4 flex">{[1, 2, 3, 4, 5].map(k => <motion.button key={k} whileTap={{ scale: .7 }} aria-label={`${k} étoile${k > 1 ? 's' : ''}`} aria-pressed={c.note === k} onClick={() => noter(id, { note: c.note === k ? undefined : k })} className={`grid size-13 place-items-center ${k <= (c.note ?? 0) ? 'text-tomate' : 'text-doux'}`}><Icone nom="etoile" t={34} plein={k <= (c.note ?? 0)} /></motion.button>)}</div>
     <textarea defaultValue={c.texte} onBlur={x => { const texte = x.target.value.trim() || undefined; if (texte !== c.texte) noter(id, { texte }) }} rows={2} aria-label="Votre note sur ce plat" placeholder="Moins de sel la prochaine fois, 5 min de plus au four…" className="mt-3 w-full rounded-[20px] bg-fond p-4 text-base outline-none placeholder:text-doux focus-visible:outline-3 focus-visible:outline-tomate" /></section>
 }

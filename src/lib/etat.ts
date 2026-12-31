@@ -11,6 +11,9 @@ export interface Etat {
   equipement: Equipement[]; allergies: string[]; jamais: string[]
   personnes: number; theme: 'auto' | 'clair' | 'sombre'; mouvement: boolean
   aimes: string[]
+  /** Catégories de favoris créées par l'utilisateur, et plat → catégorie. */
+  categories: Categorie[]; rangement: Record<string, string>
+  /** Courses faites : les repas qui restent à cuisiner. */ afaire: { id: string; personnes: number }[]
   /** « Pas aujourd'hui » : identifiant du plat et jour où il a été écarté. */
   refus: Record<string, string>
   courses: { id: string; personnes: number }[]; deja: Record<string, boolean>; pris: string[]; ajouts: string[]
@@ -22,9 +25,10 @@ export interface Etat {
   /** Conseils déjà montrés. */ astuces: string[]
   /** Recettes ajoutées par l'utilisateur. */ perso: RecettePerso[]
 }
+export interface Categorie { id: string; nom: string }
 export interface Carnet { note?: number; texte?: string; fois?: number; dernier?: string }
 const CLE = 'kifrigo'
-const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, doubles: {}, echanges: {}, menu: { heure: '19:30' }, astuces: [], perso: [] }
+const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], categories: [], rangement: {}, afaire: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, doubles: {}, echanges: {}, menu: { heure: '19:30' }, astuces: [], perso: [] }
 const objet = (x: unknown) => !!x && typeof x === 'object' && !Array.isArray(x)
 /** Remet d'aplomb un état ancien, abîmé ou venu d'une sauvegarde : un aliment disparu du catalogue ne doit jamais bloquer l'app. */
 export function assainir(x: Partial<Etat>): Etat {
@@ -35,6 +39,9 @@ export function assainir(x: Partial<Etat>): Etat {
   e.stock = Object.fromEntries(Object.entries(e.stock).filter(([k, s]) => connu(k) && objet(s)))
   e.basiques = e.basiques.filter(connu); e.jamais = e.jamais.filter(id => connu(id) || !!FAMILLES[id])
   e.courses = e.courses.filter(c => objet(c) && typeof c.id === 'string' && c.personnes >= 1)
+  e.afaire = e.afaire.filter(c => objet(c) && typeof c.id === 'string' && c.personnes >= 1)
+  e.categories = e.categories.filter(c => objet(c) && typeof c.id === 'string' && typeof c.nom === 'string' && c.nom.trim())
+  e.rangement = Object.fromEntries(Object.entries(e.rangement).filter(([p, c]) => e.aimes.includes(p) && e.categories.some(x => x.id === c)))
   e.echanges = Object.fromEntries(Object.entries(e.echanges).map(([p, x]) => [p, objet(x) ? Object.fromEntries(Object.entries(x).filter(([, o]) => o === 'sans' || (objet(o) && connu(o.id) && typeof o.q === 'number'))) : {}]))
   if (!/^\d\d:\d\d$/.test(e.menu.heure ?? '')) e.menu = { ...e.menu, heure: '19:30' }
   e.personnes = Math.min(12, Math.max(1, Math.round(e.personnes) || 2))
@@ -63,7 +70,8 @@ export const ecartes = (e: Pick<Etat, 'refus'>, jour = jourDe()) => Object.keys(
 export const ecarter = (id: string) => modifier(s => ({ refus: { ...Object.fromEntries(ecartes(s).map(x => [x, jourDe()])), [id]: jourDe() } }))
 export const reprendrePlat = (id: string) => modifier(s => { const r = { ...s.refus }; delete r[id]; return { refus: r } })
 export const noter = (id: string, x: Partial<Carnet>) => modifier(s => ({ carnet: { ...s.carnet, [id]: { ...s.carnet[id], ...x } } }))
-export const cuisine = (id: string) => modifier(s => ({ carnet: { ...s.carnet, [id]: { ...s.carnet[id], fois: (s.carnet[id]?.fois ?? 0) + 1, dernier: jourDe() } } }))
+/** Un plat cuisiné sort des repas à faire. */
+export const cuisine = (id: string) => modifier(s => ({ afaire: s.afaire.filter(c => c.id !== id), carnet: { ...s.carnet, [id]: { ...s.carnet[id], fois: (s.carnet[id]?.fois ?? 0) + 1, dernier: jourDe() } } }))
 /** Une copie de tout, pour changer de téléphone. Rend faux si le fichier ne vient pas de Kifrigo. */
 export const sauvegarde = () => JSON.stringify({ kifrigo: 1, etat })
 export function restaurer(texte: string) {

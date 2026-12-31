@@ -4,12 +4,13 @@ import { EMOJI_RAYON, RECETTES, platParId, lienPlat } from '../lib/donnees'
 import { copier, lignes, parRayon, terminer, texteListe, type LigneCourse } from '../lib/courses'
 import { nettoyer } from '../lib/semaine'
 import { pour } from '../lib/portions'
-import { bascule, modifier, useEtat } from '../lib/etat'
+import { pourCombien } from '../lib/restes'
+import { bascule, cuisine, modifier, useEtat } from '../lib/etat'
 import { Bouton, Feuille, PastilleVideo, Rond, Visuel, basculerCourse, useAvis } from '../ui/Commun'
 import type { Plat } from '../lib/types'
 import { Astuce, Roue } from '../ui/Aide'
 import { Icone } from '../ui/Icones'
-import { aller } from '../ui/route'
+import { aller, remplacer } from '../ui/route'
 import { Emo } from '../ui/Emo'
 
 let ongletGarde: 'maison' | 'magasin' = 'maison'
@@ -19,9 +20,11 @@ export function Courses() {
   const l = lignes(e), acheter = l.filter(x => !x.deja), pris = acheter.filter(x => x.pris), reste = acheter.filter(x => !x.pris)
   const envoyer = async () => { const texte = texteListe(reste); try { if (navigator.share) { await navigator.share({ text: texte }); return } } catch (x) { if ((x as Error).name === 'AbortError') return } avis(await copier(texte) ? 'Liste copiée' : 'La copie n’a pas marché') }
   const ajouter = () => { const t = ajout.trim(); if (t && !e.ajouts.includes(t)) modifier(s => ({ ajouts: [...s.ajouts, t] })); setAjout('') }
+  const finir = () => { const avant = { stock: e.stock, courses: e.courses, afaire: e.afaire, pris: e.pris, deja: e.deja, ajouts: e.ajouts }, repas = e.courses.length > 0; modifier(terminer); ongletGarde = 'maison'; setO('maison'); if (repas) aller('/a-faire'); avis('Courses finies', () => modifier(() => avant)) }
   const vide = !l.length, prevus = Object.keys(nettoyer(e.semaine)).length
   return <div className="mx-auto max-w-[900px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
     <Roue /><h1 className="text-[clamp(44px,12vw,96px)]">Les courses</h1>
+    <Volets ici="/courses" />
     <button onClick={() => aller('/semaine')} className="mt-5 flex w-full items-center gap-3 rounded-[22px] bg-heros p-4 text-left text-white transition-transform active:scale-[.98]"><Icone nom="semaine" t={28} /><span className="flex-1 font-semibold">{prevus ? `${prevus} dîner${prevus > 1 ? 's' : ''} prévu${prevus > 1 ? 's' : ''} cette semaine` : 'Prévoir les dîners de la semaine'}</span><Icone nom="suivant" t={22} /></button>
     {vide ? <><p className="mb-6 mt-4 max-w-prose text-lg text-doux">Choisis les plats de la semaine : Kifrigo réunit tous les ingrédients dans une seule liste.</p><Bouton onClick={() => setChoisir(true)}><Icone nom="plus" t={20} />Choisir des plats</Bouton></> : <>
       <section className="mt-6"><ul className="space-y-2.5"><AnimatePresence initial={false}>{e.courses.map(c => { const p = platParId(c.id); return p && <motion.li layout key={c.id} exit={{ opacity: 0, x: -60 }} className="flex items-center gap-3 rounded-[22px] bg-surface p-2 pr-1">
@@ -41,15 +44,37 @@ export function Courses() {
       </> : <>
         <form onSubmit={x => { x.preventDefault(); ajouter() }} className="mb-5 flex gap-2"><input value={ajout} onChange={x => setAjout(x.target.value)} aria-label="Ajouter autre chose à la liste" placeholder="Ajouter autre chose : pain, lessive…" className="h-13 min-w-0 flex-1 rounded-full bg-surface px-5 text-base outline-none placeholder:text-doux focus-visible:outline-3" /><button aria-label="Ajouter à la liste" className="grid size-13 shrink-0 place-items-center rounded-full bg-encre text-fond"><Icone nom="plus" /></button></form>
         {parRayon(reste).map(([r, x]) => <Rayon key={r} nom={r}>{x.map(i => <Case key={i.id} i={i} coche={false} onClick={() => modifier(s => ({ pris: [...s.pris, i.id] }))} />)}</Rayon>)}
-        {!reste.length && <p className="mb-6 rounded-[24px] bg-basilic-clair p-6 font-titre text-3xl font-extrabold leading-none text-basilic">{acheter.length ? 'Tout est dans le panier !' : 'Rien à acheter, vous avez tout.'}</p>}
+        {!reste.length && <div className="mb-7 rounded-[24px] bg-basilic-clair p-5"><p className="mb-4 font-titre text-3xl font-extrabold leading-none text-basilic">{acheter.length ? 'Tout est dans le panier !' : 'Rien à acheter, vous avez tout.'}</p><Bouton className="w-full !min-h-15 text-lg" onClick={finir}><Icone nom="coche" t={24} />J’ai fini les courses</Bouton></div>}
         {pris.length > 0 && <Rayon nom="Dans le panier">{pris.map(i => <Case key={i.id} i={i} coche barre onClick={() => modifier(s => ({ pris: bascule(s.pris, i.id) }))} />)}</Rayon>}
         <div className="space-y-2.5">
           {reste.length > 0 && <Bouton genre="contour" className="w-full" onClick={envoyer}><Icone nom="lien" t={20} />Envoyer ou copier la liste</Bouton>}
-          <Bouton className="w-full" onClick={() => { const avant = { stock: e.stock, courses: e.courses, pris: e.pris, deja: e.deja, ajouts: e.ajouts }; modifier(terminer); ongletGarde = 'maison'; setO('maison'); avis('Achats rangés dans ta cuisine', () => modifier(() => avant)) }}>J’ai fini les courses</Bouton></div>
-        <p className="mt-3 text-center text-sm text-doux">Ce que tu as coché s’ajoutera à votre cuisine et la liste sera vidée.</p>
+          {reste.length > 0 && <Bouton className="w-full !min-h-15 text-lg" onClick={finir}><Icone nom="coche" t={24} />J’ai fini les courses</Bouton>}</div>
+        <p className="mt-3 text-center text-sm text-doux">Ce que tu as coché s’ajoutera à votre cuisine, la liste sera vidée et les plats passeront dans « Repas à faire ».</p>
       </>}
     </>}
     <Feuille titre="Quels plats ?" ouvert={choisir} fermer={() => setChoisir(false)}><ChoixPlats fermer={() => setChoisir(false)} /></Feuille>
+  </div>
+}
+/** La liste d'un côté, ce qu'il reste à cuisiner de l'autre. */
+function Volets({ ici }: { ici: '/courses' | '/a-faire' }) {
+  const n = useEtat().afaire.filter(c => platParId(c.id)).length
+  return <div role="group" aria-label="Que montrer" className="mt-5 grid grid-cols-2 gap-2">{([['/courses', 'panier', 'Ma liste'], ['/a-faire', 'menu', `Repas à faire${n ? ` (${n})` : ''}`]] as const).map(([r, i, t]) => <button key={r} aria-pressed={ici === r} onClick={() => remplacer(r)} className={`flex min-h-13 items-center justify-center gap-2 rounded-full px-2 font-semibold transition-transform active:scale-95 ${ici === r ? 'bg-encre text-fond' : 'bg-surface'}`}><Icone nom={i} t={20} />{t}</button>)}</div>
+}
+/** Les courses sont faites : les plats attendent ici d'être cuisinés, sans passer par les favoris. */
+export function RepasAFaire() {
+  const e = useEtat(), avis = useAvis(), l = e.afaire.flatMap(c => { const p = platParId(c.id); return p ? [{ c, p }] : [] })
+  const cuisiner = (p: Plat, n: number) => { if (pour(p, 1).ingredients.length && pourCombien(e, p.id) !== n) modifier(() => ({ personnes: n })); aller(p.recette && !p.recette.perso ? `/cuisiner/${p.id}` : lienPlat(p)) }
+  const garder = () => ({ afaire: e.afaire, carnet: e.carnet })
+  return <div className="mx-auto max-w-[900px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
+    <Roue /><h1 className="text-[clamp(44px,12vw,96px)]">Repas à faire</h1>
+    <Volets ici="/a-faire" />
+    {l.length ? <><p className="mb-5 mt-5 text-lg text-doux">Les courses sont faites pour {l.length > 1 ? 'ces plats' : 'ce plat'}. Une fois cuisiné, un plat sort de la liste.</p>
+      <ul className="grid gap-3 min-[900px]:grid-cols-2"><AnimatePresence initial={false}>{l.map(({ c, p }) => <motion.li layout key={c.id} data-repas={c.id} exit={{ opacity: 0, x: -60 }} className="flex items-stretch gap-3 rounded-[26px] bg-surface p-2.5">
+        <button onClick={() => aller(lienPlat(p))} aria-label={`Ouvrir ${p.nom}`} className="relative w-[104px] shrink-0 overflow-hidden rounded-[18px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></button>
+        <div className="flex min-w-0 flex-1 flex-col"><div className="flex items-start"><p className="min-w-0 flex-1 pt-2 font-titre text-[19px] font-bold leading-[1.1] [font-stretch:84%]">{p.nom}<span className="mt-1 block font-sans text-sm font-normal text-doux">Pour {c.personnes} personne{c.personnes > 1 ? 's' : ''}</span></p>
+          <Rond nom="croix" label={`Enlever ${p.nom} des repas à faire`} className="!size-11" onClick={() => { const avant = garder(); modifier(s => ({ afaire: s.afaire.filter(x => x.id !== c.id) })); avis('Enlevé', () => modifier(() => avant)) }} /></div>
+          <div className="mt-2 flex flex-wrap gap-2"><button onClick={() => cuisiner(p, c.personnes)} className="min-h-11 rounded-full bg-tomate px-4 font-bold text-sur transition-transform active:scale-95">Cuisiner</button><button onClick={() => { const avant = garder(); cuisine(p.id); avis('Bon appétit !', () => modifier(() => avant)) }} className="inline-flex min-h-11 items-center gap-1 rounded-full bg-fond px-3 font-semibold transition-transform active:scale-95"><Icone nom="coche" t={16} />C’est fait</button></div></div></motion.li>)}</AnimatePresence></ul></>
+      : <><p className="mb-6 mt-5 max-w-prose text-lg text-doux">Rien à cuisiner pour l’instant. Quand tu touches « J’ai fini les courses », les plats de ta liste arrivent ici.</p><Bouton onClick={() => remplacer('/courses')}><Icone nom="panier" t={20} />Voir ma liste</Bouton></>}
   </div>
 }
 const Rayon = ({ nom, children }: { nom: string; children: React.ReactNode[] }) => <section className="mb-7"><h2 className="mb-1 flex items-center gap-2 text-[22px]"><span aria-hidden="true">{EMOJI_RAYON[nom] ?? '🛒'}</span>{nom}</h2><ul className="divide-y divide-trait"><AnimatePresence initial={false} mode="popLayout">{children}</AnimatePresence></ul></section>

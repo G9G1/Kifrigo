@@ -10,6 +10,8 @@ import { FAMILLES_PLATS, familleDe, ranger, rubriqueDe } from '../lib/rubriques'
 import { deSaison, nomMois } from '../lib/saison'
 import { normaliser } from '../lib/liste-libre'
 import type { Plat, TypeRecette } from '../lib/types'
+import { creer, ideesPour } from '../lib/favoris'
+import { NouvelleCategorie, ReglerCategorie } from '../ui/Favoris'
 import { Aliment, Bouton, Carte, Chercher, Feuille, Puce, noms } from '../ui/Commun'
 import { Roue } from '../ui/Aide'
 import { Icone } from '../ui/Icones'
@@ -118,16 +120,31 @@ function Choisir({ base, quoi, actifs, choisir }: { base: Plat[]; quoi: 'princip
       : RAYONS.map(r => { const l = tri(ALIMENTS.filter(a => a.rayon === r && ((nb.get(a.id)! > 0 && !INGREDIENTS[a.id]?.vaut) || actifs.includes(a.id)))); return l.length > 0 && <section key={r} className="mb-7"><h3 className="mb-3 text-xl">{r}</h3>{cases(l.map(tuile))}</section> })}
   </>
 }
-/** Les plats marqués d'un cœur. */
+/** Les plats marqués d'un cœur, rangés par catégories. */
+let volet = ''
 export function Aimes() {
-  const e = useEtat(), perso = e.perso.map(p => platParId(p.id)).filter(p => !!p).reverse(), l = e.aimes.map(id => platParId(id)).filter(p => !!p).reverse(), ok = proposables(l, e)
+  const e = useEtat(), [choix, setChoix] = useState(volet), [nouvelle, setNouvelle] = useState(false), [regle, setRegle] = useState<string>()
+  const voir = (c: string) => { volet = c; setChoix(c) }
+  const perso = e.perso.map(p => platParId(p.id)).filter(p => !!p).reverse(), l = e.aimes.map(id => platParId(id)).filter(p => !!p).reverse(), ok = proposables(l, e)
+  const dans = (c: string) => c === 'sans' ? ok.filter(p => !e.rangement[p.id]) : ok.filter(p => e.rangement[p.id] === c)
+  const cat = e.categories.find(c => c.id === choix), sans = dans('sans'), actif = cat ? cat.id : choix === 'sans' && e.categories.length && sans.length ? 'sans' : '', montre = actif ? dans(actif) : ok
   return <div className="mx-auto max-w-[1500px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
     <Roue /><h1 className="text-[clamp(44px,12vw,96px)]">Vos favoris</h1>
     <button onClick={() => aller('/ajouter')} className="mt-5 flex w-full items-center gap-4 rounded-[24px] bg-heros p-4 pr-5 text-left text-white transition-transform active:scale-[.98] min-[700px]:max-w-xl"><span className="grid size-12 shrink-0 place-items-center rounded-full bg-menthe text-[#12211b]"><Icone nom="plus" t={26} /></span><span><span className="block text-lg font-bold">Ajouter ta recette</span><span className="block text-white/85">La tienne, ou une vidéo que tu veux refaire</span></span></button>
-    {perso.length > 0 && <section className="mt-9"><h2 className="mb-5 text-[30px]">Vos recettes</h2><Grille l={perso} detail={() => ({ panier: true })} /></section>}
-    {perso.length > 0 && ok.length > 0 && <h2 className="mt-12 text-[30px]">Avec un cœur</h2>}
-    {ok.length > 0 && <div className="mt-6"><Bouton onClick={() => { modifier(s => ({ courses: [...s.courses, ...ok.filter(p => !s.courses.some(c => c.id === p.id)).map(p => ({ id: p.id, personnes: pourCombien(s, p.id) }))] })); aller('/courses') }}><Icone nom="panier" t={22} />Tout mettre dans les courses</Bouton><p className="mt-2 text-doux">Ou touche le panier d’un plat pour n’ajouter que lui.</p></div>}
-    {ok.length ? <div className="mt-8"><Grille l={ok} detail={() => ({ panier: true })} /></div> : <><p className="mb-6 mt-4 max-w-prose text-lg text-doux">Touche le cœur d’un plat qui vous fait envie : il vous attendra ici.</p><Bouton onClick={() => aller('/')}>Découvrir des plats</Bouton></>}
-    {l.length > ok.length && <p className="mt-8 text-doux">{l.length - ok.length} autre(s) caché(s) par vos allergies, vos « jamais » ou votre matériel.</p>}
+    <div role="group" aria-label="Catégories" className="mt-6 flex flex-wrap gap-2">
+      {e.categories.length > 0 && <Puce actif={!actif} onClick={() => voir('')}>Tout ({ok.length})</Puce>}
+      {e.categories.map(c => <Puce key={c.id} actif={actif === c.id} onClick={() => voir(c.id)}><span className="max-w-[200px] truncate">{c.nom}</span> ({dans(c.id).length})</Puce>)}
+      {e.categories.length > 0 && sans.length > 0 && <Puce actif={actif === 'sans'} onClick={() => voir('sans')}>Sans catégorie ({sans.length})</Puce>}
+      <Puce actif={false} onClick={() => setNouvelle(true)}><Icone nom="plus" t={18} />Créer une catégorie</Puce></div>
+    {!actif && perso.length > 0 && <section className="mt-9"><h2 className="mb-5 text-[30px]">Vos recettes</h2><Grille l={perso} detail={() => ({ panier: true })} /></section>}
+    {!actif && perso.length > 0 && ok.length > 0 && <h2 className="mt-12 text-[30px]">Avec un cœur</h2>}
+    {cat && <div className="mt-8 flex items-center justify-between gap-3"><h2 className="min-w-0 text-[30px] [overflow-wrap:anywhere]">{cat.nom}</h2><button onClick={() => setRegle(cat.id)} className="min-h-11 shrink-0 font-semibold underline underline-offset-4">Modifier</button></div>}
+    {montre.length > 0 && <div className="mt-6"><Bouton onClick={() => { modifier(s => ({ courses: [...s.courses, ...montre.filter(p => !s.courses.some(c => c.id === p.id)).map(p => ({ id: p.id, personnes: pourCombien(s, p.id) }))] })); aller('/courses') }}><Icone nom="panier" t={22} />Tout mettre dans les courses</Bouton><p className="mt-2 text-doux">Ou touche le panier d’un plat pour n’ajouter que lui.</p></div>}
+    {montre.length ? <div className="mt-8"><Grille l={montre} detail={() => ({ panier: true })} /></div> : cat ? <p className="mt-4 max-w-prose text-lg text-doux">Aucun plat ici. Touche le cœur d’un plat et choisis « {cat.nom} ».</p> : <><p className="mb-6 mt-4 max-w-prose text-lg text-doux">Touche le cœur d’un plat qui vous fait envie : il vous attendra ici.</p><Bouton onClick={() => aller('/')}>Découvrir des plats</Bouton></>}
+    {!actif && l.length > ok.length && <p className="mt-8 text-doux">{l.length - ok.length} autre(s) caché(s) par vos allergies, vos « jamais » ou votre matériel.</p>}
+    <Feuille titre="Nouvelle catégorie" ouvert={nouvelle} fermer={() => setNouvelle(false)}>
+      {ideesPour(e).length > 0 && <div className="mb-4 flex flex-wrap gap-2">{ideesPour(e).map(n => <Puce key={n} actif={false} onClick={() => { const c = creer(n)!; setNouvelle(false); voir(c.id) }}><Icone nom="plus" t={18} />{n}</Puce>)}</div>}
+      <NouvelleCategorie choisir={c => { setNouvelle(false); voir(c) }} /></Feuille>
+    <ReglerCategorie id={regle} fermer={() => setRegle(undefined)} supprimee={() => { setRegle(undefined); voir('') }} />
   </div>
 }

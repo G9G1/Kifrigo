@@ -82,6 +82,10 @@ describe('liste de courses', () => {
     expect(lignes({ ...e, deja: { lait: false } }).find(x => x.id === 'lait')!.deja).toBe(false)
   })
   it('range les achats dans la cuisine à la fin', () => { const f = terminer({ ...e, pris: ['farine', '+Lessive'] }); expect(Object.keys(f.stock!)).toEqual(['lait', 'farine']); expect(f.courses).toEqual([]) })
+  it('à la fin, les plats passent dans les repas à faire, sans doublon', () => {
+    const f = terminer({ ...e, afaire: [{ id: 'crepes', personnes: 2 }, { id: 'gratin-dauphinois', personnes: 2 }] })
+    expect(f.afaire).toEqual([{ id: 'gratin-dauphinois', personnes: 2 }, ...e.courses])
+  })
   it('écrit une liste lisible', () => { expect(texteListe(lignes(e))).toContain('- Farine : ') })
 })
 
@@ -167,4 +171,23 @@ describe('Les plus belles d’abord', () => {
   it('garde tous les plats et fait reculer les photos répétées', () => {
     for (const q of ['gratin', 'velouté', 'pâtes', 'curry', 'pizza']) { const l = lesPlusBelles(chercher(PLATS, q)); expect(l).toHaveLength(chercher(PLATS, q).length); expect(new Set(l.slice(0, 6).map(p => p.photo!.page)).size).toBeGreaterThanOrEqual(5) }
   })
+})
+
+import { creer, ideesPour, ranger as rangerFavori, renommer, retirer, supprimer } from '../src/lib/favoris'
+import { assainir as remettre, cuisine as cuisiner, modifier as changer } from '../src/lib/etat'
+describe('favoris par catégories et repas à faire', () => {
+  it('range, déplace et retire un plat', () => {
+    const a = creer(' Entrées ')!, b = creer('Apéro')!
+    expect(creer('entrees')!.id).toBe(a.id); expect(creer('  ')).toBeUndefined(); expect(ideesPour(lireEtat())).toEqual(['Plats', 'Desserts', 'Goûters'])
+    rangerFavori('crepes', a.id); rangerFavori('crepes', b.id); rangerFavori('gratin-dauphinois', a.id)
+    expect(lireEtat().aimes).toEqual(['crepes', 'gratin-dauphinois']); expect(lireEtat().rangement.crepes).toBe(b.id)
+    expect(renommer(b.id, 'ENTREES')).toBe(false); expect(renommer(b.id, 'Noël')).toBe(true)
+    supprimer(a.id); expect(lireEtat().aimes).toHaveLength(2); expect(lireEtat().rangement).toEqual({ crepes: b.id })
+    retirer('crepes'); expect(lireEtat().rangement).toEqual({}); expect(lireEtat().aimes).toEqual(['gratin-dauphinois'])
+  })
+  it('garde les favoris d’une ancienne version et jette un rangement cassé', () => {
+    const e = remettre({ aimes: ['crepes'] }); expect(e.aimes).toEqual(['crepes']); expect(e.categories).toEqual([]); expect(e.afaire).toEqual([])
+    expect(remettre({ aimes: ['crepes'], rangement: { crepes: 'x' }, categories: 3 as never }).rangement).toEqual({})
+  })
+  it('un plat cuisiné sort des repas à faire', () => { changer(() => ({ afaire: [{ id: 'crepes', personnes: 2 }] })); cuisiner('crepes'); expect(lireEtat().afaire).toEqual([]); expect(lireEtat().carnet.crepes.fois).toBe(1) })
 })

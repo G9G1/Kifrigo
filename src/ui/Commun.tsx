@@ -1,7 +1,9 @@
 import { createContext, useContext, useEffect, useRef, useState, type CSSProperties, type ReactNode } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { INGREDIENTS, court, lienPlat, platParId, tempsTotal, tresGrande } from '../lib/donnees'
-import { bascule, modifier, useEtat } from '../lib/etat'
+import { modifier, useEtat } from '../lib/etat'
+import { ranger } from '../lib/favoris'
+import { demander } from './demande'
 import { copier, texteIngredients } from '../lib/courses'
 import { environ } from '../lib/quantites'
 import { pourCombien } from '../lib/restes'
@@ -32,7 +34,7 @@ export const PastilleVideo = ({ className = '' }: { className?: string }) => <sp
 
 export function CoeurBouton({ id, nom, className = '' }: { id: string; nom: string; className?: string }) {
   const aime = useEtat().aimes.includes(id)
-  return <motion.button whileTap={{ scale: .8 }} aria-pressed={aime} aria-label={aime ? `Retirer ${nom} des favoris` : `Mettre ${nom} en favori`} onClick={e => { e.stopPropagation(); modifier(s => ({ aimes: bascule(s.aimes, id) })) }} className={`grid size-11 place-items-center rounded-full ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/45 text-white'} ${className}`}>
+  return <motion.button whileTap={{ scale: .8 }} aria-pressed={aime} aria-haspopup="dialog" aria-label={aime ? `${nom} est en favori : changer de catégorie ou retirer` : `Mettre ${nom} en favori`} onClick={e => { e.stopPropagation(); if (!aime) ranger(id); demander(id) }} className={`grid size-11 place-items-center rounded-full ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/45 text-white'} ${className}`}>
     <motion.span key={String(aime)} initial={aime ? { scale: .3, rotate: -25 } : false} animate={{ scale: 1, rotate: 0 }} transition={{ type: 'spring', stiffness: 520, damping: 14 }}><Icone nom="coeur" t={22} plein={aime} /></motion.span></motion.button>
 }
 export const basculerCourse = (id: string) => modifier(s => ({ courses: s.courses.some(c => c.id === id) ? s.courses.filter(c => c.id !== id) : [...s.courses, { id, personnes: pourCombien(s, id) }] }))
