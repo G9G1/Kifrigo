@@ -206,3 +206,253 @@ nz: Pavlova aux fruits rouges | Fish and chips de cabillaud au four
 ~au,nz: ^Fish and chips
 pf: Poisson à la tahitienne | Taro au lait de coco
 fj,ws,to,ck: Poisson à la tahitienne | Taro au lait de coco
+
+# Plats et desserts nationaux ajoutés le 31 décembre 2026 (scripts/plats/pays-*.txt)
+# Afrique
+sn,gm,ml,gn,mr,bf,ci,ne: Thiakry (dégué), couscous de mil au yaourt
+sn,gm,gw: Pastels sénégalais au thon
+ne: Dambou du Niger, riz aux feuilles vertes
+ng,gh,sn,gm,lr,sl,cm,tg: Riz jollof
+gh,ne: Waakye, riz et haricots du Ghana
+gh: Kelewele, plantains frits au gingembre et au piment
+ng,gh,cm,lr,sl,tg,bj: Puff-puff, beignets nigérians
+ng,bj,cm: Soupe egusi au bœuf et aux épinards
+ng,bj: Moï-moï, flan salé de haricots
+ng,bj,tg,gh,ml,sl: Akara, beignets de haricots
+ng,ne,gh,cm: Suya, brochettes de bœuf au piment et à la cacahuète
+ci: Kedjenou de poulet ivoirien
+bf,ml,ci,bj,tg: Riz gras au poulet du Burkina
+lr,sl: Rice bread, gâteau de riz à la banane du Liberia
+cv,ao,st: Cachupa, ragoût de maïs du Cap-Vert
+pt,cv,br: Pudim de leite, flan au lait concentré du Cap-Vert et du Portugal
+td: Daraba, ragoût tchadien de gombos à la cacahuète
+cd,cg,cf,ga,gq,cm: Beignets de farine de maïs façon mikaté
+bj,tg: Amiwo, pâte de maïs rouge et poulet du Bénin
+cm,gq: Ndolé camerounais au bœuf et aux crevettes
+cm: Poulet DG aux plantains
+cd,cg,ga,ao,cf: Poulet moambe à la sauce graine
+cf: Boulettes centrafricaines aux gombos et à la cacahuète
+ao,st: Calulu de poisson d’Angola et de São Tomé | Cocada amarela, crème de coco angolaise
+et,er: Doro wat, ragoût de poulet éthiopien | Zigni, ragoût de bœuf érythréen | Misir wat, lentilles corail au berbéré | Shiro, crème de pois chiches éthiopienne | Himbasha, pain doux à la cardamome
+dj: Skoudehkaris, riz à l’agneau de Djibouti
+so,dj: Bariis iskukaris, riz épicé somalien | Halwa somalien (xalwo) à la cardamome
+ke,tz,ug,rw,bi: Ugali et sukuma wiki au bœuf
+ke,tz: Nyama choma, viande grillée du Kenya et kachumbari
+ke,tz,ug,rw,bi,mw,km: Mandazi, beignets triangulaires à la coco
+ke,tz,km: Pilau swahili au bœuf
+ke: Githeri, maïs et haricots du Kenya
+ug: Rolex ougandais, omelette roulée dans un chapati
+ug,rw,bi,tz: Matoke, bananes vertes mijotées au bœuf
+rw,bi: Isombe, feuilles de manioc à la cacahuète du Rwanda | Ibiharage, haricots mijotés du Burundi
+rw,bi,ug,ga,gq,cg: Bananes plantain caramélisées à la cannelle
+mw: Chambo grillé du Malawi et purée de maïs
+mw,zw: Mbatata, biscuits moelleux à la patate douce
+zw: Sadza ne nyama, bœuf mijoté du Zimbabwe | Dovi, ragoût de poulet à la cacahuète du Zimbabwe
+zm: Ifisashi, feuilles vertes à la cacahuète de Zambie
+zm,mw: Vitumbuwa, petits beignets de Zambie
+bw: Seswaa, bœuf effiloché du Botswana
+bw,za,ls,sz,na,zw: Magwinya (vetkoek), petits pains frits
+na: Kapana, bœuf grillé de Namibie et sa salsa
+mz: Matapa, feuilles vertes, coco et crevettes du Mozambique | Bolo polana, gâteau de pommes de terre et noix de cajou
+ls,sz,za: Papa et moroho, polenta blanche et feuilles vertes du Lesotho | Chakalaka, haricots et légumes épicés
+za,na,sz,ls: Melktert, tarte au lait sud-africaine
+za,na,sz,ls,bw: Malva pudding, gâteau moelleux à l’abricot nappé de crème
+za: Bunny chow, curry servi dans un pain
+ss: Combo, bœuf aux épinards et à la cacahuète du Soudan du Sud
+sd,ss: Salade de tomates à la cacahuète du Soudan
+sd,ss,td: Macarons soudanais à la cacahuète
+eg,sd,ye: Ful medames, fèves au cumin et au citron
+eg: Koshari égyptien
+eg,sd: Om Ali, pudding égyptien au lait et aux noix
+eg,ly,tn,dz,sy,lb,jo,ps,iq,sd: Basboussa, gâteau de semoule au sirop
+ly,tn,sd,ye: Asida au miel et au beurre
+dz: Rechta algérienne au poulet et aux navets | Chakhchoukha de Biskra
+dz,tn: Kalb el louz, cœur d’amande au sirop
+tn: Lablabi tunisien aux pois chiches | Kafteji tunisien
+ma: Rfissa au poulet et aux lentilles | Zaalouk d’aubergines | Chebakia au miel et au sésame
+mu,re: Gâteaux piment mauriciens
+mu: Dholl puri mauricien
+re,mu: Cari poulet réunionnais | Gâteau patate réunionnais
+mg: Romazava, bouillon malgache de bœuf et de brèdes | Ravitoto, porc aux feuilles de manioc et au coco | Koba, gâteau malgache banane, cacahuète et riz
+mg,km: Mofo gasy, petits pains de riz malgaches
+km: Langouste à la vanille des Comores
+sc,mu,km: Cari coco de poulpe des Seychelles
+sc,mu: Ladob de bananes au lait de coco
+gq: Succotash de Guinée équatoriale
+gq,gh: Akwadu, bananes au four à la noix de coco
+gw: Caldo de mancarra, poulet à la cacahuète de Guinée-Bissau
+pt,mz,ao: Poulet piri-piri
+# Asie
+ge: Khachapuri adjarien, pain bateau au fromage et à l’œuf | Khinkali, gros raviolis géorgiens au bouillon | Churchkhela, noix enrobées de raisin
+am: Khorovats, brochettes de porc arméniennes | Gata, gâteau arménien au beurre et aux noix
+uz,tj,tm,kz,kg,az: Plov, riz à l’agneau et aux carottes
+uz,kz,kg,tj,tm: Manty, gros raviolis vapeur à la viande | Samsa, chaussons ouzbeks à la viande et à l’oignon | Lagman, soupe de nouilles au bœuf d’Asie centrale
+kz,kg,mn,uz: Baursak, petits pains frits d’Asie centrale
+kz,kg: Beshbarmak, pâtes larges et viande au bouillon
+kz,uz,kg,ru: Chak-chak, pâte frite au miel
+tj: Qurutob, pain feuilleté, yaourt et crudités du Tadjikistan
+tm: Ichlekli, tourte turkmène à la viande
+mn: Buuz, raviolis vapeur mongols | Khuushuur, chaussons frits mongols à la viande | Tsuivan, nouilles sautées au bœuf de Mongolie | Boortsog, biscuits frits mongols
+af: Kabuli pulao, riz afghan aux carottes et raisins | Bolani, galettes afghanes à la pomme de terre
+af,pk,in,bd: Firni, crème au lait, cardamome et rose
+ir: Ghormeh sabzi, ragoût iranien aux herbes | Fesenjan, poulet à la noix et à la grenade | Joojeh kabab, brochettes de poulet au safran | Kuku sabzi, omelette iranienne aux herbes | Sholeh zard, riz au lait iranien au safran
+iq: Masgouf, carpe grillée à l’irakienne | Kleicha, roulés irakiens aux dattes
+jo,ps: Mansaf jordanien, agneau au yaourt | Musakhan, poulet aux oignons et au sumac sur pain | Maqluba, riz renversé aux aubergines et au poulet
+sy,lb: Kibbeh, boulettes de boulgour farcies | Muhammara, crème de poivrons et de noix | Maamoul aux dattes
+jo,ps,iq: Maamoul aux dattes
+iq: Kibbeh, boulettes de boulgour farcies
+sa,kw,bh,qa,ae,om: Machboos, riz épicé au poulet du Golfe | Luqaimat, beignets du Golfe au sirop de dattes | Thé karak à la cardamome
+om: Shuwa, agneau omanais confit aux épices
+ye: Saltah, ragoût yéménite brûlant | Bint al-sahn, gâteau feuilleté yéménite au miel | Pain nid d’abeille yéménite (khaliat al nahl)
+sa,ye: Mutabbaq à la viande, crêpe farcie frite
+lk: Kottu roti, galettes hachées sautées aux légumes et à l’œuf | Kiribath, gâteau de riz au lait de coco | Pol sambol, coco râpée au piment et citron vert | Watalappan, flan coco à la cardamome
+mv: Mas huni, thon à la coco des Maldives | Mas riha, curry de thon des Maldives | Huni folhi, crêpes roulées à la coco des Maldives
+bt: Ema datshi, piments au fromage du Bhoutan | Kewa datshi, pommes de terre au fromage du Bhoutan | Khabzey, biscuits frits croustillants du Bhoutan
+np,bt: Momos au poulet, sauce tomate pimentée | Thukpa, soupe de nouilles tibétaine
+np: Sel roti, anneaux de riz frits du Népal
+in,pk,bd,np: Gulab jamun, boulettes de lait au sirop | Kheer, riz au lait indien à la cardamome
+in: Masala dosa, crêpes de riz et pommes de terre épicées | Pav bhaji, légumes épicés et petits pains au beurre
+pk: Nihari, bœuf pakistanais fondant aux épices | Chicken karahi, poulet à la tomate et au gingembre
+bd,in: Poisson à la moutarde du Bengale (shorshe maach)
+cn: Canard laqué façon Pékin, crêpes et concombre | Poulet kung pao aux cacahuètes | Char siu, porc laqué cantonais | Siu mai, bouchées vapeur au porc et aux crevettes | Soupe aigre-piquante de Pékin | Tangyuan, boules de riz gluant au sésame noir
+hk: Siu mai, bouchées vapeur au porc et aux crevettes | Char siu, porc laqué cantonais | Tartelettes aux œufs de Hong Kong
+tw: Lu rou fan, riz au porc braisé taïwanais | Poulet aux trois tasses de Taïwan (san bei ji) | Gâteaux à l’ananas de Taïwan
+kr,kp: Naengmyeon, nouilles froides coréennes au bouillon | Bindaetteok, galettes coréennes de haricots mungo | Hotteok, pancakes coréens fourrés au sucre brun | Japchae, vermicelles coréens sautés au bœuf | Kimchi jjigae, ragoût de kimchi au porc et au tofu | Pajeon, galette coréenne aux oignons nouveaux et aux crevettes
+jp: Sukiyaki, fondue japonaise de bœuf au soja
+mm: Mohinga, soupe birmane de poisson et nouilles | Sanwin makin, gâteau birman semoule et coco
+la,th: Laap, salade laotienne de porc haché aux herbes
+th: Tom yum aux crevettes | Pad kra pao, porc sauté au basilic thaï et œuf
+kh: Amok, poisson vapeur au curry et à la coco du Cambodge | Sankhya lapov, flan coco dans une courge
+my,bn,sg: Nasi lemak, riz coco, œuf, cacahuètes et sambal
+id,my: Rendang de bœuf
+id,my,sg,bn: Satay de poulet, sauce cacahuète
+id: Gado-gado, salade indonésienne sauce cacahuète
+my,id,sg,bn: Ondeh-ondeh, boules de riz gluant au cœur coulant | Pisang goreng, beignets de banane
+sg: Riz au poulet de Hainan | Kaya toast, pain grillé à la crème de coco | Crabe au piment de Singapour (chilli crab)
+tl: Batar da’an, ragoût de maïs, courge et haricots mungo | Ikan sabuko, maquereau au tamarin du Timor | Caril, curry doux de poulet et coco du Timor
+ph,tl: Bibingka, gâteau de riz à la coco
+ph: Adobo de poulet philippin | Lumpia, petits rouleaux frits philippins | Pancit, nouilles sautées philippines | Sinigang, soupe aigre philippine au porc | Halo-halo, dessert glacé philippin
+ph,pw: Tinola, soupe de poulet au gingembre de Palau et des Philippines
+vn: Bánh xèo, crêpe vietnamienne croustillante
+# Océanie
+fj,ws,to,ki,tv: Palusami, feuilles vertes à la crème de coco
+ws: Sapasui, vermicelles sautés au poulet de Samoa | Panikeke, beignets ronds à la banane de Samoa | Koko alaisa, riz au cacao et à la coco | Pani popo, brioches samoanes à la crème de coco
+to: Lu pulu, bœuf et feuilles à la coco des Tonga | Faikakai, boulettes au caramel de coco des Tonga
+pg: Mumu de Papouasie, porc, patates douces et coco | Saksak, perles de tapioca à la banane et à la coco
+vu: Laplap, gâteau de manioc au poulet et à la coco du Vanuatu
+sb,fj,pg,vu,nr,ki: Pudding de manioc du Pacifique
+tv,sb: Curry de thon à la coco des îles Tuvalu et Salomon
+tv: Fekei, gâteau vapeur de taro à la crème de coco
+ki: Gâteau salé potiron, chou et corned-beef des Kiribati
+nr: Poisson en croûte de coco de Nauru
+mh: Chukuchuk, boules de riz à la noix de coco
+fm,mh: Pudding micronésien coco et cannelle
+pw: Tama, boules frites sucrées de Palau
+au,nz: Lamingtons, gâteaux australiens chocolat et coco | Biscuits Anzac à l’avoine et à la coco | Meat pie australienne au bœuf
+pf: Po’e, pudding polynésien banane et vanille | Poulet fafa, poulet aux feuilles et à la coco de Tahiti
+fj: Poisson cru mariné façon kokoda des Fidji
+# Amériques
+ca: Tourtière québécoise | Pouding chômeur au sirop d’érable | Barres Nanaimo | Tartelettes au beurre et à l’érable (butter tarts)
+ca,be: Tarte au sucre
+us: Gumbo de Louisiane, poulet, saucisse et crevettes | Clam chowder, soupe crémeuse aux palourdes | Pumpkin pie, tarte américaine au potiron
+mx: Pozole rouge, soupe mexicaine au porc et au maïs | Poulet au mole poblano, sauce cacao et piment | Chilaquiles rouges aux œufs | Cochinita pibil, porc effiloché à l’orange
+mx,gt,hn,ni: Tamales au poulet et à la sauce rouge
+gt: Pepián, poulet en sauce aux graines du Guatemala | Rellenitos, beignets de plantain fourrés aux haricots et chocolat
+sv: Pupusas au fromage et aux haricots, chou mariné | Semita, gâteau salvadorien à la confiture d’ananas
+hn: Baleadas, tortillas aux haricots, œufs et avocat
+ni,cr: Gallo pinto, riz sauté aux haricots et œuf
+cr,ni,hn,sv,gt,pa,mx: Arroz con leche costaricien
+pa,do,co: Sancocho, grand pot de poulet, maïs et racines
+bz: Rice and beans du Belize au poulet
+cu: Ropa vieja, bœuf effiloché à la cubaine | Moros y cristianos, riz noir aux haricots de Cuba
+do: Mangú, purée de plantain, œufs et fromage grillé
+pr: Mofongo, purée de plantain frit et crevettes à l’ail | Tembleque, flan coco à la cannelle de Porto Rico | Sorullitos, bâtonnets de maïs au fromage de Porto Rico
+do,pr,cu,ht,pa: Tostones, plantains verts écrasés et frits
+ht: Griot, porc mariné frit, et chou pimenté (pikliz) | Soup joumou, soupe haïtienne de potiron au bœuf | Pain patate, gâteau haïtien à la patate douce
+jm: Jerk chicken, poulet jamaïcain épicé | Riz aux haricots et à la coco de la Jamaïque (rice and peas) | Beef patties, chaussons jamaïcains au bœuf
+tt: Doubles, petits pains frits aux pois chiches de Trinidad | Pelau, riz au poulet caramélisé de Trinidad
+tt,dm: Callaloo, soupe verte coco et crabe
+bb,tt: Macaroni pie de la Barbade
+bb: Cou-cou et poisson en sauce de la Barbade | Conkies, papillotes de maïs, potiron et coco
+bs: Riz aux pois des Bahamas au bacon | Guava duff, roulé à la goyave des Bahamas | Johnny cake, pain moelleux des Caraïbes
+lc: Bananes vertes et morue de Sainte-Lucie
+gd: Oil down, ragoût coco et fruit à pain de la Grenade
+ag: Fungee et ragoût de légumes au bœuf d’Antigua
+ag,vc,kn: Ducana, papillotes patate douce et coco d’Antigua
+kn: Goat water, ragoût épicé de Montserrat et de Saint-Kitts
+tt,jm,bb,gd,lc,vc,ag,dm,kn,gy: Black cake, gâteau de Noël des Caraïbes | Sugar cake, rochers à la coco des Caraïbes
+gd,lc,vc,ag,dm,bb,jm: Bananes au rhum et au beurre des Caraïbes
+br: Moqueca, poisson à la coco et aux poivrons du Brésil | Coxinhas, croquettes brésiliennes au poulet | Quindim, flan brillant à la coco du Brésil
+ar,uy,py,pe: Alfajores, sablés à la confiture de lait
+ar: Locro, ragoût argentin de maïs, courge et viandes | Milanesa à la napolitaine, escalope panée gratinée
+uy: Chivito, sandwich géant uruguayen au bœuf | Postre chajá, gâteau uruguayen pêches et meringue
+py: Sopa paraguaya, gâteau salé au maïs et au fromage | Chipa, petits pains au fromage du Paraguay | Vori vori, soupe de poulet aux boulettes de maïs
+cl: Pastel de choclo, hachis au maïs du Chili | Completo, hot-dog chilien avocat et tomate | Sopaipillas, galettes frites au potiron du Chili
+bo: Salteñas, chaussons boliviens juteux au poulet | Sopa de maní, soupe bolivienne à la cacahuète | Pique macho, bœuf, saucisses et frites de Bolivie
+pe: Lomo saltado, bœuf sauté et frites du Pérou | Ají de gallina, poulet effiloché en sauce crémeuse | Causa, gâteau froid de pommes de terre au thon | Suspiro limeño, crème de lait et meringue au porto
+ec: Llapingachos, galettes de pommes de terre au fromage | Encebollado, soupe de thon et manioc de l’Équateur | Locro de papa, velouté de pommes de terre au fromage
+co: Bandeja paisa, grand plateau colombien | Ajiaco, soupe de poulet et pommes de terre de Bogotá
+ve: Pabellón criollo, bœuf effiloché, haricots noirs et plantain | Tequeños, bâtonnets de fromage frits du Venezuela
+gy: Pepperpot du Guyana, bœuf à la cannelle et au piment | Cook-up rice, riz coco du Guyana au poulet
+sr: Pom, gratin de poulet du Suriname | Bami du Suriname, nouilles sautées au poulet | Bojo, gâteau coco et manioc du Suriname
+gp,mq,gf: Blaff de poisson antillais | Blanc-manger coco | Tourment d’amour, tartelettes coco des Saintes | Fricassée de chatrou, poulpe antillais | Dombrés aux crevettes, petites boulettes en sauce
+# Europe
+lu: Bouneschlupp, soupe luxembourgeoise aux haricots verts | Judd mat gaardebounen, porc fumé et fèves
+li,at,de: Käsknöpfle, spätzle au fromage et oignons frits
+mc: Barbagiuan, chaussons frits de Monaco aux blettes
+de: Sauerbraten, bœuf mariné à l’allemande
+at: Kaiserschmarrn, crêpe soufflée déchirée d’Autriche | Sachertorte, gâteau viennois chocolat et abricot | Tafelspitz, bœuf bouilli viennois au raifort
+gb: Scones anglais, crème et confiture | Toad in the hole, saucisses en pâte soufflée | Sticky toffee pudding, gâteau aux dattes et caramel | Scotch eggs, œufs enrobés de chair à saucisse | Eton mess, fraises, meringue et chantilly | Yorkshire puddings soufflés
+ie: Irish stew, ragoût d’agneau irlandais | Soda bread, pain irlandais sans levure de boulanger | Colcannon, purée irlandaise au chou et au bacon | Boxty, galettes irlandaises de pommes de terre
+ad: Trinxat, galette andorrane de chou et pommes de terre
+it,sm: Piadina au jambon cru, roquette et fromage frais
+sm: Bustrengo, gâteau de Saint-Marin aux pommes et figues
+mt: Pastizzi, feuilletés maltais à la ricotta | Lapin à la maltaise au vin rouge et à l’ail | Imqaret, losanges maltais frits aux dattes
+dk: Smørrebrød, tartines danoises garnies | Frikadeller, boulettes danoises poêlées | Risalamande, riz au lait danois aux amandes et cerises
+is: Kjötsúpa, soupe islandaise à l’agneau | Skyrkaka, gâteau islandais au skyr et aux myrtilles
+no: Fårikål, agneau au chou de Norvège
+se: Kladdkaka, gâteau suédois coulant au chocolat | Tentation de Jansson, gratin suédois aux anchois
+fi: Lohikeitto, soupe finlandaise au saumon | Karjalanpiirakka, tartelettes finlandaises au riz
+lt: Cepelinai, grosses quenelles lituaniennes farcies
+lt,lv,pl: Šaltibarščiai, soupe froide rose à la betterave
+lv: Trifle letton de pain de seigle, airelles et crème | Pois gris aux lardons de Lettonie
+ee: Kringel, couronne tressée à la cannelle d’Estonie | Mulgipuder, purée estonienne à l’orge et aux lardons
+pl: Bigos, ragoût polonais de choucroute et viandes | Sernik, gâteau au fromage polonais | Pączki, beignets polonais à la confiture
+cz: Svíčková, bœuf tchèque sauce crème aux légumes | Koláče, brioches tchèques au fromage et aux prunes
+sk: Bryndzové halušky, petites quenelles slovaques au fromage
+hu: Lángos, galette frite hongroise crème et fromage
+si: Potica, brioche roulée aux noix de Slovénie
+hr,ba,rs,me,mk,xk: Ćevapi, petites saucisses grillées des Balkans
+hr: Fritule, petits beignets croates au rhum et aux raisins | Zagorski štrukli, pâte au fromage gratinée de Croatie
+rs,me,ba,hr: Krofne, beignets moelleux de Serbie et du Monténégro
+ba: Tufahije, pommes pochées aux noix de Bosnie
+mk,rs,xk,bg: Ajvar, crème de poivrons rouges des Balkans
+mk: Tavče gravče, haricots au four de Macédoine
+me,rs: Kačamak, polenta et pommes de terre au fromage du Monténégro
+al,xk: Tavë kosi, agneau au yaourt gratiné d’Albanie | Flija, mille crêpes au four du Kosovo et d’Albanie | Trileçe, gâteau aux trois laits et caramel des Balkans
+bg: Banitsa, feuilleté bulgare au fromage et au yaourt | Salade shopska, tomates, concombre et fromage bulgare
+ro,md: Papanași, beignets roumains au fromage, crème et myrtilles | Mici, petites saucisses roumaines à l’ail | Plăcintă, galette moldave au fromage et à l’aneth
+ua,ru,by: Bortsch, soupe de betterave au bœuf | Syrniki, petits pancakes au fromage blanc
+ru: Pelmeni, petits raviolis russes à la viande | Medovik, gâteau russe au miel en couches | Salade Olivier, salade russe au poulet
+ua: Poulet à la Kiev, cœur coulant au beurre d’ail
+by: Draniki, galettes biélorusses à la pomme de terre et crème
+gr,cy: Pastitsio, gratin grec de macaronis à la viande | Loukoumades, beignets grecs au miel et à la cannelle | Galaktoboureko, feuilleté grec à la crème de semoule
+es,ad: Crema catalana
+es: Fabada asturienne, haricots blancs, chorizo et boudin | Croquetas au jambon, croquettes espagnoles crémeuses
+pt: Bacalhau à Brás, morue aux œufs et pommes allumettes | Caldo verde, soupe portugaise au chou et au chorizo | Francesinha, croque portugais en sauce à la bière
+be: Waterzooi de poulet à la gantoise | Boulets à la liégeoise, sauce lapin
+ch: Älplermagronen, macaronis des alpages et compote | Émincé de veau à la zurichoise
+nl: Stamppot, purée hollandaise au kale et saucisse fumée | Poffertjes, mini-pancakes hollandais au beurre
+it: Cannoli siciliens à la ricotta | Vitello tonnato, veau froid sauce au thon | Caponata sicilienne d’aubergines | Panforte, gâteau dense aux fruits secs et au miel
+va: Fettuccine alla papalina, jambon, petits pois et œuf | Panforte, gâteau dense aux fruits secs et au miel
+# Pour que chaque pays ait au moins un plat et un dessert
+lt: Tinginys, gâteau lituanien aux biscuits et au cacao
+gw: Thiakry (dégué), couscous de mil au yaourt
+tj,tm: Baursak, petits pains frits d’Asie centrale
+bz,bs: Johnny cake, pain moelleux des Caraïbes
+bz: Black cake, gâteau de Noël des Caraïbes
+vc: Fruit à pain rôti et poisson frit de Saint-Vincent | Callaloo, soupe verte coco et crabe
+bo,ec: Arroz con leche costaricien
+ck: Po’e, pudding polynésien banane et vanille
+mh,fm: Poisson grillé, citron vert et riz coco de Micronésie et des Marshall
+fm: Chukuchuk, boules de riz à la noix de coco

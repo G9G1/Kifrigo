@@ -1,0 +1,511 @@
+# Plats nationaux d’Europe, vérifiés sur internet et TikTok (31 déc. 2026).
+@Bouneschlupp, soupe luxembourgeoise aux haricots verts|plat|4|haricots-verts pomme-de-terre|15|1|bouneschlupp luxembourg green bean soup
+haricots-verts 500 g, pomme-de-terre 500 g, carotte 1 piece, poireaux 150 g, oignon 1 piece, lardons 150 g, saucisses-de-strasbourg 4 piece, beurre 20 g, farine 2 cs, creme 150 ml, persil 2 cs
+Fais la base > couper:Émince / cocotte:Fais dorer > poele 10 Base > Dore {lardons} dans {beurre} avec {oignon} et {poireaux} émincés, puis ajoute {farine}.
+Mijote > couper:En petits dés / mijoter:Laisse mijoter > bouillir 28 Soupe > Verse 1,4 litre d’eau, ajoute {haricots-verts} en petits tronçons, {pomme-de-terre} et {carotte} en dés et ~.
+Termine > verser:Verse / servir:Sers > bouillir 6 Saucisses > Ajoute {creme} et {saucisses-de-strasbourg} en rondelles, chauffe et parsème de {persil}.
+@Judd mat gaardebounen, porc fumé et fèves|plat|4|echine-de-porc feves|20|1|judd mat gaardebounen luxembourg
+echine-de-porc 900 g, oignon 1 piece, clous-de-girofle 3 piece, laurier 2 piece, carotte 2 piece, feves 600 g, lardons-nature 150 g, beurre 30 g, farine 2 cs, vin-blanc 100 ml, thym 1 cc, pomme-de-terre 700 g
+Cuis le porc > cocotte:Couvre d’eau / mijoter:Laisse mijoter > bouillir 100 Porc > Couvre {echine-de-porc} (fumée si tu en trouves) d’eau avec {oignon} piqué de {clous-de-girofle}, {laurier} et {carotte}. Mijote.
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} dans l’eau salée.
+Fais les fèves > poele:Fais dorer / mijoterpoele:Laisse mijoter > poele 18 Fèves > Dore {lardons-nature} dans {beurre}, ajoute {farine}, {vin-blanc} et 300 ml du bouillon. Ajoute {feves} épluchées, {thym} et ~. Sers avec le porc en tranches.
+@Käsknöpfle, spätzle au fromage et oignons frits|plat|4|farine oeuf emmental|20|2|kasespatzle kasknopfle liechtenstein germany austria
+farine 350 g, oeuf 4 piece, lait 140 ml, muscade 1 pincee, emmental 150 g, gruyere 100 g, oignon 3 piece, beurre 50 g, ciboulette 2 cs
+Fais les oignons > couper:Émince / poele:Fais dorer > poele 20 Oignons > Dore {oignon} émincés dans {beurre} jusqu’à ce qu’ils soient bien bruns.
+Fais la pâte > fouetter:Bats / repos:Laisse reposer > repos 15 Pâte > Bats {farine}, {oeuf}, {lait}, {muscade} et ~ jusqu’à ce que la pâte fasse des bulles et tombe lourdement.
+Cuis > bouillir:Fais cuire > bouillir 8 Knöpfle > Presse la pâte à travers une râpe ou une passoire à gros trous au-dessus d’une eau bouillante salée. Sors-les quand ils remontent.
+Monte > couches:En couches > poele 4 Fromage > Alterne knöpfle chauds, {emmental} et {gruyere} râpés, couvre jusqu’à ce que ça fonde, puis ajoute les oignons et {ciboulette}.
+@Barbagiuan, chaussons frits de Monaco aux blettes|entree|6|blettes ricotta farine|40|2|barbajuan monaco swiss chard fritters
+farine 280 g, huile-olive 5 cs, oeuf 2 piece, blettes 350 g, oignon 1 piece, riz 40 g, ricotta 120 g, parmesan 60 g, origan 0.5 cc, huile-neutre 600 ml
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, une pincée de sel, la moitié de {huile-olive}, un des œufs et environ 90 ml d’eau. Laisse reposer.
+Fais la farce > couper:Hache / poele:Fais fondre > poele 14 Farce > Cuis {riz} à part. Fais fondre {oignon} et {blettes} hachés dans le reste d’huile d’olive, presse bien, puis mélange avec {ricotta}, {parmesan}, {origan}, le riz et {oeuf} restant.
+Frits > boules:Farcis / cocotte:Fais frire > poele 14 Barbagiuan > Étale finement, farcis des petits chaussons, soude et frits-les dans {huile-neutre} à 175 °C jusqu’à ce qu’ils soient dorés.
+@Sauerbraten, bœuf mariné à l’allemande|plat|6|boeuf-a-braiser vin-rouge|20|1|sauerbraten german pot roast
+boeuf-a-braiser 1200 g, vin-rouge 500 ml, vinaigre-de-vin 200 ml, oignon 2 piece, carotte 2 piece, clous-de-girofle 4 piece, laurier 3 piece, poivre 1 cc, huile-neutre 2 cs, speculoos 80 g, raisins-secs 50 g, pomme-de-terre 1200 g
+Marine > verser:Verse / frigo:Au frais > repos 1440 Marinade > Couvre {boeuf-a-braiser} en un seul morceau de {vin-rouge}, {vinaigre-de-vin} et 300 ml d’eau avec {oignon}, {carotte}, {clous-de-girofle}, {laurier} et {poivre}. Laisse un à trois jours au frais.
+Dore > cocotte:Fais dorer > poele 12 Bœuf > Essuie la viande et dore-la dans {huile-neutre}. Garde la marinade.
+Mijote > mijoter:Laisse mijoter > bouillir 180 Bœuf > Verse la marinade et ses légumes, ajoute ~ et couvre.
+Fais la sauce > ecraser:Mixe / bouillir:Cuis les pommes de terre > bouillir 22 Pommes de terre > Cuis {pomme-de-terre} à part. Filtre la sauce, ajoute {speculoos} émiettés et {raisins-secs}, et laisse épaissir. Sers la viande en tranches.
+@Kaiserschmarrn, crêpe soufflée déchirée d’Autriche|dessert|4|oeuf farine lait|10|1|kaiserschmarrn austrian shredded pancake
+oeuf 4 piece, farine 130 g, lait 220 ml, sucre 50 g, vanille 1 cc, sel 1 pincee, raisins-secs 40 g, beurre 50 g, sucre-glace 3 cs, compote 200 g
+Fais la pâte > fouetter:Fouette / neige:Monte les blancs / spatule:Incorpore > melanger > Fouette les jaunes de {oeuf} avec {farine}, {lait}, {vanille} et {sel}. Monte les blancs avec {sucre} et incorpore-les.
+Cuis > poele:Fais dorer > poele 10 Crêpe > Verse dans la moitié de {beurre} mousseux, ajoute {raisins-secs}, couvre à feu doux jusqu’à ce que le dessous soit doré, puis retourne en quarts.
+Déchire > spatule:Déchire > poele 4 Morceaux > Déchire en morceaux avec deux fourchettes, ajoute le reste de beurre et fais caraméliser. Poudre de {sucre-glace} et sers avec {compote}.
+@Sachertorte, gâteau viennois chocolat et abricot|dessert|10|chocolat-noir oeuf confiture|30|2|sachertorte vienna chocolate cake
+chocolat-noir 330 g, beurre 210 g, sucre-glace 100 g, oeuf 6 piece, sucre 100 g, farine 140 g, confiture 250 g, creme 120 ml, creme-chantilly 150 g
+%FOUR 170
+Fais la pâte > micro:Fais fondre / fouetter:Fouette / neige:Monte les blancs > melanger > Fais fondre 150 g du chocolat. Fouette 150 g du beurre mou et {sucre-glace}, ajoute les jaunes de {oeuf} et le chocolat. Monte les blancs avec {sucre}, incorpore-les avec {farine}.
+Enfourne > moule:Verse / enfourner:Enfourne > four 48 Gâteau @170 > Verse dans un moule beurré de 23 cm et enfourne. Laisse refroidir.
+Fourre > couper:Coupe en deux / etaler:Tartine > repos 20 Confiture > Coupe en deux, tartine l’intérieur et le dessus de {confiture} d’abricot tiède.
+Glace > fondre:Fais fondre / verser:Nappe > repos 60 Glaçage > Fais fondre {chocolat-noir} restant dans {creme} chaude avec le reste de {beurre}. Nappe d’un coup, laisse prendre et sers avec {creme-chantilly}.
+@Tafelspitz, bœuf bouilli viennois au raifort|plat|4|boeuf-a-braiser carotte|20|1|tafelspitz viennese boiled beef horseradish
+boeuf-a-braiser 900 g, carotte 3 piece, celeri-rave 200 g, poireaux 200 g, oignon 1 piece, laurier 2 piece, poivre 1 cc, pomme-de-terre 700 g, pomme 2 piece, raifort 40 g, jus-de-citron 1 cs, ciboulette 3 cs, creme-fraiche-epaisse 100 g
+Cuis le bœuf > bouillir:Plonge / mijoter:Laisse mijoter > bouillir 150 Bœuf > Plonge {boeuf-a-braiser} dans 2,5 litres d’eau frémissante salée avec {oignon} coupé en deux et bruni, {laurier} et {poivre}. Écume.
+Ajoute les légumes > couper:En morceaux / mijoter:Laisse mijoter > bouillir 30 Légumes > Ajoute {carotte}, {celeri-rave} et {poireaux} en morceaux. Cuis {pomme-de-terre} à part.
+Fais les sauces > ecraser:Râpe / melanger:Mélange > melanger > Râpe {pomme} et mélange avec {raifort} râpé et {jus-de-citron}. Mélange à part {creme-fraiche-epaisse} et {ciboulette}. Sers la viande en tranches avec un peu de bouillon.
+@Scones anglais, crème et confiture|gouter|8|farine beurre lait|10|1|english scones clotted cream jam
+farine 350 g, levure-chimique 1 cs, sucre 50 g, sel 1 pincee, beurre 85 g, lait 170 ml, jus-de-citron 1 cc, oeuf 1 piece, creme-fraiche-epaisse 200 g, confiture 200 g
+%FOUR 220
+Fais la pâte > melanger:Sable > melanger > Sable {farine}, {levure-chimique}, {sucre} et {sel} avec {beurre} froid. Ajoute {lait} mélangé à {jus-de-citron}, sans pétrir.
+Enfourne > etaler:Aplatis et coupe / enfourner:Enfourne > four 13 Scones @220 > Aplatis sur 3 cm, coupe des ronds sans tourner l’emporte-pièce, dore avec {oeuf} et enfourne.
+Sers > couper:Ouvre / etaler:Tartine > melanger > Ouvre-les tièdes et tartine de {creme-fraiche-epaisse} (ou de clotted cream) et de {confiture} de fraises.
+@Toad in the hole, saucisses en pâte soufflée|plat|4|chipolatas oeuf farine|10|1|toad in the hole british sausages yorkshire
+chipolatas 8 piece, huile-neutre 4 cs, farine 150 g, oeuf 4 piece, lait 200 ml, moutarde 1 cc, oignon 2 piece, beurre 25 g, bouillon-de-boeuf 350 ml, sauce-worcestershire 1 cs, petits-pois 400 g
+Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 20 Pâte > Fouette les trois quarts de {farine}, {oeuf}, {lait}, {moutarde} et ~ sans grumeaux.
+%FOUR 220
+Dore les saucisses > enfourner:Enfourne > four 16 Saucisses @220 > Enfourne {chipolatas} avec {huile-neutre} dans un plat en métal, jusqu’à ce que l’huile soit brûlante.
+Verse la pâte > verser:Verse vite / enfourner:Enfourne > four 28 Pâte @220 > Verse la pâte d’un coup dans l’huile brûlante et n’ouvre pas le four avant la fin.
+Fais la sauce > couper:Émince / mijoterpoele:Laisse épaissir > poele 22 Sauce > Fais brunir {oignon} émincés dans {beurre}, ajoute le reste de farine, {bouillon-de-boeuf} et {sauce-worcestershire}. Sers avec {petits-pois} cuits à l’eau.
+@Sticky toffee pudding, gâteau aux dattes et caramel|dessert|8|dattes vergeoise creme|15|1|sticky toffee pudding british
+dattes 200 g, bicarbonate 1 cc, beurre 160 g, vergeoise 300 g, oeuf 2 piece, farine 180 g, levure-chimique 1 cc, creme 250 ml, vanille 1 cc, glace-a-la-vanille 8 piece
+%FOUR 180
+Trempe les dattes > verser:Verse / ecraser:Écrase > repos 10 Dattes > Couvre {dattes} dénoyautées et {bicarbonate} de 220 ml d’eau bouillante, puis écrase.
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette 80 g du beurre mou et 140 g de la vergeoise, ajoute {oeuf}, {farine}, {levure-chimique}, {vanille} et les dattes.
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 32 Gâteau @180 > Verse dans un moule carré beurré de 22 cm et enfourne.
+Fais le caramel > fondre:Fais bouillir / verser:Nappe > poele 6 Caramel > Fais bouillir {creme} avec le reste de {vergeoise} et de {beurre}. Pique le gâteau, nappe-le et sers avec {glace-a-la-vanille}.
+@Scotch eggs, œufs enrobés de chair à saucisse|entree|6|oeuf porc-hache|25|2|scotch eggs british
+oeuf 8 piece, porc-hache 500 g, oignon 0.5 piece, sauge 1 cs, thym 1 cc, moutarde 1 cs, farine 50 g, chapelure 130 g, huile-neutre 800 ml
+Cuis les œufs > bouillir:Fais cuire > bouillir 9 Œufs > Cuis six des œufs, passe-les sous l’eau froide et écale-les.
+Enrobe > melanger:Mélange / boules:Enrobe > melanger > Mélange {porc-hache}, {oignon} haché très fin, {sauge}, {thym}, {moutarde} et ~. Farine les œufs et enveloppe-les d’une couche de viande bien fermée.
+Pane > tremper:Pane > melanger > Passe dans {farine}, puis {oeuf} restants battus, puis {chapelure}.
+Frits > cocotte:Fais frire > poele 16 Scotch eggs > Frits dans {huile-neutre} à 165 °C, 8 min par tournée, jusqu’à ce que la viande soit cuite à cœur.
+@Eton mess, fraises, meringue et chantilly|dessert|4|fraises creme|10|1|eton mess british strawberry dessert
+fraises 500 g, sucre 40 g, jus-de-citron 1 cs, creme 300 ml, sucre-glace 30 g, vanille 1 cc, oeuf 2 piece
+%FOUR 100
+Fais la meringue > neige:Monte les blancs / enfourner:Enfourne > four 90 Meringues @100 > Monte les blancs de {oeuf} avec les trois quarts de {sucre} et {sucre-glace}, dépose des petits tas et enfourne. Des meringues toutes prêtes vont aussi.
+Prépare les fraises > couper:Coupe / ecraser:Écrase > repos 15 Fraises > Coupe {fraises}, écrases-en un tiers avec {jus-de-citron} et le reste de sucre.
+Monte > fouetter:Monte la crème / melanger:Mélange > melanger > Monte {creme} bien froide avec {vanille}, puis mélange à peine avec les meringues cassées et les fraises.
+@Yorkshire puddings soufflés|entree|6|oeuf farine lait|5|1|yorkshire puddings
+farine 140 g, oeuf 4 piece, lait 200 ml, sel 1 pincee, huile-neutre 6 cs
+Fais la pâte > fouetter:Fouette / repos:Laisse reposer > repos 30 Pâte > Fouette {farine}, {sel} et {oeuf}, puis ajoute {lait} petit à petit.
+%FOUR 230
+Chauffe l’huile > verser:Verse / enfourner:Enfourne > four 10 Huile @230 > Répartis {huile-neutre} dans un moule à muffins et enfourne jusqu’à ce qu’elle fume à peine.
+Enfourne > verser:Verse vite / enfourner:Enfourne > four 20 Puddings @230 > Verse vite la pâte dans l’huile brûlante et enfourne sans ouvrir. Sers avec un rôti et sa sauce.
+@Irish stew, ragoût d’agneau irlandais|plat|4|epaule-d-agneau pomme-de-terre carotte|20|1|irish lamb stew
+epaule-d-agneau 800 g, farine 2 cs, huile-neutre 2 cs, oignon 2 piece, carotte 4 piece, pomme-de-terre 800 g, thym 1 cc, laurier 1 piece, bouillon-de-boeuf 900 ml, persil 4 cs
+Dore > couper:En gros morceaux / cocotte:Fais dorer > poele 12 Agneau > Farine {epaule-d-agneau} en gros morceaux avec {farine} et dore dans {huile-neutre}. Ajoute {oignon} en quartiers.
+Mijote > mijoter:Laisse mijoter > bouillir 65 Agneau > Ajoute la moitié de {pomme-de-terre}, {thym}, {laurier}, ~ et {bouillon-de-boeuf}. Couvre : ces pommes de terre vont fondre et lier la sauce.
+Termine > couper:En morceaux / mijoter:Laisse mijoter > bouillir 38 Légumes > Ajoute {carotte} et le reste de pommes de terre en gros morceaux. Parsème de {persil}.
+@Soda bread, pain irlandais sans levure de boulanger|gouter|8|farine-complete lait-fermente|5|1|irish soda bread
+farine-complete 250 g, farine 220 g, bicarbonate 1 cc, sel 1 cc, lait-fermente 400 ml, beurre-demi-sel 60 g
+%FOUR 210
+Fais la pâte > melanger:Mélange > melanger > Mélange {farine-complete}, {farine}, {bicarbonate} et {sel}. Ajoute {lait-fermente} et forme une boule sans pétrir.
+Enfourne > couper:Marque une croix / enfourner:Enfourne > four 38 Pain @210 > Pose sur une plaque, entaille une croix profonde et enfourne. Il sonne creux quand il est cuit. Mange avec {beurre-demi-sel}.
+@Colcannon, purée irlandaise au chou et au bacon|plat|4|pomme-de-terre chou-kale bacon|15|1|colcannon irish mashed potatoes cabbage
+pomme-de-terre 1000 g, chou-kale 250 g, bacon 180 g, beurre 80 g, lait 150 ml, oignons-nouveaux 4 piece
+Cuis > bouillir:Fais cuire > bouillir 22 Pommes de terre > Cuis {pomme-de-terre} en morceaux dans l’eau salée. Ajoute {chou-kale} émincé les 5 dernières minutes, puis égoutte.
+Grille > poele:Fais griller > poele 8 Bacon > Grille {bacon} jusqu’à ce qu’il croustille.
+Écrase > ecraser:Écrase / servir:Creuse un puits > melanger > Écrase avec {lait} chaud, {oignons-nouveaux}, la moitié de {beurre} et ~. Creuse un puits, mets-y le reste de beurre et ajoute le bacon.
+@Boxty, galettes irlandaises de pommes de terre|entree|4|pomme-de-terre lait-fermente|15|1|boxty irish potato pancake
+pomme-de-terre 700 g, farine 150 g, levure-chimique 1 cc, lait-fermente 220 ml, oeuf 1 piece, beurre 50 g, creme-fraiche-epaisse 100 g, ciboulette 2 cs
+Prépare > ecraser:Râpe et écrase / bouillir:Cuis la moitié > bouillir 18 Pommes de terre > Cuis la moitié de {pomme-de-terre} et écrase-la. Râpe le reste et presse-le bien dans un torchon.
+Fais la pâte > melanger:Mélange > melanger > Mélange le tout avec {farine}, {levure-chimique}, {lait-fermente}, {oeuf} et ~.
+Dore > poele:Fais dorer > poele 18 Boxty > Dore des galettes dans {beurre} à feu moyen, des deux côtés. Sers avec {creme-fraiche-epaisse} et {ciboulette}.
+@Trinxat, galette andorrane de chou et pommes de terre|plat|4|chou-vert pomme-de-terre poitrine-de-porc|15|1|trinxat andorra cabbage potato bacon
+chou-vert 600 g, pomme-de-terre 800 g, poitrine-de-porc 350 g, ail 4 piece, huile-olive 3 cs
+Cuis les légumes > couper:En morceaux / bouillir:Fais cuire > bouillir 28 Légumes > Cuis {chou-vert} en lanières et {pomme-de-terre} en morceaux dans l’eau salée. Égoutte très bien et écrase.
+Dore le porc > couper:En tranches / poele:Fais dorer > poele 14 Porc > Dore {poitrine-de-porc} en tranches jusqu’à ce qu’elle croustille, avec {ail} émincé à la fin. Réserve et garde le gras.
+Dore la galette > poele:Fais dorer / spatule:Retourne > poele 16 Trinxat > Ajoute la moitié du porc aux légumes avec ~. Tasse dans la poêle avec {huile-olive} et le gras, dore des deux côtés et sers avec le reste du porc.
+@Piadina au jambon cru, roquette et fromage frais|plat|4|farine jambon-cru roquette|20|1|piadina romagnola san marino italian flatbread
+farine 400 g, huile-olive 60 ml, sel 1 cc, levure-chimique 0.5 cc, jambon-cru 8 piece, roquette 80 g, chevre-frais 200 g, tomate 2 piece
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, {sel}, {levure-chimique}, {huile-olive} et 190 ml d’eau tiède. Partage en quatre et laisse reposer.
+Cuis > etaler:Étale fin / crepe:Fais cuire > poele 14 Piadine > Étale des disques fins et cuis-les à sec dans une poêle très chaude, 2 min par face, en piquant les bulles.
+Garnis > etaler:Garnis et plie > melanger > Tartine de {chevre-frais} (ou de squacquerone), ajoute {jambon-cru}, {roquette} et {tomate} en tranches, et plie.
+@Pastizzi, feuilletés maltais à la ricotta|gouter|8|ricotta|15|1|pastizzi malta ricotta pastry
+pate-feuilletee 2 piece, ricotta 450 g, oeuf 2 piece, parmesan 40 g, poivre 0.5 cc
+%FOUR 210
+Fais la farce > melanger:Mélange > melanger > Mélange {ricotta} égouttée, un des œufs, {parmesan}, {poivre} et une pincée de sel.
+Enfourne > boules:Farcis / enfourner:Enfourne > four 25 Pastizzi @210 > Coupe des ronds dans {pate-feuilletee}, garnis, pince les bords en forme de losange, dore avec le reste de {oeuf} et enfourne jusqu’à ce que ce soit bien croustillant.
+@Lapin à la maltaise au vin rouge et à l’ail|plat|4|lapin vin-rouge|20|1|stuffat tal fenek maltese rabbit stew
+lapin 1200 g, vin-rouge 400 ml, ail 8 piece, laurier 3 piece, huile-olive 4 cs, oignon 2 piece, carotte 2 piece, concentre-tomate 3 cs, tomates-concassees 400 g, petits-pois 200 g, pomme-de-terre 600 g
+Marine > verser:Verse / frigo:Au frais > repos 240 Marinade > Couvre {lapin} en morceaux de {vin-rouge} avec {ail} et {laurier}.
+Dore > cocotte:Fais dorer > poele 14 Lapin > Essuie le lapin et dore-le dans {huile-olive} avec {oignon} émincés.
+Mijote > couper:En morceaux / mijoter:Laisse mijoter > bouillir 80 Lapin > Ajoute la marinade, {concentre-tomate}, {tomates-concassees}, {carotte}, ~ et un verre d’eau. Couvre. Ajoute {pomme-de-terre} en morceaux à mi-cuisson.
+Termine > parsemer:Ajoute > bouillir 8 Petits pois > Ajoute {petits-pois} et laisse réduire à découvert.
+@Imqaret, losanges maltais frits aux dattes|gouter|10|farine dattes|30|2|imqaret maltese date pastry
+farine 300 g, beurre 80 g, sucre 30 g, jus-d-orange 130 ml, dattes 300 g, oranges 1 piece, cannelle 1 cc, clous-de-girofle 2 piece, huile-neutre 600 ml
+Fais la pâte > melanger:Sable / repos:Laisse reposer > repos 30 Pâte > Sable {farine} et {sucre} avec {beurre}, puis ajoute 90 ml du jus d’orange. Laisse reposer.
+Fais la farce > ecraser:Écrase > poele 7 Dattes > Fais fondre {dattes} dénoyautées avec le reste de {jus-d-orange}, le zeste de {oranges}, {cannelle} et {clous-de-girofle} pilés, en écrasant.
+Façonne > etaler:Garnis et plie / couper:Coupe > melanger > Étale la pâte en longues bandes, garnis d’un boudin de dattes, referme, aplatis et coupe en losanges.
+Frits > cocotte:Fais frire > poele 14 Imqaret > Frits dans {huile-neutre} à 170 °C, en plusieurs fois, jusqu’à ce qu’ils soient dorés.
+@Smørrebrød, tartines danoises garnies|plat|4|pain-complet saumon-fume crevettes oeuf|20|1|smorrebrod danish open sandwich
+pain-complet 8 piece, beurre-demi-sel 60 g, oeuf 4 piece, crevettes 200 g, mayonnaise 4 cs, saumon-fume 6 piece, creme-fraiche-epaisse 80 g, aneth 4 cs, radis 6 piece, concombre 0.5 piece, citrons 1 piece, oignons-rouges 0.5 piece
+Cuis les œufs > bouillir:Œufs durs > bouillir 9 Œufs > Cuis {oeuf}, passe-les sous l’eau froide, écale-les et tranche-les.
+Tartine > etaler:Tartine > melanger > Tartine généreusement {pain-complet} (de seigle, si possible) de {beurre-demi-sel}.
+Garnis > parsemer:Garnis > melanger > Garnis une partie avec les œufs, {crevettes} cuites et {mayonnaise}. Garnis les autres avec {saumon-fume}, {creme-fraiche-epaisse}, {concombre} et {radis}. Termine avec {aneth}, {oignons-rouges} et {citrons}.
+@Frikadeller, boulettes danoises poêlées|plat|4|porc-hache pomme-de-terre|15|1|frikadeller danish meatballs
+porc-hache 550 g, oignon 1 piece, oeuf 1 piece, farine 50 g, lait 120 ml, quatre-epices 0.5 cc, beurre 50 g, pomme-de-terre 800 g, chou-rouge 300 g, vinaigre-de-cidre 3 cs, persil 3 cs
+Fais la farce > ecraser:Râpe / frigo:Au frais > repos 30 Farce > Mélange {porc-hache}, {oignon} râpé, {oeuf}, {farine}, {lait}, {quatre-epices} et ~. La pâte est souple. Laisse au frais.
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} dans l’eau salée. Mélange {chou-rouge} émincé très fin avec {vinaigre-de-cidre} et une pincée de sel.
+Dore > boules:Forme des boulettes / poele:Fais dorer > poele 16 Frikadeller > Forme des boulettes ovales à la cuillère et dore-les dans {beurre}, des deux côtés, à cœur. Sers avec {persil}.
+@Risalamande, riz au lait danois aux amandes et cerises|dessert|6|riz-rond creme cerises|10|1|risalamande danish christmas rice pudding cherry
+riz-rond 160 g, lait 900 ml, vanille 1 cc, sucre 90 g, amandes 80 g, creme 250 ml, cerises 350 g, maizena 1 cs
+Cuis le riz > mijoter:Laisse mijoter > bouillir 38 Riz > Cuis {riz-rond} dans {lait} avec {vanille}, à feu doux, en remuant. Ajoute la moitié de {sucre} et laisse refroidir complètement.
+Allège > fouetter:Monte la crème / spatule:Incorpore > melanger > Monte {creme} et incorpore-la au riz avec {amandes} hachées. Cache une amande entière : celui qui la trouve gagne.
+Fais la sauce > poele:Fais compoter > poele 8 Cerises > Chauffe {cerises} dénoyautées avec le reste de sucre et un peu d’eau, puis épaissis avec {maizena} délayée. Sers chaud sur le riz froid.
+@Kjötsúpa, soupe islandaise à l’agneau|plat|4|epaule-d-agneau pomme-de-terre rutabaga|20|1|kjotsupa icelandic lamb soup
+epaule-d-agneau 900 g, oignon 1 piece, flocons-d-avoine 40 g, pomme-de-terre 500 g, carotte 3 piece, rutabaga 300 g, chou-blanc 200 g, thym 1 cc, persil 4 cs
+Cuis l’agneau > bouillir:Couvre d’eau / mijoter:Laisse mijoter > bouillir 55 Agneau > Couvre {epaule-d-agneau} en morceaux de 2 litres d’eau, écume, ajoute {oignon} haché, {flocons-d-avoine}, {thym} et ~.
+Ajoute les légumes > couper:En morceaux / mijoter:Laisse mijoter > bouillir 28 Légumes > Ajoute {pomme-de-terre}, {carotte}, {rutabaga} et {chou-blanc} en morceaux. Parsème de {persil}.
+@Skyrkaka, gâteau islandais au skyr et aux myrtilles|dessert|8|skyr myrtilles petits-beurre|20|1|skyrkaka icelandic skyr cake
+petits-beurre 200 g, beurre 80 g, skyr 500 g, creme 250 ml, sucre-glace 90 g, vanille 1 cc, gelatine 3 piece, myrtilles 300 g, sucre 40 g
+Fais la base > ecraser:Écrase / frigo:Au frais > repos 20 Base > Mélange {petits-beurre} écrasés et {beurre} fondu, puis tasse dans un moule de 22 cm.
+Fais la crème > tremper:Fais ramollir / fouetter:Fouette > melanger > Fais fondre {gelatine} ramollie dans deux cuillères de crème chaude. Fouette {creme} bien froide, puis incorpore {skyr}, {sucre-glace}, {vanille} et la gélatine.
+Fais prendre > verser:Verse / frigo:Au frais > repos 240 Gâteau > Verse sur la base et laisse prendre au frais.
+Couvre > poele:Fais compoter > poele 7 Myrtilles > Chauffe {myrtilles} et {sucre} jusqu’à ce qu’elles éclatent, laisse refroidir et étale dessus.
+@Fårikål, agneau au chou de Norvège|plat|4|epaule-d-agneau chou-blanc|10|1|farikal norwegian lamb cabbage
+epaule-d-agneau 1000 g, chou-blanc 1200 g, poivre 1 cs, farine 2 cs, pomme-de-terre 800 g, persil 2 cs
+Monte > couper:En quartiers / couches:En couches > melanger > Dans une cocotte, alterne {epaule-d-agneau} en gros morceaux et {chou-blanc} en quartiers, avec {farine}, {poivre} en grains et du sel entre les couches. Ajoute 350 ml d’eau.
+Mijote > mijoter:Couvre > bouillir 140 Fårikål > Couvre et mijote doucement jusqu’à ce que la viande quitte l’os.
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 22 Pommes de terre > Cuis {pomme-de-terre} dans l’eau salée et sers avec {persil}.
+@Kladdkaka, gâteau suédois coulant au chocolat|dessert|8|cacao beurre oeuf|10|1|kladdkaka swedish sticky chocolate cake
+beurre 110 g, sucre 230 g, oeuf 2 piece, cacao 40 g, farine 70 g, vanille 1 cc, sel 1 pincee, creme-chantilly 120 g
+%FOUR 175
+Fais la pâte > fondre:Fais fondre / melanger:Mélange > melanger > Fais fondre {beurre}, puis mélange avec {sucre}, {oeuf}, {vanille}, {cacao}, {farine} et {sel}, sans fouetter.
+Enfourne > moule:Verse / enfourner:Enfourne > four 18 Kladdkaka @175 > Verse dans un moule beurré de 23 cm et enfourne. Le dessus est pris et le centre reste collant. Laisse refroidir et sers avec {creme-chantilly}.
+@Tentation de Jansson, gratin suédois aux anchois|plat|4|pomme-de-terre anchois creme|20|1|janssons frestelse swedish potato gratin anchovy
+pomme-de-terre 1000 g, oignon 3 piece, beurre 50 g, anchois 80 g, creme 300 ml, lait 150 ml, chapelure 3 cs
+Fais fondre > couper:En fines allumettes / poele:Fais fondre > poele 12 Oignons > Fais fondre {oignon} émincés dans la moitié de {beurre}. Coupe {pomme-de-terre} en fines allumettes.
+%FOUR 200
+Enfourne > couches:En couches / enfourner:Enfourne > four 55 Gratin @200 > Alterne pommes de terre, oignons et {anchois} (sprats marinés, si tu en trouves). Verse {creme} et {lait}, couvre de {chapelure} et du reste de beurre, poivre et enfourne. Sale peu.
+@Lohikeitto, soupe finlandaise au saumon|plat|4|saumon pomme-de-terre creme|15|1|lohikeitto finnish salmon soup
+saumon 500 g, beurre 30 g, poireaux 250 g, carotte 2 piece, pomme-de-terre 600 g, fumet-de-poisson 900 ml, creme 250 ml, aneth 6 cs, jus-de-citron 1 cs, pain-complet 4 piece
+Fais la base > couper:En dés / cocotte:Fais suer > poele 6 Poireaux > Fais fondre {poireaux} émincés dans {beurre}.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 18 Légumes > Ajoute {carotte}, {pomme-de-terre} en dés, {fumet-de-poisson} et ~.
+Ajoute le saumon > couper:En gros cubes / mijoter:Laisse frémir > bouillir 6 Saumon > Verse {creme}, ajoute {saumon} en gros cubes et laisse frémir jusqu’à ce qu’il soit opaque. Termine avec {aneth} et {jus-de-citron}, et sers avec {pain-complet}.
+@Karjalanpiirakka, tartelettes finlandaises au riz|gouter|8|riz-rond farine-complete oeuf|40|3|karjalanpiirakka karelian pasties finland
+riz-rond 160 g, lait 700 ml, farine-complete 160 g, farine 60 g, sel 1 cc, beurre-demi-sel 120 g, oeuf 3 piece
+Cuis le riz > mijoter:Laisse mijoter > bouillir 38 Riz > Cuis {riz-rond} 8 min dans 250 ml d’eau, puis ajoute {lait} et mijote en remuant jusqu’à ce que ce soit épais. Laisse refroidir. Cuis {oeuf} durs à part, 10 min.
+Fais la pâte > melanger:Pétris / etaler:Étale très fin > melanger > Pétris {farine-complete} (de seigle, si possible), {farine}, {sel} et 110 ml d’eau. Étale des ovales très fins.
+%FOUR 250
+Enfourne > boules:Plisse les bords / enfourner:Enfourne > four 14 Tartelettes @250 > Garnis de riz, plisse les bords vers l’intérieur et enfourne. Badigeonne avec un tiers de {beurre-demi-sel} fondu.
+Sers > ecraser:Écrase > melanger > Écrase les œufs avec le reste de beurre mou et tartine-les dessus.
+@Cepelinai, grosses quenelles lituaniennes farcies|plat|4|pomme-de-terre porc-hache|50|3|cepelinai zeppelins lithuanian potato dumplings
+pomme-de-terre 1800 g, fecule-de-pomme-de-terre 4 cs, porc-hache 400 g, oignon 2 piece, marjolaine 1 cc, lardons 200 g, creme-fraiche-epaisse 200 g, aneth 2 cs
+Prépare > bouillir:Cuis un quart / ecraser:Râpe le reste > bouillir 20 Pommes de terre > Cuis un quart de {pomme-de-terre} et écrase-le. Râpe le reste très fin et presse-le fort dans un torchon. Laisse reposer l’eau et récupère l’amidon au fond.
+Fais la pâte > melanger:Mélange > melanger > Mélange les deux pommes de terre, l’amidon récupéré, {fecule-de-pomme-de-terre} et du sel. Mélange à part {porc-hache}, la moitié de {oignon} haché, {marjolaine} et ~.
+Farcis > boules:Farcis / bouillir:Fais cuire > bouillir 28 Cepelinai > Farcis de grosses portions de pâte en forme de zeppelin et cuis-les dans une eau à peine frémissante, avec un peu de fécule, jusqu’à ce que la viande soit cuite à cœur.
+Fais la sauce > poele:Fais dorer > poele 10 Sauce > Dore {lardons} et le reste d’oignon, puis ajoute {creme-fraiche-epaisse} et {aneth} hors du feu.
+@Šaltibarščiai, soupe froide rose à la betterave|plat|4|betterave kefir oeuf|15|1|saltibarsciai lithuanian pink soup cold beet
+betterave 500 g, kefir 1000 ml, concombre 1 piece, oignons-nouveaux 4 piece, aneth 5 cs, oeuf 4 piece, creme-fraiche-epaisse 80 g, pomme-de-terre 700 g, beurre 20 g
+Cuis > bouillir:Fais cuire > bouillir 22 Pommes de terre > Cuis {pomme-de-terre} dans l’eau salée et {oeuf} durs, 10 min.
+Mélange > ecraser:Râpe / melanger:Mélange > melanger > Râpe {betterave} cuite et {concombre}. Mélange avec {kefir}, {creme-fraiche-epaisse}, {oignons-nouveaux} émincés, la moitié de {aneth} et ~.
+Sers > frigo:Au frais / servir:Sers > repos 30 Soupe > Sers bien froid avec les œufs, et les pommes de terre chaudes à côté avec {beurre} et le reste d’aneth.
+@Trifle letton de pain de seigle, airelles et crème|dessert|4|pain-complet creme airelles|15|1|rupjmaizes kartojums latvian rye bread trifle
+pain-complet 6 piece, sucre 50 g, cannelle 1 cc, creme 300 ml, fromage-blanc 150 g, sucre-vanille 2 piece, airelles 250 g, chocolat-noir 30 g
+Grille le pain > ecraser:Émiette / poele:Fais griller > poele 9 Pain > Émiette {pain-complet} (de seigle noir, si possible) et grille-le à sec avec {cannelle} et la moitié de {sucre}. Laisse refroidir.
+Fais les airelles > poele:Fais compoter > poele 7 Airelles > Chauffe {airelles} avec le reste de sucre, puis laisse refroidir.
+Monte > fouetter:Monte la crème / couches:En couches > repos 60 Frais > Monte {creme} avec {sucre-vanille} et incorpore {fromage-blanc}. Alterne pain, airelles et crème dans des verres, râpe {chocolat-noir} dessus et mets au frais.
+@Pois gris aux lardons de Lettonie|plat|4|pois-chiches lardons|5|1|pelekie zirni ar speki latvian grey peas bacon
+pois-chiches 800 g, lardons 300 g, oignon 2 piece, beurre 15 g, kefir 400 ml
+Dore > couper:En dés / poele:Fais dorer > poele 14 Lardons > Dore {lardons} dans {beurre}, puis ajoute {oignon} en dés et laisse-les brunir.
+Réchauffe > egoutter:Égoutte / melanger:Mélange > poele 5 Pois > Ajoute {pois-chiches} rincés (à la place des pois gris lettons) et ~, et réchauffe. Sers avec un verre de {kefir} froid.
+@Kringel, couronne tressée à la cannelle d’Estonie|gouter|10|farine beurre cannelle|30|2|kringle estonia cinnamon braid bread
+farine 330 g, levure-de-boulanger-seche 6 g, sucre 100 g, sel 1 pincee, lait 130 ml, beurre 110 g, oeuf 1 piece, cannelle 1 cs, amandes-effilees 30 g, sucre-glace 2 cs
+Pétris > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, un tiers de {sucre} et {sel}. Ajoute {lait} tiède, un tiers du beurre et le jaune de {oeuf}. Pétris et laisse doubler.
+Tresse > etaler:Tartine et roule / couper:Fends et tresse > repos 20 Couronne > Étale en rectangle, tartine du reste de {beurre} mou avec {cannelle} et le reste de sucre, et roule. Fends en long, tresse les deux brins et ferme en couronne.
+%FOUR 190
+Enfourne > parsemer:Garnis / enfourner:Enfourne > four 25 Kringel @190 > Parsème de {amandes-effilees} et enfourne. Poudre de {sucre-glace}.
+@Mulgipuder, purée estonienne à l’orge et aux lardons|plat|4|pomme-de-terre orge-perle lardons|10|1|mulgipuder estonia potato barley porridge
+pomme-de-terre 1000 g, orge-perle 120 g, lardons 300 g, oignon 2 piece, creme-fraiche-epaisse 120 g, pain-complet 4 piece
+Cuis > couper:En morceaux / mijoter:Couvre > bouillir 48 Orge > Mets {pomme-de-terre} en morceaux et {orge-perle} rincée dans une cocotte avec 1,1 litre d’eau et ~. Couvre à feu doux, puis écrase.
+Dore > poele:Fais dorer > poele 14 Lardons > Dore {lardons}, puis {oignon} émincés dans leur gras.
+Sers > servir:Sers > melanger > Verse les lardons et leur gras sur la purée, et sers avec {creme-fraiche-epaisse} et {pain-complet}.
+@Bigos, ragoût polonais de choucroute et viandes|plat|6|choucroute echine-de-porc saucisses-de-morteau|20|1|bigos polish hunters stew
+choucroute 700 g, chou-blanc 400 g, echine-de-porc 500 g, lardons 150 g, saucisses-de-morteau 1 piece, oignon 2 piece, cepes 100 g, concentre-tomate 2 cs, vin-rouge 200 ml, pruneaux 8 piece, laurier 2 piece, quatre-epices 0.5 cc, huile-neutre 1 cs, pain-complet 6 piece
+Dore > couper:En cubes / cocotte:Fais dorer > poele 15 Viandes > Dore {echine-de-porc} en cubes et {lardons} dans {huile-neutre}, puis {oignon} émincés.
+Mijote > mijoter:Laisse mijoter > bouillir 120 Bigos > Ajoute {choucroute} rincée, {chou-blanc} émincé, {cepes}, {concentre-tomate}, {vin-rouge}, {laurier}, {quatre-epices}, ~ et 500 ml d’eau. Couvre.
+Termine > couper:En rondelles / mijoter:Laisse mijoter > bouillir 30 Bigos > Ajoute {saucisses-de-morteau} en rondelles et {pruneaux}. Encore meilleur réchauffé, avec {pain-complet}.
+@Sernik, gâteau au fromage polonais|dessert|10|fromage-blanc oeuf petits-beurre|20|1|sernik polish cheesecake
+petits-beurre 180 g, beurre 150 g, fromage-blanc 1000 g, oeuf 5 piece, sucre 200 g, fecule-de-pomme-de-terre 60 g, vanille 2 cc, citrons 1 piece, raisins-secs 60 g
+%FOUR 160
+Fais la base > ecraser:Écrase > melanger > Égoutte {fromage-blanc} quelques heures. Mélange {petits-beurre} écrasés avec la moitié de {beurre} fondu et tasse dans un moule de 24 cm chemisé.
+Fais la crème > fouetter:Fouette / neige:Monte les blancs > melanger > Fouette les jaunes de {oeuf}, {sucre} et le reste de beurre mou. Ajoute le fromage, {fecule-de-pomme-de-terre}, {vanille}, le zeste de {citrons} et {raisins-secs}. Incorpore les blancs montés.
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 65 Sernik @160 > Verse et enfourne. Laisse refroidir dans le four entrouvert, puis au frais.
+@Pączki, beignets polonais à la confiture|gouter|12|farine oeuf confiture|40|2|paczki polish donuts
+farine 450 g, levure-de-boulanger-seche 9 g, sucre 60 g, sel 1 pincee, lait 200 ml, oeuf 3 piece, beurre 60 g, rhum 1 cs, confiture 250 g, huile-neutre 800 ml, sucre-glace 120 g, citrons 0.5 piece
+Pétris > melanger:Pétris / repos:Laisse lever > repos 75 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sucre} et {sel}. Ajoute {lait} tiède, {oeuf}, {beurre} mou et {rhum}. Pétris 10 min et laisse doubler.
+Farcis > boules:Farcis des boules > repos 40 Boules > Farcis des disques de {confiture}, ferme bien en boules et laisse gonfler, soudure dessous.
+Frits > cocotte:Fais frire > poele 18 Pączki > Frits dans {huile-neutre} à 170 °C, 3 min par face. Nappe de {sucre-glace} délayé au jus de {citrons}.
+@Svíčková, bœuf tchèque sauce crème aux légumes|plat|4|boeuf-a-braiser carotte creme|25|2|svickova na smetane czech beef cream sauce
+boeuf-a-braiser 900 g, lardons 80 g, oignon 1 piece, carotte 3 piece, celeri-rave 250 g, panais 1 piece, laurier 2 piece, quatre-epices 0.5 cc, thym 1 cc, moutarde 1 cs, bouillon-de-boeuf 800 ml, creme 200 ml, jus-de-citron 2 cs, sucre 1 cs, airelles 80 g, pain 4 piece
+Dore > cocotte:Fais dorer > poele 15 Bœuf > Dore {boeuf-a-braiser} avec {lardons}, puis ajoute {oignon}, {carotte}, {celeri-rave} et {panais} en morceaux.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 150 Bœuf > Ajoute {laurier}, {quatre-epices}, {thym}, {moutarde}, {bouillon-de-boeuf} et ~. Couvre.
+Fais la sauce > ecraser:Mixe / verser:Verse > bouillir 6 Sauce > Sors la viande et le laurier, mixe les légumes, ajoute {creme}, {jus-de-citron} et {sucre}. Sers en tranches avec {airelles} et {pain} (ou des quenelles de pain).
+@Koláče, brioches tchèques au fromage et aux prunes|gouter|10|farine fromage-blanc confiture|30|2|kolache kolace czech pastries
+farine 420 g, levure-de-boulanger-seche 7 g, sucre 90 g, sel 1 pincee, lait 190 ml, beurre 120 g, oeuf 2 piece, fromage-blanc 200 g, vanille 1 cc, confiture 150 g
+Pétris > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Mélange 360 g de la farine, {levure-de-boulanger-seche}, la moitié de {sucre} et {sel}. Ajoute {lait} tiède, 70 g du beurre et un des œufs. Pétris et laisse doubler.
+Fais le crumble > melanger:Sable > melanger > Sable le reste de {farine}, de {beurre} et la moitié du sucre restant. Mélange {fromage-blanc} égoutté, {vanille} et le reste de sucre.
+Garnis > boules:Creuse / parsemer:Garnis > repos 20 Koláče > Forme des boules, aplatis-les, creuse le centre et garnis de fromage ou de {confiture} de prunes. Parsème de crumble.
+%FOUR 185
+Enfourne > enfourner:Enfourne > four 18 Koláče @185 > Dore les bords avec le reste de {oeuf} et enfourne.
+@Bryndzové halušky, petites quenelles slovaques au fromage|plat|4|pomme-de-terre farine feta lardons|20|2|bryndzove halusky slovakia dumplings sheep cheese
+pomme-de-terre 700 g, farine 260 g, oeuf 1 piece, lardons 250 g, feta 200 g, creme-fraiche-epaisse 100 g, ciboulette 2 cs
+Fais la pâte > ecraser:Râpe / melanger:Mélange > melanger > Râpe {pomme-de-terre} très fin et mélange avec {farine}, {oeuf} et une pincée de sel : la pâte est épaisse et collante.
+Dore > poele:Fais dorer > poele 11 Lardons > Dore {lardons} jusqu’à ce qu’ils croustillent et garde le gras.
+Cuis > bouillir:Fais cuire > bouillir 9 Halušky > Presse la pâte à travers une passoire à gros trous dans une eau bouillante salée. Sors-les 1 min après qu’elles remontent.
+Mélange > melanger:Mélange > melanger > Écrase {feta} (à la place de la bryndza) avec {creme-fraiche-epaisse}, mélange aux halušky chaudes, puis verse les lardons et leur gras avec {ciboulette}.
+@Lángos, galette frite hongroise crème et fromage|plat|4|farine emmental creme-fraiche-epaisse|15|2|langos hungarian fried bread
+farine 420 g, levure-de-boulanger-seche 7 g, sucre 1 cc, sel 1 cc, lait 150 ml, huile-neutre 600 ml, ail 3 piece, creme-fraiche-epaisse 200 g, emmental 200 g
+Pétris > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sucre} et {sel}. Ajoute {lait} tiède et 140 ml d’eau tiède. La pâte est molle. Laisse doubler.
+Frits > etaler:Étire / cocotte:Fais frire > poele 14 Lángos > Avec les mains huilées, étire des disques plus fins au centre et frits-les un par un dans {huile-neutre} à 180 °C, 2 min par face.
+Garnis > etaler:Tartine / parsemer:Parsème > melanger > Frotte avec {ail} mélangé à un peu d’eau et de sel, tartine de {creme-fraiche-epaisse} et couvre de {emmental} râpé.
+@Potica, brioche roulée aux noix de Slovénie|gouter|12|farine noix|40|3|potica slovenian nut roll
+farine 450 g, levure-de-boulanger-seche 8 g, sucre 160 g, sel 1 pincee, lait 330 ml, beurre 90 g, oeuf 3 piece, noix 400 g, miel 80 g, cannelle 1 cc, rhum 1 cs, citrons 0.5 piece
+Pétris > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, 60 g du sucre et {sel}. Ajoute 210 ml du lait tiède, {beurre} mou et deux des œufs. Pétris et laisse doubler.
+Fais la farce > ecraser:Mixe / melanger:Mélange > melanger > Mixe {noix}, puis mélange avec le reste de {lait} chaud, le reste de {sucre}, {miel}, {cannelle}, {rhum} et le zeste de {citrons}. Laisse tiédir et ajoute {oeuf} restant.
+Roule > etaler:Étale très fin et tartine / boules:Roule serré > repos 45 Potica > Étale la pâte très fin, tartine-la, roule bien serré et mets dans un moule à kouglof beurré. Pique à la brochette et laisse gonfler.
+%FOUR 170
+Enfourne > enfourner:Enfourne > four 58 Potica @170 > Enfourne et laisse refroidir avant de couper.
+@Ćevapi, petites saucisses grillées des Balkans|plat|4|boeuf-hache agneau-hache pain-pita|15|1|cevapi cevapcici bosnia serbia croatia
+boeuf-hache 400 g, agneau-hache 200 g, ail 3 piece, bicarbonate 1 cc, paprika 1 cc, eau-gazeuse 60 ml, pain-pita 4 piece, oignon 1 piece, creme-fraiche-epaisse 120 g, poivron-rouge 2 piece, huile-neutre 2 cs
+Fais la farce > melanger:Pétris / frigo:Au frais > repos 120 Farce > Pétris {boeuf-hache}, {agneau-hache}, {ail} râpé, {bicarbonate}, {paprika}, {eau-gazeuse} et ~ pendant 5 min. Mets au frais.
+Façonne > boules:Roule > melanger > Avec les mains mouillées, roule des petites saucisses de la taille d’un doigt.
+Grille > poele:Grille > poele 12 Ćevapi > Grille {poivron-rouge} en lanières, puis les ćevapi dans {huile-neutre} à feu vif, à cœur. Sers dans {pain-pita} avec {oignon} haché et {creme-fraiche-epaisse} (ou du kajmak).
+@Fritule, petits beignets croates au rhum et aux raisins|gouter|8|farine yaourt raisins-secs|10|1|fritule croatian donuts
+farine 280 g, levure-chimique 2 cc, sucre 60 g, oeuf 2 piece, yaourt 250 g, rhum 2 cs, citrons 1 piece, raisins-secs 60 g, huile-neutre 700 ml, sucre-glace 3 cs
+Fais la pâte > fouetter:Fouette / melanger:Mélange > repos 10 Pâte > Fouette {oeuf}, {sucre}, {yaourt}, {rhum} et le zeste de {citrons}. Ajoute {farine}, {levure-chimique} et {raisins-secs}.
+Frits > louche:Dépose / cocotte:Fais frire > poele 14 Fritule > Dépose des petites cuillerées dans {huile-neutre} à 170 °C, en plusieurs fois, jusqu’à ce qu’elles soient dorées. Poudre de {sucre-glace}.
+@Ajvar, crème de poivrons rouges des Balkans|entree|6|poivron-rouge aubergine|15|1|ajvar red pepper spread balkan
+poivron-rouge 8 piece, aubergine 1 piece, ail 3 piece, huile-olive 80 ml, vinaigre-de-vin 1 cs, piment 1 pincee, sucre 1 cc, pain 6 piece
+%FOUR 230
+Rôtis > enfourner:Enfourne > four 40 Légumes @230 > Rôtis {poivron-rouge} et {aubergine} entiers, piqués, jusqu’à ce que la peau noircisse. Couvre 15 min, puis pèle et égoutte.
+Fais confire > ecraser:Hache / poele:Fais réduire > poele 28 Ajvar > Hache les légumes et fais-les réduire avec {huile-olive}, {ail}, {piment}, {sucre} et ~, en remuant. Ajoute {vinaigre-de-vin}, laisse refroidir et sers avec {pain}.
+@Tavče gravče, haricots au four de Macédoine|plat|4|haricots-blancs poivron-rouge|15|1|tavche gravche macedonian baked beans
+haricots-blancs 800 g, oignon 2 piece, poivron-rouge 2 piece, ail 3 piece, tomate 2 piece, huile-olive 5 cs, paprika 1 cs, menthe 1 cs, laurier 1 piece, persil 3 cs, pain 4 piece
+Fais la base > couper:Émince / poele:Fais fondre > poele 16 Base > Fais fondre {oignon}, {poivron-rouge} et {ail} émincés dans {huile-olive}. Ajoute {tomate} en dés, puis {paprika} hors du feu.
+%FOUR 200
+Enfourne > melanger:Mélange / enfourner:Enfourne > four 35 Haricots @200 > Mélange avec {haricots-blancs} rincés, {menthe}, {laurier}, ~ et 250 ml d’eau dans un plat en terre. Enfourne jusqu’à ce qu’une croûte se forme. Sers avec {persil} et {pain}.
+@Kačamak, polenta et pommes de terre au fromage du Monténégro|plat|4|polenta pomme-de-terre feta|10|1|kacamak montenegro cornmeal potato cheese
+pomme-de-terre 600 g, polenta 200 g, beurre 60 g, feta 200 g, creme-fraiche-epaisse 150 g, yaourt 400 g
+Cuis > couper:En morceaux / bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} en morceaux dans 1,2 litre d’eau salée, sans égoutter, puis écrase-les.
+Ajoute la polenta > verser:En pluie / melanger:Remue longtemps > poele 14 Kačamak > Verse {polenta} en pluie et remue fort à feu doux, jusqu’à ce que ce soit lisse et élastique.
+Termine > fondre:Fais fondre / melanger:Mélange > poele 4 Fromage > Fais fondre {beurre} avec {creme-fraiche-epaisse} et {feta}, mélange et sers avec {yaourt} froid.
+@Tavë kosi, agneau au yaourt gratiné d’Albanie|plat|4|epaule-d-agneau yaourt-grec oeuf riz|20|2|tave kosi albanian baked lamb yogurt
+epaule-d-agneau 800 g, beurre 80 g, ail 4 piece, origan 1 cc, riz 80 g, farine 40 g, yaourt-grec 700 g, oeuf 4 piece, muscade 1 pincee
+Mijote > couper:En morceaux / cocotte:Fais dorer > bouillir 75 Agneau > Dore {epaule-d-agneau} en morceaux dans la moitié de {beurre} avec {ail}, {origan} et ~. Couvre d’eau à mi-hauteur et mijote. Garde le jus.
+Fais la sauce > fouetter:Fouette > poele 4 Roux > Fais fondre le reste de beurre avec {farine}, puis hors du feu fouette avec {yaourt-grec}, {oeuf}, {muscade} et un verre de jus.
+%FOUR 190
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 45 Tavë kosi @190 > Mets l’agneau, {riz} et 200 ml de jus dans un plat, verse le yaourt et enfourne jusqu’à ce que ce soit gonflé et bien doré.
+@Flija, mille crêpes au four du Kosovo et d’Albanie|plat|6|farine creme-fraiche-epaisse yaourt|20|2|flija fli kosovo albania layered crepe
+farine 450 g, sel 1 cc, beurre 120 g, creme-fraiche-epaisse 200 g, yaourt 150 g, miel 4 cs, feta 150 g
+Fais la pâte > fouetter:Fouette / fondre:Fais fondre > melanger > Fouette {farine}, {sel} et 750 ml d’eau. Mélange à part {beurre} fondu, {creme-fraiche-epaisse} et {yaourt}.
+%FOUR 230
+Cuis en couches > etaler:Verse une couche / enfourner:Sous le gril > four 45 Couches @230 > Verse une fine couche de pâte dans un moule beurré de 26 cm et enfourne 4 min tout en haut. Tartine de crème, ajoute une couche de pâte et recommence, jusqu’à épuisement.
+Sers > repos:Laisse reposer / couper:Coupe > repos 10 Flija > Laisse reposer, coupe en parts et sers avec {feta} et {miel}.
+@Banitsa, feuilleté bulgare au fromage et au yaourt|plat|4|feta oeuf yaourt|20|1|banitsa bulgarian cheese pastry
+pate-filo 10 piece, feta 350 g, oeuf 5 piece, yaourt 300 g, bicarbonate 1 cc, beurre 90 g, eau-gazeuse 80 ml
+%FOUR 185
+Fais la farce > fouetter:Fouette > melanger > Fouette {oeuf} et {yaourt} mélangé à {bicarbonate}, puis ajoute {feta} émiettée.
+Roule > etaler:Garnis et roule > melanger > Beurre chaque feuille de {pate-filo} avec {beurre} fondu, garnis d’un peu de farce, roule en boudin et enroule en spirale dans un moule de 26 cm.
+Enfourne > verser:Arrose / enfourner:Enfourne > four 38 Banitsa @185 > Arrose de {eau-gazeuse} et du reste de beurre, et enfourne jusqu’à ce que ce soit bien doré.
+@Salade shopska, tomates, concombre et fromage bulgare|entree|4|tomate concombre feta|15|1|shopska salad bulgarian
+tomate 5 piece, concombre 1 piece, poivron-rouge 1 piece, poivron-vert 1 piece, oignons-rouges 0.5 piece, persil 4 cs, feta 200 g, huile-olive 4 cs, vinaigre-de-vin 2 cs, olives-noires 8 piece
+Coupe > couper:En dés / melanger:Mélange > melanger > Coupe {tomate}, {concombre}, {poivron-rouge}, {poivron-vert} et {oignons-rouges} en dés. Assaisonne avec {huile-olive}, {vinaigre-de-vin}, {persil} et ~.
+Couvre > ecraser:Râpe / parsemer:Couvre > melanger > Râpe {feta} en neige pour tout couvrir et ajoute {olives-noires}.
+@Papanași, beignets roumains au fromage, crème et myrtilles|dessert|4|ricotta creme-fraiche-epaisse confiture|15|2|papanasi romanian cheese doughnuts
+ricotta 400 g, oeuf 2 piece, sucre 50 g, farine 200 g, bicarbonate 1 cc, citrons 1 piece, vanille 1 cc, huile-neutre 700 ml, creme-fraiche-epaisse 200 g, confiture 160 g
+Fais la pâte > melanger:Mélange / repos:Laisse reposer > repos 15 Pâte > Mélange {ricotta} bien égouttée, {oeuf}, {sucre}, {vanille}, le zeste de {citrons} et {bicarbonate} mouillé d’un peu de jus. Ajoute {farine} : la pâte colle un peu.
+Façonne > boules:Forme des anneaux > melanger > Avec les mains farinées, forme de gros anneaux et autant de petites boules.
+Frits > cocotte:Fais frire > poele 14 Papanași > Frits dans {huile-neutre} à 165 °C, en retournant, jusqu’à ce qu’ils soient bruns et cuits au centre.
+Garnis > etaler:Nappe > melanger > Nappe de {creme-fraiche-epaisse} et de {confiture} de myrtilles, et pose la petite boule dessus.
+@Mici, petites saucisses roumaines à l’ail|plat|4|boeuf-hache porc-hache|15|1|mici mititei romanian grilled sausages
+boeuf-hache 350 g, porc-hache 250 g, ail 6 piece, bicarbonate 1 cc, thym 1 cc, coriandre-en-poudre 1 cc, paprika 1 cc, eau-gazeuse 100 ml, moutarde 4 cs, pain 4 piece, huile-neutre 1 cs, tomate 3 piece
+Fais la farce > melanger:Pétris / frigo:Au frais > repos 240 Farce > Mixe {ail} avec {eau-gazeuse}. Pétris {boeuf-hache} et {porc-hache} avec cette eau, {bicarbonate}, {thym}, {coriandre-en-poudre}, {paprika} et ~, jusqu’à ce que ça colle. Mets au frais.
+Grille > boules:Roule / poele:Grille > poele 14 Mici > Roule des saucisses courtes avec les mains mouillées et grille-les dans {huile-neutre}, à cœur. Sers avec {moutarde}, {pain} et {tomate}.
+@Plăcintă, galette moldave au fromage et à l’aneth|plat|4|farine feta oeuf|30|2|placinta moldova romania cheese pie
+farine 380 g, huile-neutre 8 cs, feta 300 g, fromage-blanc 150 g, oeuf 2 piece, aneth 5 cs, oignons-nouveaux 4 piece
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, un quart de {huile-neutre}, une pincée de sel et 200 ml d’eau tiède. Partage en quatre et laisse reposer.
+Fais la farce > melanger:Mélange > melanger > Mélange {feta}, {fromage-blanc} égoutté, {oeuf}, {aneth} et {oignons-nouveaux} émincés.
+Dore > etaler:Farcis et plie / poele:Fais dorer > poele 20 Plăcinte > Étale très fin, garnis le centre, replie les bords comme une enveloppe et dore dans le reste d’huile à feu moyen, 5 min par face.
+@Bortsch, soupe de betterave au bœuf|plat|6|betterave boeuf-a-braiser chou-blanc|25|1|borscht borsch ukrainian beet soup
+boeuf-a-braiser 700 g, laurier 2 piece, betterave 500 g, vinaigre-de-vin 2 cs, oignon 1 piece, carotte 2 piece, concentre-tomate 2 cs, huile-neutre 3 cs, pomme-de-terre 400 g, chou-blanc 350 g, haricots-blancs 250 g, ail 3 piece, aneth 5 cs, creme-fraiche-epaisse 150 g
+Cuis le bœuf > cocotte:Couvre d’eau / mijoter:Laisse mijoter > bouillir 110 Bœuf > Couvre {boeuf-a-braiser} de 2,5 litres d’eau avec {laurier} et ~. Écume et mijote, puis coupe la viande en morceaux.
+Fais la base > ecraser:Râpe / poele:Fais fondre > poele 16 Betterave > Fais fondre {oignon} haché, {carotte} et {betterave} crue râpées dans {huile-neutre}. Ajoute {vinaigre-de-vin} et {concentre-tomate}.
+Mijote > couper:En dés / mijoter:Laisse mijoter > bouillir 25 Bortsch > Ajoute {pomme-de-terre} en dés au bouillon, puis {chou-blanc} émincé, la base, la viande et {haricots-blancs} rincés.
+Sers > parsemer:Garnis > repos 10 Bortsch > Ajoute {ail} râpé et {aneth}, laisse reposer et sers avec {creme-fraiche-epaisse}.
+@Syrniki, petits pancakes au fromage blanc|gouter|4|ricotta oeuf|10|1|syrniki ukrainian russian cottage cheese pancakes
+ricotta 450 g, oeuf 1 piece, sucre 40 g, vanille 1 cc, sel 1 pincee, farine 90 g, beurre 30 g, huile-neutre 1 cs, creme-fraiche-epaisse 100 g, confiture 80 g
+Fais la pâte > ecraser:Écrase / melanger:Mélange > melanger > Écrase {ricotta} très bien égouttée (ou du tvorog) avec {oeuf}, {sucre}, {vanille} et {sel}. Ajoute les deux tiers de {farine}.
+Dore > boules:Forme des palets / poele:Fais dorer > poele 12 Syrniki > Forme des palets épais, roule-les dans le reste de farine et dore-les à feu doux dans {beurre} et {huile-neutre}, 5 min par face. Sers avec {creme-fraiche-epaisse} et {confiture}.
+@Pelmeni, petits raviolis russes à la viande|plat|4|farine boeuf-hache porc-hache|45|2|pelmeni russian dumplings
+farine 400 g, oeuf 1 piece, boeuf-hache 250 g, porc-hache 250 g, oignon 1 piece, ail 1 piece, poivre 0.5 cc, laurier 2 piece, beurre 40 g, creme-fraiche-epaisse 150 g, aneth 3 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, {oeuf}, une pincée de sel et 150 ml d’eau. Laisse reposer.
+Fais la farce > ecraser:Râpe / melanger:Mélange > melanger > Mélange {boeuf-hache}, {porc-hache}, {oignon} et {ail} râpés, {poivre}, ~ et 3 cuillères d’eau.
+Façonne > etaler:Étale et coupe / boules:Ferme > melanger > Étale fin, coupe des petits ronds, garnis, plie et colle les deux bouts.
+Cuis > bouillir:Fais cuire > bouillir 8 Pelmeni > Cuis dans l’eau salée avec {laurier}, 5 min après qu’ils remontent. Sers avec {beurre}, {creme-fraiche-epaisse} et {aneth}.
+@Medovik, gâteau russe au miel en couches|dessert|12|miel farine creme-fraiche-epaisse|60|3|medovik russian honey cake
+miel 100 g, beurre 100 g, sucre 180 g, bicarbonate 1 cc, oeuf 3 piece, farine 420 g, creme-fraiche-epaisse 600 g, creme 250 ml, sucre-glace 120 g
+Fais la pâte > fondre:Fais fondre / fouetter:Fouette > poele 7 Miel > Chauffe {miel}, {beurre} et {sucre}, ajoute {bicarbonate} (ça mousse), laisse tiédir, puis ajoute {oeuf} et {farine}. Partage en huit et mets 30 min au frais.
+%FOUR 180
+Cuis les disques > etaler:Étale très fin / enfourner:Enfourne > four 32 Disques @180 > Étale chaque part entre deux papiers en disque de 20 cm et enfourne un par un, 4 min chacun. Émiette les chutes.
+Monte > fouetter:Fouette / couches:En couches > melanger > Fouette {creme} et {sucre-glace}, puis incorpore {creme-fraiche-epaisse}. Alterne disques et crème, et couvre de miettes.
+Au frais > frigo:Au frais > repos 720 Gâteau > Laisse une nuit au frais : les couches deviennent fondantes.
+@Poulet à la Kiev, cœur coulant au beurre d’ail|plat|4|blanc-poulet beurre|25|2|chicken kyiv kiev
+blanc-poulet 600 g, beurre 100 g, ail 3 piece, persil 4 cs, aneth 1 cs, farine 50 g, oeuf 2 piece, chapelure 140 g, huile-neutre 400 ml, pomme-de-terre 700 g, lait 100 ml
+Fais le beurre > melanger:Mélange / frigo:Au congélateur > repos 45 Beurre > Mélange les trois quarts de {beurre} mou, {ail} râpé, {persil}, {aneth} et ~. Forme des petits boudins et congèle-les.
+Farcis > couper:Aplatis / tremper:Pane deux fois > repos 30 Poulet > Aplatis {blanc-poulet}, enferme le beurre et roule très serré. Passe dans {farine}, {oeuf} battus et {chapelure}, puis encore dans l’œuf et la chapelure. Mets au frais.
+Fais la purée > bouillir:Fais cuire / ecraser:Écrase > bouillir 20 Purée > Cuis {pomme-de-terre} et écrase avec {lait} et le reste de beurre.
+%FOUR 190
+Dore > poele:Fais dorer / enfourner:Enfourne > four 17 Poulet @190 > Dore les rouleaux dans {huile-neutre}, puis enfourne-les jusqu’à cuisson à cœur.
+@Salade Olivier, salade russe au poulet|entree|6|pomme-de-terre oeuf petits-pois|20|1|olivier salad russian potato salad
+pomme-de-terre 600 g, carotte 2 piece, oeuf 4 piece, blanc-poulet 250 g, petits-pois 200 g, cornichons 8 piece, oignons-nouveaux 2 piece, mayonnaise 8 cs, aneth 3 cs
+Cuis > bouillir:Fais cuire > bouillir 25 Légumes > Cuis {pomme-de-terre} et {carotte} entières dans l’eau salée avec {blanc-poulet}, à cœur, et {oeuf} durs, 10 min. Ajoute {petits-pois} à la fin.
+Mélange > couper:En petits dés / melanger:Mélange > melanger > Laisse refroidir et coupe tout en petits dés avec {cornichons} et {oignons-nouveaux}. Mélange avec {mayonnaise}, {aneth} et ~.
+Au frais > frigo:Au frais > repos 60 Salade > Laisse au frais avant de servir.
+@Draniki, galettes biélorusses à la pomme de terre et crème|plat|4|pomme-de-terre creme-fraiche-epaisse champignon|20|1|draniki belarus potato pancakes
+pomme-de-terre 1000 g, oignon 2 piece, oeuf 1 piece, farine 3 cs, huile-neutre 8 cs, champignon 300 g, creme-fraiche-epaisse 200 g, aneth 3 cs
+Fais la sauce > couper:Émince / poele:Fais dorer > poele 12 Champignons > Dore {champignon} et la moitié de {oignon} émincés dans un peu d’huile, puis ajoute {creme-fraiche-epaisse}, {aneth} et ~.
+Râpe > ecraser:Râpe / melanger:Mélange > melanger > Râpe finement {pomme-de-terre} et le reste d’oignon, presse un peu, puis mélange avec {oeuf}, {farine} et du sel.
+Dore > poele:Fais dorer > poele 20 Draniki > Dore des galettes dans {huile-neutre} chaude, 4 min par face, et sers aussitôt avec la sauce.
+@Pastitsio, gratin grec de macaronis à la viande|plat|6|macaronis boeuf-hache lait|25|2|pastitsio greek baked pasta
+macaronis 400 g, boeuf-hache 600 g, oignon 1 piece, ail 2 piece, huile-olive 2 cs, vin-rouge 100 ml, tomates-concassees 400 g, cannelle 0.5 cc, laurier 1 piece, beurre 90 g, farine 90 g, lait 900 ml, muscade 1 pincee, oeuf 2 piece, pecorino 100 g
+Fais la viande > cocotte:Fais dorer / mijoterpoele:Laisse mijoter > poele 35 Viande > Dore {boeuf-hache} dans {huile-olive} avec {oignon} et {ail} hachés. Ajoute {vin-rouge}, {tomates-concassees}, {cannelle}, {laurier} et ~, et laisse réduire.
+Cuis les pâtes > bouillir:Fais cuire > bouillir 8 Pâtes > Cuis {macaronis} un peu fermes, égoutte et mélange avec un tiers de {pecorino}.
+Fais la béchamel > fouetter:Fouette > poele 10 Béchamel > Fais fondre {beurre} avec {farine}, verse {lait} en fouettant et laisse épaissir. Ajoute {muscade}, {oeuf} battus et un tiers du fromage hors du feu.
+%FOUR 180
+Enfourne > couches:En couches / enfourner:Enfourne > four 45 Pastitsio @180 > Alterne pâtes, viande, pâtes, puis béchamel et le reste de fromage. Enfourne et laisse reposer 15 min avant de couper.
+@Loukoumades, beignets grecs au miel et à la cannelle|dessert|8|farine miel|10|1|loukoumades greek honey puffs
+farine 300 g, levure-de-boulanger-seche 7 g, sucre 1 cs, sel 1 pincee, huile-neutre 700 ml, miel 120 g, cannelle 1 cc, noix 50 g
+Fais la pâte > fouetter:Bats / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sucre}, {sel} et 300 ml d’eau tiède. Bats bien et laisse lever jusqu’à ce que ça bulle.
+Frits > louche:Dépose / cocotte:Fais frire > poele 14 Loukoumades > Fais tomber des petites boules avec une cuillère mouillée dans {huile-neutre} à 175 °C, en plusieurs fois, jusqu’à ce qu’elles soient dorées.
+Nappe > verser:Arrose > melanger > Arrose de {miel} tiède et parsème de {cannelle} et de {noix} hachées.
+@Galaktoboureko, feuilleté grec à la crème de semoule|dessert|12|lait semoule|25|2|galaktoboureko greek custard pie
+lait 1000 ml, semoule 150 g, sucre 450 g, oeuf 4 piece, vanille 2 cc, beurre-clarifie 180 g, pate-filo 12 piece, citrons 1 piece, cannelle 0.5 cc
+Fais la crème > fouetter:Fouette > poele 10 Crème > Chauffe {lait} avec {vanille}. Verse {semoule} fine en fouettant jusqu’à épaississement. Hors du feu, ajoute {oeuf} fouettés avec un tiers du sucre et un peu de beurre.
+%FOUR 170
+Monte > etaler:Beurre et superpose / verserplat:Verse > melanger > Tapisse un plat de la moitié des feuilles de {pate-filo} beurrées une à une avec {beurre-clarifie} fondu, verse la crème, couvre du reste et entaille le dessus.
+Enfourne > enfourner:Enfourne > four 55 Galaktoboureko @170 > Arrose du reste de beurre et enfourne jusqu’à ce que ce soit bien doré.
+Arrose > fondre:Fais un sirop / verser:Arrose > bouillir 6 Sirop > Fais bouillir le reste de {sucre}, 220 ml d’eau, un zeste et le jus de {citrons} et {cannelle}. Verse le sirop tiède sur le gâteau chaud et laisse absorber.
+@Crema catalana|dessert|4|lait oeuf|10|1|crema catalana spanish creme brulee
+lait 500 ml, citrons 0.5 piece, oranges 0.5 piece, cannelle 1 cc, oeuf 4 piece, sucre 100 g, maizena 25 g, cassonade 4 cs
+Infuse > fondre:Fais chauffer / repos:Laisse infuser > repos 15 Lait > Chauffe {lait} avec des rubans de zeste de {citrons} et {oranges} et {cannelle}, puis laisse infuser et filtre.
+Épaissis > fouetter:Fouette / melanger:Remue > poele 8 Crème > Fouette les jaunes de {oeuf}, {sucre} et {maizena}. Verse le lait, puis remue à feu doux jusqu’à épaississement, sans bouillir.
+Au frais > ramequins:Verse / frigo:Au frais > repos 240 Frais > Verse dans des plats et laisse prendre au frais.
+Caramélise > parsemer:Parsème / enfourner:Sous le gril > melanger > Parsème de {cassonade} et caramélise au chalumeau, ou très près du gril du four.
+@Fabada asturienne, haricots blancs, chorizo et boudin|plat|4|haricots-blancs chorizo boudin-noir|10|1|fabada asturiana spanish bean stew
+poitrine-de-porc 300 g, chorizo 200 g, boudin-noir 1 piece, oignon 1 piece, ail 3 piece, laurier 1 piece, safran 1 pincee, paprika-fume 1 cc, haricots-blancs 800 g, huile-olive 2 cs
+Cuis les viandes > cocotte:Couvre d’eau / mijoter:Laisse mijoter > bouillir 60 Porc > Dore {oignon} et {ail} dans {huile-olive}, ajoute {poitrine-de-porc} en gros morceaux, {laurier}, {paprika-fume}, {safran} et 900 ml d’eau. Mijote.
+Ajoute les haricots > egoutter:Rince / mijoter:Laisse mijoter > bouillir 30 Fabada > Ajoute {haricots-blancs} rincés et {chorizo} en tronçons. Secoue la cocotte au lieu de remuer. Ajoute {boudin-noir} les 10 dernières minutes, goûte et ajuste avec ~.
+@Croquetas au jambon, croquettes espagnoles crémeuses|entree|6|jambon-cru lait farine|30|2|croquetas de jamon spanish ham croquettes
+beurre 60 g, huile-olive 2 cs, oignon 0.5 piece, jambon-cru 6 piece, farine 90 g, lait 700 ml, muscade 1 pincee, oeuf 2 piece, chapelure 160 g, huile-neutre 600 ml
+Fais la béchamel > couper:Hache / fouetter:Fouette > poele 18 Béchamel > Fais fondre {oignon} haché très fin dans {beurre} et {huile-olive}, ajoute {jambon-cru} haché et {farine}. Verse {lait} chaud petit à petit en remuant, avec {muscade}, jusqu’à ce que ça se décolle.
+Refroidis > etaler:Étale / frigo:Au frais > repos 360 Pâte > Étale dans un plat, couvre au contact et laisse au frais.
+Pane > boules:Forme / tremper:Pane > melanger > Forme des petites quenelles et passe-les dans {oeuf} battus, puis {chapelure}.
+Frits > cocotte:Fais frire > poele 14 Croquetas > Frits dans {huile-neutre} à 180 °C, en plusieurs fois, jusqu’à ce qu’elles soient dorées.
+@Bacalhau à Brás, morue aux œufs et pommes allumettes|plat|4|morue-salee pomme-de-terre oeuf|25|2|bacalhau a bras portuguese cod
+morue-salee 500 g, pomme-de-terre 700 g, huile-neutre 500 ml, oignon 2 piece, ail 3 piece, huile-olive 4 cs, oeuf 6 piece, persil 4 cs, olives-noires 60 g
+Dessale > tremper:Fais dessaler > repos 1440 Morue > Fais tremper {morue-salee} une journée au frais, en changeant l’eau plusieurs fois. Poche-la 8 min et effeuille-la.
+Frits les allumettes > couper:En fines allumettes / cocotte:Fais frire > poele 14 Pommes allumettes > Coupe {pomme-de-terre} en allumettes très fines, sèche-les et frits-les dans {huile-neutre} à 175 °C, en plusieurs fois.
+Fais la base > couper:Émince / poele:Fais fondre > poele 14 Oignons > Fais fondre {oignon} et {ail} émincés dans {huile-olive}, puis ajoute la morue.
+Lie > casser:Bats / melanger:Mélange > poele 4 Œufs > Ajoute les allumettes et {oeuf} battus, et remue jusqu’à ce que les œufs soient pris mais moelleux. Poivre, puis ajoute {persil} et {olives-noires}.
+@Caldo verde, soupe portugaise au chou et au chorizo|plat|4|pomme-de-terre chou-kale chorizo|15|1|caldo verde portuguese kale soup
+chorizo 200 g, huile-olive 4 cs, oignon 1 piece, ail 3 piece, pomme-de-terre 900 g, chou-kale 300 g, pain 4 piece
+Fais la base > couper:En rondelles / cocotte:Fais dorer > poele 9 Chorizo > Dore {chorizo} en rondelles dans la moitié de {huile-olive} et réserve. Fais fondre {oignon} et {ail} dans le gras.
+Cuis > couper:En morceaux / mijoter:Laisse mijoter > bouillir 22 Pommes de terre > Ajoute {pomme-de-terre} en morceaux, ~ et 1,4 litre d’eau. Cuis, puis mixe.
+Ajoute le chou > couper:En fils très fins / mijoter:Laisse mijoter > bouillir 6 Chou > Ajoute {chou-kale} coupé en fils très fins. Sers avec le chorizo, le reste d’huile et {pain}.
+@Francesinha, croque portugais en sauce à la bière|plat|4|pain-de-mie steak chipolatas emmental|25|2|francesinha porto sandwich
+oignon 1 piece, ail 2 piece, beurre 30 g, concentre-tomate 3 cs, biere 330 ml, bouillon-de-boeuf 250 ml, sauce-piquante 1 cs, maizena 1 cs, steak 400 g, chipolatas 4 piece, jambon-blanc 4 piece, pain-de-mie 8 piece, emmental 250 g, oeuf 4 piece, frites-surgelees 500 g
+%FOUR 210
+Enfourne les frites > enfourner:Enfourne > four 25 Frites @210 > Étale {frites-surgelees} sur une plaque et enfourne.
+Fais la sauce > ecraser:Mixe / mijoterpoele:Laisse mijoter > poele 22 Sauce > Fais fondre {oignon} et {ail} hachés dans {beurre}. Ajoute {concentre-tomate}, {biere}, {bouillon-de-boeuf} et {sauce-piquante}, mijote, mixe et épaissis avec {maizena} délayée.
+Cuis les viandes > poele:Saisis > poele 12 Viandes > Cuis {chipolatas} à cœur, puis saisis {steak} en tranches fines.
+Gratine > couches:Empile / enfourner:Enfourne > four 7 Fromage @210 > Monte {pain-de-mie} avec les viandes et {jambon-blanc}, couvre entièrement de {emmental} et enfourne. Cuis {oeuf} au plat, pose-les dessus et verse la sauce brûlante.
+@Poulet piri-piri|plat|4|cuisse-poulet|15|1|piri piri peri peri chicken portuguese mozambique angola
+cuisse-poulet 4 piece, piment-frais 3 piece, ail 5 piece, citrons 2 piece, paprika-fume 1 cs, origan 1 cc, huile-olive 80 ml, vinaigre-de-vin 1 cs, pomme-de-terre 800 g, salade-verte 0.5 piece
+Fais la sauce > ecraser:Mixe / frigo:Au frais > repos 120 Marinade > Mixe {piment-frais}, {ail}, le jus de {citrons}, {paprika-fume}, {origan}, {huile-olive}, {vinaigre-de-vin} et ~. Enrobe {cuisse-poulet} de la moitié et garde le reste à part.
+%FOUR 210
+Enfourne > couper:En quartiers / enfourner:Enfourne > four 48 Poulet @210 > Enfourne le poulet avec {pomme-de-terre} en quartiers, peau dessus, jusqu’à ce qu’il soit grillé et cuit à cœur. Arrose du reste de sauce et sers avec {salade-verte}.
+@Waterzooi de poulet à la gantoise|plat|4|hauts-de-cuisse poireaux creme|20|1|waterzooi ghent belgian chicken stew
+hauts-de-cuisse 800 g, beurre 40 g, poireaux 300 g, carotte 3 piece, celeri 2 piece, oignon 1 piece, bouillon-de-poulet 900 ml, laurier 1 piece, thym 1 cc, pomme-de-terre 600 g, creme 200 ml, oeuf 2 piece, persil 3 cs
+Fais la base > couper:En julienne / cocotte:Fais suer > poele 10 Légumes > Fais fondre {poireaux}, {carotte}, {celeri} et {oignon} en julienne dans {beurre}, sans colorer.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 32 Poulet > Ajoute {hauts-de-cuisse}, {bouillon-de-poulet}, {laurier}, {thym}, {pomme-de-terre} en morceaux et ~. Cuis à cœur.
+Lie > fouetter:Fouette / verser:Verse > poele 4 Sauce > Mélange {creme} et les jaunes de {oeuf}, verse dans la cocotte en remuant et chauffe sans bouillir. Parsème de {persil}.
+@Boulets à la liégeoise, sauce lapin|plat|4|porc-hache boeuf-hache vergeoise|20|1|boulets liegeois belgian meatballs
+porc-hache 300 g, boeuf-hache 300 g, oignon 3 piece, chapelure 50 g, oeuf 1 piece, persil 3 cs, beurre 40 g, vergeoise 3 cs, vinaigre-de-vin 3 cs, raisins-secs 40 g, bouillon-de-boeuf 500 ml, maizena 1 cs, laurier 2 piece, frites-surgelees 700 g
+%FOUR 210
+Façonne > melanger:Mélange / boules:Forme des boulettes > melanger > Mélange {porc-hache}, {boeuf-hache}, un tiers de {oignon} haché, {chapelure}, {oeuf}, {persil} et ~. Forme de grosses boulettes.
+Dore > cocotte:Fais dorer > poele 12 Boulets > Dore-les dans {beurre}, puis réserve et fais fondre le reste d’oignons émincés.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 35 Sauce > Ajoute {vergeoise} (ou du sirop de Liège), {vinaigre-de-vin}, {bouillon-de-boeuf}, {laurier} et {raisins-secs}. Remets les boulets, mijote et épaissis avec {maizena} délayée.
+Enfourne les frites > enfourner:Enfourne > four 25 Frites @210 > Étale {frites-surgelees} sur une plaque et enfourne pendant ce temps.
+@Älplermagronen, macaronis des alpages et compote|plat|4|macaronis pomme-de-terre gruyere|15|1|alplermagronen swiss mac and cheese
+pomme-de-terre 400 g, macaronis 280 g, creme 250 ml, gruyere 200 g, oignon 3 piece, beurre 40 g, lardons 150 g, muscade 1 pincee, compote 300 g
+Dore > couper:Émince / poele:Fais dorer > poele 18 Oignons > Dore {lardons} et {oignon} émincés dans {beurre} jusqu’à ce qu’ils soient bruns.
+Cuis > couper:En dés / bouillir:Fais cuire > bouillir 15 Pâtes > Cuis {pomme-de-terre} en petits dés 6 min dans l’eau salée, puis ajoute {macaronis}. Égoutte.
+Mélange > verser:Verse / melanger:Mélange > poele 4 Fromage > Chauffe {creme} et {muscade}, ajoute les pâtes et {gruyere} râpé, et laisse filer. Couvre d’oignons et sers avec {compote} de pommes.
+@Émincé de veau à la zurichoise|plat|4|escalope-de-veau champignon creme|15|1|zurcher geschnetzeltes swiss veal
+escalope-de-veau 550 g, beurre 40 g, huile-neutre 1 cs, echalotes 2 piece, champignon 300 g, farine 1 cs, vin-blanc 150 ml, fond-de-veau 1 cs, creme 250 ml, jus-de-citron 1 cc, persil 3 cs, pomme-de-terre 800 g
+Fais les rösti > ecraser:Râpe / poele:Fais dorer > poele 22 Rösti > Râpe {pomme-de-terre}, sale, tasse dans une poêle avec la moitié de {beurre} et dore des deux côtés.
+Saisis > couper:En fines lanières / poele:Saisis > poele 4 Veau > Saisis {escalope-de-veau} en fines lanières dans {huile-neutre} très chaude, en deux fois. Réserve.
+Fais la sauce > couper:Émince / mijoterpoele:Laisse réduire > poele 14 Sauce > Dore {echalotes} et {champignon} émincés dans le reste de beurre. Ajoute {farine}, {vin-blanc}, {fond-de-veau} et ~, réduis, puis verse {creme}. Remets la viande avec {jus-de-citron} et {persil}.
+@Stamppot, purée hollandaise au kale et saucisse fumée|plat|4|pomme-de-terre chou-kale saucisses-de-morteau|15|1|stamppot boerenkool rookworst dutch
+pomme-de-terre 1000 g, chou-kale 350 g, saucisses-de-morteau 1 piece, lardons 120 g, lait 150 ml, beurre 50 g, moutarde 2 cs, vinaigre-de-cidre 1 cs
+Cuis la saucisse > bouillir:Fais pocher > bouillir 35 Saucisse > Poche {saucisses-de-morteau} dans une eau frémissante, sans la piquer.
+Cuis > couper:En morceaux / bouillir:Fais cuire > bouillir 22 Pommes de terre > Cuis {pomme-de-terre} en morceaux dans l’eau salée et ajoute {chou-kale} haché pour les 10 dernières minutes. Égoutte.
+Écrase > ecraser:Écrase > poele 7 Lardons > Dore {lardons}. Écrase les légumes avec {lait} chaud, {beurre}, {vinaigre-de-cidre} et ~, ajoute les lardons et sers avec la saucisse et {moutarde}.
+@Poffertjes, mini-pancakes hollandais au beurre|gouter|4|farine-de-sarrasin lait beurre|10|1|poffertjes dutch mini pancakes
+farine 120 g, farine-de-sarrasin 80 g, levure-de-boulanger-seche 4 g, sucre 1 cs, sel 1 pincee, lait 260 ml, oeuf 1 piece, beurre 50 g, sucre-glace 4 cs
+Fais la pâte > fouetter:Fouette / repos:Laisse lever > repos 45 Pâte > Fouette {farine}, {farine-de-sarrasin}, {levure-de-boulanger-seche}, {sucre}, {sel}, {lait} tiède et {oeuf}. Laisse lever.
+Cuis > louche:Dépose / poele:Fais dorer > poele 14 Poffertjes > Graisse une poêle à blinis avec un peu de {beurre}, dépose des petites cuillerées et retourne-les dès qu’elles bullent. Sers avec le reste de beurre et {sucre-glace}.
+@Cannoli siciliens à la ricotta|dessert|8|farine ricotta pistaches|45|3|cannoli siciliani ricotta
+farine 220 g, sucre 20 g, cacao 1 cc, beurre 25 g, marsala 70 ml, oeuf 1 piece, huile-neutre 700 ml, ricotta 500 g, sucre-glace 120 g, pepites-chocolat 60 g, pistaches 40 g
+Fais la pâte > melanger:Pétris / frigo:Au frais > repos 60 Pâte > Pétris {farine}, {sucre}, {cacao}, {beurre} mou, {marsala} et le jaune de {oeuf}. Mets au frais.
+Fais la crème > fouetter:Fouette / frigo:Au frais > melanger > Fouette {ricotta} très bien égouttée et {sucre-glace}, ajoute {pepites-chocolat} et mets au frais.
+Frits les coques > etaler:Étale très fin / cocotte:Fais frire > poele 14 Coques > Étale très fin, coupe des ronds, enroule sur des tubes en métal en collant avec le blanc et frits-les dans {huile-neutre} à 175 °C. Laisse refroidir et retire les tubes.
+Garnis > parsemer:Garnis > melanger > Garnis à la poche au dernier moment, et parsème les bouts de {pistaches} hachées.
+@Vitello tonnato, veau froid sauce au thon|entree|6|roti-de-veau thon-en-boite capres|20|1|vitello tonnato
+roti-de-veau 800 g, carotte 1 piece, oignon 1 piece, laurier 2 piece, vin-blanc 200 ml, thon-en-boite 200 g, anchois 20 g, capres 3 cs, mayonnaise 8 cs, jus-de-citron 2 cs, roquette 50 g
+Poche > mijoter:Laisse frémir > bouillir 55 Veau > Couvre {roti-de-veau} d’eau avec {vin-blanc}, {carotte}, {oignon}, {laurier} et ~. Laisse frémir, puis refroidir dans le bouillon.
+Fais la sauce > ecraser:Mixe > melanger > Mixe {thon-en-boite}, {anchois}, la moitié de {capres}, {mayonnaise}, {jus-de-citron} et un peu de bouillon, jusqu’à une crème lisse.
+Dresse > couper:Tranche très fin / verser:Nappe > repos 30 Frais > Tranche la viande froide très fin, nappe de sauce, puis ajoute le reste de câpres et {roquette}.
+@Caponata sicilienne d’aubergines|entree|6|aubergine tomate olives-vertes|20|1|caponata siciliana eggplant
+aubergine 3 piece, huile-olive 120 ml, oignon 1 piece, celeri 3 piece, tomates-concassees 400 g, olives-vertes 100 g, capres 2 cs, vinaigre-de-vin 4 cs, sucre 2 cs, pignons-de-pin 30 g, basilic 4 cs, pain 6 piece
+Dore les aubergines > couper:En cubes / poele:Fais dorer > poele 16 Aubergines > Dore {aubergine} en cubes dans les deux tiers de {huile-olive}, puis réserve.
+Mijote > couper:En dés / mijoterpoele:Laisse mijoter > poele 20 Base > Fais fondre {oignon} et {celeri} en dés dans le reste d’huile. Ajoute {tomates-concassees}, {olives-vertes}, {capres} et ~.
+Aigre-doux > verser:Verse / refroidir:Laisse refroidir > poele 6 Caponata > Ajoute {vinaigre-de-vin}, {sucre} et les aubergines. Laisse refroidir et sers avec {pignons-de-pin}, {basilic} et {pain}.
+@Fettuccine alla papalina, jambon, petits pois et œuf|plat|4|tagliatelles jambon-cru petits-pois oeuf|10|1|fettuccine alla papalina vatican
+tagliatelles 350 g, beurre 40 g, oignon 1 piece, jambon-cru 5 piece, petits-pois 200 g, oeuf 3 piece, creme 100 ml, parmesan 90 g
+Fais la base > couper:Hache / poele:Fais revenir > poele 10 Jambon > Fais fondre {oignon} haché dans {beurre}, puis ajoute {petits-pois} et {jambon-cru} en lanières.
+Cuis les pâtes > bouillir:Fais cuire > bouillir 9 Pâtes > Cuis {tagliatelles} dans l’eau salée et garde un verre d’eau de cuisson.
+Lie > fouetter:Bats / melanger:Mélange > melanger > Bats {oeuf}, {creme} et {parmesan}. Hors du feu, mélange aux pâtes chaudes avec le jambon et un peu d’eau de cuisson, jusqu’à une sauce crémeuse. Poivre.
+@Panforte, gâteau dense aux fruits secs et au miel|gouter|12|amandes noisettes miel|15|1|panforte italian honey nut cake
+amandes 150 g, noisettes 150 g, figues-sechees 150 g, oranges 1 piece, farine 120 g, cacao 2 cs, cannelle 2 cc, quatre-epices 1 cc, miel 200 g, sucre 150 g, sucre-glace 3 cs
+%FOUR 160
+Grille > enfourner:Enfourne > four 10 Fruits secs @160 > Grille {amandes} et {noisettes}, puis mélange avec {figues-sechees} en dés, le zeste de {oranges}, {farine}, {cacao}, {cannelle} et {quatre-epices}.
+Fais le sirop > fondre:Fais un sirop / melanger:Mélange vite > poele 6 Sirop > Fais bouillir {miel} et {sucre} jusqu’à 115 °C, verse sur les fruits secs et mélange vite.
+Enfourne > etaler:Tasse / enfourner:Enfourne > four 32 Panforte @160 > Tasse dans un moule de 20 cm chemisé et enfourne. Laisse refroidir et couvre de {sucre-glace}.
+@Bustrengo, gâteau de Saint-Marin aux pommes et figues|dessert|10|polenta pomme figues-sechees|20|1|bustrengo san marino cake
+polenta 100 g, farine 180 g, chapelure 80 g, sucre 100 g, miel 120 g, lait 450 ml, oeuf 3 piece, huile-olive 80 ml, pomme 3 piece, figues-sechees 120 g, raisins-secs 100 g, oranges 1 piece, citrons 1 piece
+%FOUR 170
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette {oeuf}, {miel}, {lait} et {huile-olive}. Ajoute {polenta}, {farine}, {chapelure}, {sucre} et le zeste de {oranges} et de {citrons}.
+Ajoute les fruits > couper:En petits dés > melanger > Ajoute {pomme} en petits dés, {figues-sechees} hachées et {raisins-secs}.
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 60 Bustrengo @170 > Verse dans un moule beurré de 26 cm et enfourne jusqu’à ce que ce soit brun et ferme. Laisse refroidir.
+@Tufahije, pommes pochées aux noix de Bosnie|dessert|4|pomme noix creme|15|1|tufahija tufahije bosnian stuffed apples walnuts
+pomme 4 piece, sucre 200 g, citrons 0.5 piece, vanille 1 cc, noix 100 g, cannelle 0.5 cc, creme 150 ml, sucre-glace 1 cs
+Poche > eplucher:Épluche et creuse / pocher:Fais pocher > bouillir 14 Pommes > Épluche {pomme} et retire le cœur. Poche-les dans 800 ml d’eau avec {sucre}, le jus de {citrons} et {vanille}, sans qu’elles s’écrasent. Laisse refroidir et garde le sirop.
+Fais la farce > ecraser:Mixe > melanger > Mixe {noix} avec {cannelle} et un peu de sirop chaud, puis farcis les pommes.
+Sers > fouetter:Monte la crème / verser:Arrose > repos 60 Frais > Arrose du sirop réduit, mets au frais et couvre de {creme} montée avec {sucre-glace}.
+@Trileçe, gâteau aux trois laits et caramel des Balkans|dessert|10|oeuf lait creme|25|1|trilece albanian kosovo three milk cake caramel
+oeuf 5 piece, sucre 320 g, farine 160 g, levure-chimique 1 cc, lait 400 ml, lait-concentre 250 ml, creme 350 ml, beurre 30 g
+%FOUR 175
+Fais le gâteau > fouetter:Fouette longtemps / spatule:Incorpore > melanger > Fouette {oeuf} et 150 g du sucre pendant 8 min, puis incorpore {farine} et {levure-chimique}.
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 28 Gâteau @175 > Verse dans un plat beurré et enfourne. Laisse refroidir et pique partout.
+Imbibe > verser:Verse / frigo:Au frais > repos 240 Frais > Verse {lait}, {lait-concentre} et 200 ml de la crème mélangés avec une cuillère de sucre. Laisse absorber au frais.
+Caramel > fondre:Fais un caramel / etaler:Nappe > poele 8 Caramel > Fais un caramel avec le reste de {sucre}, ajoute {beurre} et le reste de {creme} chaude (attention aux éclaboussures). Laisse tiédir et nappe.
+@Krofne, beignets moelleux de Serbie et du Monténégro|gouter|10|farine oeuf confiture|30|2|krofne balkan jelly doughnuts
+farine 400 g, levure-de-boulanger-seche 8 g, sucre 50 g, sel 1 pincee, lait 210 ml, oeuf 2 piece, beurre 50 g, citrons 0.5 piece, huile-neutre 800 ml, confiture 200 g, sucre-glace 3 cs
+Pétris > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sucre} et {sel}. Ajoute {lait} tiède, {oeuf}, {beurre} mou et le zeste de {citrons}. Pétris et laisse doubler.
+Coupe > etaler:Étale et coupe > repos 30 Krofne > Étale sur 2 cm, coupe des ronds et laisse gonfler.
+Frits > cocotte:Fais frire > poele 15 Krofne > Frits dans {huile-neutre} à 165 °C, à couvert sur la première face, puis retourne. Garnis de {confiture} et poudre de {sucre-glace}.
+@Zagorski štrukli, pâte au fromage gratinée de Croatie|plat|4|farine ricotta creme|40|2|zagorski strukli croatian cheese strudel
+farine 300 g, oeuf 3 piece, huile-neutre 2 cs, vinaigre-blanc 1 cc, ricotta 450 g, creme-fraiche-epaisse 150 g, creme 250 ml, beurre 40 g
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, un des œufs, {huile-neutre}, {vinaigre-blanc}, une pincée de sel et environ 120 ml d’eau. Laisse reposer.
+Farcis > etaler:Étale très fin / boules:Roule > melanger > Mélange {ricotta}, {creme-fraiche-epaisse}, le reste de {oeuf} et ~. Étale la pâte très fin, tartine, roule des deux côtés vers le centre et coupe des coussins avec le bord d’une assiette.
+Poche > bouillir:Fais cuire > bouillir 9 Štrukli > Cuis-les dans l’eau salée frémissante, puis égoutte.
+%FOUR 210
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 22 Gratin @210 > Range dans un plat beurré avec {beurre}, couvre de {creme} et enfourne jusqu’à ce que ce soit doré.
+@Tinginys, gâteau lituanien aux biscuits et au cacao|dessert|8|petits-beurre lait-concentre-sucre|15|1|tinginys lithuanian lazy cake
+petits-beurre 300 g, beurre 120 g, lait-concentre-sucre 250 g, cacao 40 g, noix 50 g
+Fais la crème > fondre:Fais fondre / melanger:Mélange > poele 4 Cacao > Fais fondre {beurre} à feu doux avec {lait-concentre-sucre} et {cacao}, sans faire bouillir, jusqu’à ce que la crème soit lisse.
+Mélange > ecraser:Casse / melanger:Enrobe > melanger > Casse {petits-beurre} en gros morceaux, pas en poudre. Ajoute-les avec {noix} concassées et enrobe bien.
+Laisse prendre > boules:Roule / frigo:Au frais > repos 240 Tinginys > Serre le mélange en boudin dans du film alimentaire et laisse prendre au frais. Coupe en tranches.
