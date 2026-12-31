@@ -1,0 +1,497 @@
+# Plats nationaux des Amériques et des Caraïbes, vérifiés sur internet et TikTok (31 déc. 2026).
+@Tourtière québécoise|plat|6|porc-hache boeuf-hache pate-brisee|20|1|tourtiere quebec meat pie
+porc-hache 400 g, boeuf-hache 300 g, oignon 1 piece, ail 2 piece, pomme-de-terre 250 g, bouillon-de-boeuf 200 ml, quatre-epices 1 cc, cannelle 0.5 cc, thym 0.5 cc, pate-brisee 2 piece, oeuf 1 piece
+Cuis la viande > couper:En petits dés / cocotte:Laisse mijoter > poele 35 Viande > Mets {porc-hache}, {boeuf-hache}, {oignon} et {ail} hachés, {pomme-de-terre} en petits dés, {bouillon-de-boeuf}, {quatre-epices}, {cannelle}, {thym} et ~ dans une cocotte. Cuis jusqu’à ce que le liquide ait disparu et laisse tiédir.
+%FOUR 200
+Enfourne > foncer:Fonce / enfourner:Enfourne > four 38 Tourtière @200 > Fonce un moule de 24 cm avec un disque de {pate-brisee}, garnis, couvre avec l’autre, soude, fais une cheminée et dore avec {oeuf}. Enfourne.
+@Pouding chômeur au sirop d’érable|dessert|8|farine sirop-d-erable creme|10|1|pouding chomeur quebec
+beurre 100 g, sucre 150 g, oeuf 2 piece, farine 220 g, levure-chimique 2 cc, lait 120 ml, sirop-d-erable 300 ml, creme 300 ml
+%FOUR 190
+Fais le sirop > fondre:Fais bouillir > bouillir 3 Sirop > Porte {sirop-d-erable} et {creme} à ébullition.
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette {beurre} mou et {sucre}, ajoute {oeuf}, puis {farine}, {levure-chimique} et {lait}.
+Enfourne > verser:Verse / enfourner:Enfourne > four 35 Pouding @190 > Étale la pâte dans un plat profond, verse le sirop chaud dessus sans mélanger et enfourne. Sers tiède : la sauce est au fond.
+@Barres Nanaimo|gouter|12|chocolat-noir coco-rapee beurre|30|2|nanaimo bars canada
+beurre 230 g, cacao 30 g, sucre 50 g, oeuf 1 piece, petits-beurre 200 g, coco-rapee 90 g, noix 50 g, sucre-glace 250 g, maizena 2 cs, vanille 1 cc, creme 40 ml, chocolat-noir 150 g
+Fais la base > fondre:Fais fondre / ecraser:Tasse > poele 5 Base > Fais fondre 110 g du beurre avec {cacao} et {sucre}. Ajoute {oeuf} battu, remue à feu doux jusqu’à épaississement, puis ajoute {petits-beurre} écrasés, {coco-rapee} et {noix} hachées. Tasse dans un moule carré de 20 cm.
+Fais la crème > fouetter:Fouette / frigo:Au frais > repos 45 Crème > Fouette 90 g du beurre mou avec {sucre-glace}, {maizena}, {vanille} et {creme}. Étale sur la base et mets au frais.
+Glace > micro:Fais fondre / frigo:Au frais > repos 60 Glaçage > Fais fondre {chocolat-noir} avec le reste de {beurre}, étale et laisse prendre avant de couper.
+@Tartelettes au beurre et à l’érable (butter tarts)|gouter|12|pate-brisee sirop-d-erable beurre|20|1|butter tarts canada
+pate-brisee 2 piece, beurre 80 g, vergeoise 120 g, sirop-d-erable 120 ml, oeuf 2 piece, vanille 1 cc, raisins-secs 60 g, sel 1 pincee
+%FOUR 190
+Fonce > foncer:Fonce > melanger > Coupe des ronds dans {pate-brisee} et tapisse des moules à muffins. Répartis {raisins-secs}.
+Fais l’appareil > fondre:Fais fondre / fouetter:Fouette > melanger > Fais fondre {beurre}, puis fouette avec {vergeoise}, {sirop-d-erable}, {oeuf}, {vanille} et {sel}.
+Enfourne > verser:Verse / enfourner:Enfourne > four 20 Tartelettes @190 > Remplis aux deux tiers et enfourne. Le centre doit rester un peu coulant.
+@Tarte au sucre|dessert|8|pate-brisee vergeoise creme|10|1|sugar pie quebec tarte au sucre belge
+pate-brisee 1 piece, vergeoise 250 g, creme 250 ml, oeuf 2 piece, farine 2 cs, beurre 40 g, vanille 1 cc
+%FOUR 180
+Fais l’appareil > fouetter:Fouette > melanger > Fouette {vergeoise} et {farine}, puis {oeuf}, {creme}, {beurre} fondu et {vanille}.
+Enfourne > foncer:Fonce / enfourner:Enfourne > four 38 Tarte @180 > Fonce un moule de 26 cm avec {pate-brisee}, verse et enfourne jusqu’à ce que le centre tremble à peine. Laisse refroidir avant de couper.
+@Gumbo de Louisiane, poulet, saucisse et crevettes|plat|6|hauts-de-cuisse saucisses-de-morteau crevettes gombos|25|2|gumbo louisiana cajun creole
+huile-neutre 80 ml, farine 80 g, oignon 1 piece, poivron-vert 1 piece, celeri 2 piece, ail 4 piece, hauts-de-cuisse 500 g, saucisses-de-morteau 1 piece, gombos 250 g, paprika 2 cc, piment-de-cayenne 0.5 cc, thym 1 cc, laurier 2 piece, bouillon-de-poulet 1300 ml, crevettes 300 g, riz 300 g
+Fais le roux > poele:Remue sans arrêt > poele 20 Roux > Chauffe {huile-neutre} et {farine} à feu moyen en remuant sans arrêt, jusqu’à une couleur chocolat. S’il sent le brûlé, recommence.
+Fais la base > couper:En dés / cocotte:Fais suer > poele 8 Légumes > Ajoute {oignon}, {poivron-vert} et {celeri} en dés, {ail}, {paprika}, {piment-de-cayenne}, {thym} et {laurier}.
+Mijote > couper:En morceaux / mijoter:Laisse mijoter > bouillir 50 Gumbo > Verse {bouillon-de-poulet} petit à petit, ajoute {hauts-de-cuisse} en morceaux, {saucisses-de-morteau} en rondelles, {gombos} et ~.
+Termine > bouillir:Cuis le riz / mijoter:Ajoute les crevettes > bouillir 12 Riz > Cuis {riz} à part. Ajoute {crevettes} dans le gumbo pour les 5 dernières minutes, puis sers.
+@Clam chowder, soupe crémeuse aux palourdes|plat|4|palourdes pomme-de-terre lardons|20|1|new england clam chowder
+palourdes 1200 g, lardons 120 g, oignon 1 piece, celeri 2 piece, pomme-de-terre 500 g, beurre 30 g, farine 3 cs, lait 400 ml, creme 200 ml, laurier 1 piece, croutons 40 g, persil 2 cs
+Ouvre les palourdes > cocotte:Fais ouvrir > bouillir 6 Palourdes > Mets {palourdes} bien rincées avec 400 ml d’eau, couvre, garde le jus filtré et jette celles qui restent fermées. Décortique.
+Fais la base > couper:En dés / cocotte:Fais fondre > poele 10 Base > Dore {lardons}, ajoute {beurre}, {oignon} et {celeri} en dés, puis {farine}.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 18 Soupe > Verse le jus et {lait} en remuant, ajoute {pomme-de-terre} en petits dés et {laurier}, et cuis-les.
+Termine > verser:Ajoute / servir:Sers > bouillir 3 Chowder > Ajoute {creme} et les palourdes, chauffe sans bouillir, poivre et sers avec {croutons} et {persil}.
+@Pumpkin pie, tarte américaine au potiron|dessert|8|potiron pate-brisee oeuf|20|1|pumpkin pie thanksgiving
+potiron 600 g, pate-brisee 1 piece, oeuf 3 piece, sucre-roux 140 g, creme 200 ml, cannelle 1.5 cc, gingembre-en-poudre 0.5 cc, muscade 1 pincee, sel 1 pincee, creme-chantilly 150 g
+Cuis le potiron > bain:Cuis à la vapeur / ecraser:Mixe > bouillir 20 Potiron > Cuis {potiron} en cubes à la vapeur, égoutte très bien et mixe.
+%FOUR 180
+Enfourne > fouetter:Fouette / foncer:Verse / enfourner:Enfourne > four 48 Tarte @180 > Fouette la purée avec {oeuf}, {sucre-roux}, {creme}, {cannelle}, {gingembre-en-poudre}, {muscade} et {sel}. Verse sur {pate-brisee} dans un moule de 24 cm et enfourne. Sers froid avec {creme-chantilly}.
+@Pozole rouge, soupe mexicaine au porc et au maïs|plat|4|echine-de-porc mais-en-boite|20|1|pozole rojo mexican soup
+echine-de-porc 700 g, oignon 1 piece, ail 5 piece, laurier 2 piece, concentre-tomate 2 cs, paprika-fume 1 cs, piment 1 cc, cumin 1 cc, origan 1 cc, mais-en-boite 570 g, chou-blanc 150 g, radis 8 piece, avocats 1 piece, citrons-verts 2 piece, tortillas-de-mais 4 piece
+Cuis le porc > couper:En gros morceaux / mijoter:Laisse mijoter > bouillir 90 Porc > Couvre {echine-de-porc} en morceaux de 1,8 litre d’eau avec la moitié de {oignon}, {ail}, {laurier} et ~. Mijote puis effiloche.
+Parfume > poele:Fais revenir / verser:Verse > poele 4 Sauce > Fais revenir {concentre-tomate}, {paprika-fume}, {piment}, {cumin} et {origan} dans un peu de gras du bouillon, puis verse le tout dans la soupe.
+Termine > mijoter:Laisse mijoter / servir:Garnis > bouillir 20 Pozole > Ajoute {mais-en-boite} rincé et le porc. Sers avec {chou-blanc} et {radis} émincés, {avocats}, le reste d’oignon, {citrons-verts} et {tortillas-de-mais} grillées.
+@Poulet au mole poblano, sauce cacao et piment|plat|4|cuisse-poulet chocolat-noir|25|2|mole poblano chicken mexico
+cuisse-poulet 4 piece, oignon 1 piece, ail 3 piece, tomate 3 piece, huile-neutre 3 cs, amandes 40 g, graines-de-sesame 3 cs, raisins-secs 30 g, tortillas-de-mais 1 piece, paprika-fume 1 cs, piment 1 cc, cannelle 0.5 cc, cumin 0.5 cc, clous-de-girofle 1 piece, bouillon-de-poulet 600 ml, chocolat-noir 40 g
+%RIZ riz
+Dore > cocotte:Fais dorer > poele 12 Poulet > Dore {cuisse-poulet} dans {huile-neutre}, puis réserve.
+Fais la sauce > poele:Fais griller / ecraser:Mixe > poele 10 Mole > Dans le gras, fais griller {oignon}, {ail}, {amandes}, {raisins-secs}, {tortillas-de-mais} en morceaux et les deux tiers de {graines-de-sesame}. Ajoute {tomate}, {paprika-fume}, {piment}, {cannelle}, {cumin} et {clous-de-girofle}, puis mixe avec {bouillon-de-poulet}.
+Mijote > mijoter:Laisse mijoter > bouillir 45 Mole > Remets le poulet dans la sauce, sale avec ~ et mijote. Ajoute {chocolat-noir} à la fin et le reste de sésame.
+@Chilaquiles rouges aux œufs|plat|4|tortillas-de-mais oeuf tomate|15|1|chilaquiles rojos mexican breakfast
+tortillas-de-mais 10 piece, huile-neutre 150 ml, tomate 5 piece, oignon 1 piece, ail 2 piece, piment-frais 1 piece, bouillon-de-poulet 150 ml, oeuf 4 piece, feta 80 g, creme-fraiche-epaisse 80 g, avocats 1 piece, coriandre-fraiche 3 cs
+Frits les tortillas > couper:En triangles / poele:Fais frire > poele 8 Tortillas > Coupe {tortillas-de-mais} en triangles et frits-les dans {huile-neutre} jusqu’à ce qu’ils soient croustillants. Égoutte.
+Fais la salsa > ecraser:Mixe / poele:Laisse réduire > poele 12 Salsa > Mixe {tomate}, les trois quarts de {oignon}, {ail}, {piment-frais} et {bouillon-de-poulet}. Fais réduire avec ~.
+Assemble > casser:Cuis les œufs / melanger:Enrobe > poele 4 Œufs > Cuis {oeuf} au plat. Enrobe vite les tortillas de salsa, puis ajoute les œufs, {feta}, {creme-fraiche-epaisse}, {avocats}, le reste d’oignon et {coriandre-fraiche}.
+@Cochinita pibil, porc effiloché à l’orange|plat|4|echine-de-porc jus-d-orange|15|1|cochinita pibil yucatan pulled pork tacos
+echine-de-porc 800 g, jus-d-orange 150 ml, citrons-verts 2 piece, vinaigre-de-cidre 2 cs, paprika 2 cs, concentre-tomate 1 cs, cumin 1 cc, origan 1 cc, ail 4 piece, oignons-rouges 1 piece, tortillas-de-mais 12 piece, coriandre-fraiche 4 cs
+Marine > ecraser:Mixe / frigo:Au frais > repos 240 Marinade > Mixe {jus-d-orange}, la moitié du jus de {citrons-verts}, {vinaigre-de-cidre}, {paprika}, {concentre-tomate}, {cumin}, {origan}, {ail} et ~. Enrobe {echine-de-porc} en gros morceaux.
+%FOUR 160
+Enfourne > enfourner:Couvre et enfourne > four 180 Porc @160 > Cuis dans une cocotte bien fermée jusqu’à ce que la viande s’effiloche.
+Sers > couper:Émince / servir:Garnis > repos 20 Oignons > Fais mariner {oignons-rouges} émincés dans le reste de citron. Effiloche le porc dans sa sauce et sers dans {tortillas-de-mais} chaudes avec {coriandre-fraiche}.
+@Tamales au poulet et à la sauce rouge|plat|4|farine-de-mais blanc-poulet|45|3|tamales mexican guatemala corn
+farine-de-mais 300 g, beurre 100 g, levure-chimique 1 cc, bouillon-de-poulet 400 ml, blanc-poulet 400 g, tomate 3 piece, oignon 1 piece, ail 2 piece, piment 1 cc, cumin 1 cc, huile-neutre 1 cs
+Fais la garniture > bouillir:Fais pocher / ecraser:Effiloche > bouillir 16 Poulet > Poche {blanc-poulet} dans l’eau salée jusqu’à cuisson à cœur, puis effiloche.
+Fais la sauce > ecraser:Mixe / poele:Laisse réduire > poele 12 Sauce > Mixe {tomate}, {oignon}, {ail}, {piment} et {cumin}. Fais réduire dans {huile-neutre}, puis mélange avec le poulet et ~.
+Fais la pâte > fouetter:Fouette > melanger > Fouette {beurre} mou, ajoute {farine-de-mais} (masa harina), {levure-chimique} et {bouillon-de-poulet} tiède jusqu’à une pâte légère.
+Vapeur > etaler:Tartine et ferme / bain:Cuis à la vapeur > bouillir 60 Tamales > Étale la pâte sur des feuilles de maïs mouillées ou du papier cuisson, garnis, roule et plie. Cuis à la vapeur, debout, jusqu’à ce que la pâte se décolle du papier.
+@Pepián, poulet en sauce aux graines du Guatemala|plat|4|cuisse-poulet graines-de-courge|25|2|pepian de pollo guatemala
+cuisse-poulet 4 piece, graines-de-courge 40 g, graines-de-sesame 30 g, tomate 4 piece, oignon 1 piece, ail 3 piece, poivron-rouge 1 piece, paprika-fume 1 cs, piment 0.5 cc, cannelle 0.5 cc, bouillon-de-poulet 700 ml, pomme-de-terre 300 g, carotte 2 piece, haricots-verts 150 g, coriandre-fraiche 3 cs
+%RIZ riz
+Cuis le poulet > mijoter:Laisse mijoter > bouillir 25 Poulet > Mijote {cuisse-poulet} dans {bouillon-de-poulet} avec ~.
+Fais la sauce > poele:Fais griller / ecraser:Mixe > poele 12 Sauce > Grille à sec {graines-de-courge} et {graines-de-sesame}, puis {tomate}, {oignon}, {ail} et {poivron-rouge} jusqu’à ce qu’ils noircissent un peu. Mixe avec {paprika-fume}, {piment}, {cannelle} et une louche de bouillon.
+Mijote > couper:En morceaux / mijoter:Laisse mijoter > bouillir 28 Pepián > Verse la sauce sur le poulet, ajoute {pomme-de-terre}, {carotte} et {haricots-verts} en morceaux, et mijote. Parsème de {coriandre-fraiche}.
+@Pupusas au fromage et aux haricots, chou mariné|plat|4|farine-de-mais mozzarella-rapee haricots-rouges|35|2|pupusas el salvador curtido
+farine-de-mais 360 g, mozzarella-rapee 200 g, haricots-rouges 250 g, huile-neutre 3 cs, chou-blanc 300 g, carotte 1 piece, vinaigre-de-cidre 6 cs, origan 1 cc, tomate 3 piece, oignon 0.5 piece, ail 1 piece, sucre 1 cc
+Fais le curtido > couper:Émince / frigo:Au frais > repos 60 Curtido > Émince {chou-blanc}, râpe {carotte} et arrose de {vinaigre-de-cidre}, {origan}, {sucre} et ~.
+Fais la salsa > ecraser:Mixe / poele:Laisse réduire > poele 10 Salsa > Mixe {tomate}, {oignon} et {ail}, puis laisse réduire.
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 10 Pâte > Pétris {farine-de-mais} (masa harina) avec une pincée de sel et 460 ml d’eau tiède jusqu’à une pâte souple.
+Farcis et dore > boules:Farcis des boules / poele:Fais dorer > poele 20 Pupusas > Écrase {haricots-rouges} rincés et mélange avec {mozzarella-rapee}. Farcis des boules de pâte, aplatis-les et dore-les dans {huile-neutre}, 4 min par face. Sers avec le chou et la salsa.
+@Baleadas, tortillas aux haricots, œufs et avocat|plat|4|tortillas-de-ble haricots-rouges oeuf|10|1|baleadas honduras
+tortillas-de-ble 4 piece, haricots-rouges 400 g, oignon 0.5 piece, ail 1 piece, cumin 0.5 cc, huile-neutre 2 cs, oeuf 6 piece, beurre 15 g, feta 80 g, creme-fraiche-epaisse 100 g, avocats 1 piece
+Fais la purée > ecraser:Mixe / poele:Fais revenir > poele 10 Haricots > Mixe {haricots-rouges} rincés avec {oignon}, {ail}, {cumin} et un peu d’eau, puis fais épaissir dans {huile-neutre} avec ~.
+Cuis les œufs > fouetter:Bats / poele:Fais brouiller > poele 5 Œufs > Brouille {oeuf} dans {beurre}.
+Garnis > poele:Réchauffe / etaler:Garnis et plie > poele 4 Tortillas > Réchauffe {tortillas-de-ble}, tartine de haricots, ajoute les œufs, {feta}, {creme-fraiche-epaisse} et {avocats}, et plie.
+@Gallo pinto, riz sauté aux haricots et œuf|plat|4|riz haricots-noirs oeuf|10|1|gallo pinto costa rica nicaragua
+riz 280 g, haricots-noirs 400 g, oignon 1 piece, poivron-rouge 1 piece, ail 2 piece, huile-neutre 3 cs, sauce-worcestershire 3 cs, cumin 0.5 cc, coriandre-fraiche 5 cs, oeuf 4 piece, banane-plantain 1 piece
+Cuis le riz > mijoter:Couvre / refroidir:Laisse refroidir > bouillir 12 Riz > Cuis {riz}, puis laisse-le refroidir. Du riz de la veille est encore mieux.
+Saute > couper:En petits dés / poele:Fais sauter > poele 12 Gallo pinto > Fais revenir {oignon}, {poivron-rouge} et {ail} hachés dans la moitié de {huile-neutre}. Ajoute {haricots-noirs} avec un peu de leur jus, le riz, {sauce-worcestershire}, {cumin} et ~. Termine avec {coriandre-fraiche}.
+Sers > poele:Fais dorer / casser:Cuis les œufs > poele 8 Plantain > Dore {banane-plantain} en rondelles dans le reste d’huile, puis cuis {oeuf} au plat. Sers ensemble.
+@Sancocho, grand pot de poulet, maïs et racines|plat|6|cuisse-poulet manioc banane-plantain mais|25|1|sancocho panama dominican colombian stew
+cuisse-poulet 6 piece, oignon 1 piece, ail 5 piece, poivron-vert 1 piece, origan 1 cs, coriandre-fraiche 8 cs, huile-neutre 2 cs, manioc 500 g, igname 400 g, banane-plantain 2 piece, mais 2 piece, citrons-verts 2 piece, avocats 1 piece, riz 300 g
+Dore > cocotte:Fais dorer > poele 14 Poulet > Dore {cuisse-poulet} dans {huile-neutre} avec {oignon}, {ail} et {poivron-vert} hachés, {origan} et ~.
+Mijote > couper:En gros morceaux / mijoter:Laisse mijoter > bouillir 50 Sancocho > Verse 2,2 litres d’eau. Ajoute {manioc}, {igname} et {banane-plantain} en gros morceaux, {mais} en tronçons et la moitié de {coriandre-fraiche}. Cuis jusqu’à ce que tout soit bien tendre.
+Sers > bouillir:Cuis le riz / servir:Sers > bouillir 12 Riz > Cuis {riz} à part. Sers avec {avocats}, le reste de coriandre et {citrons-verts}.
+@Rice and beans du Belize au poulet|plat|4|riz haricots-rouges lait-coco cuisse-poulet|15|1|rice and beans belize stew chicken
+cuisse-poulet 4 piece, paprika 1 cs, cumin 1 cc, thym 1 cc, sauce-worcestershire 2 cs, sucre-roux 1 cs, huile-neutre 3 cs, oignon 1 piece, ail 3 piece, poivron-vert 1 piece, riz 280 g, haricots-rouges 250 g, lait-coco 200 ml
+Dore > melanger:Enrobe / cocotte:Fais dorer > poele 14 Poulet > Enrobe {cuisse-poulet} de {paprika}, {cumin}, la moitié de {thym}, {sauce-worcestershire} et ~. Caramélise {sucre-roux} dans {huile-neutre}, puis dore le poulet.
+Mijote > couper:Émince / mijoter:Laisse mijoter > bouillir 35 Poulet > Ajoute {oignon}, {poivron-vert} et la moitié de {ail} émincés et 300 ml d’eau. Couvre et cuis à cœur.
+Cuis le riz > mijoter:Couvre > bouillir 18 Riz > Cuis {riz} avec {haricots-rouges} rincés, {lait-coco}, le reste d’ail et de thym, une pincée de sel et 370 ml d’eau, à couvert.
+@Ropa vieja, bœuf effiloché à la cubaine|plat|4|boeuf-a-braiser poivron-rouge|20|1|ropa vieja cuban shredded beef
+boeuf-a-braiser 700 g, huile-olive 2 cs, oignon 2 piece, poivron-rouge 1 piece, poivron-vert 1 piece, ail 4 piece, cumin 2 cc, origan 1 cc, concentre-tomate 2 cs, tomates-concassees 400 g, vin-blanc 100 ml, laurier 2 piece, olives-vertes 80 g, capres 1 cs
+%RIZ riz
+Dore > cocotte:Fais dorer > poele 10 Bœuf > Dore {boeuf-a-braiser} dans {huile-olive}, puis réserve.
+Mijote > couper:En lanières / mijoter:Laisse mijoter > bouillir 170 Bœuf > Fais revenir {oignon}, {poivron-rouge}, {poivron-vert} et {ail} en lanières avec {cumin} et {origan}. Ajoute {concentre-tomate}, {vin-blanc}, {tomates-concassees}, {laurier}, ~, la viande et 250 ml d’eau. Couvre.
+Effiloche > ecraser:Effiloche / mijoter:Laisse réduire > bouillir 12 Sauce > Effiloche la viande, remets-la dans la sauce avec {olives-vertes} et {capres}, et laisse réduire.
+@Moros y cristianos, riz noir aux haricots de Cuba|plat|4|riz haricots-noirs lardons|15|1|moros y cristianos cuban black beans rice
+lardons 200 g, oignon 1 piece, poivron-vert 1 piece, ail 4 piece, huile-olive 2 cs, cumin 2 cc, origan 1 cc, laurier 2 piece, riz 300 g, haricots-noirs 400 g, vinaigre-de-vin 1 cs
+Fais la base > couper:En petits dés / cocotte:Fais revenir > poele 12 Base > Dore {lardons} dans {huile-olive}, puis {oignon}, {poivron-vert} et {ail} hachés, {cumin}, {origan} et {laurier}.
+Cuis le riz > verser:Verse / mijoter:Couvre > bouillir 20 Riz > Ajoute {riz} rincé, {haricots-noirs} avec leur jus, {vinaigre-de-vin}, ~ et 380 ml d’eau. Couvre à feu très doux.
+Laisse reposer > repos:Laisse reposer > repos 8 Riz > Laisse gonfler hors du feu, puis égrène.
+@Mangú, purée de plantain, œufs et fromage grillé|plat|4|banane-plantain oeuf halloumi|15|1|mangu tres golpes dominican breakfast
+banane-plantain 5 piece, beurre 50 g, oignons-rouges 2 piece, vinaigre-de-cidre 3 cs, huile-olive 3 cs, halloumi 200 g, salami 120 g, oeuf 4 piece
+Cuis les plantains > eplucher:Épluche / bouillir:Fais cuire > bouillir 22 Plantains > Cuis {banane-plantain} vertes en morceaux dans l’eau salée, puis écrase avec {beurre} et un verre d’eau de cuisson.
+Fais les oignons > couper:Émince / poele:Fais fondre > poele 8 Oignons > Fais fondre {oignons-rouges} émincés dans la moitié de {huile-olive}, puis ajoute {vinaigre-de-cidre}.
+Dore > poele:Fais dorer > poele 10 Garniture > Dore {halloumi} et {salami} en tranches dans le reste d’huile, puis cuis {oeuf} au plat. Sers sur la purée avec les oignons.
+@Mofongo, purée de plantain frit et crevettes à l’ail|plat|4|banane-plantain crevettes|20|2|mofongo puerto rico shrimp
+banane-plantain 4 piece, huile-neutre 500 ml, ail 7 piece, huile-olive 5 cs, lardons 150 g, crevettes 500 g, tomate 2 piece, oignon 1 piece, bouillon-de-poulet 150 ml, coriandre-fraiche 3 cs, citrons-verts 1 piece
+Frits les plantains > couper:En tronçons / cocotte:Fais frire > poele 14 Plantains > Frits {banane-plantain} vertes en tronçons dans {huile-neutre} à 170 °C, en plusieurs fois, jusqu’à ce qu’elles soient tendres.
+Écrase > ecraser:Pile > poele 7 Lardons > Dore {lardons}. Pile les plantains avec la moitié de {ail}, la moitié de {huile-olive}, les lardons et un peu de bouillon chaud. Moule en dômes.
+Cuis les crevettes > couper:En dés / poele:Fais sauter > poele 9 Crevettes > Fais revenir {oignon} et le reste d’ail dans le reste d’huile. Ajoute {tomate} en dés, {bouillon-de-poulet}, puis {crevettes} jusqu’à ce qu’elles soient opaques. Verse sur les dômes avec {coriandre-fraiche} et {citrons-verts}.
+@Tembleque, flan coco à la cannelle de Porto Rico|dessert|6|lait-coco maizena|5|1|tembleque puerto rican coconut pudding
+lait-coco 800 ml, maizena 65 g, sucre 120 g, sel 1 pincee, vanille 1 cc, cannelle 1 cc
+Épaissis > fouetter:Délaie / melanger:Remue > poele 10 Crème > Délaie {maizena} dans un verre de {lait-coco}. Chauffe le reste avec {sucre}, {sel} et {vanille}, verse la maïzena et fouette jusqu’à ce que ce soit très épais.
+Au frais > ramequins:Verse / frigo:Au frais > repos 240 Frais > Verse dans des moules mouillés, laisse prendre, démoule et poudre de {cannelle}.
+@Griot, porc mariné frit, et chou pimenté (pikliz)|plat|4|echine-de-porc banane-plantain|25|2|griot haitian fried pork pikliz
+echine-de-porc 800 g, oranges 1 piece, citrons-verts 2 piece, oignon 1 piece, ail 5 piece, thym 1 cc, persil 4 cs, clous-de-girofle 2 piece, piment-frais 2 piece, chou-blanc 250 g, carotte 1 piece, vinaigre-blanc 150 ml, banane-plantain 2 piece, huile-neutre 400 ml
+Fais le pikliz > couper:Émince très fin / frigo:Au frais > repos 120 Pikliz > Mélange {chou-blanc} et {carotte} émincés très fin, la moitié de {piment-frais}, {vinaigre-blanc} et ~.
+Marine > couper:En gros cubes / frigo:Au frais > repos 180 Marinade > Mixe {oignon}, {ail}, {thym}, {persil}, {clous-de-girofle}, le reste de piment, le jus de {oranges} et de {citrons-verts}. Enrobe {echine-de-porc} en gros cubes.
+Cuis > cocotte:Couvre > bouillir 60 Porc > Mets la viande et sa marinade dans une cocotte avec 200 ml d’eau, couvre et cuis jusqu’à ce qu’elle soit tendre. Égoutte bien.
+Frits > cocotte:Fais frire > poele 14 Griot > Frits la viande, puis {banane-plantain} en rondelles écrasées, dans {huile-neutre} à 175 °C. Sers avec le pikliz.
+@Soup joumou, soupe haïtienne de potiron au bœuf|plat|6|potiron boeuf-a-braiser|30|1|soup joumou haiti independence squash soup
+boeuf-a-braiser 700 g, citrons-verts 1 piece, ail 4 piece, thym 1 cc, persil 4 cs, huile-neutre 2 cs, potiron 900 g, oignon 1 piece, carotte 3 piece, pomme-de-terre 400 g, celeri 2 piece, navets 200 g, chou-blanc 250 g, penne 150 g, clous-de-girofle 2 piece, piment-frais 1 piece
+Dore > couper:En cubes / cocotte:Fais dorer > poele 12 Bœuf > Frotte {boeuf-a-braiser} en cubes avec {citrons-verts}, {ail}, {thym}, {persil} et ~. Dore dans {huile-neutre}.
+Mijote > mijoter:Laisse mijoter > bouillir 90 Bœuf > Ajoute 2,2 litres d’eau, {clous-de-girofle} et {piment-frais} entier, et couvre.
+Ajoute le potiron > ecraser:Mixe > bouillir 20 Potiron > Ajoute {potiron} en cubes, cuis-le, puis sors-le, mixe-le et remets-le dans la soupe.
+Termine > couper:En morceaux / mijoter:Laisse mijoter > bouillir 28 Soupe > Ajoute {oignon}, {carotte}, {pomme-de-terre}, {celeri}, {navets} et {chou-blanc} en morceaux, puis {penne} pour les 12 dernières minutes. Retire le piment.
+@Pain patate, gâteau haïtien à la patate douce|dessert|10|patates-douces lait-coco bananes|20|1|pain patate haitian sweet potato pudding
+patates-douces 900 g, bananes 2 piece, lait-coco 300 ml, lait-concentre 200 ml, sucre-roux 150 g, beurre 60 g, raisins-secs 60 g, cannelle 1 cc, muscade 1 pincee, gingembre 10 g, vanille 1 cc
+%FOUR 180
+Râpe > ecraser:Râpe / melanger:Mélange > melanger > Épluche et râpe finement {patates-douces}. Mélange avec {bananes} écrasées, {lait-coco}, {lait-concentre}, {sucre-roux}, {beurre} fondu, {cannelle}, {muscade}, {gingembre} râpé et {vanille}.
+Épaissis > cocotte:Remue > poele 12 Pâte > Chauffe en remuant jusqu’à ce que ça épaississe, puis ajoute {raisins-secs}.
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 65 Pain patate @180 > Verse dans un moule beurré et enfourne jusqu’à ce que ce soit bien brun. Laisse refroidir pour couper.
+@Jerk chicken, poulet jamaïcain épicé|plat|4|cuisse-poulet|15|1|jamaican jerk chicken
+cuisse-poulet 4 piece, oignons-nouveaux 5 piece, ail 4 piece, gingembre 15 g, piment-frais 2 piece, thym 1 cs, quatre-epices 1 cs, cannelle 0.5 cc, muscade 1 pincee, sauce-soja 4 cs, citrons-verts 2 piece, sucre-roux 2 cs, huile-neutre 3 cs
+%RIZ riz
+Marine > ecraser:Mixe / frigo:Au frais > repos 240 Marinade > Mixe {oignons-nouveaux}, {ail}, {gingembre}, {piment-frais}, {thym}, {quatre-epices}, {cannelle}, {muscade}, {sauce-soja}, le jus de {citrons-verts}, {sucre-roux} et {huile-neutre}. Frotte {cuisse-poulet} entaillées.
+%FOUR 210
+Enfourne > enfourner:Enfourne > four 45 Poulet @210 > Enfourne sur une grille, peau dessus, en badigeonnant à mi-cuisson, jusqu’à ce que la peau soit presque noire par endroits et la chair cuite à cœur.
+@Riz aux haricots et à la coco de la Jamaïque (rice and peas)|entree|4|riz haricots-rouges lait-coco|10|1|jamaican rice and peas
+riz 300 g, haricots-rouges 400 g, lait-coco 300 ml, oignons-nouveaux 3 piece, ail 2 piece, thym 1 cc, quatre-epices 0.5 cc, piment-frais 1 piece
+Infuse > mijoter:Laisse frémir > bouillir 8 Coco > Fais frémir {lait-coco}, {haricots-rouges} avec leur jus, {oignons-nouveaux} écrasés, {ail}, {thym}, {quatre-epices}, {piment-frais} entier, ~ et 250 ml d’eau.
+Cuis le riz > verser:Ajoute / mijoter:Couvre > bouillir 20 Riz > Ajoute {riz} rincé, couvre à feu très doux, laisse reposer 5 min, puis retire le piment et égrène.
+@Beef patties, chaussons jamaïcains au bœuf|plat|4|boeuf-hache farine|35|2|jamaican beef patty
+farine 350 g, curcuma 2 cc, beurre 170 g, boeuf-hache 450 g, oignon 1 piece, ail 2 piece, oignons-nouveaux 2 piece, piment-frais 1 piece, curry 1 cc, thym 1 cc, quatre-epices 0.5 cc, chapelure 40 g, oeuf 1 piece
+Fais la pâte > melanger:Sable / frigo:Au frais > repos 45 Pâte > Sable {farine}, {curcuma} et une pincée de sel avec {beurre} froid. Ajoute environ 110 ml d’eau glacée, forme une boule et mets au frais.
+Fais la farce > couper:Hache / poele:Fais mijoter > poele 14 Farce > Cuis {boeuf-hache} avec {oignon}, {ail}, {oignons-nouveaux} et {piment-frais} hachés, {curry}, {thym}, {quatre-epices} et ~. Ajoute 150 ml d’eau et {chapelure}. Laisse refroidir.
+%FOUR 200
+Enfourne > etaler:Farcis / enfourner:Enfourne > four 25 Patties @200 > Coupe des ronds, garnis, plie, soude à la fourchette, dore avec {oeuf} et enfourne.
+@Doubles, petits pains frits aux pois chiches de Trinidad|plat|4|farine pois-chiches|25|2|trinidad doubles bara channa
+farine 320 g, levure-de-boulanger-seche 4 g, sucre 1 cc, curcuma 1 cc, cumin 2 cc, huile-neutre 500 ml, oignon 1 piece, ail 3 piece, curry 1 cs, pois-chiches 500 g, piment-frais 1 piece, concombre 0.5 piece, citrons-verts 1 piece, coriandre-fraiche 4 cs
+Fais la pâte > melanger:Mélange / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sucre}, {curcuma}, la moitié de {cumin}, une pincée de sel et 230 ml d’eau tiède. La pâte est très collante. Laisse lever.
+Fais les pois chiches > couper:Hache / mijoter:Laisse mijoter > bouillir 20 Pois chiches > Fais revenir {oignon} et {ail} hachés dans une cuillère d’huile avec {curry} et le reste de cumin. Ajoute {pois-chiches} rincés, {piment-frais}, ~ et 350 ml d’eau, et écrases-en une partie.
+Frits > etaler:Aplatis / cocotte:Fais frire > poele 10 Bara > Avec les mains huilées, aplatis de petits disques et frits-les 30 s par face dans {huile-neutre} à 180 °C.
+Sers > parsemer:Garnis > melanger > Pose des pois chiches entre deux pains avec {concombre} râpé au jus de {citrons-verts} et {coriandre-fraiche}.
+@Pelau, riz au poulet caramélisé de Trinidad|plat|4|cuisse-poulet riz haricots-cornilles|15|1|trinidad pelau chicken rice
+cuisse-poulet 4 piece, sucre-roux 3 cs, huile-neutre 2 cs, oignon 1 piece, ail 3 piece, oignons-nouveaux 3 piece, thym 1 cc, carotte 2 piece, potiron 200 g, piment-frais 1 piece, riz 300 g, haricots-cornilles 250 g, lait-coco 250 ml, ketchup 2 cs
+Caramélise > fondre:Fais un caramel / cocotte:Fais dorer > poele 14 Poulet > Fais brunir {sucre-roux} dans {huile-neutre} jusqu’à ce qu’il mousse, puis enrobes-en {cuisse-poulet} assaisonnées avec ~.
+Mijote > couper:En dés / mijoter:Couvre > bouillir 20 Poulet > Ajoute {oignon}, {ail} et {oignons-nouveaux} hachés, {thym}, {carotte} et {potiron} en dés, {piment-frais} entier et 450 ml d’eau.
+Cuis le riz > verser:Ajoute / mijoter:Couvre > bouillir 22 Pelau > Ajoute {riz} rincé, {haricots-cornilles} cuits et rincés, {lait-coco} et {ketchup}. Couvre à feu très doux, puis retire le piment.
+@Callaloo, soupe verte coco et crabe|plat|4|epinards gombos lait-coco crabe|15|1|callaloo trinidad caribbean
+epinards 600 g, gombos 200 g, potiron 300 g, oignon 1 piece, ail 4 piece, oignons-nouveaux 3 piece, thym 1 cc, beurre 30 g, lait-coco 400 ml, piment-frais 1 piece, crabe 400 g
+%RIZ riz
+Fais la base > couper:Hache / cocotte:Fais suer > poele 6 Base > Fais revenir {oignon}, {ail} et {oignons-nouveaux} hachés et {thym} dans {beurre}.
+Mijote > couper:En morceaux / mijoter:Laisse mijoter > bouillir 28 Callaloo > Ajoute {epinards}, {gombos} et {potiron} en morceaux, {lait-coco}, {piment-frais} entier, ~ et 400 ml d’eau. Couvre.
+Termine > ecraser:Mixe / mijoter:Ajoute le crabe > bouillir 8 Crabe > Retire le piment, mixe grossièrement, puis ajoute {crabe} et cuis-le bien.
+@Macaroni pie de la Barbade|plat|6|macaronis cheddar|10|1|macaroni pie bajan trinidad
+macaronis 400 g, cheddar 300 g, oeuf 2 piece, lait-concentre 350 ml, oignon 1 piece, moutarde 1 cs, ketchup 2 cs, paprika 1 cc, chapelure 30 g, beurre 20 g
+Cuis les pâtes > bouillir:Fais cuire > bouillir 8 Pâtes > Cuis {macaronis} un peu fermes dans l’eau salée et égoutte.
+%FOUR 180
+Mélange > fouetter:Fouette / melanger:Mélange > melanger > Fouette {oeuf}, {lait-concentre}, {moutarde}, {ketchup}, {paprika} et ~. Ajoute les pâtes, {oignon} râpé et les trois quarts de {cheddar} râpé.
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 35 Macaroni pie @180 > Verse dans un plat graissé avec {beurre}, couvre du reste de cheddar et de {chapelure}, et enfourne. Laisse reposer 10 min pour couper des parts nettes.
+@Cou-cou et poisson en sauce de la Barbade|plat|4|polenta gombos cabillaud|15|1|cou cou and flying fish barbados
+gombos 200 g, polenta 240 g, beurre 40 g, cabillaud 600 g, citrons-verts 1 piece, oignon 1 piece, ail 2 piece, poivron-vert 1 piece, tomate 4 piece, thym 1 cc, curry 1 cc, huile-neutre 2 cs
+Fais la sauce > couper:Émince / mijoterpoele:Laisse mijoter > poele 14 Sauce > Fais revenir {oignon}, {ail} et {poivron-vert} émincés dans {huile-neutre}. Ajoute {tomate} en dés, {thym}, {curry}, ~ et un verre d’eau.
+Cuis le poisson > mijoterpoele:Couvre > poele 9 Poisson > Arrose {cabillaud} du jus de {citrons-verts}, pose-le dans la sauce et couvre jusqu’à ce que la chair soit opaque.
+Fais le cou-cou > bouillir:Cuis les gombos / melanger:Remue > bouillir 14 Cou-cou > Cuis {gombos} en rondelles 6 min dans 1 litre d’eau salée. Verse {polenta} en pluie, remue jusqu’à ce que ce soit lisse et ajoute {beurre}.
+@Riz aux pois des Bahamas au bacon|plat|4|riz haricots-cornilles bacon|10|1|bahamian peas and rice
+bacon 180 g, oignon 1 piece, poivron-vert 1 piece, celeri 1 piece, concentre-tomate 2 cs, thym 1 cc, piment-frais 1 piece, haricots-cornilles 400 g, riz 300 g, lait-coco 200 ml, huile-neutre 1 cs, citrons-verts 1 piece
+Fais la base > couper:En dés / cocotte:Fais dorer > poele 12 Base > Dore {bacon} en morceaux dans {huile-neutre}, puis {oignon}, {poivron-vert} et {celeri} en dés. Ajoute {concentre-tomate}, {thym} et {piment-frais} entier, et laisse brunir.
+Cuis le riz > verser:Ajoute / mijoter:Couvre > bouillir 20 Riz > Ajoute {haricots-cornilles} cuits et rincés, {riz} rincé, {lait-coco}, ~ et 400 ml d’eau. Couvre à feu doux, retire le piment et sers avec {citrons-verts}.
+@Guava duff, roulé à la goyave des Bahamas|dessert|8|farine goyave|30|2|guava duff bahamas
+farine 280 g, levure-chimique 1 cs, sucre 160 g, beurre 130 g, oeuf 2 piece, lait 80 ml, goyave 5 piece, cannelle 0.5 cc, sucre-glace 60 g, rhum 1 cs
+Cuis les goyaves > couper:En dés / poele:Fais compoter > poele 14 Goyaves > Épluche et épépine {goyave}, puis fais compoter en dés avec 80 g du sucre et {cannelle}. Laisse refroidir.
+Fais la pâte > melanger:Mélange > melanger > Mélange {farine}, {levure-chimique}, 60 g du beurre et le reste de {sucre}. Ajoute {oeuf} et {lait}.
+Vapeur > etaler:Garnis et roule / bain:Cuis à la vapeur > bouillir 60 Duff > Étale la pâte, garnis de goyave, roule, emballe dans du papier cuisson puis de l’alu et cuis à la vapeur jusqu’à ce que ce soit ferme.
+Fais la sauce > fouetter:Fouette / verser:Nappe > melanger > Fouette le reste de {beurre} mou avec {sucre-glace} et {rhum}. Nappe les tranches chaudes.
+@Johnny cake, pain moelleux des Caraïbes|gouter|10|farine beurre lait|10|1|johnny cake bahamian caribbean bread
+farine 380 g, sucre 80 g, levure-chimique 1 cs, sel 1 cc, beurre 110 g, lait 200 ml
+%FOUR 180
+Fais la pâte > melanger:Sable > melanger > Mélange {farine}, {sucre}, {levure-chimique} et {sel}. Sable avec {beurre} froid, puis ajoute {lait} sans trop pétrir.
+Enfourne > piquer:Pique / enfourner:Enfourne > four 35 Johnny cake @180 > Tasse dans un moule beurré de 22 cm, pique à la fourchette et enfourne jusqu’à ce que ce soit doré. Mange tiède avec du beurre.
+@Bananes vertes et morue de Sainte-Lucie|plat|4|morue-salee banane-plantain|20|1|green fig and saltfish saint lucia
+morue-salee 450 g, banane-plantain 4 piece, oignon 1 piece, ail 2 piece, poivron-rouge 1 piece, tomate 2 piece, oignons-nouveaux 3 piece, piment-frais 1 piece, huile-neutre 4 cs, thym 0.5 cc
+Dessale > tremper:Fais dessaler > repos 720 Morue > Fais tremper {morue-salee} une nuit au frais, en changeant l’eau plusieurs fois.
+Cuis > bouillir:Fais cuire > bouillir 20 Bananes > Cuis {banane-plantain} bien vertes (ou des bananes à cuire) avec leur peau fendue, puis épluche. Poche la morue 10 min à part et émiette-la.
+Saute > couper:En dés / poele:Fais revenir > poele 12 Morue > Fais revenir {oignon}, {ail}, {poivron-rouge} et {tomate} en dés dans {huile-neutre} avec {thym}. Ajoute la morue, {oignons-nouveaux} et {piment-frais}. Sers avec les bananes en tranches.
+@Oil down, ragoût coco et fruit à pain de la Grenade|plat|4|fruit-a-pain lait-coco poitrine-de-porc|25|1|oil down grenada
+poitrine-de-porc 400 g, cuisse-poulet 2 piece, fruit-a-pain 800 g, oignon 1 piece, ail 3 piece, thym 1 cc, curcuma 1 cs, piment-frais 1 piece, carotte 2 piece, epinards 300 g, lait-coco 600 ml
+Dore > couper:En morceaux / cocotte:Fais dorer > poele 14 Viandes > Dore {poitrine-de-porc} et {cuisse-poulet} en morceaux avec {oignon} et {ail} hachés, {thym} et ~.
+Monte > couches:En couches > melanger > Ajoute {fruit-a-pain} en gros quartiers et {carotte}, puis {epinards} dessus et {piment-frais} entier. Délaie {curcuma} dans {lait-coco} et verse avec 200 ml d’eau.
+Mijote > mijoter:Couvre > bouillir 50 Oil down > Couvre et mijote sans remuer, jusqu’à ce que le liquide soit absorbé et qu’il ne reste que l’huile de coco. Retire le piment.
+@Fungee et ragoût de légumes au bœuf d’Antigua|plat|4|polenta gombos boeuf-a-braiser|20|1|fungee pepperpot antigua
+boeuf-a-braiser 500 g, huile-neutre 2 cs, oignon 1 piece, ail 3 piece, thym 1 cc, epinards 400 g, aubergine 1 piece, potiron 300 g, petits-pois 150 g, clous-de-girofle 2 piece, gombos 150 g, polenta 240 g, beurre 20 g
+Dore > couper:En cubes / cocotte:Fais dorer > poele 12 Bœuf > Dore {boeuf-a-braiser} en cubes dans {huile-neutre} avec {oignon} et {ail} hachés.
+Mijote > mijoter:Laisse mijoter > bouillir 100 Bœuf > Ajoute {thym}, {clous-de-girofle}, ~ et 1 litre d’eau. Couvre.
+Ajoute les légumes > couper:En dés / mijoter:Laisse mijoter > bouillir 25 Légumes > Ajoute {epinards}, {aubergine} et {potiron} en dés et {petits-pois}, et laisse épaissir.
+Fais le fungee > bouillir:Cuis les gombos / boules:Forme des boules > bouillir 14 Fungee > Cuis {gombos} en rondelles 6 min dans 1 litre d’eau salée, verse {polenta} en pluie et remue jusqu’à ce que ce soit ferme. Ajoute {beurre} et forme des boules.
+@Ducana, papillotes patate douce et coco d’Antigua|gouter|8|patates-douces coco-rapee|20|1|ducana antigua sweet potato dumpling
+patates-douces 500 g, coco-rapee 120 g, sucre 150 g, farine 260 g, levure-chimique 1 cc, beurre 40 g, lait-coco 120 ml, cannelle 1 cc, muscade 1 pincee, gingembre-en-poudre 0.5 cc, raisins-secs 60 g, vanille 1 cc
+Fais la pâte > ecraser:Râpe / melanger:Mélange > melanger > Râpe {patates-douces} finement. Mélange avec {coco-rapee}, {sucre}, {farine}, {levure-chimique}, {beurre} fondu, {lait-coco}, {cannelle}, {muscade}, {gingembre-en-poudre}, {raisins-secs} et {vanille}.
+Cuis > boules:Emballe / bouillir:Fais cuire > bouillir 45 Ducana > Emballe en petits paquets serrés dans du papier cuisson puis de l’alu (ou des feuilles de bananier) et cuis dans l’eau frémissante. Déballe et mange chaud ou froid.
+@Goat water, ragoût épicé de Montserrat et de Saint-Kitts|plat|4|epaule-d-agneau|20|1|goat water montserrat st kitts stew
+epaule-d-agneau 900 g, huile-neutre 3 cs, oignon 2 piece, ail 4 piece, oignons-nouveaux 3 piece, thym 1 cs, clous-de-girofle 4 piece, cannelle 0.5 cc, concentre-tomate 2 cs, ketchup 2 cs, piment-frais 1 piece, fruit-a-pain 300 g, farine 3 cs, rhum 2 cs, pain 4 piece
+Dore > couper:En morceaux / cocotte:Fais dorer > poele 15 Viande > Dore {epaule-d-agneau} (ou du chevreau) en morceaux dans {huile-neutre}, avec {oignon}, {ail} et {oignons-nouveaux} hachés.
+Mijote > mijoter:Laisse mijoter > bouillir 110 Ragoût > Ajoute {thym}, {clous-de-girofle}, {cannelle}, {concentre-tomate}, {ketchup}, {piment-frais} entier, ~ et 1,6 litre d’eau. Couvre.
+Termine > fouetter:Délaie / mijoter:Laisse épaissir > bouillir 25 Sauce > Ajoute {fruit-a-pain} en dés, puis {farine} grillée à sec et délayée, et {rhum}. Retire le piment et sers avec {pain}.
+@Black cake, gâteau de Noël des Caraïbes|dessert|12|pruneaux raisins-secs rhum|25|2|caribbean black cake rum fruit cake
+raisins-secs 200 g, pruneaux 200 g, cerises 100 g, rhum 200 ml, beurre 200 g, vergeoise 200 g, oeuf 4 piece, melasse 2 cs, farine 220 g, levure-chimique 1 cc, cannelle 1 cc, muscade 1 pincee, vanille 1 cc, amandes 50 g
+Fais macérer > tremper:Fais macérer / ecraser:Mixe > repos 720 Fruits > Fais chauffer 150 ml du rhum avec {raisins-secs}, {pruneaux} et {cerises} dénoyautées, laisse une nuit, puis mixe grossièrement.
+%FOUR 150
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette {beurre} mou et {vergeoise}, puis {oeuf}. Ajoute les fruits, {melasse}, {vanille}, {farine}, {levure-chimique}, {cannelle}, {muscade} et {amandes} hachées.
+Enfourne > moule:Verse / enfourner:Enfourne > four 100 Black cake @150 > Verse dans un moule de 22 cm chemisé et enfourne. Arrose du reste de {rhum} à la sortie du four et laisse refroidir. Contient de l’alcool.
+@Moqueca, poisson à la coco et aux poivrons du Brésil|plat|4|cabillaud lait-coco poivron-rouge|15|1|moqueca baiana brazilian fish stew
+cabillaud 650 g, citrons-verts 2 piece, ail 3 piece, oignon 2 piece, poivron-rouge 1 piece, poivron-vert 1 piece, tomate 3 piece, huile-olive 3 cs, paprika 1 cc, lait-coco 400 ml, piment-frais 1 piece, coriandre-fraiche 6 cs
+%RIZ riz
+Marine > verser:Arrose / frigo:Au frais > repos 20 Poisson > Coupe {cabillaud} en gros morceaux et arrose du jus de {citrons-verts} avec {ail} haché et ~.
+Monte > couper:En rondelles / couches:En couches > melanger > Dans une cocotte avec {huile-olive}, alterne {oignon}, {poivron-rouge}, {poivron-vert} et {tomate} en rondelles et le poisson. Ajoute {paprika} et {piment-frais}.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 22 Moqueca > Verse {lait-coco}, couvre et mijote sans remuer, jusqu’à ce que le poisson soit opaque. Parsème de {coriandre-fraiche}.
+@Coxinhas, croquettes brésiliennes au poulet|entree|6|blanc-poulet farine|45|3|coxinha brazilian chicken croquettes
+blanc-poulet 450 g, bouillon-de-poulet 500 ml, oignon 1 piece, ail 2 piece, concentre-tomate 1 cs, paprika 1 cc, fromage-a-tartiner 120 g, persil 3 cs, beurre 40 g, farine 300 g, oeuf 2 piece, chapelure 150 g, huile-neutre 700 ml
+Cuis le poulet > bouillir:Fais pocher / ecraser:Effiloche > bouillir 16 Poulet > Poche {blanc-poulet} dans {bouillon-de-poulet} jusqu’à cuisson à cœur, garde le bouillon et effiloche la viande.
+Fais la farce > couper:Hache / poele:Fais revenir > poele 7 Farce > Fais revenir {oignon} et {ail} hachés avec {concentre-tomate} et {paprika} dans un peu de beurre. Ajoute le poulet, {fromage-a-tartiner} et {persil}.
+Fais la pâte > cocotte:Remue > poele 5 Pâte > Porte le bouillon et {beurre} à ébullition, verse {farine} d’un coup et remue jusqu’à une boule lisse. Laisse tiédir.
+Façonne > boules:Forme des gouttes / tremper:Pane > melanger > Farcis des disques de pâte et ferme en forme de goutte. Passe dans {oeuf} battus, puis {chapelure}.
+Frits > cocotte:Fais frire > poele 15 Coxinhas > Frits dans {huile-neutre} à 175 °C, en plusieurs fois, jusqu’à ce qu’elles soient bien dorées.
+@Quindim, flan brillant à la coco du Brésil|dessert|8|oeuf coco-rapee sucre|15|1|quindim brazilian coconut custard
+oeuf 10 piece, sucre 220 g, coco-rapee 100 g, lait-coco 200 ml, beurre 40 g
+Trempe > verser:Verse > repos 15 Coco > Mélange {coco-rapee} et {lait-coco}. Beurre un moule en couronne avec la moitié de {beurre} et saupoudre-le de sucre.
+%FOUR 170
+Mélange > jaune:Garde les jaunes / melanger:Mélange > melanger > Mélange doucement les jaunes de {oeuf}, {sucre}, le reste de beurre fondu et la coco, sans faire mousser. Garde les blancs pour des meringues.
+Enfourne > verserplat:Verse / enfourner:Au bain-marie > four 48 Quindim @170 > Verse dans le moule, cuis au bain-marie jusqu’à ce que ce soit ferme et doré.
+Au frais > frigo:Au frais / servir:Démoule > repos 180 Frais > Laisse refroidir complètement, mets au frais, puis démoule.
+@Alfajores, sablés à la confiture de lait|gouter|10|maizena confiture-de-lait|25|2|alfajores argentina uruguay peru dulce de leche
+beurre 120 g, sucre-glace 90 g, oeuf 1 piece, citrons 0.5 piece, vanille 1 cc, maizena 180 g, farine 120 g, levure-chimique 1 cc, confiture-de-lait 300 g, coco-rapee 50 g
+Fais la pâte > fouetter:Fouette / frigo:Au frais > repos 45 Pâte > Fouette {beurre} mou et {sucre-glace}, ajoute {oeuf}, le zeste de {citrons} et {vanille}, puis {maizena}, {farine} et {levure-chimique}. Mets au frais.
+%FOUR 170
+Enfourne > etaler:Étale et coupe / enfourner:Enfourne > four 10 Sablés @170 > Étale sur 5 mm, coupe des ronds et enfourne : ils doivent rester blancs. Laisse refroidir.
+Garnis > etaler:Garnis / parsemer:Roule dans la coco > melanger > Colle les biscuits deux par deux avec {confiture-de-lait} et roule les bords dans {coco-rapee}.
+@Locro, ragoût argentin de maïs, courge et viandes|plat|6|mais-en-boite butternut haricots-blancs|25|1|locro argentino stew
+poitrine-de-porc 350 g, boeuf-a-braiser 400 g, chorizo 150 g, oignon 1 piece, oignons-nouveaux 4 piece, paprika 1 cs, cumin 1 cc, butternut 800 g, haricots-blancs 400 g, mais-en-boite 570 g, huile-olive 3 cs
+Dore > couper:En morceaux / cocotte:Fais dorer > poele 15 Viandes > Dore {poitrine-de-porc} et {boeuf-a-braiser} en petits morceaux, {chorizo} en rondelles et {oignon} haché dans la moitié de {huile-olive}.
+Mijote > couper:En cubes / mijoter:Laisse mijoter > bouillir 110 Locro > Ajoute {butternut} en cubes, {cumin}, ~ et 1,8 litre d’eau. Couvre et mijote jusqu’à ce que la courge fonde.
+Termine > ecraser:Écrase / mijoter:Laisse épaissir > bouillir 25 Locro > Écrase la courge, ajoute {haricots-blancs} et {mais-en-boite} rincés, et laisse épaissir. Chauffe le reste d’huile avec {paprika} et {oignons-nouveaux}, et verse dessus.
+@Milanesa à la napolitaine, escalope panée gratinée|plat|4|steak mozzarella-rapee|15|1|milanesa napolitana argentina
+steak 500 g, oeuf 2 piece, ail 1 piece, persil 2 cs, chapelure 150 g, huile-neutre 150 ml, coulis-de-tomates 200 ml, jambon-blanc 4 piece, mozzarella-rapee 200 g, origan 1 cc, frites-surgelees 600 g
+%FOUR 210
+Enfourne les frites > enfourner:Enfourne > four 25 Frites @210 > Étale {frites-surgelees} sur une plaque et enfourne.
+Pane > tremper:Pane > melanger > Aplatis {steak} en tranches très fines. Passe-les dans {oeuf} battus avec {ail}, {persil} et ~, puis dans {chapelure} en appuyant.
+Dore > poele:Fais dorer > poele 6 Milanesas > Dore dans {huile-neutre} chaude des deux côtés, puis égoutte.
+Gratine > parsemer:Garnis / enfourner:Enfourne > four 8 Gratin @210 > Couvre de {coulis-de-tomates}, {jambon-blanc}, {mozzarella-rapee} et {origan}, et enfourne avec les frites jusqu’à ce que ça file.
+@Chivito, sandwich géant uruguayen au bœuf|plat|4|steak bacon oeuf pain-burger|20|1|chivito uruguay steak sandwich
+steak 500 g, bacon 120 g, jambon-blanc 4 piece, mozzarella-rapee 120 g, oeuf 4 piece, pain-burger 4 piece, tomate 2 piece, salade-verte 0.5 piece, olives-vertes 40 g, mayonnaise 4 cs, huile-neutre 2 cs, frites-surgelees 500 g
+%FOUR 210
+Enfourne les frites > enfourner:Enfourne > four 25 Frites @210 > Étale {frites-surgelees} sur une plaque et enfourne.
+Saisis > poele:Saisis > poele 10 Bœuf > Grille {bacon}, puis saisis {steak} en tranches fines dans {huile-neutre} avec ~. Pose {jambon-blanc} et {mozzarella-rapee} dessus et couvre jusqu’à ce que ça fonde.
+Monte > casser:Cuis les œufs / couches:Empile > poele 5 Œufs > Cuis {oeuf} au plat, jaune bien pris si tu préfères. Tartine {pain-burger} de {mayonnaise}, puis empile {salade-verte}, {tomate}, la viande, le bacon, l’œuf et {olives-vertes}. Sers avec les frites.
+@Postre chajá, gâteau uruguayen pêches et meringue|dessert|10|peches-au-sirop oeuf confiture-de-lait creme|35|2|postre chaja uruguay peach meringue cake
+oeuf 5 piece, sucre 150 g, farine 150 g, peches-au-sirop 480 g, creme 400 ml, sucre-glace 40 g, confiture-de-lait 250 g, biscuits-cuillere 60 g, amandes-effilees 30 g
+%FOUR 180
+Fais la génoise > fouetter:Fouette longtemps / spatule:Incorpore > melanger > Fouette {oeuf} et {sucre} au moins 8 min, jusqu’à ce que ça triple de volume. Incorpore {farine} tamisée.
+Enfourne > moule:Verse / enfourner:Enfourne > four 28 Génoise @180 > Verse dans un moule beurré de 24 cm et enfourne. Laisse refroidir et coupe en trois disques.
+Monte > fouetter:Monte la crème / couches:En couches > melanger > Monte {creme} avec {sucre-glace}. Imbibe les disques de sirop, tartine de {confiture-de-lait}, de chantilly et de {peches-au-sirop} en dés, et empile.
+Décore > parsemer:Couvre / frigo:Au frais > repos 120 Frais > Couvre de chantilly et de {biscuits-cuillere} écrasés (ou de meringue émiettée) avec {amandes-effilees}. Mets au frais.
+@Sopa paraguaya, gâteau salé au maïs et au fromage|plat|6|farine-de-mais feta oeuf|15|1|sopa paraguaya cornbread cheese
+oignon 3 piece, beurre 90 g, lait 450 ml, oeuf 4 piece, farine-de-mais 300 g, levure-chimique 1 cc, mozzarella-rapee 200 g, feta 150 g
+Fais fondre les oignons > couper:Émince / poele:Fais fondre > poele 14 Oignons > Fais fondre {oignon} émincés dans {beurre} sans colorer, puis ajoute {lait} hors du feu.
+%FOUR 190
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Bats {oeuf}, ajoute les oignons au lait, {farine-de-mais}, {levure-chimique}, {mozzarella-rapee}, {feta} émiettée et un peu de poivre.
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 40 Sopa @190 > Verse dans un plat beurré et enfourne jusqu’à ce que ce soit doré et ferme. Sers avec une salade.
+@Chipa, petits pains au fromage du Paraguay|gouter|10|fecule-de-pomme-de-terre mozzarella-rapee oeuf|20|1|chipa paraguay argentina cheese bread
+fecule-de-pomme-de-terre 300 g, farine-de-mais 80 g, levure-chimique 1 cc, beurre 90 g, oeuf 2 piece, mozzarella-rapee 150 g, parmesan 80 g, lait 90 ml
+%FOUR 200
+Fais la pâte > melanger:Pétris > melanger > Mélange {beurre} mou, {oeuf}, {mozzarella-rapee} et {parmesan}. Ajoute {fecule-de-pomme-de-terre} (ou de la fécule de manioc), {farine-de-mais} et {levure-chimique}, puis {lait} petit à petit.
+Enfourne > boules:Forme des anneaux / enfourner:Enfourne > four 20 Chipa @200 > Forme des petits anneaux ou des boules et enfourne jusqu’à ce qu’ils soient dorés. Mange chaud.
+@Vori vori, soupe de poulet aux boulettes de maïs|plat|4|cuisse-poulet farine-de-mais|25|1|vori vori paraguay chicken soup
+cuisse-poulet 4 piece, oignon 1 piece, poivron-rouge 1 piece, carotte 2 piece, potiron 250 g, ail 2 piece, huile-neutre 2 cs, origan 1 cc, laurier 1 piece, farine-de-mais 180 g, parmesan 80 g, persil 3 cs
+Dore > couper:En dés / cocotte:Fais dorer > poele 12 Poulet > Dore {cuisse-poulet} dans {huile-neutre}, puis ajoute {oignon}, {poivron-rouge}, {carotte} et {ail} en dés.
+Mijote > mijoter:Laisse mijoter > bouillir 35 Soupe > Ajoute {potiron} en dés, {origan}, {laurier}, ~ et 1,6 litre d’eau. Cuis le poulet à cœur.
+Fais les boulettes > boules:Forme des billes / mijoter:Laisse mijoter > bouillir 14 Boulettes > Mélange {farine-de-mais}, {parmesan} et environ 140 ml de bouillon chaud. Forme de petites billes, plonge-les dans la soupe, laisse épaissir et parsème de {persil}.
+@Pastel de choclo, hachis au maïs du Chili|plat|4|boeuf-hache mais-en-boite oeuf|25|1|pastel de choclo chile corn pie
+boeuf-hache 450 g, oignon 2 piece, huile-neutre 2 cs, paprika 1 cc, cumin 1 cc, oeuf 2 piece, olives-noires 50 g, raisins-secs 30 g, mais-en-boite 700 g, lait 150 ml, basilic 4 cs, maizena 2 cs, beurre 30 g, sucre 1 cs
+Fais la farce > couper:Hache / poele:Fais revenir > poele 15 Viande > Fais fondre {oignon} hachés dans {huile-neutre}, ajoute {boeuf-hache}, {paprika}, {cumin} et ~. Cuis {oeuf} dur à part, 10 min.
+Fais la purée > ecraser:Mixe / cocotte:Remue > poele 10 Maïs > Mixe {mais-en-boite} égoutté, {lait}, {basilic} et {maizena}. Fais épaissir dans {beurre} en remuant.
+%FOUR 210
+Enfourne > couches:En couches / enfourner:Enfourne > four 28 Pastel @210 > Mets la viande, les œufs en quartiers, {olives-noires} et {raisins-secs} dans un plat, couvre de maïs, poudre de {sucre} et enfourne jusqu’à ce que ça caramélise.
+@Completo, hot-dog chilien avocat et tomate|plat|4|saucisses-de-francfort avocats tomate|10|1|completo italiano chilean hot dog
+saucisses-de-francfort 8 piece, pain 8 piece, avocats 3 piece, citrons-verts 1 piece, tomate 3 piece, mayonnaise 6 cs
+Prépare > ecraser:Écrase / couper:En petits dés > melanger > Écrase {avocats} avec le jus de {citrons-verts} et ~. Coupe {tomate} en petits dés et égoutte-les.
+Cuis > bouillir:Fais chauffer / poele:Toaste > bouillir 6 Saucisses > Chauffe {saucisses-de-francfort} dans l’eau frémissante. Toaste {pain} à hot-dog.
+Monte > couches:Garnis > melanger > Glisse les saucisses, puis la tomate, l’avocat et un trait de {mayonnaise}.
+@Sopaipillas, galettes frites au potiron du Chili|gouter|6|potiron farine|20|1|sopaipillas chile pumpkin fried bread
+potiron 300 g, farine 360 g, levure-chimique 1 cc, sel 1 cc, beurre 50 g, huile-neutre 500 ml, vergeoise 80 g, cannelle 0.5 cc
+Cuis le potiron > bain:Cuis à la vapeur / ecraser:Écrase > bouillir 16 Potiron > Cuis {potiron} à la vapeur, égoutte et écrase.
+Fais la pâte > melanger:Pétris / etaler:Étale > repos 15 Pâte > Pétris la purée tiède avec {farine}, {levure-chimique}, {sel} et {beurre} fondu. Laisse reposer, étale sur 5 mm, coupe des ronds et pique-les.
+Frits > cocotte:Fais frire > poele 12 Sopaipillas > Frits dans {huile-neutre} à 175 °C jusqu’à ce qu’elles soient dorées. Sers avec un sirop de {vergeoise}, {cannelle} et un peu d’eau, ou avec du guacamole.
+@Salteñas, chaussons boliviens juteux au poulet|plat|4|blanc-poulet farine pomme-de-terre|45|3|saltenas bolivian empanadas
+farine 420 g, beurre 120 g, curcuma 0.5 cc, sucre 2 cs, oeuf 3 piece, blanc-poulet 400 g, pomme-de-terre 200 g, oignon 1 piece, petits-pois 80 g, raisins-secs 30 g, olives-noires 40 g, paprika 1 cs, cumin 1 cc, origan 1 cc, bouillon-de-poulet 350 ml, gelatine 3 piece, huile-neutre 1 cs
+Fais la farce > couper:En petits dés / mijoter:Laisse mijoter > poele 18 Farce > Fais revenir {oignon} haché dans {huile-neutre} avec {paprika}, {cumin} et {origan}. Ajoute {blanc-poulet} et {pomme-de-terre} en petits dés, {bouillon-de-poulet} et ~, et cuis à cœur.
+Fais prendre > tremper:Ajoute la gélatine / frigo:Au frais > repos 240 Farce > Hors du feu, ajoute {gelatine} ramollie, {petits-pois}, {raisins-secs}, {olives-noires} et deux des œufs cuits durs en morceaux. Laisse figer au frais.
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, {curcuma}, {sucre} et une pincée de sel avec {beurre} fondu et 130 ml d’eau chaude. Laisse reposer.
+%FOUR 230
+Enfourne > boules:Farcis et tresse / enfourner:Enfourne > four 20 Salteñas @230 > Coupe des disques épais, garnis de farce figée, ferme en tressant le bord vers le haut, dore avec le reste de {oeuf} battu et enfourne aussitôt. Attention, le jus est brûlant.
+@Sopa de maní, soupe bolivienne à la cacahuète|plat|4|cacahuetes boeuf-a-braiser pomme-de-terre|20|1|sopa de mani bolivia peanut soup
+boeuf-a-braiser 500 g, cacahuetes 150 g, oignon 1 piece, ail 2 piece, carotte 2 piece, petits-pois 100 g, macaronis 80 g, pomme-de-terre 500 g, cumin 0.5 cc, origan 1 cc, huile-neutre 5 cs, persil 3 cs
+Cuis le bœuf > couper:En morceaux / mijoter:Laisse mijoter > bouillir 90 Bœuf > Dore {boeuf-a-braiser} en morceaux avec {oignon} et {ail} hachés dans une cuillère d’huile, puis couvre de 1,8 litre d’eau avec ~.
+Ajoute la cacahuète > ecraser:Mixe / mijoter:Laisse mijoter > bouillir 25 Soupe > Mixe {cacahuetes} crues non salées avec un peu de bouillon et ajoute-les avec {carotte} en dés, {cumin}, {origan} et la moitié de {pomme-de-terre} en dés. Remue souvent.
+Termine > mijoter:Laisse mijoter / poele:Fais frire > bouillir 10 Macaronis > Ajoute {macaronis} et {petits-pois}. Dore le reste de pommes de terre en bâtonnets dans {huile-neutre}, et pose-les dessus avec {persil}.
+@Pique macho, bœuf, saucisses et frites de Bolivie|plat|4|steak saucisses-de-francfort frites-surgelees oeuf|20|1|pique macho bolivia
+frites-surgelees 700 g, steak 450 g, saucisses-de-francfort 4 piece, ail 3 piece, cumin 1 cc, sauce-soja 3 cs, biere 150 ml, oignon 1 piece, poivron-rouge 1 piece, tomate 2 piece, piment-frais 1 piece, oeuf 4 piece, huile-neutre 3 cs, mayonnaise 3 cs
+%FOUR 210
+Enfourne les frites > enfourner:Enfourne / bouillir:Œufs durs > four 25 Frites @210 > Étale {frites-surgelees} sur une plaque et enfourne. Cuis {oeuf} dur pendant ce temps, 10 min.
+Saute > couper:En lanières / poele:Saisis > poele 8 Bœuf > Saisis {steak} en lanières dans {huile-neutre} avec {ail} et {cumin}, puis {saucisses-de-francfort} en rondelles. Verse {sauce-soja} et {biere}, et laisse réduire.
+Ajoute les légumes > couper:Émince / poele:Fais sauter > poele 4 Légumes > Ajoute {oignon}, {poivron-rouge} et {piment-frais} en lanières : ils restent croquants.
+Dresse > servir:Empile > melanger > Verse le tout sur les frites, puis ajoute {tomate} en quartiers, les œufs et {mayonnaise}.
+@Lomo saltado, bœuf sauté et frites du Pérou|plat|4|steak frites-surgelees tomate|15|1|lomo saltado peruvian stir fry
+frites-surgelees 500 g, steak 550 g, huile-neutre 3 cs, oignons-rouges 2 piece, tomate 3 piece, ail 3 piece, piment-frais 1 piece, sauce-soja 5 cs, vinaigre-de-vin 3 cs, cumin 0.5 cc, coriandre-fraiche 5 cs
+%RIZ riz
+%FOUR 210
+Enfourne les frites > enfourner:Enfourne > four 25 Frites @210 > Étale {frites-surgelees} sur une plaque et enfourne.
+Saisis > couper:En lanières / poele:Saisis > poele 5 Bœuf > Saisis {steak} en lanières dans {huile-neutre} très chaude avec {cumin}, en deux fois. Réserve.
+Saute > couper:En quartiers / poele:Fais sauter > poele 4 Légumes > Saute {oignons-rouges} en quartiers, {ail} et {piment-frais}, puis {tomate} en quartiers. Remets la viande avec {sauce-soja} et {vinaigre-de-vin}. Mélange avec les frites et {coriandre-fraiche}.
+@Ají de gallina, poulet effiloché en sauce crémeuse|plat|4|blanc-poulet pain-de-mie|20|1|aji de gallina peruvian creamy chicken
+blanc-poulet 550 g, bouillon-de-poulet 700 ml, pain-de-mie 4 piece, lait-concentre 250 ml, oignon 1 piece, ail 3 piece, poivron-jaune 2 piece, piment-frais 1 piece, curcuma 0.5 cc, huile-neutre 3 cs, noix 40 g, parmesan 40 g, pomme-de-terre 600 g, oeuf 2 piece, olives-noires 8 piece
+Cuis > bouillir:Fais pocher > bouillir 18 Poulet > Poche {blanc-poulet} dans {bouillon-de-poulet} jusqu’à cuisson à cœur, puis effiloche. Garde le bouillon. Cuis à part {pomme-de-terre} et {oeuf} (10 min pour les œufs).
+Fais la sauce > couper:Hache / ecraser:Mixe > poele 10 Sauce > Fais fondre {oignon}, {ail}, {poivron-jaune} et {piment-frais} dans {huile-neutre} avec {curcuma}. Mixe avec {pain-de-mie} trempé dans {lait-concentre}, {noix} et une louche de bouillon.
+Mijote > mijoter:Laisse mijoter > poele 10 Ají > Ajoute le poulet, {parmesan} et ~, et laisse épaissir. Sers sur les pommes de terre avec les œufs et {olives-noires}.
+@Causa, gâteau froid de pommes de terre au thon|entree|6|pomme-de-terre thon-en-boite avocats|25|1|causa limena peru potato
+pomme-de-terre 1000 g, citrons-verts 3 piece, poivron-jaune 1 piece, piment 0.5 cc, huile-neutre 5 cs, thon-en-boite 280 g, mayonnaise 5 cs, oignons-rouges 0.5 piece, avocats 2 piece, oeuf 2 piece, olives-noires 6 piece
+Cuis > bouillir:Fais cuire / ecraser:Écrase > bouillir 22 Pommes de terre > Cuis {pomme-de-terre} entières et {oeuf} (10 min pour les œufs), puis épluche et écrase très fin.
+Assaisonne > ecraser:Mixe / melanger:Mélange > melanger > Mixe {poivron-jaune} avec {huile-neutre}, {piment}, le jus de {citrons-verts} et ~. Mélange à la purée et laisse refroidir.
+Monte > couches:En couches / frigo:Au frais > repos 60 Causa > Mélange {thon-en-boite} égoutté, {mayonnaise} et {oignons-rouges} hachés. Monte en couches dans un moule : purée, thon, {avocats} en tranches, purée. Mets au frais et décore avec les œufs et {olives-noires}.
+@Suspiro limeño, crème de lait et meringue au porto|dessert|6|lait-concentre-sucre oeuf|15|2|suspiro limeno peru dessert
+lait-concentre-sucre 400 g, lait-concentre 300 ml, oeuf 4 piece, vanille 1 cc, sucre 120 g, vin-rouge 60 ml, cannelle 1 cc
+Fais la crème > cocotte:Remue sans arrêt > poele 35 Crème > Cuis {lait-concentre-sucre} et {lait-concentre} à feu doux en remuant, jusqu’à ce que ce soit épais et caramel. Hors du feu, ajoute les jaunes de {oeuf} et {vanille}, puis chauffe encore 2 min en remuant.
+Fais la meringue > fondre:Fais un sirop / neige:Monte les blancs > bouillir 6 Sirop > Fais bouillir {sucre} et {vin-rouge} (ou du porto) jusqu’au filet, 115 °C, puis verse-le sur les blancs montés en fouettant jusqu’à ce que ce soit brillant.
+Dresse > ramequins:Dresse / frigo:Au frais > repos 60 Frais > Répartis la crème dans des verres, couvre de meringue et poudre de {cannelle}.
+@Llapingachos, galettes de pommes de terre au fromage|plat|4|pomme-de-terre mozzarella-rapee oeuf|20|1|llapingachos ecuador potato cakes
+pomme-de-terre 1000 g, oignon 1 piece, paprika 1 cc, huile-neutre 5 cs, mozzarella-rapee 150 g, beurre-de-cacahuete 80 g, lait 150 ml, cumin 0.5 cc, oeuf 4 piece, avocats 1 piece, tomate 2 piece
+Fais la purée > bouillir:Fais cuire / ecraser:Écrase > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} dans l’eau salée et écrase-les. Ajoute la moitié de {oignon} haché, revenu avec {paprika} dans un peu d’huile.
+Farcis > boules:Farcis / frigo:Au frais > repos 30 Galettes > Forme des boules, mets de la {mozzarella-rapee} au centre, aplatis et mets au frais.
+Fais la sauce > poele:Fais épaissir > poele 6 Sauce > Chauffe {beurre-de-cacahuete}, {lait}, {cumin}, le reste d’oignon et ~.
+Dore > poele:Fais dorer > poele 14 Llapingachos > Dore les galettes dans {huile-neutre} des deux côtés, puis cuis {oeuf} au plat. Sers avec la sauce, {avocats} et {tomate}.
+@Encebollado, soupe de thon et manioc de l’Équateur|plat|4|thon-frais manioc oignons-rouges|20|1|encebollado ecuador fish soup
+thon-frais 550 g, manioc 600 g, tomate 3 piece, oignon 1 piece, ail 2 piece, cumin 1 cc, piment 0.5 cc, huile-neutre 2 cs, oignons-rouges 1 piece, citrons-verts 2 piece, coriandre-fraiche 5 cs, chips 60 g
+Fais la base > couper:Hache / cocotte:Fais revenir > poele 8 Base > Fais revenir {oignon}, {ail} et deux des tomates hachés dans {huile-neutre} avec {cumin}, {piment} et ~. Verse 1,5 litre d’eau.
+Cuis le thon > mijoter:Laisse frémir > bouillir 12 Thon > Poche {thon-frais} jusqu’à ce qu’il soit opaque, sors-le et effeuille-le.
+Cuis le manioc > couper:En morceaux / bouillir:Fais cuire > bouillir 35 Manioc > Cuis {manioc} épluché en morceaux dans le bouillon, jusqu’à ce qu’il soit très tendre. Écrases-en une partie pour lier, puis remets le thon.
+Sers > couper:Émince / servir:Garnis > melanger > Mélange {oignons-rouges} émincés, le reste de {tomate}, le jus de {citrons-verts} et {coriandre-fraiche}. Pose sur la soupe avec {chips}.
+@Locro de papa, velouté de pommes de terre au fromage|plat|4|pomme-de-terre feta avocats|15|1|locro de papa ecuador potato soup
+pomme-de-terre 1200 g, oignon 1 piece, ail 2 piece, cumin 1 cc, paprika 1 cc, beurre 40 g, lait 300 ml, mozzarella-rapee 100 g, feta 80 g, avocats 2 piece, coriandre-fraiche 3 cs
+Fais la base > couper:Hache / cocotte:Fais fondre > poele 8 Base > Fais fondre {oignon} et {ail} hachés dans {beurre} avec {cumin} et {paprika}.
+Mijote > couper:En morceaux / mijoter:Laisse mijoter > bouillir 28 Soupe > Ajoute {pomme-de-terre} en morceaux et 1,2 litre d’eau. Cuis-les, puis écrase en gros pour épaissir.
+Termine > verser:Verse / servir:Garnis > bouillir 5 Fromage > Ajoute {lait}, {mozzarella-rapee} et ~, et laisse fondre. Sers avec {feta}, {avocats} et {coriandre-fraiche}.
+@Bandeja paisa, grand plateau colombien|plat|4|haricots-rouges poitrine-de-porc boeuf-hache oeuf|30|2|bandeja paisa colombia
+haricots-rouges 500 g, tomate 3 piece, oignon 2 piece, ail 3 piece, cumin 1 cc, huile-neutre 5 cs, poitrine-de-porc 300 g, boeuf-hache 300 g, chorizo 120 g, oeuf 4 piece, banane-plantain 2 piece, avocats 2 piece
+%RIZ riz
+Fais les haricots > couper:En dés / mijoter:Laisse mijoter > bouillir 22 Haricots > Fais revenir {tomate}, {oignon} et {ail} hachés dans deux cuillères d’huile avec {cumin}. Gardes-en la moitié, ajoute au reste {haricots-rouges} avec leur jus et ~, et mijote.
+Dore le porc > poele:Fais dorer > poele 20 Porc > Dore {poitrine-de-porc} en tranches, en partant d’une poêle froide, jusqu’à ce qu’elle croustille. Ajoute {chorizo} à la fin.
+Cuis le bœuf > poele:Fais revenir > poele 9 Bœuf > Cuis {boeuf-hache} à cœur, puis mélange avec les tomates et oignons gardés.
+Termine > poele:Fais dorer / casser:Cuis les œufs > poele 10 Plantains > Dore {banane-plantain} en longues tranches dans {huile-neutre}, puis cuis {oeuf} au plat. Sers le tout ensemble avec {avocats}.
+@Ajiaco, soupe de poulet et pommes de terre de Bogotá|plat|4|blanc-poulet pomme-de-terre mais|15|1|ajiaco bogotano colombia
+blanc-poulet 550 g, pomme-de-terre 1000 g, mais 2 piece, oignons-nouveaux 4 piece, ail 3 piece, origan 1 cs, coriandre-fraiche 5 cs, bouillon-de-poulet 1500 ml, creme 100 ml, capres 3 cs, avocats 1 piece
+%RIZ riz
+Cuis le poulet > mijoter:Laisse frémir > bouillir 22 Poulet > Cuis {blanc-poulet} à cœur dans {bouillon-de-poulet} avec {oignons-nouveaux}, {ail}, {coriandre-fraiche} et ~, puis effiloche.
+Cuis les légumes > couper:En morceaux / mijoter:Laisse mijoter > bouillir 38 Pommes de terre > Ajoute {pomme-de-terre} en rondelles (de plusieurs sortes si possible), {mais} en tronçons et {origan}. Cuis jusqu’à ce qu’une partie des pommes de terre fonde.
+Sers > servir:Garnis > melanger > Remets le poulet et sers avec {creme}, {capres} et {avocats}.
+@Pabellón criollo, bœuf effiloché, haricots noirs et plantain|plat|4|boeuf-a-braiser haricots-noirs banane-plantain|25|2|pabellon criollo venezuela
+boeuf-a-braiser 650 g, oignon 2 piece, poivron-rouge 1 piece, ail 4 piece, tomates-concassees 400 g, cumin 2 cc, sauce-worcestershire 2 cs, huile-neutre 6 cs, haricots-noirs 400 g, sucre-roux 1 cc, banane-plantain 2 piece, feta 60 g
+%RIZ riz
+Cuis le bœuf > cocotte:Couvre d’eau / ecraser:Effiloche > bouillir 150 Bœuf > Couvre {boeuf-a-braiser} d’eau salée, mijote jusqu’à ce qu’il soit fondant, puis effiloche. Garde un verre de bouillon.
+Fais la sauce > couper:En lanières / mijoterpoele:Laisse mijoter > poele 25 Sauce > Fais revenir les trois quarts de {oignon}, {poivron-rouge} et {ail} dans deux cuillères d’huile. Ajoute {tomates-concassees}, {sauce-worcestershire}, la moitié de {cumin}, la viande, le bouillon et ~.
+Fais les haricots > poele:Fais mijoter > poele 12 Haricots > Fais revenir le reste d’oignon et de cumin dans un peu d’huile, puis ajoute {haricots-noirs} avec leur jus et {sucre-roux}.
+Dore > poele:Fais dorer > poele 8 Plantains > Dore {banane-plantain} bien mûres en tranches dans {huile-neutre}. Sers ensemble avec {feta} émiettée.
+@Tequeños, bâtonnets de fromage frits du Venezuela|entree|6|farine halloumi|30|2|tequenos venezuela cheese sticks
+farine 280 g, beurre 50 g, oeuf 1 piece, sucre 1 cc, sel 0.5 cc, halloumi 400 g, huile-neutre 600 ml, guacamole 150 g
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, {beurre} mou, {oeuf}, {sucre}, {sel} et environ 70 ml d’eau. Laisse reposer.
+Enroule > couper:En bâtonnets / boules:Enroule > repos 30 Tequeños > Coupe {halloumi} en bâtonnets. Étale la pâte, coupe des bandes et enroule-les en couvrant tout le fromage. Mets au congélateur.
+Frits > cocotte:Fais frire > poele 12 Tequeños > Frits dans {huile-neutre} à 175 °C, en plusieurs fois, jusqu’à ce qu’ils soient dorés. Sers avec {guacamole}.
+@Pepperpot du Guyana, bœuf à la cannelle et au piment|plat|4|boeuf-a-braiser|15|1|guyana pepperpot christmas beef stew
+boeuf-a-braiser 900 g, oignon 1 piece, ail 4 piece, melasse 4 cs, sucre-roux 2 cs, sauce-soja 2 cs, cannelle 1 cs, clous-de-girofle 5 piece, oranges 1 piece, thym 1 cs, piment-frais 1 piece, huile-neutre 2 cs, pain 4 piece
+Dore > couper:En gros morceaux / cocotte:Fais dorer > poele 12 Bœuf > Dore {boeuf-a-braiser} en gros morceaux dans {huile-neutre} avec {oignon} et {ail} hachés.
+Mijote > mijoter:Laisse mijoter > bouillir 170 Pepperpot > Ajoute {melasse} et {sauce-soja} (à la place du cassareep), {sucre-roux}, {cannelle}, {clous-de-girofle}, un zeste de {oranges}, {thym}, {piment-frais} entier, ~ et 1,2 litre d’eau. Mijote jusqu’à une sauce noire et brillante. Retire le piment et sers avec {pain}.
+@Cook-up rice, riz coco du Guyana au poulet|plat|4|riz haricots-cornilles lait-coco hauts-de-cuisse|15|1|guyanese cook up rice
+hauts-de-cuisse 600 g, lardons 100 g, huile-neutre 2 cs, oignon 1 piece, ail 3 piece, oignons-nouveaux 3 piece, thym 1 cs, haricots-cornilles 400 g, riz 280 g, lait-coco 400 ml, epinards 150 g, piment-frais 1 piece, tomate 1 piece
+Dore > couper:En morceaux / cocotte:Fais dorer > poele 14 Poulet > Dore {hauts-de-cuisse} en morceaux et {lardons} dans {huile-neutre} avec {oignon}, {ail} et {oignons-nouveaux} hachés et {thym}.
+Cuis le riz > verser:Ajoute / mijoter:Couvre > bouillir 24 Riz > Ajoute {haricots-cornilles} cuits et rincés, {riz} rincé, {tomate} en dés, {piment-frais} entier, {lait-coco}, ~ et 250 ml d’eau. Couvre à feu doux.
+Termine > parsemer:Ajoute / repos:Laisse reposer > repos 6 Riz > Ajoute {epinards}, couvre hors du feu, puis retire le piment et mélange.
+@Pom, gratin de poulet du Suriname|plat|6|hauts-de-cuisse taro jus-d-orange|30|2|pom suriname chicken tayer casserole
+hauts-de-cuisse 900 g, beurre 100 g, oignon 2 piece, tomate 3 piece, concentre-tomate 1 cs, muscade 1 cc, bouillon-de-poulet 300 ml, taro 1000 g, jus-d-orange 200 ml, citrons 1 piece, pickles 80 g, sucre-roux 1 cs
+Cuis le poulet > couper:En morceaux / cocotte:Laisse mijoter > poele 28 Poulet > Dore {hauts-de-cuisse} en morceaux dans la moitié de {beurre} avec {oignon} hachés, puis ajoute {tomate}, {concentre-tomate}, la moitié de {muscade}, {bouillon-de-poulet} et ~.
+Fais la pâte > ecraser:Râpe / melanger:Mélange > melanger > Épluche et râpe {taro} (à la place du pomtajer). Mélange avec {jus-d-orange}, le jus de {citrons}, {pickles} hachés, {sucre-roux}, le reste de muscade et un verre de sauce du poulet.
+%FOUR 190
+Enfourne > couches:En couches / enfourner:Enfourne > four 85 Pom @190 > Étale la moitié du taro dans un plat beurré, puis le poulet et sa sauce, puis le reste. Ajoute le reste de beurre en morceaux et enfourne jusqu’à ce que ce soit brun. Le taro doit être bien cuit.
+@Bami du Suriname, nouilles sautées au poulet|plat|4|nouilles-chinoises blanc-poulet|15|1|bami goreng suriname noodles
+nouilles-chinoises 300 g, blanc-poulet 450 g, sauce-soja 6 cs, sucre-roux 1 cs, cinq-epices 0.5 cc, oignon 1 piece, ail 4 piece, gingembre 10 g, celeri 1 piece, tomate 1 piece, chou-blanc 200 g, huile-neutre 3 cs, banane-plantain 1 piece, concombre 0.5 piece, sambal-oelek 1 cc
+Cuis les nouilles > bouillir:Cuis les nouilles > bouillir 5 Nouilles > Cuis {nouilles-chinoises}, égoutte et rince.
+Dore > couper:En dés / poele:Fais dorer > poele 9 Poulet > Dore {blanc-poulet} en dés dans la moitié de {huile-neutre} avec {ail}, {gingembre}, {cinq-epices} et un tiers de {sauce-soja}, jusqu’à cuisson à cœur.
+Saute > couper:Émince / poele:Fais sauter > poele 8 Bami > Ajoute {oignon}, {celeri}, {tomate} et {chou-blanc} émincés, puis les nouilles, {sucre-roux}, {sambal-oelek} et le reste de soja.
+Sers > poele:Fais dorer > poele 6 Plantain > Dore {banane-plantain} en rondelles dans le reste d’huile et sers avec {concombre}.
+@Bojo, gâteau coco et manioc du Suriname|dessert|12|manioc coco-rapee lait-coco|20|1|bojo cake suriname cassava coconut
+manioc 700 g, coco-rapee 200 g, sucre 200 g, lait-coco 400 ml, lait 150 ml, oeuf 2 piece, beurre 90 g, raisins-secs 80 g, rhum 2 cs, vanille 1 cc, cannelle 1 cc, sel 1 pincee
+%FOUR 175
+Fais la pâte > ecraser:Râpe / melanger:Mélange > melanger > Épluche et râpe {manioc} finement. Mélange avec {coco-rapee}, {sucre}, {lait-coco}, {lait}, {oeuf}, {beurre} fondu, {raisins-secs}, {rhum}, {vanille}, {cannelle} et {sel}.
+Enfourne > moule:Verse / enfourner:Enfourne > four 70 Bojo @175 > Verse dans un moule beurré de 26 cm et enfourne jusqu’à ce que ce soit doré et ferme. Le manioc doit être bien cuit. Laisse refroidir.
+@Blaff de poisson antillais|plat|4|dorade citrons-verts|15|1|blaff antillais fish martinique guadeloupe
+dorade 4 piece, citrons-verts 4 piece, ail 5 piece, oignon 1 piece, oignons-nouveaux 4 piece, thym 1 cc, persil 4 cs, piment-frais 1 piece, clous-de-girofle 3 piece, laurier 2 piece, huile-neutre 1 cs
+%RIZ riz
+Marine > verser:Arrose / frigo:Au frais > repos 60 Marinade > Mets {dorade} vidées dans le jus de trois des citrons avec la moitié de {ail} écrasé, un peu d’eau et ~.
+Fais le bouillon > couper:Émince / bouillir:Fais infuser > bouillir 12 Bouillon > Fais bouillir 1,2 litre d’eau avec {oignon}, {oignons-nouveaux}, {thym}, {persil}, {piment-frais} entier, {clous-de-girofle}, {laurier} et le reste d’ail.
+Poche > mijoter:Laisse frémir > bouillir 10 Poisson > Plonge le poisson égoutté, laisse frémir jusqu’à ce que la chair soit opaque, puis ajoute le reste de {citrons-verts} et {huile-neutre}. Sers avec le bouillon.
+@Blanc-manger coco|dessert|6|lait-coco gelatine|5|1|blanc manger coco antillais
+lait-coco 500 ml, lait-concentre-sucre 300 g, lait 200 ml, gelatine 5 piece, citrons-verts 1 piece, vanille 1 cc, cannelle 1 pincee, coco-rapee 30 g
+Trempe > tremper:Fais ramollir > repos 8 Gélatine > Fais ramollir {gelatine} dans l’eau froide.
+Chauffe > fondre:Fais chauffer / melanger:Mélange > poele 5 Lait > Chauffe {lait} avec {vanille}, {cannelle} et le zeste de {citrons-verts}. Hors du feu, fais fondre la gélatine essorée, puis ajoute {lait-coco} et {lait-concentre-sucre}.
+Au frais > ramequins:Verse / frigo:Au frais > repos 300 Frais > Verse dans des moules et laisse prendre. Démoule et parsème de {coco-rapee} grillée.
+@Tourment d’amour, tartelettes coco des Saintes|gouter|8|pate-brisee coco-rapee oeuf|25|2|tourment d amour guadeloupe
+pate-brisee 2 piece, coco-rapee 150 g, sucre-roux 160 g, cannelle 0.5 cc, vanille 1 cc, oeuf 3 piece, farine 90 g, lait-coco 150 ml
+Fais la confiture > fondre:Fais fondre / poele:Laisse épaissir > poele 10 Coco > Cuis {coco-rapee}, la moitié de {sucre-roux}, {cannelle}, {lait-coco} et un verre d’eau jusqu’à une confiture épaisse. Laisse refroidir.
+%FOUR 180
+Fais la génoise > fouetter:Fouette / spatule:Incorpore > melanger > Fouette {oeuf}, {vanille} et le reste de sucre pendant 6 min, puis incorpore {farine}.
+Enfourne > foncer:Fonce / enfourner:Enfourne > four 25 Tartelettes @180 > Fonce des petits moules avec {pate-brisee}, mets une couche de coco, couvre de génoise et enfourne.
+@Fricassée de chatrou, poulpe antillais|plat|4|poulpe tomate|20|2|fricassee de chatrou martinique octopus
+poulpe 1000 g, citrons-verts 2 piece, oignon 1 piece, oignons-nouveaux 4 piece, ail 4 piece, tomate 3 piece, concentre-tomate 2 cs, thym 1 cc, persil 4 cs, laurier 2 piece, piment-frais 1 piece, huile-neutre 4 cs, haricots-rouges 400 g
+%RIZ riz
+Attendris > bouillir:Fais cuire > bouillir 45 Poulpe > Cuis {poulpe} nettoyé (surgelé, il est plus tendre) dans l’eau frémissante. Égoutte et coupe en morceaux.
+Mijote > couper:Hache / mijoter:Laisse mijoter > bouillir 35 Chatrou > Dore les morceaux dans {huile-neutre} avec {oignon}, {oignons-nouveaux} et {ail} hachés. Ajoute {tomate} en dés, {concentre-tomate}, {thym}, {laurier}, {piment-frais} entier, ~ et 300 ml d’eau. Couvre.
+Termine > verser:Arrose / servir:Sers > bouillir 5 Haricots > Ajoute le jus de {citrons-verts} et {persil}, retire le piment et sers avec {haricots-rouges} réchauffés.
+@Dombrés aux crevettes, petites boulettes en sauce|plat|4|farine crevettes|20|1|dombres crevettes guadeloupe dumplings
+farine 280 g, crevettes 500 g, oignon 1 piece, oignons-nouveaux 3 piece, ail 3 piece, tomate 3 piece, thym 1 cc, persil 3 cs, piment-frais 1 piece, colombo 1 cc, huile-neutre 3 cs, citrons-verts 1 piece
+Fais les dombrés > melanger:Pétris / boules:Forme des billes > melanger > Pétris {farine} avec une pincée de sel et environ 140 ml d’eau jusqu’à une pâte ferme, puis roule des petites billes.
+Fais la sauce > couper:Hache / cocotte:Fais revenir > poele 10 Sauce > Fais revenir {oignon}, {oignons-nouveaux} et {ail} hachés dans {huile-neutre}. Ajoute {tomate} en dés, {thym}, {colombo}, {piment-frais} entier et ~.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 20 Dombrés > Verse 900 ml d’eau, plonge les dombrés et laisse épaissir.
+Ajoute les crevettes > mijoter:Laisse mijoter > bouillir 5 Crevettes > Ajoute {crevettes}, cuis-les jusqu’à ce qu’elles soient opaques, puis termine avec {persil} et le jus de {citrons-verts}. Retire le piment.
+@Sorullitos, bâtonnets de maïs au fromage de Porto Rico|entree|4|polenta emmental|15|1|sorullitos de maiz puerto rico
+polenta 200 g, beurre 30 g, sucre 1 cs, sel 1 cc, emmental 120 g, huile-neutre 500 ml, mayonnaise 4 cs, ketchup 2 cs
+Fais la pâte > cocotte:Remue > poele 5 Pâte > Porte 450 ml d’eau à ébullition avec {beurre}, {sucre} et {sel}. Verse {polenta} en pluie et remue jusqu’à ce que ça se détache. Ajoute {emmental} râpé.
+Façonne > boules:Forme des bâtonnets > repos 15 Pâte > Laisse tiédir et roule en petits cigares.
+Frits > cocotte:Fais frire > poele 12 Sorullitos > Frits dans {huile-neutre} à 175 °C jusqu’à ce qu’ils soient dorés. Sers avec {mayonnaise} mélangée à {ketchup}.
+@Tostones, plantains verts écrasés et frits|entree|4|banane-plantain|10|1|tostones patacones fried green plantain
+banane-plantain 3 piece, huile-neutre 500 ml, ail 2 piece, citrons-verts 1 piece, mayonnaise 5 cs, sel 1 pincee
+Frits une fois > eplucher:Épluche / cocotte:Fais frire > poele 8 Plantains > Épluche {banane-plantain} vertes, coupe en tronçons et frits-les dans {huile-neutre} à 160 °C sans trop colorer.
+Écrase > ecraser:Aplatis / tremper:Trempe > melanger > Aplatis chaque morceau avec un verre et trempe-le une seconde dans de l’eau salée avec la moitié de {ail}. Sèche bien.
+Frits encore > cocotte:Fais frire > poele 6 Tostones > Frits-les de nouveau à 180 °C jusqu’à ce qu’ils croustillent. Sale avec {sel} et sers avec {mayonnaise}, le reste d’ail et le jus de {citrons-verts}.
+@Conkies, papillotes de maïs, potiron et coco|gouter|8|farine-de-mais potiron coco-rapee|25|1|conkies barbados cornmeal pumpkin
+farine-de-mais 250 g, farine 60 g, potiron 300 g, patates-douces 150 g, coco-rapee 120 g, sucre-roux 150 g, raisins-secs 60 g, cannelle 1 cc, muscade 0.5 cc, beurre 80 g, oeuf 1 piece, lait 180 ml
+Fais la pâte > ecraser:Râpe / melanger:Mélange > melanger > Râpe {potiron} et {patates-douces}. Mélange avec {farine-de-mais}, {farine}, {coco-rapee}, {sucre-roux}, {raisins-secs}, {cannelle}, {muscade}, {beurre} fondu, {oeuf} et {lait}.
+Vapeur > boules:Emballe / bain:Cuis à la vapeur > bouillir 65 Conkies > Emballe en paquets plats dans du papier cuisson (ou des feuilles de bananier) et cuis à la vapeur jusqu’à ce que ce soit ferme.
+@Rellenitos, beignets de plantain fourrés aux haricots et chocolat|dessert|6|banane-plantain haricots-noirs chocolat-noir|25|2|rellenitos de platano guatemala
+banane-plantain 3 piece, haricots-noirs 200 g, chocolat-noir 50 g, sucre 50 g, cannelle 1 cc, farine 2 cs, huile-neutre 400 ml
+Cuis les plantains > bouillir:Fais cuire / ecraser:Écrase > bouillir 18 Plantains > Cuis {banane-plantain} bien mûres avec leur peau, épluche et écrase avec {farine} et la moitié de {cannelle}. Laisse tiédir.
+Fais la farce > ecraser:Mixe / poele:Fais épaissir > poele 6 Farce > Mixe {haricots-noirs} très bien rincés, puis chauffe avec {chocolat-noir}, le reste de cannelle et la moitié de {sucre}.
+Farcis et frits > boules:Farcis / cocotte:Fais frire > poele 10 Rellenitos > Farcis des boules de plantain, donne-leur une forme ovale et frits-les dans {huile-neutre} à 170 °C. Roule dans le reste de sucre.
+@Semita, gâteau salvadorien à la confiture d’ananas|gouter|10|farine confiture|25|2|semita de pina el salvador pineapple cake
+farine 350 g, levure-de-boulanger-seche 6 g, sucre-roux 120 g, beurre 120 g, oeuf 2 piece, lait 100 ml, cannelle 1 cc, confiture 350 g, sel 1 pincee
+Fais la pâte > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sucre-roux}, {cannelle} et {sel}. Ajoute {beurre} mou, {lait} tiède et un des œufs, pétris et laisse lever.
+%FOUR 180
+Enfourne > etaler:Garnis / enfourner:Enfourne > four 32 Semita @180 > Étale les deux tiers de la pâte dans un moule carré de 22 cm, couvre de {confiture} d’ananas, fais un quadrillage avec le reste, dore avec {oeuf} battu et enfourne.
+@Arroz con leche costaricien|dessert|6|riz-rond lait-concentre-sucre|5|1|arroz con leche latin rice pudding
+riz-rond 180 g, lait 1000 ml, lait-concentre-sucre 250 g, cannelle 1 cc, citrons 0.5 piece, raisins-secs 50 g, sel 1 pincee
+Cuis > bouillir:Fais cuire > bouillir 12 Riz > Cuis {riz-rond} rincé dans 500 ml d’eau avec {sel} et un ruban de zeste de {citrons}, jusqu’à absorption.
+Ajoute le lait > verser:Verse / melanger:Remue > bouillir 28 Crème > Verse {lait} et la moitié de {cannelle}, et mijote en remuant souvent.
+Termine > verser:Ajoute / ramequins:Verse > bouillir 5 Crème > Ajoute {lait-concentre-sucre} et {raisins-secs}. Verse dans des bols et poudre du reste de cannelle.
+@Bananes au rhum et au beurre des Caraïbes|dessert|4|bananes rhum|5|1|caribbean rum bananas flambe
+bananes 4 piece, beurre 40 g, sucre-roux 60 g, cannelle 0.5 cc, jus-d-orange 80 ml, rhum 3 cs, glace-a-la-vanille 4 piece
+Caramélise > fondre:Fais fondre / poele:Fais dorer > poele 7 Bananes > Fais fondre {beurre} et {sucre-roux} avec {cannelle}, puis dore {bananes} coupées en long.
+Déglace > verser:Verse > poele 4 Sauce > Hors du feu, verse {jus-d-orange} et {rhum}, puis laisse réduire doucement. Sers avec {glace-a-la-vanille}. Contient de l’alcool.
+@Sugar cake, rochers à la coco des Caraïbes|gouter|10|coco-rapee sucre|5|1|caribbean coconut sugar cake drops
+coco-rapee 250 g, sucre 220 g, gingembre-en-poudre 0.5 cc, vanille 1 cc, sel 1 pincee
+Fais le sirop > fondre:Fais un sirop > bouillir 6 Sirop > Fais bouillir {sucre}, {gingembre-en-poudre} et 180 ml d’eau.
+Ajoute la coco > cocotte:Remue sans arrêt > poele 14 Coco > Ajoute {coco-rapee}, {vanille} et {sel}, et remue jusqu’à ce que le mélange se détache de la casserole.
+Façonne > boules:Forme des petits tas / refroidir:Laisse durcir > repos 45 Rochers > Dépose des cuillerées sur du papier cuisson et laisse durcir.

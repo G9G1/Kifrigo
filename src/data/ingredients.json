@@ -217,6 +217,14 @@
 "allergenes": [],
 "synonymes": []
 },
+"fruit-a-pain": {
+"nom": "fruit à pain",
+"pluriel": "fruit à pain",
+"emoji": "🍈",
+"rayon": "Légumes",
+"allergenes": [],
+"synonymes": []
+},
 "blettes": {
 "nom": "blettes",
 "pluriel": "blettes",
@@ -1437,6 +1445,15 @@
 "nom": "rôti de bœuf",
 "pluriel": "rôti de bœuf",
 "emoji": "🥩",
+"rayon": "Viandes",
+"allergenes": [],
+"synonymes": [],
+"viande": true
+},
+"corned-beef": {
+"nom": "corned-beef",
+"pluriel": "corned-beef",
+"emoji": "🥫",
 "rayon": "Viandes",
 "allergenes": [],
 "synonymes": [],
@@ -3221,6 +3238,19 @@
 ],
 "synonymes": []
 },
+"feuilles-de-gyoza": {
+"nom": "feuilles de gyoza",
+"pluriel": "feuilles de gyoza",
+"emoji": "🥟",
+"rayon": "Frais",
+"allergenes": [
+"gluten"
+],
+"synonymes": [
+"pâte à raviolis",
+"wonton"
+]
+},
 "pate-filo": {
 "nom": "pâte filo",
 "pluriel": "pâte filo",
@@ -4722,6 +4752,29 @@
 "allergenes": [],
 "synonymes": []
 },
+"haricots-cornilles": {
+"nom": "haricots cornilles",
+"pluriel": "haricots cornilles",
+"emoji": "🫘",
+"rayon": "Conserves",
+"allergenes": [],
+"synonymes": [
+"niébé",
+"black eyed peas"
+]
+},
+"sauce-graine": {
+"nom": "sauce graine",
+"pluriel": "sauce graine",
+"emoji": "#pot:e5812f",
+"rayon": "Conserves",
+"allergenes": [],
+"synonymes": [
+"crème de palme",
+"noix de palme",
+"moambe"
+]
+},
 "haricots-a-la-tomate": {
 "nom": "haricots à la tomate",
 "pluriel": "haricots à la tomate",
@@ -5438,6 +5491,18 @@
 ],
 "synonymes": []
 },
+"confiture-de-lait": {
+"nom": "confiture de lait",
+"pluriel": "confiture de lait",
+"emoji": "🍮",
+"rayon": "Pâtisserie",
+"allergenes": [
+"lait"
+],
+"synonymes": [
+"dulce de leche"
+]
+},
 "levure-chimique": {
 "nom": "levure chimique",
 "pluriel": "levure chimique",
@@ -5881,6 +5946,25 @@
 "rayon": "Herbes et épices",
 "allergenes": [],
 "synonymes": []
+},
+"berbere": {
+"nom": "berbéré",
+"pluriel": "berbéré",
+"emoji": "#poudre:cf3a26",
+"rayon": "Herbes et épices",
+"allergenes": [],
+"synonymes": []
+},
+"citrons-noirs-seches": {
+"nom": "citrons noirs séchés",
+"pluriel": "citrons noirs séchés",
+"emoji": "#fruit:8a5a35",
+"rayon": "Herbes et épices",
+"allergenes": [],
+"synonymes": [
+"loomi",
+"limes noires"
+]
 },
 "zaatar": {
 "nom": "zaatar",
@@ -6684,6 +6768,14 @@
 "nom": "jus de pomme",
 "pluriel": "jus de pomme",
 "emoji": "🍎",
+"rayon": "Boissons",
+"allergenes": [],
+"synonymes": []
+},
+"jus-de-raisin": {
+"nom": "jus de raisin",
+"pluriel": "jus de raisin",
+"emoji": "🍇",
 "rayon": "Boissons",
 "allergenes": [],
 "synonymes": []
