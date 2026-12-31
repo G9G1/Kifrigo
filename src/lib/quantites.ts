@@ -75,9 +75,12 @@ export function phrase(l: LigneIngredient): string {
 /** La même phrase, coupée entre la quantité et le nom. */
 export const reste = (l: LigneIngredient) => phrase(l).slice(quantite(l.q, l.u).length)
 export type Morceau = { texte: string; fort?: boolean }
-/** Remplace {ingredient} par sa quantité calculée. L'eau écrite dans l'étape suit le même facteur que le reste. */
+/** Remplace {ingredient} par sa quantité calculée. L'eau, ou « 60 g du beurre », écrites dans l'étape suivent le même facteur que le reste. */
 export function composer(texte: string, ings: LigneIngredient[], facteur = 1): Morceau[] {
-  return texte.replace(/(\d+) ml d’eau/g, (_, n) => `${quantite(arrondir(n * facteur, 'ml', ''), 'ml')} d’eau`).split(/(\{[a-z-]+(?::nom)?\})/).filter(Boolean).map(t => {
+  return texte.replace(/(\d+(?:,\d+)?) (ml|g|litres?) (?=d’eau|du |de la |de l’|de jus|de bouillon)/g, (_, n: string, u: string) => {
+    const unite = u === 'g' ? 'g' : 'ml', q = +n.replace(',', '.') * (u.startsWith('litre') ? 1000 : 1)
+    return `${quantite(arrondir(q * facteur, unite, ''), unite)} `
+  }).split(/(\{[a-z-]+(?::nom)?\})/).filter(Boolean).map(t => {
     const m = t.match(/^\{([a-z-]+)(:nom)?\}$/)
     if (!m) return { texte: t }
     if (m[2]) return { texte: INGREDIENTS[m[1]].nom }

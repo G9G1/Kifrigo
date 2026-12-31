@@ -111,7 +111,7 @@ farine 400 g, huile-olive 60 ml, sel 1 cc, levure-chimique 0.5 cc, jambon-cru 8 
 Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, {sel}, {levure-chimique}, {huile-olive} et 190 ml d’eau tiède. Partage en quatre et laisse reposer.
 Cuis > etaler:Étale fin / crepe:Fais cuire > poele 14 Piadine > Étale des disques fins et cuis-les à sec dans une poêle très chaude, 2 min par face, en piquant les bulles.
 Garnis > etaler:Garnis et plie > melanger > Tartine de {chevre-frais} (ou de squacquerone), ajoute {jambon-cru}, {roquette} et {tomate} en tranches, et plie.
-@Pastizzi, feuilletés maltais à la ricotta|gouter|8|pate-feuilletee ricotta|15|1|pastizzi malta ricotta pastry
+@Pastizzi, feuilletés maltais à la ricotta|gouter|8|ricotta|15|1|pastizzi malta ricotta pastry
 pate-feuilletee 2 piece, ricotta 450 g, oeuf 2 piece, parmesan 40 g, poivre 0.5 cc
 %FOUR 210
 Fais la farce > melanger:Mélange > melanger > Mélange {ricotta} égouttée, un des œufs, {parmesan}, {poivre} et une pincée de sel.
@@ -144,8 +144,8 @@ Cuis le riz > mijoter:Laisse mijoter > bouillir 38 Riz > Cuis {riz-rond} dans {l
 Allège > fouetter:Monte la crème / spatule:Incorpore > melanger > Monte {creme} et incorpore-la au riz avec {amandes} hachées. Cache une amande entière : celui qui la trouve gagne.
 Fais la sauce > poele:Fais compoter > poele 8 Cerises > Chauffe {cerises} dénoyautées avec le reste de sucre et un peu d’eau, puis épaissis avec {maizena} délayée. Sers chaud sur le riz froid.
 @Kjötsúpa, soupe islandaise à l’agneau|plat|4|epaule-d-agneau pomme-de-terre rutabaga|20|1|kjotsupa icelandic lamb soup
-epaule-d-agneau 900 g, oignon 1 piece, riz 40 g, pomme-de-terre 500 g, carotte 3 piece, rutabaga 300 g, chou-blanc 200 g, thym 1 cc, persil 4 cs
-Cuis l’agneau > bouillir:Couvre d’eau / mijoter:Laisse mijoter > bouillir 55 Agneau > Couvre {epaule-d-agneau} en morceaux de 2 litres d’eau, écume, ajoute {oignon} haché, {riz}, {thym} et ~.
+epaule-d-agneau 900 g, oignon 1 piece, flocons-d-avoine 40 g, pomme-de-terre 500 g, carotte 3 piece, rutabaga 300 g, chou-blanc 200 g, thym 1 cc, persil 4 cs
+Cuis l’agneau > bouillir:Couvre d’eau / mijoter:Laisse mijoter > bouillir 55 Agneau > Couvre {epaule-d-agneau} en morceaux de 2 litres d’eau, écume, ajoute {oignon} haché, {flocons-d-avoine}, {thym} et ~.
 Ajoute les légumes > couper:En morceaux / mijoter:Laisse mijoter > bouillir 28 Légumes > Ajoute {pomme-de-terre}, {carotte}, {rutabaga} et {chou-blanc} en morceaux. Parsème de {persil}.
 @Skyrkaka, gâteau islandais au skyr et aux myrtilles|dessert|8|skyr myrtilles petits-beurre|20|1|skyrkaka icelandic skyr cake
 petits-beurre 200 g, beurre 80 g, skyr 500 g, creme 250 ml, sucre-glace 90 g, vanille 1 cc, gelatine 3 piece, myrtilles 300 g, sucre 40 g
@@ -293,7 +293,7 @@ Fais la pâte > fouetter:Fouette / fondre:Fais fondre > melanger > Fouette {fari
 %FOUR 230
 Cuis en couches > etaler:Verse une couche / enfourner:Sous le gril > four 45 Couches @230 > Verse une fine couche de pâte dans un moule beurré de 26 cm et enfourne 4 min tout en haut. Tartine de crème, ajoute une couche de pâte et recommence, jusqu’à épuisement.
 Sers > repos:Laisse reposer / couper:Coupe > repos 10 Flija > Laisse reposer, coupe en parts et sers avec {feta} et {miel}.
-@Banitsa, feuilleté bulgare au fromage et au yaourt|plat|4|pate-filo feta oeuf yaourt|20|1|banitsa bulgarian cheese pastry
+@Banitsa, feuilleté bulgare au fromage et au yaourt|plat|4|feta oeuf yaourt|20|1|banitsa bulgarian cheese pastry
 pate-filo 10 piece, feta 350 g, oeuf 5 piece, yaourt 300 g, bicarbonate 1 cc, beurre 90 g, eau-gazeuse 80 ml
 %FOUR 185
 Fais la farce > fouetter:Fouette > melanger > Fouette {oeuf} et {yaourt} mélangé à {bicarbonate}, puis ajoute {feta} émiettée.
@@ -370,7 +370,7 @@ farine 300 g, levure-de-boulanger-seche 7 g, sucre 1 cs, sel 1 pincee, huile-neu
 Fais la pâte > fouetter:Bats / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sucre}, {sel} et 300 ml d’eau tiède. Bats bien et laisse lever jusqu’à ce que ça bulle.
 Frits > louche:Dépose / cocotte:Fais frire > poele 14 Loukoumades > Fais tomber des petites boules avec une cuillère mouillée dans {huile-neutre} à 175 °C, en plusieurs fois, jusqu’à ce qu’elles soient dorées.
 Nappe > verser:Arrose > melanger > Arrose de {miel} tiède et parsème de {cannelle} et de {noix} hachées.
-@Galaktoboureko, feuilleté grec à la crème de semoule|dessert|12|pate-filo lait semoule|25|2|galaktoboureko greek custard pie
+@Galaktoboureko, feuilleté grec à la crème de semoule|dessert|12|lait semoule|25|2|galaktoboureko greek custard pie
 lait 1000 ml, semoule 150 g, sucre 450 g, oeuf 4 piece, vanille 2 cc, beurre-clarifie 180 g, pate-filo 12 piece, citrons 1 piece, cannelle 0.5 cc
 Fais la crème > fouetter:Fouette > poele 10 Crème > Chauffe {lait} avec {vanille}. Verse {semoule} fine en fouettant jusqu’à épaississement. Hors du feu, ajoute {oeuf} fouettés avec un tiers du sucre et un peu de beurre.
 %FOUR 170
@@ -504,3 +504,8 @@ Farcis > etaler:Étale très fin / boules:Roule > melanger > Mélange {ricotta},
 Poche > bouillir:Fais cuire > bouillir 9 Štrukli > Cuis-les dans l’eau salée frémissante, puis égoutte.
 %FOUR 210
 Enfourne > verserplat:Verse / enfourner:Enfourne > four 22 Gratin @210 > Range dans un plat beurré avec {beurre}, couvre de {creme} et enfourne jusqu’à ce que ce soit doré.
+@Tinginys, gâteau lituanien aux biscuits et au cacao|dessert|8|petits-beurre lait-concentre-sucre|15|1|tinginys lithuanian lazy cake
+petits-beurre 300 g, beurre 120 g, lait-concentre-sucre 250 g, cacao 40 g, noix 50 g
+Fais la crème > fondre:Fais fondre / melanger:Mélange > poele 4 Cacao > Fais fondre {beurre} à feu doux avec {lait-concentre-sucre} et {cacao}, sans faire bouillir, jusqu’à ce que la crème soit lisse.
+Mélange > ecraser:Casse / melanger:Enrobe > melanger > Casse {petits-beurre} en gros morceaux, pas en poudre. Ajoute-les avec {noix} concassées et enrobe bien.
+Laisse prendre > boules:Roule / frigo:Au frais > repos 240 Tinginys > Serre le mélange en boudin dans du film alimentaire et laisse prendre au frais. Coupe en tranches.

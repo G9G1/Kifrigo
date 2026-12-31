@@ -1,6 +1,6 @@
 # Plats nationaux d’Afrique et de l’océan Indien, vérifiés sur internet et TikTok (31 déc. 2026).
 @Thiakry (dégué), couscous de mil au yaourt|dessert|6|millet yaourt|10|1|thiakry chakry degue millet couscous yogurt
-millet 200 g, beurre 20 g, yaourt 500 g, fromage-blanc 200 g, lait-concentre 100 ml, sucre 80 g, sucre-vanille 8 g, muscade 1 pincee, raisins-secs 60 g
+millet 200 g, beurre 20 g, yaourt 500 g, fromage-blanc 200 g, lait-concentre 100 ml, sucre 80 g, sucre-vanille 1 piece, muscade 1 pincee, raisins-secs 60 g
 Cuis le mil > bouillir:Fais cuire / egoutter:Égoutte > bouillir 15 Mil > Cuis {millet} dans l’eau bouillante, égoutte, puis égraine-le encore chaud avec {beurre}. Laisse refroidir.
 Mélange > fouetter:Fouette / melanger:Mélange > melanger > Fouette {yaourt}, {fromage-blanc}, {lait-concentre}, {sucre}, {sucre-vanille} et {muscade}. Ajoute le mil et {raisins-secs}.
 Au frais > frigo:Au frais > repos 60 Frais > Laisse le mil gonfler au frais, puis sers bien froid.
@@ -22,12 +22,12 @@ Fais la sauce > couper:Émince / cocotte:Fais revenir > poele 20 Sauce > Dore le
 Cuis le riz > melanger:Enrobe / mijoter:Couvre > bouillir 25 Riz > Ajoute {riz} rincé et {bouillon-de-poulet}. Couvre de papier cuisson puis du couvercle et cuis à feu très doux, en remuant une fois.
 @Waakye, riz et haricots du Ghana|plat|4|riz haricots-cornilles|10|1|waakye ghana rice and beans
 riz 280 g, haricots-cornilles 400 g, oignon 1 piece, ail 2 piece, gingembre 10 g, lait-coco 200 ml, laurier 2 piece, bicarbonate 1 pincee, huile-neutre 2 cs, oeuf 4 piece, sauce-piquante 1 cs
-Lance le riz > cocotte:Fais revenir / mijoter:Couvre > bouillir 20 Riz > Fais revenir {oignon}, {ail} et {gingembre} hachés dans {huile-neutre}. Ajoute {riz}, {haricots-cornilles} rincés, {lait-coco}, {laurier}, {bicarbonate}, ~ et 350 ml d’eau. Couvre et cuis à feu doux.
+Lance le riz > cocotte:Fais revenir / mijoter:Couvre > bouillir 20 Riz > Fais revenir {oignon}, {ail} haché et {gingembre} dans {huile-neutre}. Ajoute {riz}, {haricots-cornilles} rincés, {lait-coco}, {laurier}, {bicarbonate}, ~ et 350 ml d’eau. Couvre et cuis à feu doux.
 Cuis les œufs > bouillir:Œufs durs > bouillir 10 Œufs > Cuis {oeuf} dans l’eau bouillante, puis écale-les.
 Sers > servir:Sers > melanger > Égraine le riz, pose les œufs dessus et ajoute {sauce-piquante}.
 @Kelewele, plantains frits au gingembre et au piment|entree|4|banane-plantain|15|1|kelewele spicy fried plantain ghana
 banane-plantain 3 piece, gingembre 20 g, ail 1 piece, piment-de-cayenne 0.5 cc, muscade 1 pincee, clous-de-girofle 1 piece, huile-neutre 300 ml, cacahuetes 40 g
-Marine > couper:En dés / melanger:Enrobe > repos 15 Marinade > Coupe {banane-plantain} bien mûres en dés. Enrobe de {gingembre} et {ail} râpés, {piment-de-cayenne}, {muscade}, {clous-de-girofle} pilés et ~.
+Marine > couper:En dés / melanger:Enrobe > repos 15 Marinade > Coupe {banane-plantain} bien mûres en dés. Enrobe de {gingembre} et {ail} haché, {piment-de-cayenne}, {muscade}, {clous-de-girofle} pilés et ~.
 Frits > cocotte:Fais frire / parsemer:Parsème > poele 10 Plantains > Frits dans {huile-neutre} à 170 °C jusqu’à ce qu’ils soient bien bruns. Égoutte et sers avec {cacahuetes}.
 @Puff-puff, beignets nigérians|gouter|8|farine|15|1|puff puff nigerian doughnuts bofrot
 farine 370 g, levure-de-boulanger-seche 8 g, sucre 100 g, lait-en-poudre 20 g, muscade 1 pincee, sel 1 pincee, huile-neutre 800 ml, sucre-glace 2 cs
@@ -54,7 +54,7 @@ Marine > couper:En lanières / melanger:Enrobe / frigo:Au frais > repos 60 Marin
 Grille > poele:Grille > poele 8 Suya > Grille à feu vif des deux côtés. Sers avec {oignons-rouges} et {tomate} en rondelles.
 @Kedjenou de poulet ivoirien|plat|4|cuisse-poulet aubergine|20|1|kedjenou ivorian chicken stew
 cuisse-poulet 4 piece, oignon 2 piece, tomate 4 piece, aubergine 1 piece, ail 3 piece, gingembre 15 g, piment-frais 1 piece, thym 1 cc, laurier 2 piece, huile-neutre 1 cs
-Remplis la cocotte > couper:Coupe / cocotte:Tout ensemble > melanger > Coupe {oignon}, {tomate} et {aubergine} en gros morceaux. Mets-les dans une cocotte avec {cuisse-poulet}, {ail} et {gingembre} hachés, {piment-frais} entier, {thym}, {laurier}, {huile-neutre} et ~.
+Remplis la cocotte > couper:Coupe / cocotte:Tout ensemble > melanger > Coupe {oignon}, {tomate} et {aubergine} en gros morceaux. Mets-les dans une cocotte avec {cuisse-poulet}, {ail} haché et {gingembre}, {piment-frais} entier, {thym}, {laurier}, {huile-neutre} et ~.
 Cuis à l’étouffée > mijoter:Couvre > bouillir 60 Kedjenou > Ferme bien et cuis à feu doux, sans eau. Secoue la cocotte toutes les 10 min, sans ouvrir. Sers avec de l’attiéké ou du riz.
 @Riz gras au poulet du Burkina|plat|4|cuisse-poulet riz|20|2|riz gras burkina faso
 cuisse-poulet 4 piece, riz 300 g, huile-neutre 4 cs, oignon 2 piece, ail 3 piece, tomate 3 piece, concentre-tomate 3 cs, carotte 2 piece, chou-blanc 300 g, piment-frais 1 piece, bouillon-de-poulet 750 ml
@@ -86,12 +86,12 @@ Lance > couper:En morceaux / cocotte:Fais revenir > poele 6 Oignon > Fais reveni
 Mijote > mijoter:Laisse mijoter > bouillir 18 Légumes > Ajoute {patates-douces} en dés, {gombos} en rondelles, {bouillon-de-legumes} et ~.
 Lie > melanger:Délaie / mijoter:Laisse épaissir > bouillir 8 Sauce > Délaie {beurre-de-cacahuete} avec un peu de bouillon chaud, verse-le et ajoute {epinards}. Laisse épaissir.
 @Beignets de farine de maïs façon mikaté|gouter|8|farine farine-de-mais|15|1|mikate congolese beignets
-farine 350 g, farine-de-mais 100 g, levure-de-boulanger-seche 8 g, sucre 120 g, sucre-vanille 8 g, gingembre 15 g, sel 1 pincee, huile-neutre 800 ml
-Fais la pâte > melanger:Mélange / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {farine-de-mais}, {levure-de-boulanger-seche}, {sucre}, {sucre-vanille}, {gingembre} râpé, {sel} et 380 ml d’eau tiède. Laisse doubler.
+farine 350 g, farine-de-mais 100 g, levure-de-boulanger-seche 8 g, sucre 120 g, sucre-vanille 1 piece, gingembre 15 g, sel 1 pincee, huile-neutre 800 ml
+Fais la pâte > melanger:Mélange / repos:Laisse lever > repos 60 Pâte > Mélange {farine}, {farine-de-mais}, {levure-de-boulanger-seche}, {sucre}, {sucre-vanille}, {gingembre}, {sel} et 380 ml d’eau tiède. Laisse doubler.
 Frits > boules:Forme des boules / cocotte:Fais frire > poele 15 Beignets > Fais tomber des petites boules de pâte dans {huile-neutre} à 170 °C, en plusieurs fois, et retourne-les. Égoutte bien.
 @Amiwo, pâte de maïs rouge et poulet du Bénin|plat|4|cuisse-poulet farine-de-mais|20|2|amiwo djenkoume benin togo
 cuisse-poulet 4 piece, farine-de-mais 250 g, oignon 2 piece, ail 3 piece, gingembre 15 g, tomate 3 piece, concentre-tomate 3 cs, huile-d-arachide 5 cs, piment-frais 1 piece, bouillon-de-poulet 1000 ml
-Pré-cuis le poulet > mijoter:Laisse mijoter > bouillir 30 Poulet > Mijote {cuisse-poulet} dans {bouillon-de-poulet} avec {ail} et {gingembre} hachés. Garde le bouillon.
+Pré-cuis le poulet > mijoter:Laisse mijoter > bouillir 30 Poulet > Mijote {cuisse-poulet} dans {bouillon-de-poulet} avec {ail} haché et {gingembre}. Garde le bouillon.
 Dore > poele:Fais dorer > poele 8 Poulet > Dore le poulet égoutté dans la moitié de {huile-d-arachide}.
 Fais la sauce > couper:Hache / cocotte:Fais revenir > poele 10 Sauce > Fais revenir {oignon}, {tomate} et {piment-frais} hachés dans le reste d’huile avec {concentre-tomate} et ~.
 Fais la pâte > verser:Verse en pluie / melanger:Remue > bouillir 10 Pâte > Ajoute le bouillon, porte à ébullition, puis verse {farine-de-mais} en pluie en remuant fort, jusqu’à une pâte lisse et épaisse. Sers avec le poulet.
@@ -104,14 +104,14 @@ Termine > couper:Émince / poele:Fais sauter > poele 10 Crevettes > Dore {banane
 @Poulet DG aux plantains|plat|4|cuisse-poulet banane-plantain|25|2|poulet dg cameroon chicken plantain
 cuisse-poulet 4 piece, banane-plantain 2 piece, carotte 2 piece, haricots-verts 200 g, poivron-rouge 1 piece, poivron-vert 1 piece, oignon 1 piece, ail 3 piece, gingembre 15 g, tomate 3 piece, huile-neutre 5 cs, bouillon-de-poulet 250 ml
 Dore les plantains > couper:En rondelles / poele:Fais dorer > poele 8 Plantains > Dore {banane-plantain} mûres en rondelles dans la moitié de {huile-neutre}, puis réserve.
-Dore le poulet > cocotte:Fais dorer > poele 12 Poulet > Dore {cuisse-poulet} dans le reste d’huile. Ajoute {oignon}, {ail} et {gingembre} hachés.
+Dore le poulet > cocotte:Fais dorer > poele 12 Poulet > Dore {cuisse-poulet} dans le reste d’huile. Ajoute {oignon}, {ail} haché et {gingembre}.
 Mijote > couper:En morceaux / mijoter:Laisse mijoter > bouillir 30 Poulet > Ajoute {tomate}, {carotte}, {haricots-verts}, {poivron-rouge} et {poivron-vert} en morceaux, puis {bouillon-de-poulet} et ~.
 Assemble > melanger:Mélange > melanger > Ajoute les plantains et mélange délicatement.
 @Poulet moambe à la sauce graine|plat|4|cuisse-poulet sauce-graine|15|1|moambe nyembwe palm nut chicken
 cuisse-poulet 4 piece, sauce-graine 300 g, oignon 2 piece, ail 3 piece, gingembre 10 g, tomates-concassees 250 g, concentre-tomate 2 cs, paprika 1 cc, piment-de-cayenne 0.5 cc, huile-neutre 2 cs
 %RIZ riz
 Dore > cocotte:Fais dorer > poele 12 Poulet > Dore {cuisse-poulet} dans {huile-neutre} avec ~, puis réserve.
-Fais la sauce > couper:Émince / cocotte:Fais revenir > poele 8 Sauce > Fais revenir {oignon}, {ail} et {gingembre} hachés. Ajoute {concentre-tomate}, {tomates-concassees}, {paprika} et {piment-de-cayenne}.
+Fais la sauce > couper:Émince / cocotte:Fais revenir > poele 8 Sauce > Fais revenir {oignon}, {ail} haché et {gingembre}. Ajoute {concentre-tomate}, {tomates-concassees}, {paprika} et {piment-de-cayenne}.
 Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 40 Moambe > Remets le poulet, ajoute {sauce-graine} et 200 ml d’eau, puis mijote à découvert jusqu’à ce que la sauce épaississe.
 @Boulettes centrafricaines aux gombos et à la cacahuète|plat|4|boeuf-hache gombos|20|2|kanda ti nyma central african meatballs
 boeuf-hache 500 g, oeuf 2 piece, oignon 2 piece, ail 2 piece, piment-frais 1 piece, huile-d-arachide 2 cs, gombos 300 g, beurre-de-cacahuete 120 g
@@ -134,7 +134,7 @@ Au frais > ramequins:Répartis / frigo:Au frais > repos 120 Frais > Verse dans d
 @Doro wat, ragoût de poulet éthiopien|plat|4|cuisse-poulet oeuf|25|2|doro wat ethiopian chicken stew
 cuisse-poulet 4 piece, oignon 6 piece, beurre-clarifie 60 g, ail 4 piece, gingembre 20 g, berbere 3 cs, concentre-tomate 1 cs, cardamome 2 pincee, jus-de-citron 2 cs, bouillon-de-poulet 400 ml, oeuf 4 piece
 Fais fondre les oignons > couper:Hache très fin / cocotte:Fais fondre > poele 30 Oignons > Hache très fin {oignon} et fais-les fondre à sec dans une cocotte, à feu doux, en remuant souvent, jusqu’à ce qu’ils soient bruns.
-Fais la sauce > cocotte:Fais revenir > poele 6 Épices > Ajoute {beurre-clarifie}, {ail} et {gingembre} râpés, {berbere}, {concentre-tomate} et {cardamome}.
+Fais la sauce > cocotte:Fais revenir > poele 6 Épices > Ajoute {beurre-clarifie}, {ail} et {gingembre}s, {berbere}, {concentre-tomate} et {cardamome}.
 Mijote > mijoter:Laisse mijoter > bouillir 45 Poulet > Ajoute {cuisse-poulet} sans la peau, frotté avec {jus-de-citron}, {bouillon-de-poulet} et ~. Couvre.
 Cuis les œufs > bouillir:Œufs durs > bouillir 10 Œufs > Cuis {oeuf} dur, écale-les, pique-les à la fourchette et réchauffe-les 5 min dans la sauce. Sers sur une injera.
 @Zigni, ragoût de bœuf érythréen|plat|4|boeuf-a-braiser tomates-concassees|15|1|zigni tsebhi eritrean beef stew
@@ -143,7 +143,7 @@ Fais la base > couper:Hache / cocotte:Fais fondre > poele 15 Oignons > Fais fond
 Mijote > couper:En dés / mijoter:Laisse mijoter > bouillir 110 Bœuf > Ajoute {boeuf-a-braiser} en petits dés, {tomates-concassees}, {concentre-tomate}, ~ et 300 ml d’eau. Couvre et mijote jusqu’à ce que la viande soit fondante. Termine avec {beurre-clarifie}. Sers sur une injera.
 @Misir wat, lentilles corail au berbéré|plat|4|lentilles-corail|10|1|misir wat ethiopian lentils
 lentilles-corail 280 g, oignon 2 piece, ail 4 piece, gingembre 15 g, berbere 2 cs, concentre-tomate 2 cs, huile-neutre 4 cs, bouillon-de-legumes 900 ml
-Fais la base > couper:Hache / cocotte:Fais fondre > poele 12 Oignons > Fais fondre {oignon} hachés dans {huile-neutre}. Ajoute {ail} et {gingembre} râpés, {berbere} et {concentre-tomate}, et remue 2 min.
+Fais la base > couper:Hache / cocotte:Fais fondre > poele 12 Oignons > Fais fondre {oignon} hachés dans {huile-neutre}. Ajoute {ail} et {gingembre}s, {berbere} et {concentre-tomate}, et remue 2 min.
 Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 25 Lentilles > Ajoute {lentilles-corail} rincées, {bouillon-de-legumes} et ~. Mijote en remuant de temps en temps, jusqu’à ce que ce soit crémeux.
 @Shiro, crème de pois chiches éthiopienne|plat|4|farine-de-pois-chiche|5|1|shiro wat ethiopian chickpea stew
 farine-de-pois-chiche 160 g, oignon 2 piece, tomate 2 piece, ail 4 piece, piment-frais 1 piece, berbere 1 cs, huile-neutre 5 cs, beurre-clarifie 20 g
@@ -187,7 +187,7 @@ Coupe > etaler:Étale / couper:Coupe des triangles > melanger > Étale sur 1 cm 
 Frits > cocotte:Fais frire > poele 14 Mandazi > Frits dans {huile-neutre} à 170 °C, en plusieurs fois, jusqu’à ce qu’ils gonflent et dorent.
 @Pilau swahili au bœuf|plat|4|boeuf-a-braiser riz-basmati|15|1|pilau kenya tanzania spiced rice
 boeuf-a-braiser 500 g, riz-basmati 300 g, oignon 3 piece, huile-neutre 4 cs, ail 4 piece, gingembre 20 g, cumin 1 cs, cannelle 1 cc, cardamome 0.5 cc, clous-de-girofle 4 piece, poivre 0.5 cc, tomate 2 piece, pomme-de-terre 300 g
-Dore > couper:Émince / cocotte:Fais dorer > poele 20 Oignons > Fais bien brunir {oignon} émincés dans {huile-neutre}. Ajoute {ail} et {gingembre} râpés, {cumin}, {cannelle}, {cardamome}, {clous-de-girofle} et {poivre}.
+Dore > couper:Émince / cocotte:Fais dorer > poele 20 Oignons > Fais bien brunir {oignon} émincés dans {huile-neutre}. Ajoute {ail} et {gingembre}s, {cumin}, {cannelle}, {cardamome}, {clous-de-girofle} et {poivre}.
 Mijote > couper:En dés / mijoter:Laisse mijoter > bouillir 75 Bœuf > Ajoute {boeuf-a-braiser} en dés, {tomate} en dés, ~ et 900 ml d’eau. Couvre.
 Cuis le riz > verser:Ajoute / mijoter:Couvre > bouillir 18 Riz > Ajoute {pomme-de-terre} en dés et {riz-basmati} rincé. Couvre, à feu doux, jusqu’à absorption.
 @Githeri, maïs et haricots du Kenya|plat|4|haricots-rouges mais-en-boite|10|1|githeri kenyan corn and beans
@@ -200,7 +200,7 @@ Bats > couper:Émince / fouetter:Bats > melanger > Bats {oeuf} avec {chou-blanc}
 Cuis > poele:Fais prendre / boules:Roule > poele 6 Rolex > Pour chacun, verse la moitié des œufs dans {huile-neutre} chaude, pose un chapati ({tortillas-de-ble}) dessus, retourne, ajoute {tomate} en rondelles et roule.
 @Matoke, bananes vertes mijotées au bœuf|plat|4|banane-plantain boeuf-hache|15|1|matoke uganda green banana stew
 banane-plantain 5 piece, boeuf-hache 450 g, oignon 1 piece, ail 3 piece, gingembre 10 g, tomate 3 piece, poivron-vert 1 piece, curry 1 cs, huile-neutre 2 cs, bouillon-de-boeuf 500 ml, coriandre-fraiche 3 cs, jus-de-citron 1 cs
-Cuis la viande > couper:Hache / cocotte:Fais dorer > poele 12 Bœuf > Dore {boeuf-hache} dans {huile-neutre} avec {oignon}, {ail} et {gingembre} hachés. Ajoute {curry}.
+Cuis la viande > couper:Hache / cocotte:Fais dorer > poele 12 Bœuf > Dore {boeuf-hache} dans {huile-neutre} avec {oignon}, {ail} haché et {gingembre}. Ajoute {curry}.
 Mijote > couper:En morceaux / mijoter:Laisse mijoter > bouillir 25 Matoke > Ajoute {banane-plantain} vertes en morceaux, {tomate} et {poivron-vert} en dés, {bouillon-de-boeuf} et ~. Écrase un peu, puis termine avec {jus-de-citron} et {coriandre-fraiche}.
 @Isombe, feuilles de manioc à la cacahuète du Rwanda|plat|4|feuilles-de-manioc boeuf-a-braiser|15|1|isombe rwanda burundi cassava leaves
 boeuf-a-braiser 500 g, feuilles-de-manioc 500 g, oignon 2 piece, poireaux 150 g, poivron-vert 1 piece, celeri 1 piece, ail 3 piece, beurre-de-cacahuete 120 g, sauce-graine 100 g
@@ -283,7 +283,7 @@ Fais le papa > verser:En pluie / melanger:Remue fort > bouillir 15 Papa > Verse 
 oignon 1 piece, ail 3 piece, gingembre 10 g, poivron-rouge 1 piece, poivron-vert 1 piece, carotte 4 piece, piment-frais 1 piece, curry 1 cs, tomates-concassees 400 g, haricots-a-la-tomate 400 g, haricots-blancs 400 g, huile-neutre 2 cs, thym 1 cc
 Fais la base > couper:En dés / cocotte:Fais revenir > poele 10 Légumes > Fais revenir {oignon}, {ail}, {gingembre}, {piment-frais}, {poivron-rouge} et {poivron-vert} hachés dans {huile-neutre}. Ajoute {curry} et {thym}, puis {carotte} râpées.
 Mijote > verser:Ajoute / mijoter:Laisse mijoter > bouillir 15 Chakalaka > Ajoute {tomates-concassees}, {haricots-blancs} rincés, {haricots-a-la-tomate} et ~. Sers chaud ou froid, avec une grillade ou du pain.
-@Melktert, tarte au lait sud-africaine|dessert|8|lait pate-sablee|20|2|melktert milk tart south africa
+@Melktert, tarte au lait sud-africaine|dessert|8|lait|20|2|melktert milk tart south africa
 pate-sablee 1 piece, lait 750 ml, beurre 30 g, cannelle 2 cc, oeuf 3 piece, sucre 130 g, maizena 40 g, farine 20 g, vanille 1 cc
 %FOUR 180
 Cuis le fond > foncer:Fonce / piquer:Pique / enfourner:Enfourne > four 20 Fond @180 > Fonce un moule de 26 cm avec {pate-sablee}, pique et cuis à blanc jusqu’à ce que ce soit doré.
@@ -297,7 +297,7 @@ Enfourne > moule:Verse / enfourner:Enfourne > four 38 Malva @180 > Verse dans un
 Nappe > fondre:Fais la sauce / verser:Verse dessus > poele 5 Sauce > Fais chauffer {creme}, {sucre-roux}, le reste de {beurre} et {vanille}. Pique le gâteau chaud et verse la sauce. Sers tiède.
 @Bunny chow, curry servi dans un pain|plat|4|boeuf-a-braiser pain|20|2|bunny chow durban curry
 boeuf-a-braiser 600 g, pomme-de-terre 400 g, oignon 2 piece, ail 3 piece, gingembre 15 g, tomates-concassees 400 g, curry 2 cs, garam-masala 1 cc, cannelle 0.5 cc, huile-neutre 3 cs, pain-de-mie 800 g, coriandre-fraiche 3 cs, carotte 1 piece
-Dore > couper:En dés / cocotte:Fais dorer > poele 12 Bœuf > Dore {boeuf-a-braiser} en dés dans {huile-neutre}. Ajoute {oignon}, {ail} et {gingembre} hachés, {curry}, {garam-masala} et {cannelle}.
+Dore > couper:En dés / cocotte:Fais dorer > poele 12 Bœuf > Dore {boeuf-a-braiser} en dés dans {huile-neutre}. Ajoute {oignon}, {ail} haché et {gingembre}, {curry}, {garam-masala} et {cannelle}.
 Mijote > mijoter:Laisse mijoter > bouillir 80 Curry > Ajoute {tomates-concassees}, ~ et 400 ml d’eau. Couvre.
 Ajoute les pommes de terre > couper:En dés / mijoter:Laisse mijoter > bouillir 25 Pommes de terre > Ajoute {pomme-de-terre} en dés et cuis à découvert.
 Garnis > couper:Creuse le pain / servir:Remplis > melanger > Coupe {pain-de-mie} non tranché en gros blocs, creuse-les et remplis de curry. Ajoute {carotte} râpée et {coriandre-fraiche}.
@@ -328,7 +328,7 @@ Cuis lentilles et riz > mijoter:Laisse cuire > bouillir 35 Lentilles et riz > Cu
 Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Égoutte > bouillir 9 Pâtes > Cuis {macaronis} dans l’eau bouillante salée, puis égoutte.
 Fais la sauce > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 15 Sauce > Fais revenir {ail} haché dans l’huile des oignons. Ajoute {tomates-concassees}, {vinaigre-blanc}, {cumin}, {coriandre-en-poudre} et {piment}.
 Monte > couches:En couches / servir:Sers > melanger > Superpose le riz aux lentilles, les pâtes, la sauce, {pois-chiches} rincés et les oignons.
-@Om Ali, pudding égyptien au lait et aux noix|dessert|6|pate-feuilletee lait|15|1|om ali umm ali egyptian bread pudding
+@Om Ali, pudding égyptien au lait et aux noix|dessert|6|lait|15|1|om ali umm ali egyptian bread pudding
 pate-feuilletee 1 piece, lait 700 ml, creme 200 ml, sucre 100 g, cannelle 1 cc, raisins-secs 60 g, amandes 50 g, pistaches 40 g, coco-rapee 30 g
 %FOUR 200
 Cuis la pâte > etaler:Déroule / enfourner:Enfourne > four 18 Pâte @200 > Cuis {pate-feuilletee} à plat jusqu’à ce qu’elle soit bien dorée, puis casse-la en morceaux.
@@ -409,13 +409,13 @@ Enfourne > moule:Verse / enfourner:Enfourne > four 60 Gâteau @180 > Verse dans 
 @Romazava, bouillon malgache de bœuf et de brèdes|plat|4|boeuf-a-braiser epinards|10|1|romazava madagascar beef greens
 boeuf-a-braiser 600 g, oignon 1 piece, tomate 2 piece, ail 3 piece, gingembre 20 g, huile-neutre 2 cs, epinards 300 g, cresson 200 g
 %RIZ riz
-Dore > couper:En dés / cocotte:Fais dorer > poele 10 Bœuf > Dore {boeuf-a-braiser} en dés dans {huile-neutre} avec {oignon}, {ail} et {gingembre} hachés.
+Dore > couper:En dés / cocotte:Fais dorer > poele 10 Bœuf > Dore {boeuf-a-braiser} en dés dans {huile-neutre} avec {oignon}, {ail} haché et {gingembre}.
 Mijote > mijoter:Laisse mijoter > bouillir 90 Bœuf > Ajoute {tomate} en dés, ~ et 1,2 litre d’eau. Couvre.
 Ajoute les brèdes > verser:Ajoute les feuilles > bouillir 8 Brèdes > Ajoute {epinards} et {cresson} (ou des brèdes mafane). Sers avec beaucoup de bouillon.
 @Ravitoto, porc aux feuilles de manioc et au coco|plat|4|poitrine-de-porc feuilles-de-manioc|10|1|ravitoto madagascar pork cassava leaves
 poitrine-de-porc 600 g, feuilles-de-manioc 500 g, oignon 1 piece, ail 4 piece, gingembre 15 g, lait-coco 400 ml, tomate 2 piece, citrons-verts 1 piece
 %RIZ riz
-Dore > couper:En dés / cocotte:Fais dorer > poele 15 Porc > Dore {poitrine-de-porc} en dés dans son gras. Ajoute {oignon}, {ail} et {gingembre} hachés.
+Dore > couper:En dés / cocotte:Fais dorer > poele 15 Porc > Dore {poitrine-de-porc} en dés dans son gras. Ajoute {oignon}, {ail} haché et {gingembre}.
 Mijote > mijoter:Laisse mijoter > bouillir 60 Ravitoto > Ajoute {feuilles-de-manioc} pilées, {lait-coco}, ~ et 300 ml d’eau. Mijote longtemps : les feuilles de manioc se mangent toujours bien cuites.
 Sers > couper:En petits dés > melanger > Sers avec un rougail de {tomate} en petits dés et le jus de {citrons-verts}.
 @Mofo gasy, petits pains de riz malgaches|gouter|6|farine-de-riz lait-coco|10|2|mofo gasy madagascar rice cakes
@@ -437,7 +437,7 @@ Sers > poele:Fais tomber / servir:Nappe > poele 4 Épinards > Fais tomber {epina
 poulpe 800 g, oignon 2 piece, ail 3 piece, gingembre 15 g, curry 2 cs, curcuma 1 cc, feuilles-de-curry 6 piece, cannelle 0.5 cc, aubergine 1 piece, lait-coco 400 ml, huile-neutre 2 cs, citrons-verts 1 piece
 %RIZ riz
 Attendris le poulpe > bouillir:Fais cuire > bouillir 50 Poulpe > Cuis {poulpe} dans une eau frémissante, jusqu’à ce qu’un couteau rentre facilement. Coupe-le en morceaux.
-Fais la base > couper:Hache / cocotte:Fais revenir > poele 8 Base > Fais revenir {oignon}, {ail} et {gingembre} hachés dans {huile-neutre}. Ajoute {curry}, {curcuma}, {feuilles-de-curry} et {cannelle}.
+Fais la base > couper:Hache / cocotte:Fais revenir > poele 8 Base > Fais revenir {oignon}, {ail} haché et {gingembre} dans {huile-neutre}. Ajoute {curry}, {curcuma}, {feuilles-de-curry} et {cannelle}.
 Mijote > couper:En dés / mijoter:Laisse mijoter > bouillir 20 Cari > Ajoute {aubergine} en dés, {lait-coco}, le poulpe et ~. Termine avec le jus de {citrons-verts}.
 @Ladob de bananes au lait de coco|dessert|4|bananes lait-coco|5|1|ladob banana seychelles coconut milk
 bananes 4 piece, lait-coco 400 ml, sucre 60 g, vanille 1 cc, muscade 2 pincee, sel 1 pincee

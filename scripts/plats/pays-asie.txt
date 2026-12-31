@@ -40,7 +40,7 @@ Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétr
 Fais la farce > couper:Hache / melanger:Mélange > melanger > Mélange {boeuf-hache}, {oignon} hachés très fin, {potiron} en tout petits dés, {cumin} et {poivre}.
 Façonne > etaler:Étale fin / boules:Ferme > melanger > Étale la pâte fin, coupe des carrés de 10 cm, garnis et colle les coins deux par deux.
 Vapeur > bain:Cuis à la vapeur > bouillir 40 Manty > Cuis à la vapeur sur un panier huilé, jusqu’à cuisson à cœur. Sers avec {beurre} fondu, {yaourt-grec} et {aneth}.
-@Samsa, chaussons ouzbeks à la viande et à l’oignon|plat|4|pate-feuilletee boeuf-hache|25|2|samsa uzbek meat pastry
+@Samsa, chaussons ouzbeks à la viande et à l’oignon|plat|4|boeuf-hache|25|2|samsa uzbek meat pastry
 pate-feuilletee 2 piece, boeuf-hache 400 g, oignon 3 piece, cumin 1 cs, poivre 0.5 cc, oeuf 1 piece, graines-de-sesame 1 cs
 Fais la farce > couper:Hache / melanger:Mélange > melanger > Mélange {boeuf-hache}, {oignon} hachés, {cumin}, {poivre} et ~.
 %FOUR 200
@@ -223,14 +223,14 @@ Pétris > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Mélange {far
 Façonne > boules:Farcis des boules > repos 30 Boules > Farcis de petites boules de pâte avec {fromage-a-tartiner} et serre-les dans un moule rond beurré de 26 cm. Laisse gonfler.
 %FOUR 190
 Enfourne > parsemer:Dore / enfourner:Enfourne > four 22 Pain @190 > Dore avec le jaune, parsème de {graines-de-sesame} et enfourne. Arrose de {miel} tiède à la sortie du four.
-@Mutabbaq à la viande, crêpe farcie frite|plat|4|boeuf-hache pate-filo oeuf|25|2|mutabbaq murtabak saudi yemen
+@Mutabbaq à la viande, crêpe farcie frite|plat|4|boeuf-hache oeuf|25|2|mutabbaq murtabak saudi yemen
 boeuf-hache 450 g, pate-filo 8 piece, oeuf 3 piece, oignons-nouveaux 5 piece, ail 2 piece, gingembre 10 g, tomate 1 piece, cumin 1 cc, paprika 1 cc, curcuma 0.5 cc, huile-neutre 6 cs, citrons 1 piece
-Fais la farce > couper:Hache / poele:Fais cuire > poele 12 Viande > Cuis {boeuf-hache} avec {ail} et {gingembre} hachés, {cumin}, {paprika}, {curcuma} et ~ dans une cuillère d’huile. Laisse tiédir, puis ajoute {tomate} et {oignons-nouveaux} hachés et {oeuf} battus.
+Fais la farce > couper:Hache / poele:Fais cuire > poele 12 Viande > Cuis {boeuf-hache} avec {ail} haché et {gingembre}, {cumin}, {paprika}, {curcuma} et ~ dans une cuillère d’huile. Laisse tiédir, puis ajoute {tomate} et {oignons-nouveaux} hachés et {oeuf} battus.
 Plie > etaler:Garnis et plie > melanger > Superpose {pate-filo} deux par deux en les huilant, garnis le centre et replie en carré.
 Dore > poele:Fais dorer > poele 14 Mutabbaq > Dore dans {huile-neutre} des deux côtés, à feu moyen, jusqu’à ce que l’œuf soit pris. Sers avec {citrons}.
 @Kottu roti, galettes hachées sautées aux légumes et à l’œuf|plat|4|tortillas-de-ble oeuf blanc-poulet|20|1|kottu roti sri lanka street food
 tortillas-de-ble 6 piece, blanc-poulet 400 g, oeuf 4 piece, oignon 1 piece, poireaux 150 g, carotte 2 piece, chou-blanc 200 g, ail 3 piece, gingembre 10 g, piment-frais 1 piece, curry 1 cs, feuilles-de-curry 8 piece, huile-neutre 4 cs, sauce-soja 2 cs
-Cuis le poulet > couper:En petits dés / poele:Fais dorer > poele 10 Poulet > Dore {blanc-poulet} en petits dés dans la moitié de {huile-neutre} avec {curry}, {ail} et {gingembre} hachés, jusqu’à cuisson à cœur.
+Cuis le poulet > couper:En petits dés / poele:Fais dorer > poele 10 Poulet > Dore {blanc-poulet} en petits dés dans la moitié de {huile-neutre} avec {curry}, {ail} haché et {gingembre}, jusqu’à cuisson à cœur.
 Saute les légumes > couper:Émince / poele:Fais sauter > poele 6 Légumes > Ajoute {oignon}, {poireaux}, {chou-blanc} et {piment-frais} émincés, {carotte} râpées et {feuilles-de-curry}.
 Ajoute l’œuf et les galettes > casser:Casse / melanger:Hache et mélange > poele 6 Kottu > Pousse sur le côté, brouille {oeuf} dans le reste d’huile, puis ajoute {tortillas-de-ble} coupées en lanières, {sauce-soja} et ~. Hache le tout à la spatule.
 @Kiribath, gâteau de riz au lait de coco|gouter|6|riz-rond lait-coco|5|1|kiribath sri lankan milk rice
@@ -281,7 +281,7 @@ Frits > cocotte:Fais frire > poele 14 Khabzey > Frits dans {huile-neutre} à 165
 @Momos au poulet, sauce tomate pimentée|plat|4|farine blanc-poulet|45|2|momo nepal tibet dumplings achar
 farine 300 g, blanc-poulet 400 g, oignon 1 piece, oignons-nouveaux 3 piece, ail 4 piece, gingembre 20 g, coriandre-fraiche 4 cs, garam-masala 1 cc, sauce-soja 1 cs, huile-neutre 2 cs, tomate 4 piece, graines-de-sesame 2 cs, piment-frais 1 piece
 Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} avec une pincée de sel et 160 ml d’eau. Laisse reposer.
-Fais la farce > ecraser:Hache > melanger > Hache {blanc-poulet} et mélange avec {oignon}, {oignons-nouveaux}, la moitié de {ail} et de {gingembre} hachés, {coriandre-fraiche}, {garam-masala}, {sauce-soja} et la moitié de {huile-neutre}.
+Fais la farce > ecraser:Hache > melanger > Hache {blanc-poulet} et mélange avec {oignon}, {oignons-nouveaux}, la moitié de {ail} et de {gingembre}, {coriandre-fraiche}, {garam-masala}, {sauce-soja} et la moitié de {huile-neutre}.
 Fais la sauce > poele:Fais griller / ecraser:Mixe > poele 10 Sauce > Fais griller {tomate}, {piment-frais} et le reste d’ail et de gingembre dans le reste d’huile. Mixe avec {graines-de-sesame} grillées et ~.
 Vapeur > boules:Plisse / bain:Cuis à la vapeur > bouillir 14 Momos > Étale des ronds, garnis, plisse et cuis à la vapeur sur un panier huilé, jusqu’à cuisson à cœur. Sers avec la sauce.
 @Thukpa, soupe de nouilles tibétaine|plat|4|blanc-poulet nouilles-chinoises|15|1|thukpa tibetan nepali noodle soup
@@ -317,12 +317,12 @@ Mijote > ecraser:Écrase / mijoterpoele:Laisse mijoter > poele 10 Bhaji > Ajoute
 Toaste > poele:Toaste > poele 4 Pains > Toaste {pain-burger} dans le reste de beurre. Sers avec {coriandre-fraiche} et {citrons}.
 @Nihari, bœuf pakistanais fondant aux épices|plat|4|osso-buco|15|1|nihari pakistani beef stew
 osso-buco 1000 g, oignon 2 piece, beurre-clarifie 50 g, ail 4 piece, gingembre 25 g, garam-masala 2 cs, piment 1 cc, curcuma 1 cc, coriandre-en-poudre 1 cs, farine 4 cs, coriandre-fraiche 4 cs, citrons 1 piece, naan 4 piece
-Dore > cocotte:Fais dorer > poele 15 Viande > Fais brunir la moitié de {oignon} émincé dans {beurre-clarifie}. Ajoute {osso-buco}, {ail} et la moitié de {gingembre} râpés, {garam-masala}, {piment}, {curcuma} et {coriandre-en-poudre}.
+Dore > cocotte:Fais dorer > poele 15 Viande > Fais brunir la moitié de {oignon} émincé dans {beurre-clarifie}. Ajoute {osso-buco}, {ail} et la moitié de {gingembre}s, {garam-masala}, {piment}, {curcuma} et {coriandre-en-poudre}.
 Mijote > mijoter:Laisse mijoter > bouillir 210 Nihari > Ajoute ~ et 1,5 litre d’eau. Couvre et mijote très doucement jusqu’à ce que la viande quitte l’os.
 Lie > fouetter:Délaie / mijoter:Laisse épaissir > bouillir 15 Sauce > Délaie {farine} grillée à sec dans un peu d’eau et verse-la en remuant. Sers avec {coriandre-fraiche}, le reste d’oignon et de gingembre crus, {citrons} et {naan}.
 @Chicken karahi, poulet à la tomate et au gingembre|plat|4|hauts-de-cuisse tomate|15|1|chicken karahi pakistani
 hauts-de-cuisse 800 g, huile-neutre 5 cs, ail 5 piece, gingembre 30 g, tomate 6 piece, piment-frais 2 piece, piment 1 cc, cumin 1 cc, coriandre-en-poudre 1 cs, garam-masala 1 cc, yaourt 80 g, coriandre-fraiche 4 cs, naan 4 piece
-Dore > poele:Fais dorer > poele 12 Poulet > Dore {hauts-de-cuisse} en morceaux dans {huile-neutre} à feu vif. Ajoute {ail} et la moitié de {gingembre} râpés.
+Dore > poele:Fais dorer > poele 12 Poulet > Dore {hauts-de-cuisse} en morceaux dans {huile-neutre} à feu vif. Ajoute {ail} et la moitié de {gingembre}s.
 Mijote > couper:En deux / mijoterpoele:Laisse mijoter > poele 22 Karahi > Pose {tomate} coupées en deux, couvre 5 min, retire les peaux et écrase. Ajoute {piment}, {cumin}, {coriandre-en-poudre} et ~, et laisse réduire à feu vif.
 Termine > melanger:Mélange > poele 5 Sauce > Ajoute {yaourt}, {piment-frais} et {garam-masala}. Sers avec {coriandre-fraiche}, le reste de gingembre en bâtonnets et {naan}.
 @Poisson à la moutarde du Bengale (shorshe maach)|plat|4|cabillaud graines-de-moutarde|15|1|shorshe ilish bengali mustard fish
@@ -351,10 +351,10 @@ echine-de-porc 700 g, sauce-hoisin 3 cs, sauce-soja 3 cs, miel 4 cs, cinq-epices
 Marine > couper:En longues bandes / frigo:Au frais > repos 240 Marinade > Coupe {echine-de-porc} en longues bandes. Enrobe de {sauce-hoisin}, {sauce-soja}, la moitié de {miel}, {cinq-epices}, {ail} râpé, {sake} et {huile-de-sesame}.
 %FOUR 200
 Enfourne > enfourner:Enfourne > four 35 Porc @200 > Pose sur une grille au-dessus d’une plaque avec un fond d’eau. Retourne à mi-cuisson et badigeonne de marinade.
-Laque > etaler:Laque / enfourner:Enfourne > four 6 Laque @220 > Monte le four à 220 °C, laque avec le reste de miel et remets jusqu’à ce que les bords caramélisent. Tranche.
+Laque > etaler:Laque / enfourner:Enfourne > four 8 Laque @200 > Laque avec le reste de miel et remets jusqu’à ce que les bords caramélisent. Tranche.
 @Siu mai, bouchées vapeur au porc et aux crevettes|entree|4|porc-hache crevettes|30|2|siu mai shumai dim sum
 porc-hache 250 g, crevettes 150 g, shiitakes 80 g, oignons-nouveaux 2 piece, gingembre 10 g, sauce-soja 1 cs, maizena 1 cs, huile-de-sesame 1 cc, feuilles-de-gyoza 20 piece, petits-pois 20 g
-Fais la farce > couper:Hache / melanger:Mélange > melanger > Hache {crevettes} et {shiitakes}. Mélange avec {porc-hache}, {oignons-nouveaux} et {gingembre} hachés, {sauce-soja}, {maizena} et {huile-de-sesame}.
+Fais la farce > couper:Hache / melanger:Mélange > melanger > Hache {crevettes} et {shiitakes}. Mélange avec {porc-hache}, {oignons-nouveaux} et {gingembre}, {sauce-soja}, {maizena} et {huile-de-sesame}.
 Façonne > boules:Forme des petits paniers > melanger > Pose de la farce au centre de chaque disque de {feuilles-de-gyoza}, remonte les bords en laissant le dessus ouvert et pose un petit pois ({petits-pois}).
 Vapeur > bain:Cuis à la vapeur > bouillir 12 Siu mai > Cuis à la vapeur sur un panier huilé, jusqu’à cuisson à cœur.
 @Soupe aigre-piquante de Pékin|entree|4|tofu shiitakes oeuf|15|1|hot and sour soup
@@ -367,7 +367,7 @@ farine-de-riz 200 g, graines-de-sesame 60 g, beurre 40 g, sucre 50 g, gingembre 
 Fais la farce > ecraser:Mixe / frigo:Au frais > repos 45 Farce > Mixe {graines-de-sesame} (noires si possible) grillées avec {sucre} et {beurre} mou. Forme des petites billes et mets-les au congélateur.
 Façonne > melanger:Pétris / boules:Farcis > melanger > Pétris {farine-de-riz} gluant avec environ 160 ml d’eau tiède jusqu’à une pâte souple. Enveloppe chaque bille de sésame.
 Cuis > bouillir:Fais cuire > bouillir 8 Tangyuan > Fais frémir 800 ml d’eau avec {gingembre} en tranches et {sucre-roux}. Plonge les boules et sers-les 2 min après qu’elles sont remontées.
-@Tartelettes aux œufs de Hong Kong|gouter|8|oeuf pate-sablee|25|2|hong kong egg tarts dan tat
+@Tartelettes aux œufs de Hong Kong|gouter|8|oeuf|25|2|hong kong egg tarts dan tat
 pate-sablee 2 piece, oeuf 4 piece, sucre 90 g, lait-concentre 120 ml, vanille 1 cc
 %FOUR 200
 Fonce > foncer:Fonce > melanger > Coupe des ronds dans {pate-sablee} et tapisse des petits moules à tartelette ou à muffin.
@@ -578,7 +578,7 @@ Emballe > couches:Emballe > melanger > Pose plusieurs feuilles de {blettes} (à 
 Enfourne > enfourner:Enfourne > four 60 Palusami @180 > Enfourne avec {patates-douces} entières, jusqu’à ce que les feuilles soient fondantes et les patates tendres. Ouvre et sers ensemble.
 @Sapasui, vermicelles sautés au poulet de Samoa|plat|4|blanc-poulet vermicelles-de-riz|15|1|sapasui samoan chop suey
 blanc-poulet 500 g, vermicelles-de-riz 250 g, oignon 1 piece, ail 4 piece, gingembre 25 g, huile-neutre 3 cs, sauce-soja 6 cs, sauce-d-huitre 2 cs, carotte 1 piece, bouillon-de-poulet 700 ml, oignons-nouveaux 3 piece
-Dore > couper:En dés / cocotte:Fais dorer > poele 10 Poulet > Dore {blanc-poulet} en dés dans {huile-neutre} avec {oignon}, {ail} et {gingembre} hachés, jusqu’à cuisson à cœur.
+Dore > couper:En dés / cocotte:Fais dorer > poele 10 Poulet > Dore {blanc-poulet} en dés dans {huile-neutre} avec {oignon}, {ail} haché et {gingembre}, jusqu’à cuisson à cœur.
 Cuis les vermicelles > verser:Verse / mijoter:Laisse absorber > bouillir 8 Vermicelles > Ajoute {carotte} râpée, {vermicelles-de-riz}, {sauce-soja}, {sauce-d-huitre} et {bouillon-de-poulet} bouillant. Mélange et laisse le bouillon s’épaissir.
 Laisse reposer > repos:Laisse reposer > repos 6 Sapasui > Laisse gonfler hors du feu, puis parsème de {oignons-nouveaux}.
 @Panikeke, beignets ronds à la banane de Samoa|gouter|8|farine bananes|10|1|panikeke samoan round pancakes
@@ -669,7 +669,7 @@ flocons-d-avoine 90 g, coco-rapee 85 g, farine 110 g, sucre 100 g, beurre 100 g,
 %FOUR 170
 Fais la pâte > fondre:Fais fondre / melanger:Mélange > poele 3 Beurre > Fais fondre {beurre} et {miel}. Mélange {bicarbonate} avec 2 cuillères d’eau chaude et ajoute-le. Verse sur {flocons-d-avoine}, {coco-rapee}, {farine} et {sucre}.
 Enfourne > boules:Forme des boules / enfourner:Enfourne > four 12 Biscuits @170 > Aplatis de petites boules sur une plaque, bien espacées, et enfourne jusqu’à ce qu’elles soient dorées. Elles durcissent en refroidissant.
-@Meat pie australienne au bœuf|plat|4|boeuf-hache pate-brisee|20|2|aussie meat pie new zealand
+@Meat pie australienne au bœuf|plat|4|boeuf-hache|20|2|aussie meat pie new zealand
 boeuf-hache 550 g, oignon 1 piece, ail 2 piece, huile-neutre 1 cs, farine 2 cs, bouillon-de-boeuf 300 ml, sauce-worcestershire 2 cs, concentre-tomate 2 cs, pate-brisee 1 piece, pate-feuilletee 1 piece, oeuf 1 piece, ketchup 4 cs
 Fais la garniture > cocotte:Fais dorer / mijoter:Laisse épaissir > poele 25 Viande > Dore {boeuf-hache} dans {huile-neutre} avec {oignon} et {ail} hachés. Ajoute {farine}, puis {bouillon-de-boeuf}, {sauce-worcestershire}, {concentre-tomate} et ~. Laisse épaissir et refroidir.
 %FOUR 200
@@ -683,7 +683,7 @@ Sers > couper:En cubes / verser:Nappe > repos 60 Frais > Laisse refroidir, coupe
 @Poulet fafa, poulet aux feuilles et à la coco de Tahiti|plat|4|hauts-de-cuisse epinards lait-coco|15|1|poulet fafa tahitian chicken taro leaves
 hauts-de-cuisse 700 g, epinards 700 g, oignon 1 piece, ail 3 piece, gingembre 10 g, huile-neutre 2 cs, lait-coco 400 ml, citrons-verts 1 piece, maizena 1 cs
 %RIZ riz
-Dore > couper:En morceaux / cocotte:Fais dorer > poele 12 Poulet > Dore {hauts-de-cuisse} en morceaux dans {huile-neutre} avec {oignon}, {ail} et {gingembre} hachés.
+Dore > couper:En morceaux / cocotte:Fais dorer > poele 12 Poulet > Dore {hauts-de-cuisse} en morceaux dans {huile-neutre} avec {oignon}, {ail} haché et {gingembre}.
 Mijote > mijoter:Laisse mijoter > bouillir 25 Poulet > Ajoute un verre d’eau et ~, couvre, puis ajoute {epinards} (à la place du fafa) et laisse-les fondre.
 Lie > verser:Verse / mijoter:Laisse épaissir > bouillir 5 Sauce > Ajoute {lait-coco} mélangé à {maizena} et laisse épaissir. Termine avec le jus de {citrons-verts}.
 @Poisson cru mariné façon kokoda des Fidji|entree|4|cabillaud lait-coco|20|1|kokoda fiji marinated fish coconut
@@ -696,3 +696,8 @@ Pétris > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Mélange {far
 Façonne > boules:Forme des boules / verserplat:Verse la coco > repos 30 Boules > Range des boules dans un plat beurré. Mélange {lait-coco} et le reste de {sucre}, verse-en les deux tiers dessus et laisse gonfler.
 %FOUR 180
 Enfourne > enfourner:Enfourne / verser:Nappe > four 28 Pani popo @180 > Enfourne jusqu’à ce que ce soit doré, puis arrose du reste de crème de coco.
+@Poisson grillé, citron vert et riz coco de Micronésie et des Marshall|plat|4|dorade lait-coco|15|1|micronesia marshall islands grilled fish coconut rice
+dorade 700 g, citrons-verts 2 piece, sauce-soja 3 cs, ail 2 piece, gingembre 15 g, huile-neutre 2 cs, riz-thai 280 g, lait-coco 300 ml, concombre 1 piece
+Marine > etaler:Citronne / frigo:Au frais > repos 20 Poisson > Mélange le jus de la moitié de {citrons-verts} avec {sauce-soja}, {ail} et {gingembre}s. Enrobe {dorade}.
+Cuis le riz > bouillir:Couvre > bouillir 14 Riz coco > Rince {riz-thai}. Porte à frémissement avec {lait-coco}, 250 ml d’eau et ~, couvre et cuis à feu très doux. Laisse reposer 5 min hors du feu.
+Grille > poele:Grille > poele 9 Poisson > Grille le poisson dans {huile-neutre}, des deux côtés, jusqu’à ce que la chair soit opaque. Sers avec le riz, {concombre} en rondelles et le reste des citrons en quartiers.

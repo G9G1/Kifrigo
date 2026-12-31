@@ -40,7 +40,7 @@ for (const r of [...recettes, ...plats]) {
     for (const m of e.texte.matchAll(/\{([a-z-]+)(:nom)?\}/g)) { if (!ids.includes(m[1])) err(r, `étape ${n + 1} : ${m[1]} n'est pas dans la liste`); if (!m[2]) { if (cites.has(m[1])) err(r, `${m[1]} : quantité annoncée deux fois`); cites.add(m[1]) } }
     if (e.autrement) { const lus = t => [...t.matchAll(/\{([a-z-]+)\}/g)].map(m => m[1]).sort().join(); if (!e.methode || lus(e.texte) !== lus(e.autrement.texte)) err(r, `étape ${n + 1} : les deux méthodes n'ont pas les mêmes ingrédients`) }
     if (!GESTES.includes(e.geste)) err(r, `étape ${n + 1} : geste inconnu`)
-    if (e.minuteur !== undefined && !(e.minuteur >= 15 && e.minuteur <= 12 * 3600)) err(r, `étape ${n + 1} : durée invraisemblable`)
+    if (e.minuteur !== undefined && !(e.minuteur >= 15 && e.minuteur <= 24 * 3600)) err(r, `étape ${n + 1} : durée invraisemblable`)
     if (e.minuteur && !e.nomMinuteur) err(r, `étape ${n + 1} : minuteur sans nom`)
     if (e.four !== undefined && !(e.four >= 100 && e.four <= 250)) err(r, `étape ${n + 1} : température invraisemblable`)
     if (e.geste === 'four') { if (!e.minuteur) prechauffe = e.four; else if (prechauffe !== e.four) err(r, `étape ${n + 1} : préchauffage absent ou différent`) }

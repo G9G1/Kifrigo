@@ -1,5 +1,5 @@
 # Plats nationaux des Amériques et des Caraïbes, vérifiés sur internet et TikTok (31 déc. 2026).
-@Tourtière québécoise|plat|6|porc-hache boeuf-hache pate-brisee|20|1|tourtiere quebec meat pie
+@Tourtière québécoise|plat|6|porc-hache boeuf-hache|20|1|tourtiere quebec meat pie
 porc-hache 400 g, boeuf-hache 300 g, oignon 1 piece, ail 2 piece, pomme-de-terre 250 g, bouillon-de-boeuf 200 ml, quatre-epices 1 cc, cannelle 0.5 cc, thym 0.5 cc, pate-brisee 2 piece, oeuf 1 piece
 Cuis la viande > couper:En petits dés / cocotte:Laisse mijoter > poele 35 Viande > Mets {porc-hache}, {boeuf-hache}, {oignon} et {ail} hachés, {pomme-de-terre} en petits dés, {bouillon-de-boeuf}, {quatre-epices}, {cannelle}, {thym} et ~ dans une cocotte. Cuis jusqu’à ce que le liquide ait disparu et laisse tiédir.
 %FOUR 200
@@ -15,13 +15,13 @@ beurre 230 g, cacao 30 g, sucre 50 g, oeuf 1 piece, petits-beurre 200 g, coco-ra
 Fais la base > fondre:Fais fondre / ecraser:Tasse > poele 5 Base > Fais fondre 110 g du beurre avec {cacao} et {sucre}. Ajoute {oeuf} battu, remue à feu doux jusqu’à épaississement, puis ajoute {petits-beurre} écrasés, {coco-rapee} et {noix} hachées. Tasse dans un moule carré de 20 cm.
 Fais la crème > fouetter:Fouette / frigo:Au frais > repos 45 Crème > Fouette 90 g du beurre mou avec {sucre-glace}, {maizena}, {vanille} et {creme}. Étale sur la base et mets au frais.
 Glace > micro:Fais fondre / frigo:Au frais > repos 60 Glaçage > Fais fondre {chocolat-noir} avec le reste de {beurre}, étale et laisse prendre avant de couper.
-@Tartelettes au beurre et à l’érable (butter tarts)|gouter|12|pate-brisee sirop-d-erable beurre|20|1|butter tarts canada
+@Tartelettes au beurre et à l’érable (butter tarts)|gouter|12|sirop-d-erable beurre|20|1|butter tarts canada
 pate-brisee 2 piece, beurre 80 g, vergeoise 120 g, sirop-d-erable 120 ml, oeuf 2 piece, vanille 1 cc, raisins-secs 60 g, sel 1 pincee
 %FOUR 190
 Fonce > foncer:Fonce > melanger > Coupe des ronds dans {pate-brisee} et tapisse des moules à muffins. Répartis {raisins-secs}.
 Fais l’appareil > fondre:Fais fondre / fouetter:Fouette > melanger > Fais fondre {beurre}, puis fouette avec {vergeoise}, {sirop-d-erable}, {oeuf}, {vanille} et {sel}.
 Enfourne > verser:Verse / enfourner:Enfourne > four 20 Tartelettes @190 > Remplis aux deux tiers et enfourne. Le centre doit rester un peu coulant.
-@Tarte au sucre|dessert|8|pate-brisee vergeoise creme|10|1|sugar pie quebec tarte au sucre belge
+@Tarte au sucre|dessert|8|vergeoise creme|10|1|sugar pie quebec tarte au sucre belge
 pate-brisee 1 piece, vergeoise 250 g, creme 250 ml, oeuf 2 piece, farine 2 cs, beurre 40 g, vanille 1 cc
 %FOUR 180
 Fais l’appareil > fouetter:Fouette > melanger > Fouette {vergeoise} et {farine}, puis {oeuf}, {creme}, {beurre} fondu et {vanille}.
@@ -38,7 +38,7 @@ Ouvre les palourdes > cocotte:Fais ouvrir > bouillir 6 Palourdes > Mets {palourd
 Fais la base > couper:En dés / cocotte:Fais fondre > poele 10 Base > Dore {lardons}, ajoute {beurre}, {oignon} et {celeri} en dés, puis {farine}.
 Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 18 Soupe > Verse le jus et {lait} en remuant, ajoute {pomme-de-terre} en petits dés et {laurier}, et cuis-les.
 Termine > verser:Ajoute / servir:Sers > bouillir 3 Chowder > Ajoute {creme} et les palourdes, chauffe sans bouillir, poivre et sers avec {croutons} et {persil}.
-@Pumpkin pie, tarte américaine au potiron|dessert|8|potiron pate-brisee oeuf|20|1|pumpkin pie thanksgiving
+@Pumpkin pie, tarte américaine au potiron|dessert|8|potiron oeuf|20|1|pumpkin pie thanksgiving
 potiron 600 g, pate-brisee 1 piece, oeuf 3 piece, sucre-roux 140 g, creme 200 ml, cannelle 1.5 cc, gingembre-en-poudre 0.5 cc, muscade 1 pincee, sel 1 pincee, creme-chantilly 150 g
 Cuis le potiron > bain:Cuis à la vapeur / ecraser:Mixe > bouillir 20 Potiron > Cuis {potiron} en cubes à la vapeur, égoutte très bien et mixe.
 %FOUR 180
@@ -143,7 +143,7 @@ Termine > couper:En morceaux / mijoter:Laisse mijoter > bouillir 28 Soupe > Ajou
 @Pain patate, gâteau haïtien à la patate douce|dessert|10|patates-douces lait-coco bananes|20|1|pain patate haitian sweet potato pudding
 patates-douces 900 g, bananes 2 piece, lait-coco 300 ml, lait-concentre 200 ml, sucre-roux 150 g, beurre 60 g, raisins-secs 60 g, cannelle 1 cc, muscade 1 pincee, gingembre 10 g, vanille 1 cc
 %FOUR 180
-Râpe > ecraser:Râpe / melanger:Mélange > melanger > Épluche et râpe finement {patates-douces}. Mélange avec {bananes} écrasées, {lait-coco}, {lait-concentre}, {sucre-roux}, {beurre} fondu, {cannelle}, {muscade}, {gingembre} râpé et {vanille}.
+Râpe > ecraser:Râpe / melanger:Mélange > melanger > Épluche et râpe finement {patates-douces}. Mélange avec {bananes} écrasées, {lait-coco}, {lait-concentre}, {sucre-roux}, {beurre} fondu, {cannelle}, {muscade}, {gingembre} et {vanille}.
 Épaissis > cocotte:Remue > poele 12 Pâte > Chauffe en remuant jusqu’à ce que ça épaississe, puis ajoute {raisins-secs}.
 Enfourne > verserplat:Verse / enfourner:Enfourne > four 65 Pain patate @180 > Verse dans un moule beurré et enfourne jusqu’à ce que ce soit bien brun. Laisse refroidir pour couper.
 @Jerk chicken, poulet jamaïcain épicé|plat|4|cuisse-poulet|15|1|jamaican jerk chicken
@@ -439,7 +439,7 @@ lait-coco 500 ml, lait-concentre-sucre 300 g, lait 200 ml, gelatine 5 piece, cit
 Trempe > tremper:Fais ramollir > repos 8 Gélatine > Fais ramollir {gelatine} dans l’eau froide.
 Chauffe > fondre:Fais chauffer / melanger:Mélange > poele 5 Lait > Chauffe {lait} avec {vanille}, {cannelle} et le zeste de {citrons-verts}. Hors du feu, fais fondre la gélatine essorée, puis ajoute {lait-coco} et {lait-concentre-sucre}.
 Au frais > ramequins:Verse / frigo:Au frais > repos 300 Frais > Verse dans des moules et laisse prendre. Démoule et parsème de {coco-rapee} grillée.
-@Tourment d’amour, tartelettes coco des Saintes|gouter|8|pate-brisee coco-rapee oeuf|25|2|tourment d amour guadeloupe
+@Tourment d’amour, tartelettes coco des Saintes|gouter|8|coco-rapee oeuf|25|2|tourment d amour guadeloupe
 pate-brisee 2 piece, coco-rapee 150 g, sucre-roux 160 g, cannelle 0.5 cc, vanille 1 cc, oeuf 3 piece, farine 90 g, lait-coco 150 ml
 Fais la confiture > fondre:Fais fondre / poele:Laisse épaissir > poele 10 Coco > Cuis {coco-rapee}, la moitié de {sucre-roux}, {cannelle}, {lait-coco} et un verre d’eau jusqu’à une confiture épaisse. Laisse refroidir.
 %FOUR 180
@@ -495,3 +495,10 @@ coco-rapee 250 g, sucre 220 g, gingembre-en-poudre 0.5 cc, vanille 1 cc, sel 1 p
 Fais le sirop > fondre:Fais un sirop > bouillir 6 Sirop > Fais bouillir {sucre}, {gingembre-en-poudre} et 180 ml d’eau.
 Ajoute la coco > cocotte:Remue sans arrêt > poele 14 Coco > Ajoute {coco-rapee}, {vanille} et {sel}, et remue jusqu’à ce que le mélange se détache de la casserole.
 Façonne > boules:Forme des petits tas / refroidir:Laisse durcir > repos 45 Rochers > Dépose des cuillerées sur du papier cuisson et laisse durcir.
+@Fruit à pain rôti et poisson frit de Saint-Vincent|plat|4|fruit-a-pain dorade|15|1|roasted breadfruit fried jackfish st vincent
+fruit-a-pain 1000 g, dorade 700 g, citrons-verts 1 piece, ail 3 piece, thym 1 cc, piment-frais 1 piece, farine 60 g, huile-neutre 6 cs, oignon 1 piece, tomate 2 piece, beurre 30 g
+%FOUR 200
+Rôtis > couper:En quartiers / enfourner:Enfourne > four 45 Fruit à pain @200 > Coupe {fruit-a-pain} en gros quartiers, retire le cœur, badigeonne avec {beurre} fondu et ~. Rôtis jusqu’à ce qu’il soit tendre et doré.
+Marine > etaler:Citronne > repos 15 Poisson > Frotte {dorade} en morceaux avec {citrons-verts} pressés, {ail} râpé, {thym} et ~.
+Fais frire > poele:Fais frire > poele 8 Poisson > Passe le poisson dans {farine} et fais-le dorer dans {huile-neutre} chaude, des deux côtés, jusqu’à ce que la chair soit opaque. Retire-le.
+Sers > poele:Fais sauter > poele 5 Sauce > Dans la même poêle, saute {oignon} en lamelles, {tomate} en dés et {piment-frais} haché. Verse sur le poisson et sers avec le fruit à pain.

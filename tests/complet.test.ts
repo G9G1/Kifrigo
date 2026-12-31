@@ -19,6 +19,7 @@ describe('Chaque aliment sert à quelque chose', () => {
   it('l’eau de la recette suit le nombre de personnes', () => {
     expect(composer('Verse 500 ml d’eau.', [], 2).map(m => m.texte).join('')).toBe('Verse 1 l d’eau.')
     expect(composer('Verse 250 ml d’eau.', []).map(m => m.texte).join('')).toBe('Verse 25 cl d’eau.')
+    expect(composer('Verse 1,2 litre d’eau et 60 g du beurre.', [], 0.5).map(m => m.texte).join('')).toBe('Verse 60 cl d’eau et 30 g du beurre.')
   })
 })
 
