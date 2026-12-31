@@ -47,13 +47,25 @@ pad-kra-pao-porc-saute-au-basilic-thai-et-oeuf=pays-a103 nasi-lemak-riz-coco-oeu
 lumpia-petits-rouleaux-frits-philippins=rouleau1 pancit-nouilles-sautees-philippines=wok5 banh-xeo-crepe-vietnamienne-croustillante=pays-c0 lamingtons-gateaux-australiens-chocolat-et-coco=pays-a245 biscuits-anzac-a-lavoine-et-a-la-coco=cookie1 meat-pie-australienne-au-boeuf=pays-a131
 tourtiere-quebecoise=pays-a132 gumbo-de-louisiane-poulet-saucisse-et-crevettes=pays-a136 clam-chowder-soupe-cremeuse-aux-palourdes=pays-a140 pumpkin-pie-tarte-americaine-au-potiron=pays-a143 poulet-au-mole-poblano-sauce-cacao-et-piment=pays-a138 chilaquiles-rouges-aux-oeufs=pays-a147
 tamales-au-poulet-et-a-la-sauce-rouge=pays-a150 pupusas-au-fromage-et-aux-haricots-chou-marine=pays-a151 gallo-pinto-riz-saute-aux-haricots-et-oeuf=pays-a153 rice-and-beans-du-belize-au-poulet=pays-a160 ropa-vieja-boeuf-effiloche-a-la-cubaine=pays-a157 moros-y-cristianos-riz-noir-aux-haricots-de-cuba=pays-a163
-griot-porc-marine-frit-et-chou-pimente-pikliz=pays-a165 jerk-chicken-poulet-jamaicain-epice=pays-a168 riz-aux-haricots-et-a-la-coco-de-la-jamaique-rice-and-peas=pays-a160 moqueca-poisson-a-la-coco-et-aux-poivrons-du-bresil=pays-a171 alfajores-sables-a-la-confiture-de-lait=pays-a172 saltenas-chaussons-boliviens-juteux-au-poulet=pays-a169
+jerk-chicken-poulet-jamaicain-epice=pays-a168 riz-aux-haricots-et-a-la-coco-de-la-jamaique-rice-and-peas=pays-a160 moqueca-poisson-a-la-coco-et-aux-poivrons-du-bresil=pays-a171 alfajores-sables-a-la-confiture-de-lait=pays-a172 saltenas-chaussons-boliviens-juteux-au-poulet=pays-a169
 lomo-saltado-boeuf-saute-et-frites-du-perou=pays-a175 causa-gateau-froid-de-pommes-de-terre-au-thon=pays-a185 pabellon-criollo-boeuf-effiloche-haricots-noirs-et-plantain=pays-a157 tostones-plantains-verts-ecrases-et-frits=pays-a162 kaiserschmarrn-crepe-soufflee-dechiree-dautriche=pays-a186 sachertorte-gateau-viennois-chocolat-et-abricot=pays-a188
 scones-anglais-creme-et-confiture=pays-a189 sticky-toffee-pudding-gateau-aux-dattes-et-caramel=pays-a191 scotch-eggs-oeufs-enrobes-de-chair-a-saucisse=pays-a193 yorkshire-puddings-souffles=pays-a196 irish-stew-ragout-dagneau-irlandais=mijote1 soda-bread-pain-irlandais-sans-levure-de-boulanger=pays-a204
 piadina-au-jambon-cru-roquette-et-fromage-frais=pays-a206 pastizzi-feuilletes-maltais-a-la-ricotta=pays-a39 smrrebrd-tartines-danoises-garnies=pays-a207 frikadeller-boulettes-danoises-poelees=boul2 risalamande-riz-au-lait-danois-aux-amandes-et-cerises=pays-c3 saltibarsciai-soupe-froide-rose-a-la-betterave=bett1
 paczki-beignets-polonais-a-la-confiture=pays-a209 cevapi-petites-saucisses-grillees-des-balkans=kebab1 mici-petites-saucisses-roumaines-a-lail=kebab4 placinta-galette-moldave-au-fromage-et-a-laneth=pays-a3 bortsch-soupe-de-betterave-au-boeuf=pays-a20 syrniki-petits-pancakes-au-fromage-blanc=galette3
 pelmeni-petits-raviolis-russes-a-la-viande=pays-a216 medovik-gateau-russe-au-miel-en-couches=pays-a218 salade-olivier-salade-russe-au-poulet=piemont1 draniki-galettes-bielorusses-a-la-pomme-de-terre-et-creme=galette4 loukoumades-beignets-grecs-au-miel-et-a-la-cannelle=pays-a226 crema-catalana=brulee2
 fabada-asturienne-haricots-blancs-chorizo-et-boudin=pays-b13 croquetas-au-jambon-croquettes-espagnoles-cremeuses=pays-a229 poulet-piri-piri=pays-a168 cannoli-siciliens-a-la-ricotta=pays-a233 krofne-beignets-moelleux-de-serbie-et-du-montenegro=pays-a210
+churchkhela-noix-enrobees-de-raisin=pays-d2
+pol-sambol-coco-rapee-au-piment-et-citron-vert=pays-d25
+canard-laque-facon-pekin-crepes-et-concombre=pays-d65
+pisang-goreng-beignets-de-banane=pays-d66
+bananes-plantain-caramelisees-a-la-cannelle=pays-a164
+griot-porc-marine-frit-et-chou-pimente-pikliz=pays-d49
+saoto-soupe-de-poulet-garnie-du-suriname=pays-g9
+rum-cake-gateau-au-rhum-des-caraibes=pays-g12
+suya-brochettes-de-boeuf-au-piment-et-a-la-cacahuete=pays-g20
+khorovats-brochettes-de-porc-armeniennes=divers59
+kremsnita-de-bled-feuillete-a-la-creme-vanille=pays-h0
+otai-boisson-fraiche-pasteque-et-coco-des-tonga=past1
 """.split() if x.split('=')[0] in plats)
 # Très belle photo d'un plat voisin : la fiche le dit.
 VOISINES = dict(x.split('=') for x in """
@@ -143,49 +155,49 @@ pancake-geant-au-four-fruits-et-chocolat=pancake4 yaourt-glace-a-casser-fruits-r
 mango-sago-mangue-coco-et-tapioca=tik-i3 lait-a-la-fraise-coreen=shake1 pain-perdu-a-la-glace-vanille=perdu4 glace-au-cottage-cheese-et-aux-fraises=glace2 brookies-moitie-brownie-moitie-cookie=cookie1 barres-de-cheesecake-facon-churros=cheese5 cloud-bread-pain-nuage-aux-oeufs=meringue1
 bol-de-boeuf-hache-au-bouillon-cremeux=nov-bol1 spaghetti-au-boeuf-et-aux-poivrons-facon-dirty-rice=pates1 poelee-de-chou-saucisses-et-boeuf-hache-a-la-cajun=nov-chou2 boulettes-de-porc-sous-voile-de-pate-blanket-dumplings=gyoza1 chou-fondant-roti-creme-aux-tomates-sechees=nov-chou1 kebab-maison-roule-au-four=kebab3 poulet-velours-saute-a-lail-et-au-piment=wok2 poulet-dynamite-croustillant=tik-e5 tarte-invisible-aux-courgettes-en-spirale=quiche6 salade-de-pommes-de-terre-croustillantes-au-thon=patates5 oeufs-a-la-feta-croustillante-et-au-miel-pimente=oeuf2 courgettes-roties-au-miel-creme-de-feta=nov-courgette1 pommes-de-terre-roties-au-paprika-miel-et-coriandre=patates1 dip-aux-cornichons-cheddar-et-bacon=nov-dip1 cookies-au-miso-et-au-caramel=cookie2 dot-cakes-mini-gateaux-aux-vermicelles-colores=nov-cupcake1 latte-glace-framboise-et-creme-au-fromage-frais=nov-latte1
 thiakry-degue-couscous-de-mil-au-yaourt=tik-h9 pastels-senegalais-au-thon=pays-a134 dambou-du-niger-riz-aux-feuilles-vertes=riz5 waakye-riz-et-haricots-du-ghana=dahl2 moi-moi-flan-sale-de-haricots=souffle1 akara-beignets-de-haricots=galette1
-suya-brochettes-de-boeuf-au-piment-et-a-la-cacahuete=broch3 kedjenou-de-poulet-ivoirien=curry7 riz-gras-au-poulet-du-burkina=pays-a122 rice-bread-gateau-de-riz-a-la-banane-du-liberia=pays-b5 cachupa-ragout-de-mais-du-cap-vert=pays-b13 daraba-ragout-tchadien-de-gombos-a-la-cacahuete=mijote5
-beignets-de-farine-de-mais-facon-mikate=pays-a38 amiwo-pate-de-mais-rouge-et-poulet-du-benin=curry6 poulet-dg-aux-plantains=cocotte5 poulet-moambe-a-la-sauce-graine=curry7 boulettes-centrafricaines-aux-gombos-et-a-la-cacahuete=boul4 calulu-de-poisson-dangola-et-de-sao-tome=pays-b10
-cocada-amarela-creme-de-coco-angolaise=brulee1 doro-wat-ragout-de-poulet-ethiopien=pays-a31 zigni-ragout-de-boeuf-erythreen=mijote4 misir-wat-lentilles-corail-au-berbere=pays-a28 shiro-creme-de-pois-chiches-ethiopienne=courge2 himbasha-pain-doux-a-la-cardamome=pays-a204
+kedjenou-de-poulet-ivoirien=curry7 riz-gras-au-poulet-du-burkina=pays-a122 rice-bread-gateau-de-riz-a-la-banane-du-liberia=pays-b5 cachupa-ragout-de-mais-du-cap-vert=pays-b13 daraba-ragout-tchadien-de-gombos-a-la-cacahuete=mijote5
+beignets-de-farine-de-mais-facon-mikate=pays-a38 amiwo-pate-de-mais-rouge-et-poulet-du-benin=curry6 poulet-dg-aux-plantains=cocotte5 boulettes-centrafricaines-aux-gombos-et-a-la-cacahuete=boul4 calulu-de-poisson-dangola-et-de-sao-tome=pays-b10
+cocada-amarela-creme-de-coco-angolaise=brulee1 zigni-ragout-de-boeuf-erythreen=mijote4 misir-wat-lentilles-corail-au-berbere=pays-a28 shiro-creme-de-pois-chiches-ethiopienne=courge2 himbasha-pain-doux-a-la-cardamome=pays-a204
 skoudehkaris-riz-a-lagneau-de-djibouti=pays-a19 bariis-iskukaris-riz-epice-somalien=pays-a18 halwa-somalien-xalwo-a-la-cardamome=pays-a43 ugali-et-sukuma-wiki-au-boeuf=pays-a30 nyama-choma-viande-grillee-du-kenya-et-kachumbari=steak5 mandazi-beignets-triangulaires-a-la-coco=samosa1
-pilau-swahili-au-boeuf=pays-a11 githeri-mais-et-haricots-du-kenya=chili3 rolex-ougandais-omelette-roulee-dans-un-chapati=omelette3 matoke-bananes-vertes-mijotees-au-boeuf=mijote1 isombe-feuilles-de-manioc-a-la-cacahuete-du-rwanda=pays-a30 ibiharage-haricots-mijotes-du-burundi=chili4
-bananes-plantain-caramelisees-a-la-cannelle=plantain1 chambo-grille-du-malawi-et-puree-de-mais=poisson4 mbatata-biscuits-moelleux-a-la-patate-douce=cookie3 sadza-ne-nyama-boeuf-mijote-du-zimbabwe=pays-a200 dovi-ragout-de-poulet-a-la-cacahuete-du-zimbabwe=curry8 ifisashi-feuilles-vertes-a-la-cacahuete-de-zambie=divers82
+pilau-swahili-au-boeuf=pays-a11 githeri-mais-et-haricots-du-kenya=chili3 rolex-ougandais-omelette-roulee-dans-un-chapati=omelette3 matoke-bananes-vertes-mijotees-au-boeuf=mijote1 ibiharage-haricots-mijotes-du-burundi=chili4
+chambo-grille-du-malawi-et-puree-de-mais=poisson4 mbatata-biscuits-moelleux-a-la-patate-douce=cookie3 sadza-ne-nyama-boeuf-mijote-du-zimbabwe=pays-a200 ifisashi-feuilles-vertes-a-la-cacahuete-de-zambie=divers82
 vitumbuwa-petits-beignets-de-zambie=pays-a37 seswaa-boeuf-effiloche-du-botswana=pays-a110 magwinya-vetkoek-petits-pains-frits=pays-a38 kapana-boeuf-grille-de-namibie-et-sa-salsa=faj7 matapa-feuilles-vertes-coco-et-crevettes-du-mozambique=pays-a30 bolo-polana-gateau-de-pommes-de-terre-et-noix-de-cajou=cake1
-papa-et-moroho-polenta-blanche-et-feuilles-vertes-du-lesotho=pays-b22 chakalaka-haricots-et-legumes-epices=chili3 melktert-tarte-au-lait-sud-africaine=citron2 malva-pudding-gateau-moelleux-a-labricot-nappe-de-creme=pays-a191 bunny-chow-curry-servi-dans-un-pain=curry9 combo-boeuf-aux-epinards-et-a-la-cacahuete-du-soudan-du-sud=curry5
+papa-et-moroho-polenta-blanche-et-feuilles-vertes-du-lesotho=pays-b22 chakalaka-haricots-et-legumes-epices=chili3 melktert-tarte-au-lait-sud-africaine=citron2 malva-pudding-gateau-moelleux-a-labricot-nappe-de-creme=pays-a191 
 salade-de-tomates-a-la-cacahuete-du-soudan=caprese1 macarons-soudanais-a-la-cacahuete=truffe2 ful-medames-feves-au-cumin-et-au-citron=pays-b15 om-ali-pudding-egyptien-au-lait-et-aux-noix=pays-c7 asida-au-miel-et-au-beurre=puree2 rechta-algerienne-au-poulet-et-aux-navets=nouilles5
-chakhchoukha-de-biskra=couscous1 kalb-el-louz-coeur-damande-au-sirop=pays-c29 lablabi-tunisien-aux-pois-chiches=pays-a42 kafteji-tunisien=chak4 rfissa-au-poulet-et-aux-lentilles=couscous1 zaalouk-daubergines=auber2
-chebakia-au-miel-et-au-sesame=pays-c30 gateaux-piment-mauriciens=beignet5 dholl-puri-mauricien=pays-b19 cari-poulet-reunionnais=curry10 gateau-patate-reunionnais=banane2 romazava-bouillon-malgache-de-boeuf-et-de-bredes=soupel3
-ravitoto-porc-aux-feuilles-de-manioc-et-au-coco=curry5 mofo-gasy-petits-pains-de-riz-malgaches=pays-a214 koba-gateau-malgache-banane-cacahuete-et-riz=pays-a149 langouste-a-la-vanille-des-comores=divers24 cari-coco-de-poulpe-des-seychelles=poulpe2 ladob-de-bananes-au-lait-de-coco=rizlait2
-succotash-de-guinee-equatoriale=chili2 akwadu-bananes-au-four-a-la-noix-de-coco=plantain1 caldo-de-mancarra-poulet-a-la-cacahuete-de-guinee-bissau=curry8 churchkhela-noix-enrobees-de-raisin=truffe2 khorovats-brochettes-de-porc-armeniennes=broch3 gata-gateau-armenien-au-beurre-et-aux-noix=pays-c26
+kalb-el-louz-coeur-damande-au-sirop=pays-c29 lablabi-tunisien-aux-pois-chiches=pays-a42 kafteji-tunisien=chak4 rfissa-au-poulet-et-aux-lentilles=couscous1 zaalouk-daubergines=auber2
+chebakia-au-miel-et-au-sesame=pays-c30 gateaux-piment-mauriciens=beignet5 dholl-puri-mauricien=pays-b19 gateau-patate-reunionnais=banane2 romazava-bouillon-malgache-de-boeuf-et-de-bredes=soupel3
+ravitoto-porc-aux-feuilles-de-manioc-et-au-coco=curry5 mofo-gasy-petits-pains-de-riz-malgaches=pays-a214 langouste-a-la-vanille-des-comores=divers24 cari-coco-de-poulpe-des-seychelles=poulpe2 ladob-de-bananes-au-lait-de-coco=rizlait2
+gata-gateau-armenien-au-beurre-et-aux-noix=pays-c26
 manty-gros-raviolis-vapeur-a-la-viande=pays-a6 samsa-chaussons-ouzbeks-a-la-viande-et-a-loignon=pays-a39 lagman-soupe-de-nouilles-au-boeuf-dasie-centrale=pays-a15 baursak-petits-pains-frits-dasie-centrale=pays-a33 beshbarmak-pates-larges-et-viande-au-bouillon=pays-a59 chak-chak-pate-frite-au-miel=pays-c28
 qurutob-pain-feuillete-yaourt-et-crudites-du-tadjikistan=grecque1 ichlekli-tourte-turkmene-a-la-viande=pays-a132 buuz-raviolis-vapeur-mongols=pays-a7 khuushuur-chaussons-frits-mongols-a-la-viande=pays-a129 tsuivan-nouilles-sautees-au-boeuf-de-mongolie=nouilles6 boortsog-biscuits-frits-mongols=pays-c25
-kabuli-pulao-riz-afghan-aux-carottes-et-raisins=pays-a18 bolani-galettes-afghanes-a-la-pomme-de-terre=quesadilla2 firni-creme-au-lait-cardamome-et-rose=panna4 ghormeh-sabzi-ragout-iranien-aux-herbes=curry5 fesenjan-poulet-a-la-noix-et-a-la-grenade=pays-a49 kuku-sabzi-omelette-iranienne-aux-herbes=quiche10
+kabuli-pulao-riz-afghan-aux-carottes-et-raisins=pays-a18 bolani-galettes-afghanes-a-la-pomme-de-terre=quesadilla2 firni-creme-au-lait-cardamome-et-rose=panna4 kuku-sabzi-omelette-iranienne-aux-herbes=quiche10
 sholeh-zard-riz-au-lait-iranien-au-safran=rizlait1 masgouf-carpe-grillee-a-lirakienne=poisson1 kleicha-roules-irakiens-aux-dattes=divers7 mansaf-jordanien-agneau-au-yaourt=pays-a59 musakhan-poulet-aux-oignons-et-au-sumac-sur-pain=pays-a168 maqluba-riz-renverse-aux-aubergines-et-au-poulet=pays-a29
 muhammara-creme-de-poivrons-et-de-noix=houmous3 maamoul-aux-dattes=sable4 shuwa-agneau-omanais-confit-aux-epices=roti2 saltah-ragout-yemenite-brulant=mar2 bint-al-sahn-gateau-feuillete-yemenite-au-miel=baklava1 pain-nid-dabeille-yemenite-khaliat-al-nahl=pays-a72
-mutabbaq-a-la-viande-crepe-farcie-frite=pays-b21 kottu-roti-galettes-hachees-sautees-aux-legumes-et-a-loeuf=nouilles7 kiribath-gateau-de-riz-au-lait-de-coco=rizblanc1 pol-sambol-coco-rapee-au-piment-et-citron-vert=rapee1 watalappan-flan-coco-a-la-cardamome=panna1 mas-huni-thon-a-la-coco-des-maldives=pays-c13
+mutabbaq-a-la-viande-crepe-farcie-frite=pays-b21 kottu-roti-galettes-hachees-sautees-aux-legumes-et-a-loeuf=nouilles7 kiribath-gateau-de-riz-au-lait-de-coco=rizblanc1 watalappan-flan-coco-a-la-cardamome=panna1 mas-huni-thon-a-la-coco-des-maldives=pays-c13
 mas-riha-curry-de-thon-des-maldives=pays-b9 huni-folhi-crepes-roulees-a-la-coco-des-maldives=crepe2 ema-datshi-piments-au-fromage-du-bhoutan=curry3 kewa-datshi-pommes-de-terre-au-fromage-du-bhoutan=gratin3 khabzey-biscuits-frits-croustillants-du-bhoutan=pays-c30 thukpa-soupe-de-nouilles-tibetaine=pho5
-kheer-riz-au-lait-indien-a-la-cardamome=rizlait1 nihari-boeuf-pakistanais-fondant-aux-epices=pays-a239 chicken-karahi-poulet-a-la-tomate-et-au-gingembre=curry5 poisson-a-la-moutarde-du-bengale-shorshe-maach=pays-b9 canard-laque-facon-pekin-crepes-et-concombre=pays-a78 char-siu-porc-laque-cantonais=pays-a78
-siu-mai-bouchees-vapeur-au-porc-et-aux-crevettes=pays-a79 soupe-aigre-piquante-de-pekin=pays-c18 tangyuan-boules-de-riz-gluant-au-sesame-noir=mochi2 lu-rou-fan-riz-au-porc-braise-taiwanais=pays-a120 poulet-aux-trois-tasses-de-taiwan-san-bei-ji=mijote6 gateaux-a-lananas-de-taiwan=sable1
+kheer-riz-au-lait-indien-a-la-cardamome=rizlait1 nihari-boeuf-pakistanais-fondant-aux-epices=pays-a239 poisson-a-la-moutarde-du-bengale-shorshe-maach=pays-b9 char-siu-porc-laque-cantonais=pays-a78
+siu-mai-bouchees-vapeur-au-porc-et-aux-crevettes=pays-a79 soupe-aigre-piquante-de-pekin=pays-c18 tangyuan-boules-de-riz-gluant-au-sesame-noir=mochi2 lu-rou-fan-riz-au-porc-braise-taiwanais=pays-a120 gateaux-a-lananas-de-taiwan=sable1
 hotteok-pancakes-coreens-fourres-au-sucre-brun=pancake2 pajeon-galette-coreenne-aux-oignons-nouveaux-et-aux-crevettes=okono1 mohinga-soupe-birmane-de-poisson-et-nouilles=lak3 sanwin-makin-gateau-birman-semoule-et-coco=pays-a43 amok-poisson-vapeur-au-curry-et-a-la-coco-du-cambodge=pays-b6 sankhya-lapov-flan-coco-dans-une-courge=panna1
-gado-gado-salade-indonesienne-sauce-cacahuete=poke4 ondeh-ondeh-boules-de-riz-gluant-au-coeur-coulant=mochi2 pisang-goreng-beignets-de-banane=plantain1 kaya-toast-pain-grille-a-la-creme-de-coco=perdu4 batar-daan-ragout-de-mais-courge-et-haricots-mungo=soupel4 ikan-sabuko-maquereau-au-tamarin-du-timor=blanc2
-caril-curry-doux-de-poulet-et-coco-du-timor=curry8 bibingka-gateau-de-riz-a-la-coco=pays-b4 adobo-de-poulet-philippin=cocotte2 sinigang-soupe-aigre-philippine-au-porc=pays-a116 halo-halo-dessert-glace-philippin=glace3 palusami-feuilles-vertes-a-la-creme-de-coco=divers83
+gado-gado-salade-indonesienne-sauce-cacahuete=poke4 ondeh-ondeh-boules-de-riz-gluant-au-coeur-coulant=mochi2 kaya-toast-pain-grille-a-la-creme-de-coco=perdu4 batar-daan-ragout-de-mais-courge-et-haricots-mungo=soupel4 ikan-sabuko-maquereau-au-tamarin-du-timor=blanc2
+bibingka-gateau-de-riz-a-la-coco=pays-b4 adobo-de-poulet-philippin=cocotte2 sinigang-soupe-aigre-philippine-au-porc=pays-a116 halo-halo-dessert-glace-philippin=glace3 palusami-feuilles-vertes-a-la-creme-de-coco=divers83
 sapasui-vermicelles-sautes-au-poulet-de-samoa=wok4 panikeke-beignets-ronds-a-la-banane-de-samoa=pays-a37 koko-alaisa-riz-au-cacao-et-a-la-coco=porridge2 lu-pulu-boeuf-et-feuilles-a-la-coco-des-tonga=farci6 faikakai-boulettes-au-caramel-de-coco-des-tonga=pays-c25 mumu-de-papouasie-porc-patates-douces-et-coco=legumes6
 saksak-perles-de-tapioca-a-la-banane-et-a-la-coco=rizlait2 laplap-gateau-de-manioc-au-poulet-et-a-la-coco-du-vanuatu=pays-a149 pudding-de-manioc-du-pacifique=pays-b4 curry-de-thon-a-la-coco-des-iles-tuvalu-et-salomon=divers62 fekei-gateau-vapeur-de-taro-a-la-creme-de-coco=pays-a149 gateau-sale-potiron-chou-et-corned-beef-des-kiribati=quiche6
-poisson-en-croute-de-coco-de-nauru=pane4 chukuchuk-boules-de-riz-a-la-noix-de-coco=pays-b27 pudding-micronesien-coco-et-cannelle=panna2 tama-boules-frites-sucrees-de-palau=pays-a226 tinola-soupe-de-poulet-au-gingembre-de-palau-et-des-philippines=pays-a208 poe-pudding-polynesien-banane-et-vanille=divers40
-poulet-fafa-poulet-aux-feuilles-et-a-la-coco-de-tahiti=curry2 poisson-cru-marine-facon-kokoda-des-fidji=ceviche2 pani-popo-brioches-samoanes-a-la-creme-de-coco=brioche3 pouding-chomeur-au-sirop-derable=pays-a191 barres-nanaimo=tik-f7 tartelettes-au-beurre-et-a-lerable-butter-tarts=nata2
-tarte-au-sucre=pays-a144 pozole-rouge-soupe-mexicaine-au-porc-et-au-mais=pays-a239 cochinita-pibil-porc-effiloche-a-lorange=tacos1 pepian-poulet-en-sauce-aux-graines-du-guatemala=curry8 baleadas-tortillas-aux-haricots-oeufs-et-avocat=tik-d3 sancocho-grand-pot-de-poulet-mais-et-racines=pays-a119
+poisson-en-croute-de-coco-de-nauru=pane4 chukuchuk-boules-de-riz-a-la-noix-de-coco=pays-b27 pudding-micronesien-coco-et-cannelle=panna2 tinola-soupe-de-poulet-au-gingembre-de-palau-et-des-philippines=pays-a208 poe-pudding-polynesien-banane-et-vanille=divers40
+poisson-cru-marine-facon-kokoda-des-fidji=ceviche2 pani-popo-brioches-samoanes-a-la-creme-de-coco=brioche3 pouding-chomeur-au-sirop-derable=pays-a191 barres-nanaimo=tik-f7 tartelettes-au-beurre-et-a-lerable-butter-tarts=nata2
+tarte-au-sucre=pays-a144 pozole-rouge-soupe-mexicaine-au-porc-et-au-mais=pays-a239 cochinita-pibil-porc-effiloche-a-lorange=tacos1 baleadas-tortillas-aux-haricots-oeufs-et-avocat=tik-d3 sancocho-grand-pot-de-poulet-mais-et-racines=pays-a119
 mangu-puree-de-plantain-oeufs-et-fromage-grille=divers70 mofongo-puree-de-plantain-frit-et-crevettes-a-lail=crevettes1 tembleque-flan-coco-a-la-cannelle-de-porto-rico=panna4 soup-joumou-soupe-haitienne-de-potiron-au-boeuf=soupeo11 pain-patate-gateau-haitien-a-la-patate-douce=banane3 beef-patties-chaussons-jamaicains-au-boeuf=pays-a129
 doubles-petits-pains-frits-aux-pois-chiches-de-trinidad=dahl4 pelau-riz-au-poulet-caramelise-de-trinidad=pays-a58 callaloo-soupe-verte-coco-et-crabe=soupev6 macaroni-pie-de-la-barbade=gratin1 cou-cou-et-poisson-en-sauce-de-la-barbade=filet1 riz-aux-pois-des-bahamas-au-bacon=riz4
 guava-duff-roule-a-la-goyave-des-bahamas=babk2 johnny-cake-pain-moelleux-des-caraibes=cakesale3 bananes-vertes-et-morue-de-sainte-lucie=filet5 oil-down-ragout-coco-et-fruit-a-pain-de-la-grenade=curry3 fungee-et-ragout-de-legumes-au-boeuf-dantigua=pays-b22 ducana-papillotes-patate-douce-et-coco-dantigua=pays-a149
-goat-water-ragout-epice-de-montserrat-et-de-saint-kitts=mijote1 black-cake-gateau-de-noel-des-caraibes=coulant1 coxinhas-croquettes-bresiliennes-au-poulet=aran1 quindim-flan-brillant-a-la-coco-du-bresil=pays-b3 locro-ragout-argentin-de-mais-courge-et-viandes=chili1 milanesa-a-la-napolitaine-escalope-panee-gratinee=pane2
+black-cake-gateau-de-noel-des-caraibes=coulant1 coxinhas-croquettes-bresiliennes-au-poulet=aran1 quindim-flan-brillant-a-la-coco-du-bresil=pays-b3 locro-ragout-argentin-de-mais-courge-et-viandes=chili1 milanesa-a-la-napolitaine-escalope-panee-gratinee=pane2
 chivito-sandwich-geant-uruguayen-au-boeuf=tik-j6 postre-chaja-gateau-uruguayen-peches-et-meringue=gateau1 sopa-paraguaya-gateau-sale-au-mais-et-au-fromage=pays-b4 chipa-petits-pains-au-fromage-du-paraguay=profit2 vori-vori-soupe-de-poulet-aux-boulettes-de-mais=tortel4 pastel-de-choclo-hachis-au-mais-du-chili=parm1
-completo-hot-dog-chilien-avocat-et-tomate=hotdog1 sopaipillas-galettes-frites-au-potiron-du-chili=beignet4 sopa-de-mani-soupe-bolivienne-a-la-cacahuete=soupeb3 pique-macho-boeuf-saucisses-et-frites-de-bolivie=faj2 aji-de-gallina-poulet-effiloche-en-sauce-cremeuse=pays-a181 suspiro-limeno-creme-de-lait-et-meringue-au-porto=panna4
-llapingachos-galettes-de-pommes-de-terre-au-fromage=fine5 encebollado-soupe-de-thon-et-manioc-de-lequateur=soupep2 locro-de-papa-veloute-de-pommes-de-terre-au-fromage=puree1 bandeja-paisa-grand-plateau-colombien=pays-a178 ajiaco-soupe-de-poulet-et-pommes-de-terre-de-bogota=soupel4 tequenos-batonnets-de-fromage-frits-du-venezuela=tik-f4
-pepperpot-du-guyana-boeuf-a-la-cannelle-et-au-piment=mijote6 cook-up-rice-riz-coco-du-guyana-au-poulet=riz3 pom-gratin-de-poulet-du-suriname=gratin5 bami-du-suriname-nouilles-sautees-au-poulet=nouilles7 bojo-gateau-coco-et-manioc-du-suriname=pays-a241 blaff-de-poisson-antillais=pays-a208
+completo-hot-dog-chilien-avocat-et-tomate=hotdog1 sopaipillas-galettes-frites-au-potiron-du-chili=beignet4 sopa-de-mani-soupe-bolivienne-a-la-cacahuete=soupeb3 aji-de-gallina-poulet-effiloche-en-sauce-cremeuse=pays-a181 suspiro-limeno-creme-de-lait-et-meringue-au-porto=panna4
+llapingachos-galettes-de-pommes-de-terre-au-fromage=fine5 encebollado-soupe-de-thon-et-manioc-de-lequateur=soupep2 locro-de-papa-veloute-de-pommes-de-terre-au-fromage=puree1 bandeja-paisa-grand-plateau-colombien=pays-a178 tequenos-batonnets-de-fromage-frits-du-venezuela=tik-f4
+cook-up-rice-riz-coco-du-guyana-au-poulet=riz3 bami-du-suriname-nouilles-sautees-au-poulet=nouilles7 bojo-gateau-coco-et-manioc-du-suriname=pays-a241 blaff-de-poisson-antillais=pays-a208
 blanc-manger-coco=panna4 tourment-damour-tartelettes-coco-des-saintes=nata3 fricassee-de-chatrou-poulpe-antillais=poulpe2 dombres-aux-crevettes-petites-boulettes-en-sauce=aran3 sorullitos-batonnets-de-mais-au-fromage-de-porto-rico=tik-f4 conkies-papillotes-de-mais-potiron-et-coco=pays-a149
 rellenitos-beignets-de-plantain-fourres-aux-haricots-et-chocolat=beignet4 semita-gateau-salvadorien-a-la-confiture-dananas=pays-a145 arroz-con-leche-costaricien=pays-c4 bananes-au-rhum-et-au-beurre-des-caraibes=plantain1 sugar-cake-rochers-a-la-coco-des-caraibes=pays-b28 bouneschlupp-soupe-luxembourgeoise-aux-haricots-verts=soupel1
 judd-mat-gaardebounen-porc-fume-et-feves=haricot4 kasknopfle-spatzle-au-fromage-et-oignons-frits=mac2 barbagiuan-chaussons-frits-de-monaco-aux-blettes=samosa2 sauerbraten-boeuf-marine-a-lallemande=souris2 tafelspitz-boeuf-bouilli-viennois-au-raifort=pays-b25 toad-in-the-hole-saucisses-en-pate-soufflee=sauc3
 eton-mess-fraises-meringue-et-chantilly=pavlova1 colcannon-puree-irlandaise-au-chou-et-au-bacon=puree4 boxty-galettes-irlandaises-de-pommes-de-terre=galette4 trinxat-galette-andorrane-de-chou-et-pommes-de-terre=pays-a223 lapin-a-la-maltaise-au-vin-rouge-et-a-lail=mijote4 imqaret-losanges-maltais-frits-aux-dattes=pays-c24
-kjotsupa-soupe-islandaise-a-lagneau=soupel3 skyrkaka-gateau-islandais-au-skyr-et-aux-myrtilles=cheese6 farikal-agneau-au-chou-de-norvege=souris4 kladdkaka-gateau-suedois-coulant-au-chocolat=coulant2 tentation-de-jansson-gratin-suedois-aux-anchois=gratin5 lohikeitto-soupe-finlandaise-au-saumon=pays-a208
+skyrkaka-gateau-islandais-au-skyr-et-aux-myrtilles=cheese6 farikal-agneau-au-chou-de-norvege=souris4 kladdkaka-gateau-suedois-coulant-au-chocolat=coulant2 tentation-de-jansson-gratin-suedois-aux-anchois=gratin5 lohikeitto-soupe-finlandaise-au-saumon=pays-a208
 karjalanpiirakka-tartelettes-finlandaises-au-riz=muffinsale cepelinai-grosses-quenelles-lituaniennes-farcies=gnocchi4 trifle-letton-de-pain-de-seigle-airelles-et-creme=verrine4 pois-gris-aux-lardons-de-lettonie=chic2 kringel-couronne-tressee-a-la-cannelle-destonie=babk2 mulgipuder-puree-estonienne-a-lorge-et-aux-lardons=puree4
 bigos-ragout-polonais-de-choucroute-et-viandes=chouc1 sernik-gateau-au-fromage-polonais=cheese2 svickova-boeuf-tcheque-sauce-creme-aux-legumes=boul3 kolace-brioches-tcheques-au-fromage-et-aux-prunes=divers3 bryndzove-halusky-petites-quenelles-slovaques-au-fromage=gnocchi5 langos-galette-frite-hongroise-creme-et-fromage=naan2
 potica-brioche-roulee-aux-noix-de-slovenie=babk2 fritule-petits-beignets-croates-au-rhum-et-aux-raisins=pays-a37 ajvar-creme-de-poivrons-rouges-des-balkans=puree7 tavce-gravce-haricots-au-four-de-macedoine=pays-b15 kacamak-polenta-et-pommes-de-terre-au-fromage-du-montenegro=puree4 tave-kosi-agneau-au-yaourt-gratine-dalbanie=oignon1
@@ -193,7 +205,91 @@ flija-mille-crepes-au-four-du-kosovo-et-dalbanie=pays-a3 banitsa-feuillete-bulga
 galaktoboureko-feuillete-grec-a-la-creme-de-semoule=pays-c24 bacalhau-a-bras-morue-aux-oeufs-et-pommes-allumettes=chak5 caldo-verde-soupe-portugaise-au-chou-et-au-chorizo=soupev3 francesinha-croque-portugais-en-sauce-a-la-biere=croque4 waterzooi-de-poulet-a-la-gantoise=soupel4 boulets-a-la-liegeoise-sauce-lapin=boul5
 alplermagronen-macaronis-des-alpages-et-compote=mac2 emince-de-veau-a-la-zurichoise=curry2 stamppot-puree-hollandaise-au-kale-et-saucisse-fumee=sauc6 poffertjes-mini-pancakes-hollandais-au-beurre=pays-a214 vitello-tonnato-veau-froid-sauce-au-thon=pays-a76 caponata-sicilienne-daubergines=mijote5
 fettuccine-alla-papalina-jambon-petits-pois-et-oeuf=carbo1 panforte-gateau-dense-aux-fruits-secs-et-au-miel=blon2 bustrengo-gateau-de-saint-marin-aux-pommes-et-figues=pomme6 tufahije-pommes-pochees-aux-noix-de-bosnie=four1 trilece-gateau-aux-trois-laits-et-caramel-des-balkans=cheese5 zagorski-strukli-pate-au-fromage-gratinee-de-croatie=gratin12
-tinginys-gateau-lituanien-aux-biscuits-et-au-cacao=blon2 fruit-a-pain-roti-et-poisson-frit-de-saint-vincent=blanc3 poisson-grille-citron-vert-et-riz-coco-de-micronesie-et-des-marshall=poisson3
+tinginys-gateau-lituanien-aux-biscuits-et-au-cacao=blon2 poisson-grille-citron-vert-et-riz-coco-de-micronesie-et-des-marshall=poisson3
+doro-wat-ragout-de-poulet-ethiopien=pays-d14
+goat-water-ragout-epice-de-montserrat-et-de-saint-kitts=mijote3
+pepian-poulet-en-sauce-aux-graines-du-guatemala=mijote1
+fruit-a-pain-roti-et-poisson-frit-de-saint-vincent=pays-d94
+koba-gateau-malgache-banane-cacahuete-et-riz=pays-d22
+dovi-ragout-de-poulet-a-la-cacahuete-du-zimbabwe=pays-d41
+caldo-de-mancarra-poulet-a-la-cacahuete-de-guinee-bissau=pays-d37
+combo-boeuf-aux-epinards-et-a-la-cacahuete-du-soudan-du-sud=pays-d80
+ghormeh-sabzi-ragout-iranien-aux-herbes=pays-d79
+isombe-feuilles-de-manioc-a-la-cacahuete-du-rwanda=pays-d77
+akwadu-bananes-au-four-a-la-noix-de-coco=pays-d68
+pom-gratin-de-poulet-du-suriname=pays-d71
+kjotsupa-soupe-islandaise-a-lagneau=pays-a119
+ajiaco-soupe-de-poulet-et-pommes-de-terre-de-bogota=pays-a31
+pique-macho-boeuf-saucisses-et-frites-de-bolivie=pays-d74
+poulet-aux-trois-tasses-de-taiwan-san-bei-ji=pays-d75
+pepperpot-du-guyana-boeuf-a-la-cannelle-et-au-piment=mijote6
+chicken-karahi-poulet-a-la-tomate-et-au-gingembre=pays-e5
+fesenjan-poulet-a-la-noix-et-a-la-grenade=pays-e6
+cari-poulet-reunionnais=pays-e1
+poulet-moambe-a-la-sauce-graine=curry6
+bunny-chow-curry-servi-dans-un-pain=pays-e13
+poulet-fafa-poulet-aux-feuilles-et-a-la-coco-de-tahiti=pays-e7
+caril-curry-doux-de-poulet-et-coco-du-timor=pays-e9
+chakhchoukha-de-biskra=couscous4
+succotash-de-guinee-equatoriale=pays-e18
+chicken-souse-bouillon-de-poulet-citronne-des-bahamas=pays-g1
+ohn-no-khao-swe-nouilles-birmanes-au-poulet-et-a-la-coco=pays-g8
+badrijani-roules-daubergine-aux-noix-de-georgie=pays-h3
+crevettes-piri-piri-a-la-biere-du-mozambique=pays-h9
+suqaar-boeuf-saute-aux-poivrons-de-somalie=mijote5
+saagu-bondibai-perles-de-tapioca-a-la-coco-et-cardamome=pays-d36
+poisson-grille-creole-des-seychelles=pays-d17
+shorba-soupe-dagneau-a-la-cacahuete-du-soudan=pays-d39
+curry-de-fruit-a-pain-de-nauru=pays-d44
+poulet-satay-a-la-coco-du-vanuatu=pays-d40
+demok-soupe-coco-aux-feuilles-et-au-crabe-des-palaos=pays-d78
+gibanica-du-prekmurje-gateau-aux-pommes-noix-et-pavot=pays-d45
+canja-soupe-de-poulet-et-riz-du-cap-vert=soupel1
+jagacida-riz-aux-haricots-de-lima-et-au-chorizo=riz1
+brinhola-beignets-de-banane-du-cap-vert=galette1
+dou-louf-jarret-de-boeuf-en-daube-du-tchad=souris1
+bouillie-de-mil-au-citron-et-a-la-cacahuete-du-tchad=porridge4
+cari-de-poisson-creole-des-seychelles-a-la-coco=divers62
+satini-de-papaye-verte-des-seychelles=salade4
+nshima-et-ragout-de-poulet-de-zambie=cocotte1
+dikgobe-mais-et-haricots-mijotes-du-botswana=chili2
+galinha-a-zambeziana-poulet-grille-au-lait-de-coco=poulet6
+suugo-suqaar-pates-somaliennes-a-la-viande-epicee=pates10
+canjeero-crepes-alveolees-de-somalie=crepe1
+piti-ragout-dagneau-aux-pois-chiches-dazerbaidjan=haricot1
+qutab-crepes-fines-aux-herbes-dazerbaidjan=pays-b21
+dushbara-mini-raviolis-en-bouillon-dazerbaidjan=tortel4
+shekerbura-chaussons-aux-noisettes-et-a-la-cardamome=pays-a169
+lobio-haricots-rouges-aux-noix-de-georgie=chili4
+chakhokhbili-poulet-georgien-a-la-tomate-et-aux-herbes=cocotte2
+bis-keemiya-chaussons-au-thon-et-au-chou-des-maldives=pays-a134
+garudhiya-bouillon-de-thon-des-maldives-et-riz=soupev4
+petits-pains-au-potiron-de-papouasie=brioche3
+galettes-de-thon-et-taro-de-tuvalu=galette5
+omelette-kaikai-aux-nouilles-des-iles-salomon=omelette1
+ika-vapeur-au-gingembre-et-legumes-verts-des-kiribati=poisson2
+ulkoy-beignets-de-crevettes-et-potiron-des-palaos=galette7
+tarte-aux-noix-de-macadamia-des-iles-marshall=pecan1
+salade-de-thon-et-riz-de-micronesie=salade5
+bougna-de-poulet-a-la-coco-de-nouvelle-caledonie=tajine1
+coco-paw-papaye-avoine-et-yaourt-des-iles-cook=porridge3
+vudi-vakasoso-bananes-plantain-farcies-a-la-coco-des-fidji=plantain1
+
+
+timpana-tourte-de-macaronis-de-malte=gratin9
+bragioli-paupiettes-de-boeuf-maltaises-au-vin-rouge=souris2
+obz-biz-zejt-pain-maltais-tomate-thon-et-capres=brusch2
+jota-soupe-slovene-de-haricots-et-choucroute=haricot3
+struklji-roule-slovene-au-fromage-blanc=pays-c24
+ribel-semoule-de-mais-doree-du-liechtenstein=crumble3
+beignets-de-conque-des-bahamas=beignet5
+garnaches-tostadas-aux-haricots-du-belize=tik-m2
+fry-jacks-petits-pains-frits-du-belize=samosa1
+glace-a-la-muscade-de-la-grenade=glace5
+morue-mijotee-plantains-et-boulettes-coco-de-saint-kitts=filet1
+moksi-alesi-riz-coco-melange-du-suriname=riz4
+firi-firi-beignets-tahitiens-au-lait-de-coco=pays-j0
+tama-boules-frites-sucrees-de-palau=pays-j1
 """.split() if x.split('=')[0] in plats)
 # Réserves, pour les plats qui n'ont que la photo d'un plat ressemblant. Premier motif trouvé, premier servi.
 O = 'butternut|potimarron|potiron|patisson|carotte|patates-douces'; C = 'champignon|cepes|pleurotes|shiitake|girolles'

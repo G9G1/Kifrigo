@@ -1,0 +1,347 @@
+# Vrais plats nationaux pour les pays qui avaient peu de recettes (31 déc. 2026). Océanie : d'après « Pasifika Plates » (Communauté du Pacifique).
+@Canja, soupe de poulet et riz du Cap-Vert|plat|4|cuisse-poulet riz|15|1|canja de galinha cape verde chicken rice soup
+cuisse-poulet 4 piece, riz 160 g, oignon 1 piece, ail 3 piece, carotte 2 piece, pomme-de-terre 300 g, laurier 1 piece, bouillon-de-poulet 1500 ml, huile-olive 2 cs, citrons 1 piece, persil 3 cs
+Dore le poulet > couper:Émince / cocotte:Fais dorer > poele 10 Poulet > Dore {cuisse-poulet} dans {huile-olive} avec {oignon} et {ail} hachés.
+Fais le bouillon > verser:Verse / bouillir:Laisse mijoter > bouillir 25 Bouillon > Ajoute {bouillon-de-poulet}, {laurier}, {carotte} et {pomme-de-terre} en dés. Couvre et laisse mijoter.
+Ajoute le riz > verser:Ajoute le riz / mijoter:Laisse épaissir > bouillir 18 Riz > Sors le poulet, effiloche-le. Cuis {riz} dans le bouillon jusqu’à ce qu’il soit bien tendre, puis remets le poulet.
+Sers > louche:Sers / parsemer:Persil > melanger > Sale, poivre, ajoute le jus de {citrons} et {persil}.
+@Jagacida, riz aux haricots de Lima et au chorizo|plat|4|riz haricots-de-lima chorizo|10|1|jag jagacida cape verdean rice beans linguica
+riz 280 g, haricots-de-lima 300 g, chorizo 200 g, oignon 1 piece, ail 3 piece, paprika 2 cc, laurier 2 piece, huile-olive 2 cs, bouillon-de-poulet 560 ml, persil 2 cs
+Dore le chorizo > couper:Émince / poele:Fais dorer > poele 8 Chorizo > Dore {chorizo} en rondelles dans {huile-olive}, puis ajoute {oignon} et {ail} hachés.
+Cuis le riz > melanger:Enrobe / mijoter:Couvre > bouillir 20 Riz > Ajoute {riz}, {paprika}, {laurier}, {haricots-de-lima} cuits et {bouillon-de-poulet}. Couvre et cuis à feu doux, sans remuer.
+Repose > repos:Laisse reposer / parsemer:Persil > repos 5 Riz > Laisse gonfler hors du feu, égraine à la fourchette et parsème de {persil}.
+@Brinhola, beignets de banane du Cap-Vert|gouter|4|bananes farine|10|1|brinhola cape verde banana fritters
+bananes 3 piece, farine 180 g, sucre 40 g, oeuf 1 piece, lait 60 ml, levure-chimique 1 cc, cannelle 1 cc, huile-neutre 500 ml, sucre-glace 1 cs
+Fais la pâte > ecraser:Écrase / melanger:Mélange > melanger > Écrase {bananes} bien mûres, puis mélange avec {sucre}, {oeuf}, {lait}, {farine}, {levure-chimique} et {cannelle}. La pâte doit être épaisse.
+Frits > cocotte:Fais frire > poele 8 Beignets > Dépose des cuillerées dans {huile-neutre} à 170 °C et retourne-les quand elles sont bien dorées.
+Sers > parsemer:Sucre glace > melanger > Égoutte sur du papier et saupoudre de {sucre-glace}.
+@Dou-louf, jarret de bœuf en daube du Tchad|plat|4|osso-buco aubergine|25|1|dou louf jarret de boeuf chad beef shank stew
+osso-buco 1200 g, oignon 2 piece, ail 2 piece, clous-de-girofle 4 piece, paprika 1 cc, carotte 4 piece, aubergine 2 piece, poireaux 300 g, potiron 300 g
+Lance le bouillon > bouillir:Porte à ébullition > bouillir 90 Viande > Couvre {osso-buco} d’eau froide avec {oignon}, {ail} et {clous-de-girofle}. Porte à ébullition, écume bien, sale et laisse mijoter à couvert.
+Ajoute les légumes > couper:En morceaux / mijoter:Laisse mijoter > bouillir 30 Légumes > Ajoute {carotte} et {poireaux} en tronçons. Dix minutes après, ajoute {aubergine} et {potiron} en gros dés, avec {paprika}.
+Sers > louche:Sers > melanger > Goûte, poivre et sers la viande et ses légumes dans un grand plat, avec un peu de bouillon.
+@Bouillie de mil au citron et à la cacahuète du Tchad|gouter|4|millet beurre-de-cacahuete|5|1|la bouillie chad millet porridge
+millet 160 g, lait 400 ml, beurre-de-cacahuete 60 g, sucre 40 g, jus-de-citron 1 cs, sel 1 pincee
+Cuis le mil > bouillir:Fais cuire > bouillir 20 Mil > Mixe {millet} en poudre grossière, puis cuis-le dans 600 ml d’eau avec {sel}, en remuant souvent.
+Rends crémeux > verser:Verse / fouetter:Fouette > bouillir 5 Bouillie > Ajoute {lait}, {beurre-de-cacahuete} et {sucre}. Fouette et laisse épaissir à feu doux.
+Sers > servir:Sers tiède > melanger > Hors du feu, ajoute {jus-de-citron}. Sers tiède, un peu plus liquide qu’un porridge.
+@Cari de poisson créole des Seychelles à la coco|plat|4|cabillaud lait-coco aubergine|15|1|kari koko pwason seychelles fish curry
+cabillaud 600 g, lait-coco 400 ml, aubergine 1 piece, oignon 1 piece, ail 3 piece, gingembre 15 g, curcuma 1 cc, curry 2 cs, cannelle 1 cc, thym 1 cc, huile-neutre 3 cs, riz 280 g, citrons-verts 1 piece
+Fais la base > couper:Émince / poele:Fais revenir > poele 8 Base > Fais revenir {oignon}, {ail} et {gingembre} hachés dans {huile-neutre} avec {curry}, {curcuma}, {cannelle} et {thym}.
+Ajoute la coco > verser:Verse / mijoter:Laisse mijoter > bouillir 15 Sauce > Ajoute {aubergine} en dés et {lait-coco}. Laisse mijoter jusqu’à ce que l’aubergine soit fondante.
+Cuis le poisson > spatule:Dépose > bouillir 7 Poisson > Pose {cabillaud} en gros morceaux dans la sauce, couvre et cuis à feu doux sans remuer.
+%RIZ riz
+Sers > servir:Sers > melanger > Sale, ajoute le jus de {citrons-verts} et sers avec le riz.
+@Poisson grillé créole des Seychelles|plat|4|dorade|15|1|pwason griye seychelles grilled fish creole
+dorade 1200 g, ail 4 piece, gingembre 20 g, piment-frais 1 piece, citrons-verts 2 piece, huile-neutre 3 cs, thym 1 cc, oignons-rouges 1 piece, tomate 2 piece
+Prépare la marinade > ecraser:Écrase > melanger > Écrase {ail}, {gingembre} et {piment-frais} avec {huile-neutre}, {thym}, le jus d’un citron vert et ~.
+Marine > couper:Entaille / repos:Laisse mariner > repos 20 Poisson > Entaille {dorade} vidée des deux côtés et frotte-la avec la marinade, jusque dans les fentes.
+Grille > poele:Grille > poele 16 Poisson > Grille au barbecue ou dans une poêle très chaude, 8 minutes de chaque côté.
+Fais la salsa > couper:En dés > melanger > Mélange {tomate} et {oignons-rouges} en petits dés avec le jus du deuxième citron de {citrons-verts}. Sers sur le poisson.
+@Satini de papaye verte des Seychelles|entree|4|papaye|15|1|satini papay green papaya chutney seychelles
+papaye 600 g, oignon 1 piece, ail 1 piece, curcuma 1 cc, huile-neutre 2 cs, jus-de-citron 3 cs, piment-frais 1 piece
+Râpe > couper:Râpe > melanger > Pèle {papaye} bien verte, retire les graines et râpe-la. Sale, attends 5 minutes et presse-la fort dans tes mains.
+Fais revenir > poele:Fais revenir > poele 5 Papaye > Fais revenir {oignon} émincé et {ail} haché dans {huile-neutre} avec {curcuma}, puis ajoute la papaye 2 minutes pour qu’elle reste croquante.
+Assaisonne > melanger:Mélange > melanger > Ajoute {jus-de-citron}, {piment-frais} en fines rondelles et ~. Sers froid, avec un poisson grillé.
+@Nshima et ragoût de poulet de Zambie|plat|4|hauts-de-cuisse farine-de-mais tomate|15|1|nshima nsima sadza chicken stew zambia malawi
+hauts-de-cuisse 700 g, farine-de-mais 300 g, tomate 4 piece, oignon 2 piece, huile-neutre 3 cs, paprika 1 cc, bouillon-de-poulet 250 ml, epinards 300 g
+Dore le poulet > poele:Fais dorer > poele 12 Poulet > Dore {hauts-de-cuisse} salés dans {huile-neutre}, puis ajoute {oignon} émincé.
+Fais la sauce > couper:En dés / mijoter:Laisse mijoter > bouillir 25 Sauce > Ajoute {tomate} en dés, {paprika} et {bouillon-de-poulet}. Laisse mijoter à couvert. Ajoute {epinards} les 3 dernières minutes.
+Fais la nshima > bouillir:Fais bouillir / fouetter:Remue fort > bouillir 10 Nshima > Fais bouillir 1 litre d’eau. Verse {farine-de-mais} en pluie en fouettant, puis remue à la cuillère en bois jusqu’à une pâte épaisse qui se tient.
+Sers > boules:Forme > melanger > Forme des boules de nshima avec une cuillère mouillée. On en prend un morceau avec les doigts pour attraper la sauce.
+@Dikgobe, maïs et haricots mijotés du Botswana|plat|4|mais-en-boite haricots-cornilles|10|1|dikgobe samp and beans umngqusho botswana
+mais-en-boite 400 g, haricots-cornilles 250 g, oignon 2 piece, tomate 2 piece, pomme-de-terre 300 g, bouillon-de-legumes 500 ml, beurre 30 g, piment 1 pincee
+Cuis les haricots > repos:Laisse tremper / bouillir:Fais cuire > bouillir 45 Haricots > Fais tremper {haricots-cornilles} secs la veille, égoutte et cuis-les dans l’eau non salée.
+Fais revenir > couper:Émince / cocotte:Fais revenir > poele 8 Base > Fais revenir {oignon} dans {beurre}, puis ajoute {tomate} en dés et {piment}.
+Mijote > mijoter:Laisse mijoter > bouillir 25 Ragoût > Ajoute les haricots égouttés, {mais-en-boite}, {pomme-de-terre} en dés et {bouillon-de-legumes}. Laisse épaissir, écrase un peu, puis ajoute ~.
+@Crevettes piri-piri à la bière du Mozambique|plat|4|crevettes biere|15|1|camarao mocambique shrimp mozambique piri piri
+crevettes 700 g, biere 200 ml, ail 6 piece, beurre 60 g, huile-olive 2 cs, paprika 2 cc, sauce-piquante 1 cs, citrons 1 piece, coriandre-fraiche 4 cs, riz 280 g
+Marine > ecraser:Écrase / repos:Laisse mariner > repos 15 Crevettes > Mélange {crevettes} avec {ail} écrasé, {paprika}, {sauce-piquante}, {huile-olive} et ~.
+Saisis > poele:Saisis > poele 4 Crevettes > Saisis les crevettes à feu vif, 2 minutes de chaque côté, puis sors-les.
+Fais la sauce > verser:Verse / mijoterpoele:Fais réduire > poele 6 Sauce > Verse {biere} dans la poêle, fais réduire de moitié et ajoute {beurre}. Remets les crevettes 1 minute.
+%RIZ riz
+Sers > parsemer:Coriandre > melanger > Ajoute le jus de {citrons} et {coriandre-fraiche}. Sers avec le riz.
+@Galinha à zambeziana, poulet grillé au lait de coco|plat|4|cuisse-poulet lait-coco|15|1|galinha a zambeziana frango mozambique coconut chicken
+cuisse-poulet 4 piece, lait-coco 300 ml, ail 5 piece, citrons 2 piece, paprika 2 cc, piment-de-cayenne 1 cc, huile-olive 2 cs, riz 280 g
+%FOUR 210
+Marine > ecraser:Écrase / repos:Laisse mariner > repos 60 Poulet > Mélange {ail} écrasé, le jus de {citrons}, {paprika}, {piment-de-cayenne}, {huile-olive}, la moitié de {lait-coco} et ~. Enrobes-en {cuisse-poulet} entaillées.
+Grille > enfourner:Enfourne > four 40 Poulet @210 > Pose le poulet sur une grille à 210 °C. Arrose-le deux fois avec sa marinade pour qu’il soit bien doré.
+Fais la sauce > mijoterpoele:Fais réduire > poele 6 Sauce > Fais bouillir le reste de coco avec le jus du plat, jusqu’à ce que la sauce nappe la cuillère.
+%RIZ riz
+Sers > servir:Sers > melanger > Nappe le poulet de sauce et sers avec le riz.
+@Suqaar, bœuf sauté aux poivrons de Somalie|plat|4|steak poivron|15|1|suqaar hilib somali beef
+steak 500 g, poivron 2 piece, oignon 1 piece, carotte 1 piece, ail 3 piece, cumin 1 cc, coriandre-en-poudre 1 cc, curcuma 0.5 cc, huile-neutre 3 cs, coriandre-fraiche 3 cs, citrons-verts 1 piece, riz 280 g
+Coupe > couper:En dés > melanger > Coupe {steak}, {poivron}, {oignon} et {carotte} en tout petits dés.
+Saisis la viande > poele:Saisis > poele 6 Bœuf > Saisis la viande à feu vif dans {huile-neutre} avec {ail} haché, {cumin}, {coriandre-en-poudre} et {curcuma}.
+Ajoute les légumes > spatule:Remue > poele 8 Légumes > Ajoute oignon, carotte, puis poivrons. Ils doivent rester un peu croquants.
+%RIZ riz
+Sers > parsemer:Coriandre > melanger > Ajoute {coriandre-fraiche}, le jus de {citrons-verts} et ~. Sers avec le riz.
+@Suugo suqaar, pâtes somaliennes à la viande épicée|plat|4|boeuf-hache spaghetti|10|1|baasto suugo suqaar somali pasta xawaash
+spaghetti 360 g, boeuf-hache 400 g, tomates-concassees 400 g, oignon 1 piece, poivron-vert 1 piece, ail 3 piece, concentre-tomate 1 cs, cumin 1 cc, coriandre-en-poudre 1 cc, curcuma 0.5 cc, cannelle 1 pincee, cardamome 1 pincee, huile-olive 2 cs, coriandre-fraiche 3 cs
+Fais revenir > couper:Hache / poele:Fais revenir > poele 10 Viande > Fais revenir {oignon}, {poivron-vert} et {ail} hachés dans {huile-olive}. Ajoute {boeuf-hache} et émiette-le.
+Épice et mijote > verser:Ajoute la tomate / mijoterpoele:Laisse mijoter > poele 20 Sauce > Ajoute {cumin}, {coriandre-en-poudre}, {curcuma}, {cannelle}, {cardamome} et {concentre-tomate}, puis {tomates-concassees} et ~. Laisse épaissir.
+Cuis les pâtes > bouillir:Fais cuire > bouillir 9 Pâtes > Cuis {spaghetti} dans l’eau salée. Mélange avec la sauce et {coriandre-fraiche}. En Somalie, on les mange souvent avec une banane à côté.
+@Canjeero, crêpes alvéolées de Somalie|gouter|4|farine farine-de-mais|10|2|canjeero anjero lahoh laxoox somali pancake
+farine 250 g, farine-de-mais 50 g, levure-de-boulanger-seche 5 g, sucre 10 g, sel 1 pincee, beurre 30 g, miel 4 cs
+Fais la pâte > fouetter:Fouette / repos:Laisse lever > repos 90 Pâte > Fouette {farine}, {farine-de-mais}, {levure-de-boulanger-seche}, {sucre} et {sel} avec 500 ml d’eau tiède. Couvre et laisse buller au chaud.
+Cuis > louche:Verse en spirale / poele:Cuis d’un côté > poele 12 Crêpes > Verse une louche au centre d’une poêle chaude et étale en spirale avec le dos de la louche. Couvre et cuis d’un seul côté, jusqu’à ce que le dessus soit plein de petits trous et sec.
+Sers > parsemer:Beurre et miel > melanger > Sers chaud avec {beurre} fondu et {miel}.
+@Shorba, soupe d’agneau à la cacahuète du Soudan|plat|4|epaule-d-agneau beurre-de-cacahuete riz|15|1|shorba sudanese lamb peanut soup
+epaule-d-agneau 600 g, beurre-de-cacahuete 80 g, riz 100 g, oignon 2 piece, carotte 2 piece, chou-blanc 200 g, haricots-verts 150 g, ail 4 piece, citrons 1 piece
+Cuis la viande > bouillir:Laisse mijoter > bouillir 60 Agneau > Couvre {epaule-d-agneau} en morceaux de 1,5 litre d’eau avec {oignon} coupés. Écume, sale et laisse mijoter.
+Ajoute les légumes > couper:En dés / mijoter:Laisse mijoter > bouillir 25 Légumes > Ajoute {carotte}, {chou-blanc}, {haricots-verts} et {ail}. Quand c’est tendre, sors la viande et mixe grossièrement la soupe.
+Lie la soupe > fouetter:Fouette / bouillir:Fais cuire > bouillir 15 Riz > Délaye {beurre-de-cacahuete} dans une louche de bouillon et verse-le dans la soupe avec {riz}. Remets la viande.
+Sers > louche:Sers > melanger > Ajoute le jus de {citrons} et ~.
+@Piti, ragoût d’agneau aux pois chiches d’Azerbaïdjan|plat|4|epaule-d-agneau pois-chiches|20|1|piti azerbaijan lamb chickpea stew sheki
+epaule-d-agneau 800 g, pois-chiches 400 g, pomme-de-terre 400 g, oignon 2 piece, tomate 2 piece, pruneaux 80 g, safran 1 pincee, curcuma 0.5 cc, sumac 1 cc, pain-pita 4 piece
+Cuis l’agneau > cocotte:En cocotte / bouillir:Laisse mijoter > bouillir 75 Agneau > Couvre {epaule-d-agneau} en gros morceaux de 1,2 litre d’eau. Écume, sale, couvre et laisse mijoter tout doucement.
+Ajoute la garniture > couper:En morceaux / mijoter:Laisse mijoter > bouillir 35 Ragoût > Ajoute {pois-chiches} égouttés, {pomme-de-terre} en quartiers, {oignon}, {tomate}, {pruneaux}, {safran} et {curcuma}.
+Sers en deux fois > louche:Verse le bouillon > melanger > Déchire {pain-pita} dans un bol, verse le bouillon dessus et mange-le en premier. Sers ensuite la viande et les légumes, avec {sumac}.
+@Qutab, crêpes fines aux herbes d’Azerbaïdjan|entree|4|farine epinards feta|35|2|qutab gutab azerbaijan herb flatbread
+farine 300 g, epinards 250 g, coriandre-fraiche 6 cs, aneth 4 cs, oignons-nouveaux 4 piece, feta 120 g, beurre 40 g, sumac 1 cc, yaourt 150 g, sel 1 pincee
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 20 Pâte > Pétris {farine} et {sel} avec environ 160 ml d’eau. Couvre et laisse reposer.
+Fais la farce > couper:Hache > melanger > Hache très finement {epinards}, {coriandre-fraiche}, {aneth} et {oignons-nouveaux}. Mélange avec {feta} émiettée et poivre.
+Garnis > etaler:Étale > melanger > Divise en 8 boules et étale des disques très fins. Garnis une moitié, plie en demi-lune et appuie sur les bords.
+Cuis > poele:Dore > poele 14 Qutab > Cuis à la poêle sèche, 2 minutes de chaque côté. Badigeonne chaque crêpe de {beurre} fondu. Sers avec {yaourt} et {sumac}.
+@Dushbara, mini raviolis en bouillon d’Azerbaïdjan|plat|4|farine agneau-hache|50|3|dushbara azerbaijan tiny dumpling soup
+farine 300 g, oeuf 1 piece, agneau-hache 250 g, oignon 1 piece, bouillon-de-boeuf 1500 ml, safran 1 pincee, menthe 2 cs, vinaigre-de-vin 2 cs, ail 2 piece
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, {oeuf}, un peu de sel et environ 110 ml d’eau. Couvre.
+Fais la farce > couper:Râpe > melanger > Mélange {agneau-hache}, {oignon} râpé et bien pressé, et ~.
+Forme > etaler:Étale > melanger > Étale très finement, coupe des carrés de 3 cm, pose une noisette de farce, plie en triangle et colle les deux pointes.
+Cuis > bouillir:Fais cuire > bouillir 6 Raviolis > Cuis-les dans {bouillon-de-boeuf} frémissant avec {safran}, jusqu’à ce qu’ils remontent.
+Sers > louche:Sers > melanger > Parsème de {menthe}. Sers avec {vinaigre-de-vin} mélangé à {ail} écrasé.
+@Shekerbura, chaussons aux noisettes et à la cardamome|gouter|6|farine noisettes|40|2|shekerbura azerbaijan novruz pastry
+farine 350 g, beurre 150 g, oeuf 1 piece, creme-fraiche-epaisse 100 g, levure-de-boulanger-seche 3 g, noisettes 200 g, sucre 120 g, cardamome 1 cc
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 60 Pâte > Sable {farine} et {beurre}, puis ajoute {oeuf}, {creme-fraiche-epaisse} et {levure-de-boulanger-seche} délayée dans un peu d’eau tiède. Couvre.
+Fais la farce > ecraser:Mixe > melanger > Mixe {noisettes} grillées, {sucre} et {cardamome} en poudre grossière.
+%FOUR 170
+Forme > etaler:Étale / couper:Marque > melanger > Étale, coupe des ronds de 9 cm, garnis et plie en torsadant le bord. Marque des épis sur le dessus avec une pince ou une fourchette.
+Cuis > enfourner:Enfourne > four 22 Chaussons @170 > Cuis à 170 °C. Ils doivent rester très clairs, à peine dorés dessous.
+@Lobio, haricots rouges aux noix de Géorgie|plat|4|haricots-rouges noix|15|1|lobio georgian bean stew walnut
+haricots-rouges 800 g, noix 100 g, oignon 2 piece, ail 4 piece, coriandre-fraiche 5 cs, coriandre-en-poudre 1 cc, fenugrec 0.5 cc, piment 1 pincee, vinaigre-de-vin 1 cs, huile-neutre 3 cs, laurier 1 piece, polenta 200 g
+Fais revenir > couper:Émince / cocotte:Fais revenir > poele 8 Oignons > Fais fondre {oignon} émincés dans {huile-neutre} avec {coriandre-en-poudre}, {fenugrec} et {piment}.
+Mijote > verser:Ajoute / mijoter:Laisse mijoter > bouillir 20 Haricots > Ajoute {haricots-rouges} égouttés, {laurier} et 350 ml d’eau. Laisse mijoter, puis écrase un tiers des haricots.
+Ajoute les noix > ecraser:Pile > melanger > Pile {noix} avec {ail}. Mélange avec les haricots, {vinaigre-de-vin}, {coriandre-fraiche} et ~.
+Fais le mchadi > boules:Forme / poele:Dore > poele 12 Galettes > Mélange {polenta} fine, une pincée de sel et environ 200 ml d’eau chaude. Forme des galettes et dore-les à la poêle. Sers avec le lobio.
+@Chakhokhbili, poulet géorgien à la tomate et aux herbes|plat|4|hauts-de-cuisse tomate|15|1|chakhokhbili georgian chicken stew
+hauts-de-cuisse 800 g, tomate 6 piece, oignon 3 piece, ail 4 piece, poivron-rouge 1 piece, beurre 30 g, coriandre-en-poudre 1 cc, paprika 1 cc, piment 1 pincee, coriandre-fraiche 5 cs, basilic 3 cs, pain 4 piece
+Dore le poulet > cocotte:Fais dorer > poele 12 Poulet > Dore {hauts-de-cuisse} dans une cocotte sèche, côté peau d’abord, puis ajoute {beurre} et {oignon} émincés.
+Mijote > couper:En dés / mijoter:Laisse mijoter > bouillir 35 Poulet > Ajoute {tomate} en dés, {poivron-rouge}, {coriandre-en-poudre}, {paprika}, {piment} et ~. Couvre, sans ajouter d’eau.
+Finis > parsemer:Herbes > bouillir 3 Herbes > Ajoute {ail} haché, {coriandre-fraiche} et {basilic}. Sers avec {pain}.
+@Badrijani, roulés d’aubergine aux noix de Géorgie|entree|4|aubergine noix|20|2|badrijani nigvzit georgian eggplant walnut rolls
+aubergine 2 piece, noix 150 g, ail 2 piece, coriandre-fraiche 4 cs, coriandre-en-poudre 0.5 cc, fenugrec 0.5 cc, vinaigre-de-vin 1 cs, huile-neutre 5 cs, grenade 1 piece
+Cuis les aubergines > couper:En tranches / poele:Fais dorer > poele 14 Aubergines > Coupe {aubergine} en longues tranches fines, sale-les, éponge-les et dore-les dans {huile-neutre}. Laisse refroidir.
+Fais la crème de noix > ecraser:Mixe > melanger > Mixe {noix}, {ail}, {coriandre-en-poudre}, {fenugrec}, {vinaigre-de-vin}, {coriandre-fraiche}, du sel et environ 80 ml d’eau, jusqu’à une crème épaisse.
+Roule > spatule:Tartine / parsemer:Grenade > melanger > Tartine chaque tranche, roule-la et parsème de grains de {grenade}. Sers frais.
+@Bis keemiya, chaussons au thon et au chou des Maldives|entree|4|thon-en-boite chou-blanc farine|35|2|bis keemiya maldives tuna egg cabbage pastry
+farine 250 g, huile-neutre 500 ml, thon-en-boite 200 g, oeuf 3 piece, chou-blanc 200 g, oignon 1 piece, piment-frais 1 piece, feuilles-de-curry 6 piece, curcuma 0.5 cc, jus-de-citron 1 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 20 Pâte > Pétris {farine}, une pincée de sel, 3 cuillères de l’huile et environ 110 ml d’eau chaude. Couvre.
+Fais la farce > couper:Émince / poele:Fais revenir > poele 8 Farce > Fais durcir {oeuf} 10 minutes et hache-les. Fais revenir {oignon}, {chou-blanc} émincé, {piment-frais}, {feuilles-de-curry} et {curcuma}. Ajoute {thon-en-boite}, les œufs, {jus-de-citron} et ~.
+Garnis et frits > etaler:Étale / cocotte:Fais frire > poele 10 Chaussons > Étale des ronds fins, garnis, plie et soude. Frits-les dans {huile-neutre} à 170 °C, jusqu’à ce qu’ils soient dorés.
+@Garudhiya, bouillon de thon des Maldives et riz|plat|4|thon-frais riz|10|1|garudhiya maldives tuna broth
+thon-frais 600 g, oignon 1 piece, feuilles-de-curry 8 piece, poivre 1 cc, piment-frais 2 piece, citrons-verts 2 piece, riz 280 g
+Fais le bouillon > couper:En morceaux / bouillir:Laisse frémir > bouillir 15 Bouillon > Porte 1,2 litre d’eau salée à ébullition avec {feuilles-de-curry}, {poivre} et la moitié de {oignon}. Ajoute {thon-frais} en gros cubes et écume soigneusement.
+Prépare les condiments > couper:Émince > melanger > Émince le reste d’oignon et {piment-frais}. Coupe {citrons-verts} en quartiers.
+%RIZ riz
+Sers > louche:Sers > melanger > Sers le thon et son bouillon clair sur le riz. Chacun ajoute oignon, piment et citron vert.
+@Saagu bondibai, perles de tapioca à la coco et cardamome|dessert|4|perles-de-tapioca lait-coco|5|1|saagu bondibai sago pudding maldives
+perles-de-tapioca 120 g, lait-coco 400 ml, sucre 70 g, cardamome 1 cc, eau-de-rose 1 cc, sel 1 pincee
+Cuis le tapioca > bouillir:Fais cuire > bouillir 15 Tapioca > Rince {perles-de-tapioca} et cuis-les dans 500 ml d’eau en remuant, jusqu’à ce qu’elles soient transparentes.
+Ajoute la coco > verser:Verse / mijoter:Laisse épaissir > bouillir 6 Crème > Ajoute {lait-coco}, {sucre}, {cardamome} et {sel}. Laisse épaissir à feu doux.
+Sers > servir:Sers tiède > melanger > Hors du feu, ajoute {eau-de-rose}. Sers tiède ou bien frais.
+@Ohn no khao swè, nouilles birmanes au poulet et à la coco|plat|4|hauts-de-cuisse nouilles-chinoises lait-coco|15|1|ohn no khauk swe burmese coconut chicken noodles
+hauts-de-cuisse 500 g, nouilles-chinoises 300 g, lait-coco 400 ml, bouillon-de-poulet 700 ml, farine-de-pois-chiche 40 g, oignon 2 piece, ail 3 piece, gingembre 15 g, curcuma 1 cc, paprika 2 cc, nuoc-mam 2 cs, oeuf 4 piece, huile-neutre 3 cs, coriandre-fraiche 3 cs, citrons-verts 1 piece
+Fais la base > ecraser:Mixe / cocotte:Fais revenir > poele 10 Base > Mixe {oignon}, {ail} et {gingembre}. Fais revenir dans {huile-neutre} avec {curcuma} et {paprika}, puis ajoute {hauts-de-cuisse} désossés en morceaux.
+Fais la soupe > verser:Verse / mijoter:Laisse mijoter > bouillir 25 Soupe > Délaye {farine-de-pois-chiche} dans un peu d’eau froide. Ajoute-la avec {bouillon-de-poulet}, {lait-coco} et {nuoc-mam}, et remue jusqu’à ce que ça épaississe.
+Cuis nouilles et œufs > bouillir:Fais cuire > bouillir 9 Œufs > Cuis {oeuf} 9 minutes et écale-les. Cuis {nouilles-chinoises} à part, comme indiqué sur le paquet.
+Sers > louche:Sers > melanger > Verse la soupe sur les nouilles, puis ajoute les œufs coupés, {coriandre-fraiche} et {citrons-verts} en quartiers.
+@Curry de fruit à pain de Nauru|plat|4|fruit-a-pain|15|1|breadfruit curry nauru pasifika
+fruit-a-pain 700 g, oignon 1 piece, ail 2 piece, curry 2 cs, garam-masala 1 cs, graines-de-moutarde 1 cs, cumin 1 cs, fenouil 100 g, piment 0.5 cc, huile-neutre 2 cs, lait-coco 200 ml, riz 280 g
+Fais chanter les épices > poele:Fais chauffer > poele 3 Épices > Chauffe {graines-de-moutarde} et {cumin} dans {huile-neutre}, jusqu’à ce que les graines sautent. Ajoute {curry}, {garam-masala} et {piment}.
+Ajoute les légumes > couper:En dés / cocotte:Fais revenir > poele 6 Légumes > Fais revenir {oignon}, {ail} et {fenouil} émincés, puis {fruit-a-pain} pelé et coupé en cubes.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 25 Curry > Ajoute 400 ml d’eau et ~. Couvre jusqu’à ce que le fruit à pain soit fondant, puis ajoute {lait-coco} à la fin.
+%RIZ riz
+Sers > servir:Sers > melanger > Sers avec le riz.
+@Petits pains au potiron de Papouasie|gouter|5|potiron farine|15|1|pumpkin buns scones papua new guinea pasifika
+farine 310 g, levure-chimique 4 cc, potiron 250 g, beurre 55 g, oeuf 1 piece, sucre 80 g, lait 60 ml, sel 1 pincee
+Cuis le potiron > bouillir:Fais cuire / ecraser:Écrase > bouillir 12 Potiron > Cuis {potiron} en dés, égoutte très bien, écrase et laisse tiédir.
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette {beurre} mou et {sucre}, ajoute {oeuf} et le potiron, puis {farine}, {levure-chimique}, {sel} et juste assez de {lait} pour une pâte souple.
+%FOUR 200
+Forme > etaler:Étale / couper:Découpe > melanger > Étale la pâte sur 2,5 cm, découpe 10 ronds et serre-les sur la plaque.
+Cuis > enfourner:Enfourne > four 16 Petits pains @200 > Cuis à 200 °C, jusqu’à ce qu’ils soient gonflés et dorés. Sers tièdes avec du beurre.
+@Galettes de thon et taro de Tuvalu|plat|4|thon-en-boite taro haricots-blancs|20|1|tuna taro patties tuvalu pasifika
+taro 500 g, thon-en-boite 320 g, haricots-blancs 300 g, oignon 1 piece, ail 2 piece, gingembre 15 g, oignons-nouveaux 2 piece, cresson 60 g, jus-de-citron 2 cs, coriandre-fraiche 4 cs, huile-neutre 4 cs
+Cuis le taro > couper:En morceaux / bouillir:Fais cuire > bouillir 25 Taro > Pèle {taro}, coupe-le et cuis-le bien tendre. Égoutte et écrase.
+Mélange > ecraser:Écrase / melanger:Mélange > melanger > Écrase {haricots-blancs}. Mélange avec le taro, {thon-en-boite} égoutté, {oignon}, {ail}, {gingembre}, {oignons-nouveaux}, {cresson} haché, {jus-de-citron}, {coriandre-fraiche} et ~.
+Dore > boules:Forme / poele:Dore > poele 10 Galettes > Forme 12 galettes et dore-les dans {huile-neutre}, 5 minutes de chaque côté. Sers avec une salade.
+@Omelette kaikai aux nouilles des îles Salomon|plat|4|oeuf nouilles-instantanees chou-vert|10|1|honiara kaikai omelet solomon islands noodles
+oeuf 6 piece, nouilles-instantanees 170 g, chou-vert 200 g, tomate 2 piece, oignons-nouveaux 4 piece, sauce-soja 1 cs, huile-neutre 3 cs
+Cuis les nouilles > bouillir:Fais cuire > bouillir 3 Nouilles > Cuis {nouilles-instantanees} et égoutte-les bien.
+Mélange > couper:Émince / fouetter:Bats > melanger > Bats {oeuf} avec {sauce-soja}. Ajoute {chou-vert} très finement émincé, {tomate} en dés, {oignons-nouveaux} et les nouilles.
+Cuis > poele:Dore > poele 12 Omelette > Verse dans une grande poêle avec {huile-neutre}. Cuis à feu moyen, retourne à l’aide d’une assiette et dore l’autre côté.
+Sers > couper:En parts > melanger > Coupe en parts, comme un gâteau.
+@Ika vapeur au gingembre et légumes verts des Kiribati|plat|4|cabillaud pak-choi chou-chinois|15|1|fresh ika kiribati steamed fish ginger pasifika
+cabillaud 600 g, chou-chinois 300 g, pak-choi 300 g, gingembre 25 g, ail 2 piece, oignons-nouveaux 2 piece, piment-frais 1 piece, miel 1 cs, sauce-soja 2 cs, huile-neutre 1 cs, riz 280 g
+Cuis le poisson > couper:En lamelles / mijoter:À la vapeur > bouillir 12 Poisson > Pose {cabillaud} sur une feuille de papier cuisson avec {gingembre} en fines lamelles et {piment-frais}. Ferme et cuis à la vapeur.
+Saute les légumes > poele:Fais sauter > poele 5 Légumes > Fais sauter {ail}, {chou-chinois} et {pak-choi} émincés dans {huile-neutre}. Ajoute {miel} et {sauce-soja}.
+%RIZ riz
+Sers > parsemer:Oignons > melanger > Pose le poisson sur les légumes avec {oignons-nouveaux}. Sers avec le riz.
+@Poulet satay à la coco du Vanuatu|plat|4|blanc-poulet beurre-de-cacahuete chou-chinois|20|1|ni-van chicken satay vanuatu pasifika
+blanc-poulet 500 g, beurre-de-cacahuete 60 g, coco-rapee 25 g, oignon 1 piece, ail 2 piece, cumin 1 cc, coriandre-en-poudre 1 cc, piment 1 pincee, sauce-soja 1 cs, sucre 15 g, citrons-verts 1 piece, huile-de-coco 2 cs, carotte 2 piece, chou-chinois 250 g, riz 280 g
+Fais la sauce > couper:Hache / mijoterpoele:Fais épaissir > poele 8 Sauce > Fais revenir {oignon} et {ail} dans la moitié de {huile-de-coco} avec {cumin}, {coriandre-en-poudre} et {piment}. Ajoute {beurre-de-cacahuete}, {coco-rapee}, {sauce-soja}, {sucre} et 300 ml d’eau.
+Saute le poulet > poele:Fais dorer > poele 10 Poulet > Dore {blanc-poulet} en lamelles dans le reste d’huile. Ajoute {carotte} et {chou-chinois} émincés, 3 minutes.
+%RIZ riz
+Sers > verser:Nappe > melanger > Nappe de sauce, ajoute le jus de {citrons-verts} et sers avec le riz.
+@Ulkoy, beignets de crevettes et potiron des Palaos|entree|4|crevettes potiron|20|2|ulkoy ukoy palau shrimp squash fritters
+crevettes 250 g, potiron 300 g, oeuf 2 piece, farine 120 g, maizena 40 g, oignons-nouveaux 3 piece, ail 2 piece, huile-neutre 500 ml, vinaigre-de-riz 3 cs, sauce-soja 2 cs
+Prépare > couper:Râpe > melanger > Râpe {potiron} en longs fils. Hache grossièrement {crevettes} décortiquées, {ail} et {oignons-nouveaux}.
+Fais la pâte > melanger:Mélange > melanger > Mélange {farine}, {maizena}, {oeuf}, environ 100 ml d’eau froide et ~. Ajoute le potiron et les crevettes.
+Frits > cocotte:Fais frire > poele 10 Beignets > Étale des cuillerées bien plates dans {huile-neutre} à 170 °C et retourne-les. Ils doivent être très croustillants.
+Sers > tremper:Trempe > melanger > Sers brûlant avec {vinaigre-de-riz} mélangé à {sauce-soja}.
+@Demok, soupe coco aux feuilles et au crabe des Palaos|plat|4|epinards crabe lait-coco|10|1|demok palau taro leaf coconut crab soup
+epinards 500 g, crabe 250 g, lait-coco 400 ml, bouillon-de-legumes 400 ml, oignon 1 piece, ail 2 piece, gingembre 10 g, huile-de-coco 1 cs, citrons-verts 1 piece, taro 400 g
+Cuis le taro > couper:En dés / bouillir:Fais cuire > bouillir 25 Taro > Pèle {taro}, coupe-le en dés et cuis-le bien tendre dans l’eau salée.
+Fais la soupe > cocotte:Fais revenir / mijoter:Laisse mijoter > bouillir 12 Soupe > Fais revenir {oignon}, {ail} et {gingembre} dans {huile-de-coco}. Ajoute {epinards} hachés, à la place des feuilles de taro, {bouillon-de-legumes} et {lait-coco}.
+Finis > louche:Sers > bouillir 3 Crabe > Ajoute {crabe} et le taro pour les réchauffer, le jus de {citrons-verts} et ~.
+@Tarte aux noix de macadamia des îles Marshall|dessert|8|noix-de-macadamia|15|1|macadamia nut pie marshall islands
+pate-brisee 1 piece, noix-de-macadamia 200 g, oeuf 3 piece, sirop-d-erable 150 ml, sucre-roux 80 g, beurre 50 g, vanille 1 cc, coco-rapee 40 g
+Fonce le moule > moule:Dans le moule > melanger > Pose {pate-brisee} dans un moule et pique-la. Garde au frais.
+%FOUR 170
+Fais l’appareil > fouetter:Fouette > melanger > Fouette {oeuf}, {sirop-d-erable}, {sucre-roux}, {beurre} fondu et {vanille}. Ajoute {noix-de-macadamia} concassées et {coco-rapee}.
+Cuis > verserplat:Verse / enfourner:Enfourne > four 40 Tarte @170 > Verse sur la pâte et cuis à 170 °C. Couvre de papier cuisson si elle dore trop vite.
+Laisse refroidir > repos:Laisse refroidir > repos 60 Tarte > Elle se raffermit en refroidissant. Coupe-la ensuite.
+@Salade de thon et riz de Micronésie|plat|2|thon-en-boite riz cresson|10|1|tuna rice salad micronesia pasifika
+riz 140 g, thon-en-boite 200 g, cresson 60 g, tomate 2 piece, poivron-rouge 1 piece, citrons 1 piece, huile-olive 2 cs, coriandre-fraiche 2 cs
+Cuis le riz > bouillir:Fais cuire > bouillir 11 Riz > Cuis {riz} dans l’eau salée, égoutte et laisse refroidir.
+Coupe > couper:En dés > melanger > Coupe {tomate} et {poivron-rouge} en petits dés.
+Mélange > melanger:Mélange > melanger > Mélange {huile-olive}, le jus de {citrons} et ~. Ajoute le riz, {thon-en-boite} égoutté, les légumes, {cresson} et {coriandre-fraiche}.
+@Bougna de poulet à la coco de Nouvelle-Calédonie|plat|4|cuisse-poulet igname lait-coco|25|1|bougna new caledonia kanak
+cuisse-poulet 4 piece, igname 500 g, patates-douces 400 g, taro 300 g, potiron 300 g, banane-plantain 1 piece, tomate 3 piece, oignons-nouveaux 4 piece, lait-coco 400 ml, ail 2 piece, thym 1 cc
+Coupe > couper:En rondelles > melanger > Pèle {igname}, {patates-douces}, {taro}, {potiron} et {banane-plantain}, puis coupe-les en tranches d’un doigt.
+Monte le bougna > couches:En couches > melanger > Dans une cocotte tapissée de papier cuisson, à la place des feuilles de bananier, alterne légumes, {cuisse-poulet} salées, {tomate}, {oignons-nouveaux}, {ail} et {thym}.
+%FOUR 180
+Verse et ferme > verser:Verse > melanger > Verse {lait-coco} et ~. Replie le papier pour bien enfermer la vapeur, puis couvre.
+Cuis > enfourner:Enfourne > four 90 Bougna @180 > Cuis à 180 °C. Ouvre le paquet à table.
+@Coco-paw, papaye, avoine et yaourt des îles Cook|gouter|2|papaye flocons-d-avoine yaourt|10|1|coco paw breakfast cook islands pasifika
+papaye 400 g, flocons-d-avoine 60 g, yaourt 250 g, coco-rapee 20 g, citrons-verts 1 piece, miel 1 cs
+Grille > poele:Fais griller > poele 4 Coco > Fais dorer {flocons-d-avoine} et {coco-rapee} dans une poêle sèche.
+Assemble > couper:En dés / couches:Garnis > melanger > Coupe {papaye} en dés et arrose-la du jus de {citrons-verts}. Alterne avec {yaourt} et l’avoine croquante, puis ajoute {miel}.
+@Vudi vakasoso, bananes plantain farcies à la coco des Fidji|dessert|4|banane-plantain lait-coco|10|1|vudi vakasoso fiji plantain coconut
+banane-plantain 4 piece, coco-rapee 80 g, lait-coco 400 ml, sucre-roux 40 g, sel 1 pincee, cardamome 1 pincee
+Farcis > couper:Fends / parsemer:Garnis > melanger > Prends {banane-plantain} très mûres. Pèle-les, fends-les sur la longueur et garnis de {coco-rapee} mélangée à la moitié de {sucre-roux}.
+Mijote > verser:Verse / mijoterpoele:Laisse réduire > poele 20 Bananes > Couvre de {lait-coco}, ajoute le reste de sucre, {cardamome} et {sel}. Laisse réduire à feu doux.
+Sers > servir:Sers > melanger > Sers tiède, nappé de la crème de coco épaissie.
+@Otai, boisson fraîche pastèque et coco des Tonga|gouter|4|pasteque lait-coco|10|1|otai tonga watermelon coconut drink
+pasteque 800 g, lait-coco 200 ml, eau-de-coco 300 ml, coco-rapee 25 g, citrons-verts 1 piece, sucre 20 g
+Écrase > couper:Coupe / ecraser:Écrase > melanger > Retire les pépins de {pasteque}. Écrase-la à la fourchette pour garder des petits morceaux.
+Mélange > melanger:Mélange > melanger > Ajoute {lait-coco}, {eau-de-coco}, {coco-rapee}, {sucre} et le jus de {citrons-verts}.
+Au frais > frigo:Au frais > repos 30 Otai > Laisse bien refroidir et sers avec des glaçons.
+@Firi firi, beignets tahitiens au lait de coco|gouter|6|farine lait-coco|25|2|firi firi tahiti coconut doughnuts
+farine 500 g, lait-coco 280 ml, levure-de-boulanger-seche 8 g, sucre 90 g, sel 1 pincee, huile-neutre 700 ml
+Fais la pâte > melanger:Pétris / repos:Laisse lever > repos 120 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, 70 g du sucre, {sel} et {lait-coco} tiède pendant 8 minutes. Couvre et laisse doubler.
+Forme > boules:Forme des huit / repos:Laisse lever > repos 20 Beignets > Fais des boudins, forme des huit et laisse encore gonfler.
+Frits > cocotte:Fais frire > poele 12 Beignets > Dore-les dans {huile-neutre} à 170 °C, 2 minutes de chaque côté, en plusieurs fois.
+Sucre > tremper:Enrobe > melanger > Roule-les dans le reste de {sucre} et sers tièdes.
+@Timpana, tourte de macaronis de Malte|plat|6|macaronis boeuf-hache|30|2|timpana maltese baked macaroni pie
+macaronis 400 g, boeuf-hache 350 g, lardons 100 g, tomates-concassees 400 g, concentre-tomate 2 cs, oignon 1 piece, ail 2 piece, oeuf 3 piece, parmesan 100 g, pate-feuilletee 2 piece, huile-olive 2 cs
+Fais la sauce > couper:Hache / poele:Fais revenir > poele 25 Sauce > Fais revenir {oignon}, {ail} et {lardons} dans {huile-olive}. Ajoute {boeuf-hache}, puis {concentre-tomate} et {tomates-concassees}. Laisse épaissir.
+Cuis les pâtes > bouillir:Fais cuire > bouillir 7 Macaronis > Cuis {macaronis} très fermes et égoutte. Mélange avec la sauce, {parmesan} et {oeuf} battus. Garde un peu d’œuf pour dorer.
+%FOUR 190
+Monte > moule:Dans le moule / verserplat:Garnis > melanger > Fonce un plat avec un disque de {pate-feuilletee}, verse les macaronis, couvre avec l’autre et soude. Dore à l’œuf et fais un trou au centre.
+Cuis > enfourner:Enfourne > four 45 Timpana @190 > Cuis à 190 °C, jusqu’à ce que la croûte soit bien dorée. Attends 10 minutes avant de couper.
+@Bragioli, paupiettes de bœuf maltaises au vin rouge|plat|4|carpaccio-de-boeuf porc-hache|30|2|bragioli maltese beef olives
+carpaccio-de-boeuf 500 g, porc-hache 200 g, bacon 80 g, oeuf 2 piece, chapelure 40 g, persil 4 cs, ail 3 piece, oignon 2 piece, carotte 2 piece, vin-rouge 250 ml, tomates-concassees 400 g, laurier 2 piece, petits-pois 150 g, huile-olive 2 cs
+Fais la farce > bouillir:Œufs durs / melanger:Mélange > bouillir 10 Œufs > Cuis {oeuf} durs et hache-les. Mélange avec {porc-hache}, {bacon} haché, {chapelure}, {persil}, la moitié de {ail} et ~.
+Roule > spatule:Garnis > melanger > Pose un peu de farce sur deux tranches superposées de {carpaccio-de-boeuf}, roule et ferme avec un pique en bois.
+Dore > cocotte:Fais dorer > poele 8 Paupiettes > Dore les rouleaux dans {huile-olive}, puis sors-les. Fais revenir {oignon}, {carotte} et le reste d’ail.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 60 Paupiettes > Ajoute {vin-rouge}, {tomates-concassees} et {laurier}. Remets la viande, couvre et laisse mijoter. Ajoute {petits-pois} les 8 dernières minutes.
+@Ħobż biż-żejt, pain maltais tomate, thon et câpres|entree|4|pain tomate thon-en-boite|10|1|hobz biz zejt ftira maltese bread tuna
+pain 8 piece, tomate 3 piece, thon-en-boite 160 g, capres 2 cs, olives-noires 60 g, oignons-rouges 1 piece, huile-olive 4 cs, menthe 2 cs, vinaigre-de-vin 1 cs
+Frotte le pain > couper:Coupe > melanger > Coupe {tomate} en deux et frotte-les fort sur {pain} jusqu’à ce qu’il soit rouge. Arrose généreusement de {huile-olive}.
+Garnis > couper:Émince / parsemer:Garnis > melanger > Mélange {thon-en-boite}, {capres}, {olives-noires}, {oignons-rouges} émincés, {vinaigre-de-vin} et {menthe}. Répartis sur le pain, puis poivre.
+@Jota, soupe slovène de haricots et choucroute|plat|4|haricots-borlotti choucroute pomme-de-terre|15|1|jota slovenia bean sauerkraut stew
+haricots-borlotti 400 g, choucroute 500 g, pomme-de-terre 400 g, saucisses-de-morteau 1 piece, lardons 100 g, oignon 1 piece, ail 3 piece, laurier 2 piece, paprika 1 cc, farine 1 cs, bouillon-de-legumes 1200 ml
+Lance la soupe > cocotte:Fais revenir > poele 8 Base > Dore {lardons}, {oignon} et {ail} hachés. Ajoute {farine} et {paprika}, et remue 1 minute.
+Mijote > verser:Verse / bouillir:Laisse mijoter > bouillir 45 Soupe > Ajoute {bouillon-de-legumes}, {choucroute} rincée et égouttée, {pomme-de-terre} en dés, {laurier} et {saucisses-de-morteau} entière.
+Lie > ecraser:Écrase / mijoter:Réchauffe > bouillir 10 Haricots > Ajoute {haricots-borlotti} cuits, dont une moitié écrasée. Coupe la saucisse en rondelles, remets-la et poivre.
+@Štruklji, roulé slovène au fromage blanc|dessert|6|farine fromage-blanc|40|3|struklji slovenia cottage cheese rolled dumplings
+farine 300 g, oeuf 3 piece, huile-neutre 2 cs, fromage-blanc 500 g, creme-fraiche-epaisse 100 g, sucre 60 g, beurre 80 g, chapelure 60 g, sel 1 pincee
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, un œuf, {huile-neutre}, {sel} et environ 110 ml d’eau tiède. Couvre.
+Fais la garniture > egoutter:Égoutte / fouetter:Fouette > melanger > Égoutte bien {fromage-blanc}. Fouette avec le reste de {oeuf}, {creme-fraiche-epaisse} et {sucre}.
+Roule > etaler:Étale / spatule:Garnis > melanger > Étale la pâte très finement sur un torchon fariné, tartine de garniture et roule. Emballe serré dans un film qui supporte la cuisson, puis noue.
+Cuis > bouillir:Fais frémir > bouillir 30 Roulé > Cuis le rouleau dans une grande casserole d’eau frémissante.
+Sers > poele:Fais dorer / parsemer:Parsème > poele 4 Chapelure > Dore {chapelure} dans {beurre}. Coupe le roulé en tranches et parsème-les.
+@Gibanica du Prekmurje, gâteau aux pommes, noix et pavot|dessert|8|fromage-blanc pomme|45|3|prekmurska gibanica slovenia layered cake
+pate-filo 10 piece, graines-de-pavot 120 g, noix 150 g, fromage-blanc 400 g, pomme 4 piece, sucre 160 g, oeuf 2 piece, creme-fraiche-epaisse 250 g, beurre 100 g, raisins-secs 50 g, cannelle 1 cc, sucre-vanille 1 piece
+Prépare les garnitures > couper:Râpe > melanger > Partage {sucre} en quatre. Mélange séparément : {graines-de-pavot} moulues ; {fromage-blanc} égoutté avec {oeuf}, {sucre-vanille} et {raisins-secs} ; {noix} moulues ; {pomme} râpées et pressées avec {cannelle}.
+%FOUR 175
+Monte > moule:Dans le moule / couches:En couches > melanger > Beurre chaque feuille de {pate-filo} avec {beurre} fondu. Alterne deux feuilles et une garniture : pavot, fromage, noix, pommes. Finis par deux feuilles.
+Cuis > verserplat:Verse / enfourner:Enfourne > four 60 Gibanica @175 > Étale {creme-fraiche-epaisse} sur le gâteau. Cuis à 175 °C.
+Laisse tiédir > repos:Laisse tiédir > repos 45 Gâteau > Il se coupe beaucoup mieux tiède.
+@Kremšnita de Bled, feuilleté à la crème vanille|dessert|8|lait creme|30|2|kremna rezina kremsnita bled slovenia cream cake
+pate-feuilletee 2 piece, lait 800 ml, oeuf 6 piece, sucre 180 g, farine 60 g, maizena 60 g, vanille 1 piece, creme 400 ml, sucre-glace 60 g
+%FOUR 200
+Cuis la pâte > enfourner:Enfourne > four 18 Pâte @200 > Coupe {pate-feuilletee} en deux grands carrés, pique-les et cuis-les entre deux plaques à 200 °C. Laisse refroidir.
+Fais la crème > fouetter:Fouette / mijoter:Fais épaissir > bouillir 6 Crème > Chauffe {lait} avec {vanille}. Fouette les jaunes de {oeuf} avec {sucre}, {farine} et {maizena}, verse le lait dessus et fais épaissir en fouettant.
+Allège > fouetter:Monte les blancs / melanger:Incorpore > melanger > Monte les blancs en neige ferme et incorpore-les à la crème encore brûlante, hors du feu.
+Monte > moule:Dans le moule / frigo:Au frais > repos 240 Crème > Étale la crème sur une pâte dans un cadre carré. Garde au frais jusqu’à ce qu’elle soit bien prise.
+Finis > fouetter:Chantilly / couches:Couvre > melanger > Fouette {creme} avec la moitié de {sucre-glace}, étale-la, pose la deuxième pâte prédécoupée et saupoudre du reste.
+@Ribel, semoule de maïs dorée du Liechtenstein|gouter|4|polenta lait|10|1|ribel rebel riebel liechtenstein cornmeal
+polenta 250 g, lait 400 ml, beurre 70 g, sel 1 pincee, compote 300 g, sucre 2 cs
+Fais gonfler > bouillir:Porte à ébullition / repos:Laisse gonfler > repos 60 Maïs > Porte {lait}, 300 ml d’eau et {sel} à ébullition. Verse {polenta}, remue, couvre et laisse gonfler hors du feu.
+Dore > spatule:Émiette / poele:Fais dorer > poele 18 Ribel > Fais fondre {beurre} dans une grande poêle, ajoute la polenta et émiette-la à la spatule jusqu’à des miettes dorées et croustillantes.
+Sers > servir:Sers > melanger > Saupoudre de {sucre} et sers avec {compote} de pommes, dans l’assiette ou trempé dans du café au lait.
+@Beignets de conque des Bahamas|entree|4|bulots farine|20|2|conch fritters bahamas
+bulots 300 g, farine 180 g, levure-chimique 2 cc, oeuf 1 piece, lait 120 ml, poivron-rouge 1 piece, oignon 1 piece, celeri 1 piece, piment-frais 1 piece, thym 1 cc, huile-neutre 700 ml, mayonnaise 4 cs, ketchup 1 cs, citrons-verts 1 piece
+Hache > couper:Hache > melanger > La conque est introuvable ici : prends la chair cuite de {bulots}, qui a la même texture. Hache-la très finement avec {poivron-rouge}, {oignon}, {celeri} et {piment-frais}.
+Fais la pâte > melanger:Mélange > melanger > Mélange {farine}, {levure-chimique}, {oeuf}, {lait}, {thym} et ~. Ajoute le hachis.
+Frits > cocotte:Fais frire > poele 12 Beignets > Dépose des cuillerées dans {huile-neutre} à 175 °C et tourne-les jusqu’à ce qu’elles soient bien brunes.
+Sers > tremper:Trempe > melanger > Mélange {mayonnaise}, {ketchup} et le jus de {citrons-verts} pour la sauce.
+@Chicken souse, bouillon de poulet citronné des Bahamas|plat|4|ailes-de-poulet pomme-de-terre|10|1|chicken souse bahamas
+ailes-de-poulet 1000 g, pomme-de-terre 500 g, carotte 3 piece, oignon 2 piece, celeri 2 piece, citrons-verts 3 piece, piment-frais 1 piece, quatre-epices 1 cc, laurier 2 piece, thym 1 cc
+Blanchis > bouillir:Fais bouillir > bouillir 5 Poulet > Couvre {ailes-de-poulet} d’eau, fais bouillir, égoutte et rince. Le bouillon restera bien clair.
+Mijote > couper:En morceaux / mijoter:Laisse mijoter > bouillir 35 Bouillon > Remets le poulet dans 1,5 litre d’eau avec {oignon}, {celeri}, {carotte}, {pomme-de-terre} en morceaux, {quatre-epices}, {laurier}, {thym} et {piment-frais} entier.
+Sers > louche:Sers > melanger > Ajoute le jus de {citrons-verts}, sale et sers brûlant avec du pain.
+@Rum cake, gâteau au rhum des Caraïbes|dessert|10|farine rhum oeuf|20|2|rum cake bahamas caribbean bundt
+farine 300 g, beurre 200 g, sucre 220 g, oeuf 4 piece, lait 120 ml, rhum 10 cs, levure-chimique 2 cc, noix-de-pecan 80 g, vanille 1 cc, sucre-roux 100 g
+%FOUR 170
+Fais la pâte > fouetter:Fouette > melanger > Fouette 150 g du beurre mou avec {sucre}, ajoute {oeuf} un par un, puis {farine}, {levure-chimique}, {lait}, {vanille} et 5 cuillères du rhum.
+Cuis > moule:Dans le moule / enfourner:Enfourne > four 50 Gâteau @170 > Parsème un moule à couronne beurré de {noix-de-pecan} hachées. Verse la pâte et cuis à 170 °C.
+Fais le sirop > fondre:Fais fondre > poele 5 Sirop > Fais bouillir {sucre-roux}, le reste de {beurre} et 4 cuillères d’eau. Hors du feu, ajoute le reste de {rhum}.
+Imbibe > verser:Arrose / repos:Laisse boire > repos 60 Gâteau > Pique le gâteau chaud partout et arrose-le en plusieurs fois. L’alcool du sirop ne s’évapore pas : ce gâteau est pour les adultes.
+@Garnaches, tostadas aux haricots du Belize|entree|4|tortillas-de-mais haricots-noirs chou-blanc|15|1|garnaches belize bean tostada
+tortillas-de-mais 8 piece, haricots-noirs 400 g, fromage-rape 100 g, chou-blanc 150 g, carotte 1 piece, oignon 1 piece, vinaigre-blanc 3 cs, ail 2 piece, huile-neutre 5 cs, sauce-piquante 1 cs
+Fais les pickles > couper:Émince / repos:Laisse mariner > repos 15 Chou > Émince {chou-blanc}, {carotte} et la moitié de {oignon}. Mélange avec {vinaigre-blanc} et du sel.
+Fais la purée > ecraser:Écrase / poele:Fais revenir > poele 8 Haricots > Fais revenir le reste d’oignon et {ail}, puis ajoute {haricots-noirs} et écrase-les.
+Frits > poele:Dore > poele 8 Tortillas > Dore {tortillas-de-mais} dans {huile-neutre} jusqu’à ce qu’elles soient rigides et croustillantes.
+Garnis > spatule:Tartine / parsemer:Garnis > melanger > Tartine de haricots, puis ajoute le chou égoutté, {fromage-rape} et {sauce-piquante}.
+@Fry jacks, petits pains frits du Belize|gouter|4|farine|15|1|fry jacks belize breakfast
+farine 300 g, levure-chimique 3 cc, beurre 40 g, lait 150 ml, sel 1 pincee, huile-neutre 500 ml, miel 4 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 20 Pâte > Sable {farine}, {levure-chimique}, {sel} et {beurre}. Ajoute {lait}, pétris vite et couvre.
+Découpe > etaler:Étale / couper:En triangles > melanger > Étale sur un demi-centimètre, coupe des triangles et fais une petite fente au milieu.
+Frits > cocotte:Fais frire > poele 8 Fry jacks > Frits-les dans {huile-neutre} à 180 °C : ils gonflent tout de suite. Retourne-les une fois.
+Sers > servir:Sers > melanger > Sers chauds avec {miel}, ou avec des haricots et des œufs.
+@Glace à la muscade de la Grenade|dessert|6|creme lait-concentre-sucre|10|1|nutmeg ice cream grenada
+creme 400 ml, lait-concentre-sucre 300 g, muscade 2 cc, vanille 1 cc, rhum 1 cs, sel 1 pincee
+Fouette > fouetter:Fouette > melanger > Fouette {creme} bien froide en chantilly souple.
+Mélange > melanger:Incorpore > melanger > Mélange {lait-concentre-sucre}, {muscade} fraîchement râpée, {vanille}, {rhum} et {sel}. Incorpore délicatement la chantilly.
+Congèle > frigo:Au congélateur > repos 360 Glace > Verse dans une boîte, couvre et congèle. Sors-la 5 minutes avant de servir et râpe un peu de muscade dessus.
+@Morue mijotée, plantains et boulettes coco de Saint-Kitts|plat|4|morue-salee banane-plantain|30|2|stewed saltfish spicy plantains coconut dumplings st kitts nevis
+morue-salee 500 g, tomate 3 piece, oignon 1 piece, poivron-vert 1 piece, poivron-rouge 1 piece, ail 3 piece, concentre-tomate 1 cs, banane-plantain 3 piece, gingembre 10 g, piment-frais 1 piece, farine 200 g, coco-rapee 60 g, beurre 20 g, huile-neutre 6 cs, persil 3 cs
+Dessale > repos:Laisse tremper / bouillir:Poche > repos 720 Morue > La veille, mets {morue-salee} dans l’eau froide et change l’eau 3 fois. Poche-la ensuite 10 minutes, égoutte et émiette.
+Fais les boulettes > boules:Forme / bouillir:Fais cuire > bouillir 12 Boulettes > Mélange {farine}, {coco-rapee}, {beurre}, du sel et environ 110 ml d’eau. Forme des petites boulettes et cuis-les dans l’eau salée frémissante.
+Mijote la morue > couper:En dés / mijoterpoele:Laisse mijoter > poele 15 Morue > Fais revenir {oignon}, {ail}, {poivron-vert} et {poivron-rouge} dans 2 cuillères d’huile. Ajoute {tomate}, {concentre-tomate} et la morue.
+Dore les plantains > poele:Fais dorer > poele 8 Plantains > Enrobe {banane-plantain} mûres en dés de {gingembre} et {piment-frais} hachés. Dore-les dans le reste de {huile-neutre}. Sers tout ensemble avec {persil}.
+@Saoto, soupe de poulet garnie du Suriname|plat|4|cuisse-poulet germes-de-soja oeuf|20|2|saoto soep suriname javanese chicken soup soto ayam
+cuisse-poulet 3 piece, oeuf 4 piece, germes-de-soja 200 g, vermicelles-de-riz 100 g, riz 200 g, citronnelle 2 piece, galanga 15 g, laurier 2 piece, quatre-epices 1 cc, ail 4 piece, oignon 1 piece, oignons-frits 4 cs, sauce-soja 2 cs, celeri 1 piece, chips 40 g, sambal-oelek 1 cc
+Fais le bouillon > bouillir:Laisse mijoter > bouillir 45 Bouillon > Couvre {cuisse-poulet} de 1,8 litre d’eau avec {citronnelle} écrasée, {galanga}, {laurier}, {quatre-epices}, {ail}, {oignon} et {celeri}. Écume et sale.
+Prépare la garniture > bouillir:Œufs durs > bouillir 10 Œufs > Cuis {oeuf} durs. Fais tremper {vermicelles-de-riz} dans l’eau bouillante. Effiloche le poulet et filtre le bouillon.
+Dresse > couches:Garnis > melanger > Mets dans chaque bol vermicelles, {germes-de-soja}, poulet et œuf coupé.
+%RIZ riz
+Sers > louche:Verse > melanger > Verse le bouillon brûlant. Ajoute {oignons-frits}, {chips}, {sauce-soja} et {sambal-oelek}. Sers avec le riz.
+@Moksi alesi, riz coco mélangé du Suriname|plat|4|riz haricots-cornilles lait-coco|15|1|moksi alesi suriname mixed rice
+riz 280 g, haricots-cornilles 200 g, blanc-poulet 250 g, lardons 100 g, crevettes 150 g, lait-coco 300 ml, bouillon-de-poulet 350 ml, oignon 1 piece, ail 2 piece, tomate 2 piece, thym 1 cc, piment-frais 1 piece, huile-neutre 2 cs
+Cuis les haricots > repos:Laisse tremper / bouillir:Fais cuire > bouillir 40 Haricots > Fais tremper {haricots-cornilles} secs la veille, puis cuis-les presque tendres et égoutte.
+Fais revenir > couper:Émince / cocotte:Fais dorer > poele 10 Viandes > Dore {lardons} et {blanc-poulet} en dés dans {huile-neutre} avec {oignon} et {ail}. Ajoute {tomate} et {thym}.
+Cuis le riz > verser:Verse / mijoter:Couvre > bouillir 18 Riz > Ajoute {riz}, les haricots, {lait-coco}, {bouillon-de-poulet} et {piment-frais} entier. Couvre et cuis à feu doux. Pose {crevettes} dessus les 5 dernières minutes.
+Sers > spatule:Égraine > melanger > Retire le piment, égraine et ajoute ~.
