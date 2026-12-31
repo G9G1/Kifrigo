@@ -1,0 +1,313 @@
+# Entrées, apéros et accompagnements qui manquaient à la recherche (1er janv. 2027).
+@Saumon gravlax à l’aneth|entree|6|saumon aneth|15|1|gravlax saumon marine noel
+saumon 700 g, sel 80 g, sucre 80 g, aneth 6 cs, poivre 1 cs, citrons 1 piece, moutarde 2 cs, miel 1 cs, huile-neutre 60 ml, vinaigre-blanc 1 cs
+Prépare le poisson > couper:Retire les arêtes > couper > Prends {saumon} à manger cru, ou congèle-le 7 jours avant. Retire les arêtes et sèche-le.
+Marine > frotter:Recouvre / frigo:Au frais > repos 1440 Saumon > Mélange {sel} fin, {sucre}, {poivre} concassé, le zeste de {citrons} et les deux tiers de {aneth}. Couvre le saumon, emballe-le serré et laisse 24 heures au frais.
+Rince et tranche > couper:Tranche > couper > Rince vite, sèche et coupe de fines tranches en biais.
+Fais la sauce > fouetter:Fouette > melanger > Fouette {moutarde}, {miel} et {vinaigre-blanc}, puis verse {huile-neutre} en filet. Ajoute le reste d’aneth.
+@Som tam, salade de papaye verte thaïe|entree|4|papaye cacahuetes|20|1|som tam papaya salad salade thai papaye verte
+papaye 500 g, tomates-cerises 200 g, haricots-verts 100 g, ail 2 piece, piment-frais 1 piece, cacahuetes 50 g, crevettes 150 g, nuoc-mam 3 cs, citrons-verts 2 piece, sucre-roux 2 cs
+Pile la base > ecraser:Écrase > melanger > Au mortier, écrase {ail}, {piment-frais} et {sucre-roux}. Ajoute {nuoc-mam} et le jus de {citrons-verts}.
+Râpe la papaye > couper:Râpe > couper > Pèle {papaye} bien verte, retire les graines et râpe-la en longs fils.
+Mélange > ecraser:Froisse / melanger:Mélange > melanger > Froisse un peu {haricots-verts} crus coupés et {tomates-cerises} dans la sauce, puis ajoute la papaye.
+Sers > parsemer:Cacahuètes > melanger > Ajoute {crevettes} cuites et {cacahuetes} grillées concassées. Sers tout de suite.
+@Ha kao, raviolis vapeur aux crevettes|entree|4|crevettes maizena|45|3|ha kao har gow dim sum raviolis crevettes vapeur
+crevettes 300 g, maizena 120 g, farine 60 g, pousses-de-bambou 50 g, gingembre 10 g, huile-de-sesame 1 cs, sauce-soja 4 cs, sucre 1 cc, huile-neutre 1 cs
+Fais la farce > couper:Hache / melanger:Mélange > melanger > Hache grossièrement {crevettes} crues, mélange avec {pousses-de-bambou} hachées, {gingembre} râpé, {huile-de-sesame}, {sucre} et ~. Mets au frais.
+Fais la pâte > verser:Verse / melanger:Pétris > melanger > Verse 180 ml d’eau bouillante sur {maizena} et {farine}, mélange vite, ajoute {huile-neutre} et pétris. Garde couvert.
+Plie > etaler:Étale / servir:Plisse > couper > Étale de petits disques, pose une cuillère de farce et referme en plissant un seul côté.
+Cuis > bouillir:À la vapeur > bouillir 7 Ha kao > Cuis à la vapeur, jusqu’à ce que la pâte soit translucide. Laisse reposer 1 minute et sers avec {sauce-soja}.
+@Pakoras de légumes, beignets indiens|entree|4|oignon farine-de-pois-chiche|15|1|pakora bhaji beignets legumes indiens
+farine-de-pois-chiche 180 g, oignon 2 piece, pomme-de-terre 200 g, epinards 80 g, curcuma 1 cc, cumin 1 cc, garam-masala 1 cc, piment 1 pincee, coriandre-fraiche 3 cs, huile-neutre 600 ml, chutney-de-mangue 80 g
+Fais la pâte > couper:Émince / melanger:Mélange > melanger > Mélange {farine-de-pois-chiche}, {curcuma}, {cumin}, {garam-masala}, {piment}, du sel et 140 ml d’eau. Ajoute {oignon} émincés, {pomme-de-terre} râpée, {epinards} et {coriandre-fraiche}.
+Frits > cocotte:Fais frire > poele 12 Pakoras > Dépose des cuillerées dans {huile-neutre} à 170 °C, 5 minutes par fournée, en retournant.
+Sers > servir:Sers > melanger > Égoutte, sale et sers avec {chutney-de-mangue}.
+@Raita, sauce au yaourt et au concombre|entree|4|yaourt concombre|10|1|raita sauce yaourt indienne
+yaourt-grec 300 g, concombre 0.5 piece, menthe 3 cs, cumin 1 cc, jus-de-citron 1 cs
+Prépare le concombre > couper:Râpe / egoutter:Presse > couper > Râpe {concombre}, sale-le, attends 5 minutes et presse-le.
+Mélange > melanger:Mélange > melanger > Mélange avec {yaourt-grec}, {menthe} hachée, {cumin} et {jus-de-citron}.
+Sers > frigo:Au frais > repos 20 Raita > Laisse au frais, puis sers avec un curry ou des naans.
+@Fattoush, salade libanaise au pain grillé|entree|4|tomate concombre pain-pita|20|1|fattoush salade libanaise pain sumac
+pain-pita 2 piece, tomate 3 piece, concombre 1 piece, radis 6 piece, salade-verte 80 g, oignons-nouveaux 3 piece, menthe 4 cs, persil 4 cs, sumac 1 cs, jus-de-citron 3 cs, huile-olive 6 cs, grenade 0.5 piece
+%FOUR 200
+Grille le pain > enfourner:Dore > four 8 Pain @200 > Déchire {pain-pita}, arrose de 2 cuillères d’huile et dore au four.
+Coupe > couper:En morceaux > couper > Coupe {tomate}, {concombre}, {radis} et {oignons-nouveaux}. Ajoute {salade-verte}, {menthe} et {persil}.
+Assaisonne > fouetter:Fouette / melanger:Mélange > melanger > Fouette {sumac}, {jus-de-citron}, le reste de {huile-olive} et ~. Mélange, puis ajoute le pain et {grenade} au dernier moment.
+@Friands à la viande|entree|4|porc-hache|20|1|friand feuillete chair a saucisse boulangerie
+porc-hache 400 g, pate-feuilletee 2 piece, echalotes 2 piece, persil 3 cs, oeuf 2 piece, chapelure 30 g, quatre-epices 1 pincee, lait 50 ml
+Fais la farce > melanger:Mélange > melanger > Mélange {porc-hache}, {echalotes} hachées, {persil}, {chapelure}, {lait}, {quatre-epices}, un œuf et ~.
+Monte > couper:Découpe / couches:Garnis > couper > Coupe {pate-feuilletee} en 8 rectangles. Pose un boudin de farce sur 4, couvre et soude. Dore avec le deuxième œuf de {oeuf} et strie.
+%FOUR 200
+Enfourne > enfourner:Enfourne > four 30 Friands @200 > Enfourne jusqu’à ce qu’ils soient gonflés et bien dorés.
+@Pâté en croûte au poulet et aux pistaches|entree|6|porc-hache blanc-poulet pistaches|50|3|pate en croute noel charcuterie
+porc-hache 500 g, blanc-poulet 300 g, pate-brisee 2 piece, pistaches 60 g, foie-gras 120 g, cognac 3 cs, oeuf 2 piece, quatre-epices 1 cc, sel 2 cc, bouillon-de-poulet 250 ml, gelatine 4 piece
+Fais la farce > melanger:Mélange / frigo:Au frais > repos 120 Farce > Mélange {porc-hache}, {blanc-poulet} en dés, {pistaches}, {cognac}, {quatre-epices}, {sel}, du poivre et un œuf. Mets au frais.
+Monte > foncer:Fonce / couches:Garnis > couper > Fonce un moule à cake avec les trois quarts de {pate-brisee}. Mets la moitié de la farce, {foie-gras} en bâtonnets, puis le reste. Couvre, soude et perce deux cheminées. Dore avec le deuxième œuf de {oeuf}.
+%FOUR 190
+Enfourne > enfourner:Enfourne > four 70 Pâté en croûte @190 > Baisse à 170 °C après 20 minutes. Le cœur doit atteindre 74 °C. Laisse refroidir.
+Coule la gelée > verser:Verse / frigo:Au frais > repos 720 Gelée > Fais fondre {gelatine} ramollie dans {bouillon-de-poulet} chaud, laisse tiédir et verse par les cheminées. Attends le lendemain pour trancher.
+@Terrine de campagne maison|entree|6|porc-hache foies-de-volaille|25|2|terrine de campagne pate maison
+porc-hache 700 g, foies-de-volaille 300 g, lardons 150 g, echalotes 3 piece, ail 2 piece, cognac 4 cs, oeuf 2 piece, sel 2 cc, quatre-epices 1 cc, thym 1 cc, laurier 2 piece, cornichons 80 g, pain 6 piece
+Fais la farce > couper:Hache / melanger:Mélange > melanger > Hache {foies-de-volaille}, {echalotes} et {ail}. Mélange avec {porc-hache}, {lardons}, {cognac}, {oeuf}, {sel}, {quatre-epices}, {thym} et du poivre.
+%FOUR 160
+Cuis au bain-marie > moule:Remplis / bain:Au bain-marie > four 100 Terrine @160 > Tasse dans une terrine, pose {laurier}, couvre et enfourne dans un plat d’eau chaude, jusqu’à 74 °C à cœur.
+Repose > frigo:Au frais > repos 1440 Terrine > Pose un poids dessus, laisse refroidir, puis attends 24 heures au frais. Sers avec {cornichons} et {pain}.
+@Terrine de poisson aux deux saumons|entree|6|saumon cabillaud creme|20|1|terrine de poisson saumon fete
+cabillaud 400 g, saumon 300 g, saumon-fume 100 g, creme 250 ml, oeuf 4 piece, aneth 2 cs, ciboulette 2 cs, jus-de-citron 2 cs, beurre 10 g
+Mixe > fouetter:Mixe > melanger > Mixe {cabillaud} bien froid avec {oeuf}, {creme}, {jus-de-citron} et ~, jusqu’à une mousse lisse. Ajoute {aneth} et {ciboulette}.
+Monte > moule:Beurre / couches:Alterne > couper > Beurre un moule à cake avec {beurre}. Alterne la mousse, {saumon} en lanières et {saumon-fume}.
+%FOUR 160
+Cuis > bain:Au bain-marie > four 50 Terrine @160 > Enfourne au bain-marie, jusqu’à ce que la lame ressorte propre.
+Repose > frigo:Au frais > repos 360 Terrine > Laisse bien refroidir avant de démouler et de trancher.
+@Rillettes aux deux saumons|entree|6|saumon saumon-fume|15|1|rillettes de saumon apero tartinade
+saumon 300 g, saumon-fume 120 g, fromage-a-tartiner 150 g, jus-de-citron 2 cs, ciboulette 3 cs, baies-roses 1 cc, pain 6 piece
+Poche le saumon > bouillir:Fais pocher > bouillir 8 Saumon > Cuis {saumon} dans l’eau frémissante salée, laisse refroidir et émiette.
+Mélange > ecraser:Écrase / melanger:Mélange > melanger > Écrase à la fourchette avec {fromage-a-tartiner}, {jus-de-citron}, {saumon-fume} haché, {ciboulette} et du poivre.
+Sers > frigo:Au frais / parsemer:Baies roses > repos 60 Rillettes > Laisse au frais, parsème de {baies-roses} et tartine sur {pain} grillé.
+@Œufs bénédicte, sauce hollandaise|plat|2|oeuf bacon beurre|15|2|oeufs benedicte eggs benedict brunch
+oeuf 6 piece, pain-burger 2 piece, bacon 4 piece, beurre 120 g, jus-de-citron 1 cs, vinaigre-blanc 2 cs, piment-de-cayenne 1 pincee, ciboulette 1 cs
+Fais la hollandaise > separer:Sépare / bain:Au bain-marie > bouillir 6 Hollandaise > Fouette les jaunes de 2 œufs avec {jus-de-citron} et une cuillère d’eau au bain-marie. Quand ça épaissit, verse {beurre} fondu en filet. Ajoute {piment-de-cayenne} et du sel.
+Dore le bacon > poele:Fais dorer > poele 5 Bacon > Dore {bacon}, puis toaste {pain-burger} coupés en deux dans la même poêle.
+Poche les œufs > pocher:Poche > bouillir 3 Œufs > Verse {vinaigre-blanc} dans l’eau frémissante. Poche les 4 œufs restants de {oeuf}, 3 minutes, et égoutte.
+Monte > couches:Empile / verserplat:Nappe > melanger > Sur chaque demi-pain, pose le bacon, un œuf et la sauce. Parsème de {ciboulette}.
+@Œuf parfait à 64 °C, crème de champignons|entree|4|oeuf champignon|15|2|oeuf parfait 64 degres basse temperature
+oeuf 4 piece, champignon 300 g, echalotes 1 piece, creme 200 ml, beurre 30 g, noisettes 30 g, ciboulette 1 cs
+Cuis les œufs > bouillir:À 64 °C > bouillir 50 Œufs > Plonge {oeuf} entiers dans une eau tenue à 64 °C, avec un thermomètre et à feu très doux. Un four vapeur marche aussi.
+Fais la crème > couper:Émince / poele:Fais dorer > poele 12 Champignons > Dore {champignon} et {echalotes} dans {beurre}. Garde-en un peu, puis mixe le reste avec {creme} chaude et ~.
+Sers > casser:Casse / parsemer:Noisettes > melanger > Verse la crème dans des bols, casse un œuf dedans et ajoute champignons, {noisettes} concassées et {ciboulette}.
+@Œufs en meurette, sauce au vin rouge|entree|4|oeuf vin-rouge lardons|20|2|oeufs meurette bourgogne vin rouge
+oeuf 4 piece, vin-rouge 500 ml, lardons 120 g, echalotes 3 piece, champignon 150 g, beurre 40 g, farine 20 g, fond-de-veau 150 ml, bouquet-garni 1 piece, sucre 1 cc, pain 4 piece
+Fais la sauce > poele:Fais dorer / mijoter:Laisse réduire > bouillir 25 Sauce > Dore {lardons}, {echalotes} et {champignon} émincés dans la moitié de {beurre}. Verse {vin-rouge} et {fond-de-veau}, ajoute {bouquet-garni} et {sucre}, puis laisse réduire de moitié.
+Lie > melanger:Mélange > bouillir 4 Liaison > Écrase le reste du beurre avec {farine}, ajoute par petits morceaux et laisse épaissir. Poivre.
+Poche les œufs > pocher:Poche > bouillir 3 Œufs > Poche {oeuf} dans une eau frémissante vinaigrée, puis égoutte.
+Sers > couches:Dresse > melanger > Pose les œufs sur {pain} grillé et frotté d’ail, puis nappe de sauce.
+@Coleslaw crémeux|entree|4|chou-blanc carotte|15|1|coleslaw salade coleslaw kfc chou carotte
+chou-blanc 400 g, carotte 2 piece, oignon 0.5 piece, mayonnaise 5 cs, yaourt 100 g, vinaigre-de-cidre 1 cs, moutarde 1 cc, sucre 1 cs
+Râpe > couper:Râpe > couper > Émince {chou-blanc} très fin, râpe {carotte} et {oignon}.
+Fais la sauce > fouetter:Fouette > melanger > Fouette {mayonnaise}, {yaourt}, {vinaigre-de-cidre}, {moutarde}, {sucre} et ~.
+Repose > melanger:Mélange / frigo:Au frais > repos 60 Coleslaw > Mélange et laisse au frais : le chou s’attendrit.
+@Salade Waldorf, pomme, céleri et noix|entree|4|pomme celeri noix|15|1|waldorf salade pomme celeri noix
+pomme 2 piece, celeri 3 piece, noix 60 g, raisin 150 g, mayonnaise 4 cs, yaourt-grec 60 g, jus-de-citron 2 cs, salade-verte 80 g
+Coupe > couper:En dés > couper > Coupe {pomme} en dés avec {jus-de-citron}. Émince {celeri} et coupe {raisin} en deux.
+Mélange > melanger:Mélange > melanger > Mélange avec {mayonnaise}, {yaourt-grec} et ~.
+Sers > parsemer:Noix > melanger > Pose sur {salade-verte} et parsème de {noix} grillées.
+@Champignons à la grecque|entree|4|champignon tomate|10|1|champignons a la grecque froids coriandre
+champignon 500 g, oignon 1 piece, concentre-tomate 2 cs, vin-blanc 150 ml, huile-olive 4 cs, jus-de-citron 3 cs, coriandre-en-poudre 2 cc, thym 1 cc, laurier 1 piece, persil 2 cs
+Fais revenir > couper:Émince / poele:Fais revenir > poele 6 Base > Fais fondre {oignon} haché dans {huile-olive}, puis ajoute {champignon} en quartiers.
+Mijote > verser:Verse / mijoterpoele:Laisse mijoter > poele 14 Champignons > Ajoute {vin-blanc}, {concentre-tomate}, {jus-de-citron}, {coriandre-en-poudre}, {thym}, {laurier} et ~. Laisse réduire.
+Refroidis > frigo:Au frais > repos 120 Champignons > Laisse au frais et sers froid avec {persil}.
+@Cocktail de crevettes et avocat|entree|4|crevettes avocats|15|1|cocktail de crevettes sauce cocktail verrine
+crevettes 400 g, avocats 2 piece, iceberg 0.5 piece, mayonnaise 6 cs, ketchup 2 cs, cognac 1 cs, sauce-worcestershire 1 cc, jus-de-citron 2 cs, paprika 1 pincee
+Fais la sauce > melanger:Mélange > melanger > Mélange {mayonnaise}, {ketchup}, {cognac} et {sauce-worcestershire}.
+Prépare > couper:En dés > couper > Coupe {avocats} en dés avec {jus-de-citron} et émince {iceberg}.
+Dresse > couches:Dresse > melanger > Dans des verres, range salade, avocat, {crevettes} cuites et décortiquées, puis sauce. Finis avec {paprika}.
+@Vichyssoise, velouté froid de poireaux|entree|4|poireaux pomme-de-terre|15|1|vichyssoise soupe froide poireaux
+poireaux 500 g, pomme-de-terre 300 g, oignon 1 piece, beurre 30 g, bouillon-de-poulet 800 ml, creme 150 ml, ciboulette 2 cs, muscade 1 pincee
+Fonds > couper:Émince / cocotte:Fais fondre > poele 10 Poireaux > Fais fondre le blanc de {poireaux} et {oignon} émincés dans {beurre}, sans colorer.
+Mijote > bouillir:Laisse mijoter > bouillir 25 Soupe > Ajoute {pomme-de-terre} en dés, {bouillon-de-poulet}, {muscade} et du sel.
+Mixe > fouetter:Mixe / frigo:Au frais > repos 180 Vichyssoise > Mixe très finement avec {creme}, puis laisse bien refroidir. Sers avec {ciboulette}.
+@Madeleines salées au chorizo et à la feta|entree|6|chorizo feta|10|1|madeleines salees apero chorizo
+farine 150 g, oeuf 2 piece, chorizo 80 g, feta 80 g, lait 80 ml, huile-olive 60 ml, levure-chimique 1 cc, ciboulette 2 cs, beurre 10 g
+Fais la pâte > fouetter:Fouette > melanger > Fouette {oeuf}, {lait} et {huile-olive}, puis ajoute {farine}, {levure-chimique} et du poivre.
+Garnis > couper:En dés / melanger:Mélange > melanger > Ajoute {chorizo} en petits dés, {feta} émiettée et {ciboulette}.
+%FOUR 200
+Enfourne > moule:Remplis / enfourner:Enfourne > four 11 Madeleines @200 > Beurre des moules à madeleines avec {beurre}, remplis aux trois quarts et enfourne. Démoule tiède.
+@Grand aïoli provençal|plat|4|morue-salee ail|30|2|aioli provencal morue legumes grand aioli
+morue-salee 600 g, pomme-de-terre 600 g, carotte 4 piece, haricots-verts 300 g, oeuf 6 piece, ail 5 piece, huile-olive 250 ml, jus-de-citron 1 cs, moutarde 1 cc
+Dessale > repos:Fais tremper > repos 1440 Morue > Trempe {morue-salee} 24 heures dans l’eau froide, en changeant l’eau quatre fois.
+Cuis les légumes > bouillir:Cuis > bouillir 20 Légumes > Cuis {pomme-de-terre} et {carotte} dans l’eau salée. Ajoute {haricots-verts} et 4 œufs pour les 9 dernières minutes.
+Poche la morue > pocher:Poche > bouillir 8 Morue > Mets la morue dans l’eau froide, chauffe et arrête dès que ça frémit. Laisse 8 minutes hors du feu.
+Monte l’aïoli > ecraser:Écrase / fouetter:Monte > melanger > Écrase {ail} avec du sel, ajoute les jaunes des 2 derniers œufs de {oeuf} et {moutarde}. Verse {huile-olive} en filet, en fouettant, puis {jus-de-citron}.
+@Pommes duchesse|plat|4|pomme-de-terre|20|2|pommes duchesse puree poche a douille
+pomme-de-terre 800 g, beurre 60 g, oeuf 2 piece, muscade 1 pincee, parmesan 30 g
+Cuis > bouillir:Cuis / ecraser:Écrase > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} en morceaux dans l’eau salée, égoutte et fais sécher 2 minutes sur le feu. Écrase très lisse.
+Enrichis > jaune:Ajoute les jaunes > melanger > Ajoute {beurre}, les jaunes de {oeuf}, {muscade}, {parmesan} et ~.
+%FOUR 210
+Dresse et dore > pointe:Dresse / enfourner:Dore > four 18 Pommes duchesse @210 > Dresse des rosaces à la poche à douille sur une plaque et enfourne jusqu’à ce que les pointes dorent.
+@Pommes dauphine maison|plat|4|pomme-de-terre|30|2|pommes dauphine croquettes pate a choux
+pomme-de-terre 600 g, farine 80 g, beurre 50 g, oeuf 2 piece, muscade 1 pincee, huile-neutre 700 ml
+Fais la purée > bouillir:Cuis / ecraser:Écrase > bouillir 20 Pommes de terre > Cuis {pomme-de-terre}, égoutte, écrase et fais bien sécher sur le feu.
+Fais la pâte à choux > cocotte:Dessèche / melanger:Mélange > poele 4 Pâte > Fais bouillir 120 ml d’eau avec {beurre} et du sel. Verse {farine} d’un coup, dessèche, puis ajoute {oeuf} un par un.
+Mélange > melanger:Mélange > melanger > Mélange la purée, la pâte, {muscade} et du poivre.
+Frits > boules:Forme / cocotte:Fais frire > poele 12 Pommes dauphine > Fais tomber de petites boules dans {huile-neutre} à 175 °C, 4 minutes par fournée. Égoutte et sale.
+@Pommes de terre sarladaises|plat|4|pomme-de-terre ail|15|1|pommes sarladaises graisse de canard persillade
+pomme-de-terre 1000 g, confit-de-canard 1 piece, ail 4 piece, persil 5 cs, cepes 150 g
+Prépare > couper:Tranche / egoutter:Sèche > couper > Coupe {pomme-de-terre} en rondelles, rince et sèche très bien.
+Dore > poele:Fais dorer > poele 25 Pommes de terre > Fais fondre la graisse de {confit-de-canard} et dore les pommes de terre à feu moyen, en les retournant peu. Ajoute {cepes} à mi-cuisson.
+Finis > couper:Hache / parsemer:Persillade > poele 3 Persillade > Ajoute la chair du confit effilochée, {ail} et {persil} hachés, puis ~.
+@Tian de légumes provençal|plat|4|courgette aubergine tomate|20|1|tian legumes ratatouille provence four
+courgette 2 piece, aubergine 1 piece, tomate 5 piece, oignon 2 piece, ail 3 piece, huile-olive 5 cs, herbes-de-provence 1 cs, parmesan 30 g
+Fais le lit > couper:Émince / poele:Fais fondre > poele 10 Oignons > Fais fondre {oignon} émincés et {ail} haché dans 2 cuillères d’huile. Étale dans un plat.
+Range > couper:Tranche / rosace:Range > couper > Coupe {courgette}, {aubergine} et {tomate} en rondelles fines et range-les debout, en alternant et en serrant.
+%FOUR 180
+Enfourne > enfourner:Enfourne > four 60 Tian @180 > Arrose du reste de {huile-olive}, ajoute {herbes-de-provence} et ~. Couvre 30 minutes, puis finis à découvert avec {parmesan}.
+@Piperade basquaise aux œufs|plat|4|poivron-rouge oeuf tomate|15|1|piperade basque poivrons oeufs
+poivron-rouge 2 piece, poivron-vert 2 piece, tomate 4 piece, oignon 2 piece, ail 3 piece, oeuf 6 piece, huile-olive 4 cs, piment-d-espelette 1 cc, jambon-cru 4 piece
+Fonds les légumes > couper:Émince / poele:Fais fondre > poele 20 Piperade > Fais fondre {oignon}, {poivron-rouge} et {poivron-vert} en lanières dans {huile-olive}. Ajoute {ail}.
+Ajoute la tomate > couper:En dés / mijoterpoele:Laisse mijoter > poele 15 Tomates > Ajoute {tomate} pelées en dés, {piment-d-espelette} et du sel. Laisse compoter.
+Ajoute les œufs > verser:Verse / melanger:Remue > poele 3 Œufs > Verse {oeuf} battus et remue doucement : ils doivent rester crémeux. Sers avec {jambon-cru} poêlé.
+@Chou-fleur pané au parmesan|entree|4|chou-fleur parmesan|15|1|chou fleur pane croustillant air fryer apero
+chou-fleur 700 g, oeuf 2 piece, chapelure 120 g, parmesan 50 g, farine 60 g, paprika 1 cc, ail-en-poudre 1 cc, huile-olive 3 cs, sauce-blanche 100 g
+Pane > couper:En bouquets / melanger:Enrobe > couper > Coupe {chou-fleur} en petits bouquets. Passe-les dans {farine}, {oeuf} battus, puis {chapelure}, {parmesan}, {paprika}, {ail-en-poudre} et ~ mélangés.
+%FOUR 210
+Enfourne > enfourner:Dore > four 25 Chou-fleur @210 > Arrose de {huile-olive} et enfourne en retournant à mi-cuisson. À l’air fryer : 15 minutes à 190 °C.
+Sers > servir:Sers > melanger > Sers brûlant avec {sauce-blanche}.
+@Beignets de calamars frits|entree|4|calamars|15|1|beignets calamars calamar frit a la romaine
+calamars 500 g, farine 150 g, maizena 50 g, eau-gazeuse 200 ml, levure-chimique 1 cc, huile-neutre 600 ml, citrons 1 piece, mayonnaise 5 cs, ail 1 piece
+Fais la pâte > fouetter:Fouette > melanger > Fouette {farine}, {maizena}, {levure-chimique}, du sel et {eau-gazeuse} bien froide.
+Prépare > couper:En anneaux > couper > Coupe {calamars} en anneaux et sèche-les très bien, sinon l’huile saute.
+Frits > tremper:Trempe / cocotte:Fais frire > poele 8 Calamars > Trempe et frits dans {huile-neutre} à 180 °C, 2 minutes par fournée, pas plus.
+Sers > servir:Sers > melanger > Sale et sers avec {citrons} et {mayonnaise} mélangée à {ail} râpé.
+@Jalapeño poppers au fromage et au bacon|entree|4|piment-frais fromage-a-tartiner bacon|15|1|jalapeno poppers piments farcis fromage bacon
+piment-frais 8 piece, fromage-a-tartiner 150 g, cheddar 80 g, bacon 8 piece, ail-en-poudre 1 cc, miel 1 cs
+Prépare > couper:Ouvre > couper > Mets des gants. Coupe {piment-frais}, de gros jalapeños doux, en deux et retire les graines.
+Farcis > melanger:Mélange / servir:Enroule > couper > Mélange {fromage-a-tartiner}, {cheddar} râpé et {ail-en-poudre}. Remplis et enroule dans {bacon}.
+%FOUR 200
+Enfourne > enfourner:Dore > four 20 Poppers @200 > Enfourne sur une grille jusqu’à ce que le bacon croustille. Finis avec un filet de {miel}.
+@Onion rings croustillants|entree|4|oignon|15|1|onion rings rondelles oignon frites beignets
+oignon 3 piece, farine 150 g, biere 200 ml, levure-chimique 1 cc, paprika 1 cc, chapelure 120 g, huile-neutre 600 ml, sauce-barbecue 100 ml
+Prépare > couper:En anneaux > couper > Coupe {oignon} en anneaux épais et sépare-les. Farine-les légèrement.
+Pane > fouetter:Fouette / tremper:Trempe > melanger > Fouette {farine}, {biere} froide, {levure-chimique}, {paprika} et du sel. Trempe les anneaux, puis roule-les dans {chapelure}.
+Frits > cocotte:Fais frire > poele 9 Onion rings > Frits dans {huile-neutre} à 180 °C, 3 minutes par fournée. Sale et sers avec {sauce-barbecue}.
+@Frittata aux courgettes et à la feta|plat|4|oeuf courgette feta|10|1|frittata omelette italienne au four courgettes
+oeuf 8 piece, courgette 2 piece, feta 120 g, oignon 1 piece, creme 80 ml, menthe 2 cs, huile-olive 2 cs
+Dore les légumes > couper:Émince / poele:Fais dorer > poele 10 Courgettes > Dore {courgette} et {oignon} émincés dans {huile-olive}, dans une poêle qui va au four.
+Verse > fouetter:Fouette / verser:Verse > poele 4 Œufs > Fouette {oeuf}, {creme} et {menthe} avec du poivre. Verse, ajoute {feta} émiettée et laisse prendre les bords.
+%FOUR 190
+Finis > enfourner:Enfourne > four 12 Frittata @190 > Enfourne jusqu’à ce que le centre soit juste pris. Bonne chaude ou froide.
+@Pain surprise de fête|entree|6|pain saumon-fume jambon-cru|40|1|pain surprise apero mini sandwichs buffet
+pain 1 piece, saumon-fume 150 g, jambon-cru 6 piece, fromage-ail-et-fines-herbes 150 g, beurre 100 g, fromage-a-tartiner 100 g, aneth 1 cs, noix 40 g, roquefort 60 g
+Vide le pain > couper:Découpe > couper > Prends pour {pain} une grosse boule de campagne d’un kilo. Coupe le chapeau, détache la mie en un cylindre et tranche-la finement.
+Fais les beurres > ecraser:Écrase / melanger:Mélange > melanger > Mélange {fromage-a-tartiner} et {aneth}. Dans un autre bol, écrase {beurre} mou, {roquefort} et {noix} hachées.
+Garnis > couches:Garnis > couper > Fais des sandwichs : aneth et {saumon-fume}, {fromage-ail-et-fines-herbes} et {jambon-cru}, puis roquefort et noix.
+Remplis > couper:Coupe en parts > couper > Coupe chaque sandwich en 8 et range-les dans la croûte. Referme et garde au frais.
+@Feuilletés apéritifs assortis|entree|6|saucisses-de-strasbourg emmental|20|1|feuilletes apero assortis mini feuilletes bouchees aperitif dinatoire tiktok
+pate-feuilletee 2 piece, saucisses-de-strasbourg 4 piece, emmental 80 g, tomates-cerises 100 g, mozzarella 125 g, moutarde 1 cs, pesto 3 cs, oeuf 1 piece, graines-de-sesame 2 cs
+Fais les saucisses > couper:Découpe / servir:Enroule > couper > Tartine la moitié de {pate-feuilletee} de {moutarde}, coupe en bandes et enroule autour de {saucisses-de-strasbourg} en tronçons.
+Fais les bouchées > couches:Garnis > couper > Coupe l’autre moitié en carrés. Garnis de {pesto}, {mozzarella}, {tomates-cerises} et {emmental} râpé, puis pince les coins.
+%FOUR 200
+Enfourne > jaune:Dore / enfourner:Enfourne > four 18 Feuilletés @200 > Dore avec {oeuf} battu, parsème de {graines-de-sesame} et enfourne.
+@Sapin feuilleté au pesto|entree|6|pesto parmesan|15|1|sapin feuillete torsade pesto noel apero tiktok
+pate-feuilletee 2 piece, pesto 100 g, parmesan 40 g, oeuf 1 piece, graines-de-sesame 1 cs
+Garnis > etaler:Tartine > couper > Tartine la moitié de {pate-feuilletee} de {pesto}, parsème de {parmesan} et couvre avec le reste.
+Découpe > couper:Découpe > couper > Taille un grand triangle avec un tronc. Coupe des branches de chaque côté, sans toucher le centre, et tourne-les deux fois sur elles-mêmes.
+%FOUR 200
+Enfourne > jaune:Dore / enfourner:Enfourne > four 20 Sapin @200 > Dore avec {oeuf} battu, ajoute {graines-de-sesame} et enfourne.
+@Roses feuilletées au saumon fumé|entree|6|saumon-fume fromage-ail-et-fines-herbes|15|1|roses feuilletees saumon noel apero tiktok
+pate-feuilletee 1 piece, saumon-fume 180 g, fromage-ail-et-fines-herbes 100 g, aneth 1 cs, oeuf 1 piece
+Garnis > etaler:Tartine / couches:Garnis > couper > Coupe {pate-feuilletee} en 6 longues bandes. Tartine de {fromage-ail-et-fines-herbes}, pose {saumon-fume} en faisant dépasser le bord, puis {aneth}.
+Roule > servir:Roule > couper > Replie le bas de la bande sur le saumon et roule pour former une rose. Pose dans des moules à muffins et dore avec {oeuf} battu.
+%FOUR 190
+Enfourne > enfourner:Enfourne > four 22 Roses @190 > Enfourne jusqu’à ce que la pâte soit dorée, même au centre.
+@Couronne feuilletée au saumon et au fromage frais|entree|6|saumon-fume concombre fromage-a-tartiner|20|1|couronne feuilletee noel saumon concombre tiktok
+pate-feuilletee 1 piece, saumon-fume 200 g, fromage-a-tartiner 150 g, fromage-ail-et-fines-herbes 100 g, concombre 0.5 piece, radis 5 piece, roquette 40 g, citrons 1 piece
+Forme la couronne > couper:Entaille / servir:Replie > couper > Ourle le bord de {pate-feuilletee}. Coupe le centre en 8 triangles et replie chaque pointe vers l’extérieur.
+%FOUR 190
+Enfourne > enfourner:Enfourne > four 20 Couronne @190 > Enfourne jusqu’à ce qu’elle soit bien gonflée, puis laisse refroidir.
+Garnis > melanger:Mélange / couches:Garnis > couper > Mélange {fromage-a-tartiner} et {fromage-ail-et-fines-herbes}. Tartine, puis ajoute {roquette}, {saumon-fume}, {concombre} en rubans, {radis} en rondelles et {citrons} en quartiers.
+@Roulés de jambon au fromage frais|entree|4|jambon-blanc fromage-ail-et-fines-herbes|10|1|roules jambon fromage apero facile enfants
+jambon-blanc 4 piece, fromage-ail-et-fines-herbes 120 g, ciboulette 2 cs, noix 20 g, cornichons 40 g
+Tartine > etaler:Tartine > couper > Tartine {jambon-blanc} de {fromage-ail-et-fines-herbes}, puis parsème de {ciboulette} et de {noix} hachées.
+Roule > servir:Roule / frigo:Au frais > repos 30 Roulés > Roule bien serré, emballe et mets au frais.
+Coupe > couper:Tranche > couper > Coupe en bouchées et pique avec {cornichons}.
+@Verrines de crème de carotte et chorizo|entree|4|carotte chorizo|15|1|verrine chorizo carotte apero noel
+carotte 5 piece, chorizo 80 g, creme 200 ml, mascarpone 80 g, cumin 1 cc, coriandre-fraiche 1 cs
+Cuis les carottes > couper:En rondelles / bouillir:Cuis > bouillir 20 Carottes > Cuis {carotte} dans l’eau salée, égoutte et mixe avec {cumin}, la moitié de {creme} et ~.
+Dore le chorizo > couper:En dés / poele:Fais dorer > poele 4 Chorizo > Dore {chorizo} en petits dés, à sec.
+Monte > fouetter:Fouette / couches:Dresse > melanger > Fouette le reste de crème bien froide avec {mascarpone}. Dans des verres, mets la carotte, la chantilly salée, le chorizo et {coriandre-fraiche}.
+@Dip chaud aux épinards et aux artichauts|entree|6|epinards artichauts fromage-a-tartiner|10|1|spinach artichoke dip chaud epinards artichaut tiktok
+epinards 250 g, artichauts 4 piece, fromage-a-tartiner 120 g, yaourt-grec 200 g, parmesan 50 g, mozzarella-rapee 80 g, ail 2 piece, sauce-piquante 1 cc, chips-tortilla 200 g
+Prépare les légumes > poele:Fais tomber / egoutter:Presse > poele 4 Épinards > Fais tomber {epinards}, presse-les et hache-les avec {artichauts} cuits, des cœurs en bocal par exemple.
+Mélange > melanger:Mélange > melanger > Mélange avec {fromage-a-tartiner}, {yaourt-grec}, {parmesan}, {ail} râpé, {sauce-piquante} et ~.
+%FOUR 190
+Gratine > couches:Couvre / enfourner:Dore > four 22 Dip @190 > Verse dans un petit plat, couvre de {mozzarella-rapee} et enfourne. Sers brûlant avec {chips-tortilla}.
+@Camembert pané au four|entree|4|camembert|10|1|camembert pane croustillant fondant airelles
+camembert 1 piece, oeuf 1 piece, chapelure 80 g, farine 40 g, herbes-de-provence 1 cc, huile-olive 2 cs, airelles 100 g, miel 1 cs, salade-verte 60 g
+Pane > couper:En parts / melanger:Enrobe > couper > Coupe {camembert} bien froid en 8. Passe chaque part dans {farine}, {oeuf} battu, puis {chapelure} et {herbes-de-provence}, deux fois.
+%FOUR 200
+Enfourne > enfourner:Dore > four 10 Camembert @200 > Arrose de {huile-olive} et enfourne, juste jusqu’à ce que le fromage soit coulant.
+Sers > fondre:Chauffe > poele 4 Airelles > Chauffe {airelles} avec {miel} jusqu’à ce qu’elles éclatent. Sers avec {salade-verte}.
+@Tarte au chèvre et aux épinards|plat|6|buche-de-chevre epinards|15|1|tarte chevre epinards quiche
+pate-brisee 1 piece, epinards 400 g, buche-de-chevre 200 g, oeuf 3 piece, creme 200 ml, ail 1 piece, muscade 1 pincee, pignons-de-pin 30 g, beurre 20 g
+Prépare les épinards > poele:Fais tomber / egoutter:Presse > poele 5 Épinards > Fais tomber {epinards} dans {beurre} avec {ail} haché, puis presse-les bien.
+Garnis > foncer:Fonce / fouetter:Fouette > couper > Fonce un moule avec {pate-brisee}, étale les épinards. Fouette {oeuf}, {creme}, {muscade} et ~, puis verse.
+%FOUR 185
+Enfourne > couches:Garnis / enfourner:Enfourne > four 35 Tarte @185 > Pose {buche-de-chevre} en rondelles et {pignons-de-pin}, puis enfourne en bas du four.
+@Cassolettes de Saint-Jacques à la crème et au vin blanc|entree|4|coquilles-saint-jacques champignon|20|1|cassolette saint jacques creme vin blanc noel
+coquilles-saint-jacques 400 g, champignon 200 g, echalotes 2 piece, vin-blanc 120 ml, creme 200 ml, beurre 30 g, chapelure 30 g, persil 2 cs
+Fais la base > couper:Émince / poele:Fais fondre > poele 10 Champignons > Fais fondre {echalotes} et {champignon} émincés dans la moitié de {beurre}. Verse {vin-blanc} et laisse évaporer.
+Ajoute la crème > verser:Verse / mijoterpoele:Laisse épaissir > poele 5 Sauce > Ajoute {creme} et ~, puis laisse épaissir. Répartis dans 4 cassolettes.
+%FOUR 220
+Gratine > couches:Garnis / enfourner:Dore > four 9 Cassolettes @220 > Pose {coquilles-saint-jacques} crues bien séchées, couvre de {chapelure} et du reste de beurre, puis enfourne. Finis avec {persil}.
+@Mini croque-monsieur à la poêle|entree|4|jambon-blanc emmental pain-de-mie|10|1|mini croque monsieur apero bouchees
+pain-de-mie 8 piece, jambon-blanc 2 piece, emmental 100 g, beurre 40 g, moutarde 1 cs, creme-fraiche-epaisse 60 g
+Garnis > etaler:Tartine / couches:Garnis > couper > Mélange {creme-fraiche-epaisse} et {moutarde}. Tartine {pain-de-mie}, ajoute {jambon-blanc} et {emmental} râpé, puis referme.
+Dore > poele:Fais dorer > poele 8 Croques > Beurre l’extérieur avec {beurre} et dore 4 minutes par face, à feu doux.
+Coupe > couper:Découpe > couper > Enlève la croûte et coupe chaque croque en 4 bouchées.
+@Cake au pesto, tomates séchées et mozzarella|entree|6|pesto tomates-sechees mozzarella|10|1|cake sale pesto tomate mozzarella apero
+farine 200 g, oeuf 3 piece, lait 100 ml, huile-olive 80 ml, levure-chimique 2 cc, pesto 80 g, tomates-sechees 100 g, mozzarella 125 g, parmesan 40 g
+Fais la pâte > fouetter:Fouette > melanger > Fouette {oeuf}, {lait} et {huile-olive}. Ajoute {farine}, {levure-chimique}, {pesto} et du poivre.
+Garnis > couper:En dés / melanger:Mélange > melanger > Ajoute {tomates-sechees} en lanières, {mozzarella} bien égouttée en dés et {parmesan}.
+%FOUR 180
+Enfourne > moule:Remplis / enfourner:Enfourne > four 45 Cake @180 > Verse dans un moule à cake chemisé et enfourne. La lame doit ressortir sèche.
+@Sablés au parmesan et au romarin|entree|6|parmesan|15|1|sables parmesan apero biscuits sales
+farine 150 g, parmesan 100 g, beurre 100 g, romarin 1 cc, oeuf 1 piece, graines-de-sesame 1 cs, piment-d-espelette 1 cc
+Fais la pâte > melanger:Sable > melanger > Sable {farine}, {beurre} froid, {parmesan} et {piment-d-espelette} du bout des doigts. Ajoute {romarin} haché et {oeuf}, puis rassemble.
+Repose > boules:En boudin / frigo:Au frais > repos 45 Pâte > Forme un boudin, roule-le dans {graines-de-sesame} et mets au frais.
+%FOUR 175
+Enfourne > couper:Tranche / enfourner:Enfourne > four 14 Sablés @175 > Coupe en tranches d’un demi-centimètre et enfourne jusqu’à ce que les bords dorent.
+@Palmiers salés à la tapenade|entree|6|tapenade|10|1|palmiers sales apero tapenade feuillete
+pate-feuilletee 1 piece, tapenade 100 g, parmesan 40 g, oeuf 1 piece, thym 1 cc
+Garnis > etaler:Tartine > couper > Tartine {pate-feuilletee} de {tapenade}, puis ajoute {parmesan} et {thym}.
+Roule > servir:Roule / frigo:Au frais > repos 20 Palmiers > Roule les deux bords jusqu’au centre et mets au congélateur pour couper net.
+%FOUR 200
+Enfourne > couper:Tranche / enfourner:Enfourne > four 15 Palmiers @200 > Coupe en tranches, dore avec {oeuf} battu et enfourne jusqu’à ce qu’ils soient croustillants.
+@Gressins aux graines|entree|6|graines-de-sesame|20|1|gressins grissini apero pain croustillant
+farine 300 g, levure-de-boulanger-seche 1 cc, huile-olive 4 cs, sucre 1 cc, graines-de-sesame 2 cs, graines-de-pavot 1 cs, fleur-de-sel 1 cc
+Fais la pâte > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, {sucre}, 170 ml d’eau tiède, {huile-olive} et une cuillère à café de sel. Couvre.
+Façonne > couper:Découpe / servir:Roule > couper > Coupe en bandes, roule-les en longs bâtons et passe-les dans {graines-de-sesame}, {graines-de-pavot} et {fleur-de-sel}.
+%FOUR 200
+Enfourne > enfourner:Enfourne > four 16 Gressins @200 > Enfourne jusqu’à ce qu’ils soient dorés et secs. Ils durcissent en refroidissant.
+@Pancakes salés au maïs et à la ciboulette|entree|4|mais-en-boite|10|1|pancakes sales mais brunch corn fritters
+mais-en-boite 300 g, farine 150 g, oeuf 2 piece, lait 120 ml, levure-chimique 1 cc, ciboulette 3 cs, cheddar 60 g, beurre 20 g, creme-fraiche-epaisse 100 g
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette {farine}, {levure-chimique}, {oeuf}, {lait} et ~. Ajoute {mais-en-boite} égoutté, {cheddar} râpé et {ciboulette}.
+Cuis > louche:Dépose / poele:Fais dorer > poele 12 Pancakes > Cuis des petits tas dans {beurre}, 3 minutes par face.
+Sers > servir:Sers > melanger > Sers chaud avec {creme-fraiche-epaisse}.
+@Gaufres salées au fromage et au jambon|plat|4|jambon-blanc emmental|10|1|gaufres salees fromage jambon brunch
+farine 220 g, oeuf 2 piece, lait 350 ml, beurre 70 g, levure-chimique 2 cc, jambon-blanc 3 piece, emmental 120 g, ciboulette 2 cs, salade-verte 80 g
+Fais la pâte > fouetter:Fouette > melanger > Fouette {farine}, {levure-chimique}, {oeuf}, {lait} et {beurre} fondu. Poivre.
+Garnis > couper:Émince / melanger:Mélange > melanger > Ajoute {jambon-blanc} en petits dés, {emmental} râpé et {ciboulette}.
+Cuis > louche:Verse / poele:Dore > poele 16 Gaufres > Verse dans un gaufrier chaud et huilé, 4 minutes par gaufre. Sers avec {salade-verte}.
+@Croque-croissant jambon, fromage et béchamel|plat|4|croissants jambon-blanc emmental|10|1|croque croissant tiktok viral croissant garni gratine
+croissants 4 piece, jambon-blanc 4 piece, emmental 150 g, beurre 20 g, farine 20 g, lait 250 ml, moutarde 1 cs, muscade 1 pincee
+Fais la béchamel > fondre:Fais fondre / fouetter:Fouette > poele 7 Béchamel > Fais fondre {beurre}, ajoute {farine}, puis {lait} en fouettant. Ajoute {muscade} et ~.
+Garnis > couper:Ouvre / couches:Garnis > couper > Ouvre {croissants}, tartine de {moutarde} et de béchamel, puis ajoute {jambon-blanc} et la moitié de {emmental}.
+%FOUR 190
+Gratine > verserplat:Nappe / enfourner:Dore > four 13 Croissants @190 > Nappe avec le reste de béchamel et de fromage, puis enfourne jusqu’à ce que ça gratine.
+@Salade de pastèque, feta et menthe|entree|4|pasteque feta menthe|10|1|salade pasteque feta ete watermelon
+pasteque 800 g, feta 150 g, menthe 4 cs, oignons-rouges 0.5 piece, olives-noires 40 g, citrons-verts 1 piece, huile-olive 3 cs
+Coupe > couper:En cubes > couper > Coupe {pasteque} en cubes et retire les pépins. Émince {oignons-rouges} très fin.
+Assaisonne > fouetter:Fouette > melanger > Fouette le jus de {citrons-verts}, {huile-olive} et du poivre.
+Sers > couches:Dresse > melanger > Mélange doucement avec {feta} en morceaux, {olives-noires} et {menthe}. Sers bien froid.
+@Salade de rubans de carotte au sésame|entree|2|carotte graines-de-sesame|10|1|viral carrot salad salade carotte rubans tiktok
+carotte 4 piece, sauce-soja 2 cs, vinaigre-de-riz 1 cs, huile-de-sesame 1 cs, miel 1 cs, piment 1 pincee, graines-de-sesame 1 cs, oignons-nouveaux 1 piece
+Taille > eplucher:En rubans > couper > Taille {carotte} en longs rubans avec un économe.
+Fais la sauce > fouetter:Mélange > melanger > Mélange {sauce-soja}, {vinaigre-de-riz}, {huile-de-sesame}, {miel} et {piment}.
+Mélange > melanger:Mélange / parsemer:Sésame > repos 10 Carottes > Enrobe les carottes, laisse mariner, puis ajoute {graines-de-sesame} et {oignons-nouveaux} émincé.
+@Brocoli rôti à l’ail et au citron|plat|4|brocoli ail|5|1|brocoli roti four air fryer parmesan
+brocoli 700 g, ail 3 piece, huile-olive 4 cs, citrons 1 piece, parmesan 40 g, amandes-effilees 30 g, piment 1 pincee
+%FOUR 220
+Prépare > couper:En bouquets > couper > Coupe {brocoli} en bouquets, sèche-les et enrobe de {huile-olive}, {piment} et ~.
+Rôtis > enfourner:Dore > four 18 Brocoli @220 > Étale sans superposer. Ajoute {ail} en lamelles et {amandes-effilees} pour les 5 dernières minutes. À l’air fryer : 10 minutes à 190 °C.
+Finis > parsemer:Parmesan > melanger > Ajoute le zeste et le jus de {citrons}, puis {parmesan}.
+@Choux de Bruxelles rôtis au bacon et au miel|plat|4|choux-de-bruxelles bacon|10|1|choux de bruxelles rotis bacon miel croustillants
+choux-de-bruxelles 700 g, bacon 6 piece, huile-olive 3 cs, miel 2 cs, vinaigre-balsamique 1 cs, noix-de-pecan 40 g
+%FOUR 210
+Prépare > couper:En deux > couper > Coupe {choux-de-bruxelles} en deux et enrobe-les de {huile-olive} et de ~. Pose la face coupée contre la plaque.
+Rôtis > enfourner:Dore > four 25 Choux @210 > Ajoute {bacon} en morceaux et enfourne jusqu’à ce que les bords soient bien bruns.
+Laque > verserplat:Laque > four 4 Glaçage @210 > Mélange {miel} et {vinaigre-balsamique}, verse, ajoute {noix-de-pecan} et remets au four.
+@Sauce béarnaise|plat|4|beurre estragon oeuf|15|2|bearnaise sauce steak estragon
+beurre 180 g, oeuf 4 piece, echalotes 2 piece, estragon 3 cs, vinaigre-de-vin 5 cs, vin-blanc 50 ml
+Fais la réduction > couper:Hache / bouillir:Laisse réduire > bouillir 6 Réduction > Fais réduire {echalotes} hachées, {vinaigre-de-vin}, {vin-blanc} et la moitié de {estragon}, jusqu’à deux cuillères de liquide. Laisse tiédir.
+Monte les jaunes > separer:Sépare / bain:Au bain-marie > bouillir 5 Jaunes > Ajoute les jaunes de {oeuf} et une cuillère d’eau. Fouette au bain-marie jusqu’à ce que ça épaississe, sans dépasser 60 °C.
+Ajoute le beurre > fouetter:Fouette > melanger > Verse {beurre} fondu en filet, hors du feu, en fouettant. Ajoute le reste d’estragon et ~. Sers tout de suite avec une viande grillée.
