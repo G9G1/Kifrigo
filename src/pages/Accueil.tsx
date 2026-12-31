@@ -13,6 +13,8 @@ import { parFamille, ranger } from '../lib/rubriques'
 import { Astuce, Roue } from '../ui/Aide'
 import { CarteRestes } from '../ui/Restes'
 import { voirType } from './Recettes'
+import { compterPays } from '../lib/pays'
+import { Drapeau, lesPlusFournis } from './Pays'
 import { Defile } from '../ui/Defile'
 import { Icone } from '../ui/Icones'
 import { aller, mouvementActif } from '../ui/route'
@@ -48,6 +50,7 @@ export function Accueil() {
   const express = useMemo(() => beaux.filter(p => p.type === 'plat' && p.recette && !accompagnement(p) && tempsTotal(p.recette) <= 30).slice(0, 16), [beaux]), saison = useMemo(() => alterner(beaux.filter(p => p.type === 'plat' && envieDuMoment(p.nom))).slice(0, 18), [beaux])
   const cePlat = platParId(nettoyer(e.semaine)[jourDe()] ?? ''), acheter = useMemo(() => e.courses.length || e.ajouts.length ? lignes(e).filter(l => !l.deja && !l.pris).length : 0, [e])
   const nbMenu = (['entree', 'plat', 'dessert'] as const).filter(r => e.menu[r] && platParId(e.menu[r]!)).length
+  const nbPays = useMemo(() => compterPays(ok), [ok])
   const aimes = ok.filter(p => e.aimes.includes(p.id))
   return <>
     <Vedette key={'photo-' + onglet} ok={beaux} onglet={onglet} changer={changer} />
@@ -65,6 +68,10 @@ export function Accueil() {
           <span className="flex shrink-0 text-[34px] leading-none min-[900px]:text-6xl" aria-hidden="true">{(stocke ? Object.keys(e.stock).slice(0, 3).map(i => INGREDIENTS[i].emoji) : ['🥚', '🥔', '🧀']).map((x, i) => <span key={i} className="flotte -ml-2" style={{ animationDelay: `${-i * 1.4}s` }}><Emo c={x} /></span>)}</span>
         </button>
         <div className="mt-3 grid grid-cols-2 gap-3 min-[900px]:grid-cols-3">{([['de', 'Surprends-moi', 'Un plat au hasard, pour vous', surprise], ['semaine', 'La semaine', soirs ? `${soirs} dîner${soirs > 1 ? 's' : ''} prévu${soirs > 1 ? 's' : ''}` : '7 dîners, une seule liste', () => aller('/semaine')], ['menu', 'Un menu complet', nbMenu ? `${nbMenu} choisi${nbMenu > 1 ? 's' : ''} sur 3, on continue ?` : 'Entrée, plat, dessert, prêts à l’heure', () => aller('/menu')]] as [string, string, string, () => void][]).map(([i, t, d, f]) => <button key={t} onClick={f} className="group last:col-span-2 last:flex-row last:items-center min-[900px]:last:col-span-1 flex flex-col items-start gap-3 rounded-[28px] bg-surface p-4 text-left transition-transform active:scale-[.97] min-[900px]:flex-row min-[900px]:items-center min-[900px]:p-6"><span className="grid size-13 place-items-center rounded-full bg-menthe text-[#12211b] transition-transform duration-300 group-hover:rotate-12"><Icone nom={i} t={26} /></span><span><span className="block font-titre text-[21px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-3xl">{t}</span><span className="mt-1.5 block text-sm text-doux">{d}</span></span></button>)}</div>
+      </section>
+      <section data-soiree>
+        <div className="mb-4 flex items-end justify-between gap-3 px-[var(--marge)]"><h2 className="text-[30px] min-[900px]:text-5xl">Une soirée, un pays</h2><button onClick={() => aller('/pays')} className="min-h-11 shrink-0 font-semibold underline decoration-2 underline-offset-4">Tous les pays</button></div>
+        <div className="onglets">{lesPlusFournis(nbPays, 16).map(p => <button key={p.code} data-pays={p.code} onClick={() => aller('/pays/' + p.code)} className="flex w-[112px] flex-col items-center gap-2 rounded-[22px] bg-surface px-2 pb-3.5 pt-4 text-center transition-transform active:scale-95"><Drapeau code={p.code} className="text-[46px]" /><span className="font-semibold leading-tight">{p.nom}</span></button>)}</div>
       </section>
       {vite.length > 0 && <Rangee titre="À utiliser vite">{vite.map(({ p, d }) => <Haute key={p.id} p={p} detail={`${noms(d)} : ${textePeremption(dates[d[0]])}`} />)}</Rangee>}
       {stocke && frigo.length > 0 && <Rangee titre="Avec votre frigo" vers="/recettes/stock">{frigo.map(({ p, m }) => <Haute key={p.id} p={p} detail={m.length ? `Il manque : ${noms(m)}` : 'Tout est là'} bon={!m.length} />)}</Rangee>}
@@ -147,7 +154,7 @@ function Vedette({ ok, onglet, changer }: { ok: Plat[]; onglet: Onglet; changer:
         </motion.div>}
       </AnimatePresence>
       <header className="absolute inset-x-0 top-0 z-10 pt-[calc(10px+env(safe-area-inset-top))] min-[600px]:pt-3.5"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
-        <div className="mb-2 flex items-center justify-between min-[600px]:float-right min-[600px]:mb-0"><span className="flex items-center gap-2.5 font-titre text-[24px] font-extrabold [font-stretch:85%] min-[600px]:hidden"><img src="./logo.svg" alt="" className="size-9 rounded-[11px]" />Kifrigo</span><Roue className="bg-black/45 text-white" /></div>
+        <div className="mb-2 flex items-center justify-between min-[600px]:float-right min-[600px]:mb-0"><span className="flex items-center gap-2.5 font-titre text-[24px] font-extrabold [font-stretch:85%] min-[600px]:hidden"><img src="./logo.svg" alt="" className="size-9 rounded-[11px]" />Kifrigo</span><div className="flex items-center gap-2 [&>:last-child]:ml-0"><button onClick={() => aller('/pays')} className="flex min-h-11 items-center gap-2 rounded-full bg-black/45 pl-3 pr-4 font-semibold transition-transform active:scale-95 max-[350px]:gap-1.5 max-[350px]:pl-2 max-[350px]:pr-2.5 max-[350px]:text-sm"><span aria-hidden="true" className="text-xl leading-none">🌍</span>Pays</button><Roue className="bg-black/45 text-white" /></div></div>
         <div role="group" aria-label="Que montrer" className="onglets-type flex rounded-full bg-black/45 p-1 min-[600px]:w-max">{ONGLETS.map(([k, t]) => <button key={k} aria-pressed={onglet === k} onClick={() => changer(k)} className={`min-h-11 flex-1 whitespace-nowrap rounded-full px-1.5 text-[14px] font-semibold max-[375px]:px-1 max-[375px]:text-[13px] max-[350px]:text-[11.5px] min-[600px]:px-4 min-[600px]:text-base ${onglet === k ? 'bg-white text-[#12211b]' : ''}`}>{t}</button>)}</div>
       </div></header>
       {p ? <div className="absolute inset-x-0 bottom-[calc(54px+env(safe-area-inset-bottom))] z-10 min-[900px]:bottom-[76px] couche:bottom-[calc(var(--nav)+10px)]! couche:left-1/2!"><div className="mx-auto max-w-[1500px] px-[var(--marge)]">
