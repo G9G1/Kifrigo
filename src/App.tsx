@@ -14,6 +14,7 @@ import { Cuisine } from './pages/Cuisine'
 import { Courses } from './pages/Courses'
 import { Aimes, Recettes, recommencer } from './pages/Recettes'
 import { Fiche, PageVideo } from './pages/Fiche'
+import { ListePays, PagePays } from './pages/Pays'
 import { Semaine } from './pages/Semaine'
 import { Ajouter } from './pages/Ajouter'
 import { Menu } from './pages/Menu'
@@ -51,7 +52,7 @@ export function App() {
     const actif = page === 'recette' || page === 'video' ? '/recettes' : page === 'semaine' ? '/courses' : page === 'ajouter' ? '/aimes' : page === 'menu' ? '/recettes' : ONGLETS.some(o => o.r === '/' + page) ? '/' + page : page === 'reglages' || page === 'aide' ? '' : '/'
     return <>
       <main className="pb-[calc(var(--nav)+96px)]">
-        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'menu' ? <Menu /> : page === 'aimes' ? <Aimes /> : page === 'ajouter' ? <Ajouter key={route} id={id} lien={n && decodeURIComponent(n)} /> : page === 'reglages' ? <Reglages /> : page === 'aide' ? <Aide /> : <Accueil />}
+        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'menu' ? <Menu /> : page === 'aimes' ? <Aimes /> : page === 'ajouter' ? <Ajouter key={route} id={id} lien={n && decodeURIComponent(n)} /> : page === 'reglages' ? <Reglages /> : page === 'aide' ? <Aide /> : page === 'pays' ? id ? <PagePays key={id} code={id} /> : <ListePays /> : <Accueil />}
       </main>
       <BarreMinuteurs decalage={page === 'recette' ? 'calc(var(--nav) + 72px)' : 'var(--nav)'} />
       {nouvelle && page !== 'ajouter' && <button onClick={afficherVersion} className="fixed inset-x-0 top-[calc(10px+env(safe-area-inset-top))] z-40 mx-auto min-h-12 w-fit rounded-full bg-menthe px-5 font-bold text-[#12211b] shadow-[0_14px_34px_-12px_rgb(0_0_0/.7)]">Du nouveau dans Kifrigo : afficher</button>}

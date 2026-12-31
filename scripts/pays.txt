@@ -1,0 +1,208 @@
+# D'où vient chaque plat. Une ligne : codes des pays (ISO, en minuscules) : noms exacts des plats, séparés par « | ».
+# Un plat peut appartenir à plusieurs pays quand il est vraiment cuisiné dans chacun. Dans le doute, ne pas le mettre.
+# « ~code : motif » range les autres plats dont le nom suit ce motif dans « Dans le même esprit » (une pizza au brocoli pour l'Italie).
+# Après un changement : python3 scripts/pays.py
+
+# France
+fr: Poireaux vinaigrette | Céleri rémoulade | Asperges vinaigrette et œuf mimosa | Melon et jambon cru | Macédoine de légumes mayonnaise | Œufs durs mayonnaise | Salade lyonnaise | Toasts de foie gras et figues | Tartines de rillettes et cornichons | Terrine de foies de volaille | Huîtres nature, vinaigre à l’échalote | Huîtres chaudes gratinées | Bulots mayonnaise maison | Escargots au beurre persillé | Anchoïade et légumes croquants | Salade d’endives, roquefort et noix | Salade basque à l’ossau-iraty | Radis au beurre et à la fleur de sel | Tapenade verte et noire sur toasts | Asperges sauce hollandaise | Toasts de chèvre au miel | Lentilles vinaigrette aux échalotes | Harengs pommes à l’huile | Planche de charcuterie et de fromages
+fr: Mousse au chocolat | Tarte aux pommes | Fondant au chocolat | Clafoutis aux cerises | Tarte Tatin aux pommes | Tarte au citron meringuée | Crème brûlée | Crème caramel | Îles flottantes | Far breton | Flan pâtissier | Galette des rois | Poire belle-Hélène | Crêpes Suzette | Fraisier | Charlotte aux fraises | Paris-brest | Éclairs au chocolat | Profiteroles au chocolat | Mille-feuille à la vanille | Tarte tropézienne | Opéra | Bûche roulée au chocolat | Moelleux au chocolat cœur coulant | Pêches Melba | Mont-blanc en verrine | Tarte normande aux pommes | Poires pochées au vin rouge | Tarte bourdaloue aux poires | Riz au lait à la vanille | Œufs au lait | Tarte aux mirabelles | Tarte aux fraises | Tarte au citron | Tarte au chocolat | Mousse au chocolat de Roxane | Tarte fine de Cyril Lignac | Tarte normande
+fr: Crêpes | Gâteau au yaourt | Chaussons aux pommes | Financiers aux amandes | Madeleines | Sablés bretons | Quatre-quarts | Gâteau marbré | Pain d’épices | Gâteau basque | Chouquettes | Macarons au chocolat | Caramel au beurre salé | Brioche maison | Gâteau ardéchois à la crème de marrons | Gâteau corse à la farine de châtaigne | Truffes au chocolat | Croissants perdus aux amandes | Pain perdu brioché au caramel | Meringues | Crêpes au sucre | Crêpes dentelle | Gâteau invisible aux pommes
+fr: Quiche lorraine | Gratin dauphinois | Hachis parmentier | Ratatouille | Poulet basquaise | Soupe à l’oignon gratinée | Tartiflette | Raclette | Fondue savoyarde | Aligot | Truffade | Camembert rôti au miel | Salade de chèvre chaud | Salade niçoise | Croque-monsieur classique | Croque-madame | Galettes bretonnes complètes | Poulet rôti du dimanche | Coq au vin | Poule au riz sauce crème | Gougères au comté | Soufflé au fromage | Chou farci | Choucroute garnie | Petit salé aux lentilles | Vol-au-vent aux champignons | Welsh | Onglet à l’échalote | Joues de bœuf braisées au vin rouge | Foie de veau en persillade | Confit de canard et pommes de terre sautées | Parmentier de canard | Pigeons aux petits pois | Gigot d’agneau rôti à l’ail | Andouillettes sauce moutarde | Boudin noir aux pommes | Boudin blanc aux champignons | Saucisse de Morteau, pommes de terre et cancoillotte | Rognons à la moutarde | Salade de gésiers confits | Steak au poivre, sauce à la crème | Tartare de bœuf au couteau | Cassoulet | Poule au pot | Poulet aux morilles et à la crème | Sole meunière | Raie au beurre noisette et aux câpres | Matelote d’anguille au vin rouge | Turbot au beurre blanc | Brochet au beurre blanc | Coques à la crème et au cidre | Cuisses de grenouille en persillade | Brandade de morue | Pissaladière | Bouillabaisse simple | Soupe de poisson et rouille | Tartines gratinées au coulommiers et à la pomme | Mont d’or au four | Morbiflette | Gratin de pâtes au saint-nectaire | Tarte au cantal et à la moutarde | Pommes de terre au munster et au cumin | Flamiche au maroilles | Poulet sauce époisses | Steak sauce roquefort | Croissants au jambon et au fromage | Saumon à l’oseille | Brouillade d’œufs à la truffe | Soupe au pistou | Sandwich jambon-beurre | Pan bagnat | Socca niçoise | Panisses frites | Fougasse aux olives | Ravioles à la crème et à la ciboulette | Tacos français au poulet, sauce fromagère | Galette-saucisse bretonne | Pommes de terre boulangère | Artichauts entiers, sauce vinaigrette | Carottes Vichy | Petits pois à la française | Tomates à la provençale | Endives au jambon gratinées | Flammekueche | Potée de chou aux lardons | Blanquette de veau | Bœuf bourguignon | Bœuf aux carottes | Pot-au-feu | Daube de bœuf aux olives | Navarin d’agneau | Veau marengo | Lapin à la moutarde | Lapin chasseur | Saucisses de Toulouse aux lentilles | Magret de canard à l’orange | Magret de canard aux figues | Lotte à l’armoricaine | Truite aux amandes | Moules marinières | Moules à la crème | Moules à la provençale | Noix de Saint-Jacques sur fondue de poireaux | Côtes de porc sauce charcutière | Cordons bleus de poulet | Œufs cocotte à la crème et au jambon | Œufs mimosa | Saint-Jacques au champagne | Langoustines rôties au beurre | Homard grillé au beurre persillé | Fondue bourguignonne et ses sauces | Civet de sanglier | Tomates farcies à la viande | Crêpes salées jambon et fromage | Salade piémontaise | Poulet à la moutarde | Gratin dauphinois au comté | Gratin d’Hélène Darroze | Poulet basquaise traditionnel | Tarte savoyarde au reblochon | Ratatouille façon film | Steak poêlé au beurre et au thym | Frites maison à la casserole | Tarte fine aux oignons et lardons
+~fr: ^(Quiche|Gratin|Tarte|Clafoutis|Soufflé|Parmentier|Hachis|Crêpes|Tarte fine|Croque-monsieur|Croques|Financiers|Mousse au chocolat|Compote|Moelleux au chocolat|Fondant|Ratatouille|Poulet basquaise|Raclette|Galettes de sarrasin|Madeleines|Papillotes|Velouté|Brioche|Charlotte|Tartines|Pain perdu|Chaussons|Rillettes)|à la basquaise|à l’armoricaine|fondue de poireaux|sauce vierge|beurre blanc|persillade
+
+# Italie et voisins
+it: Tomates mozzarella basilic | Carpaccio de bœuf au parmesan | Burrata, tomates et pesto | Provolone grillé à l’origan | Salade de roquette, tomates cerises et parmesan | Arancini à la mozzarella | Toast à la ricotta, au miel et aux noix | Tiramisu | Tiramisu au café | Panna cotta aux fraises | Panna cotta aux framboises | Affogato | Granité à la fraise | Tiramisu de Cyril Lignac | Tiramisu de Francesca
+it: Pâtes à la carbonara | Pâtes à la bolognaise | Pasta e fagioli (pâtes aux haricots) | Minestrone | Risotto aux champignons | Aubergines à la parmesane | Tagliatelles au ragù de bœuf | Lasagnes à la bolognaise | Cannellonis au bœuf haché | Saltimbocca d’escalopes de veau | Escalopes de veau à la milanaise | Escalopes de veau au citron | Escalopes de veau au marsala | Spaghetti ail, huile et piment | Penne all’arrabbiata | Pâtes cacio e pepe | Pâtes aux quatre fromages | Pâtes à la puttanesca | Gnocchis alla sorrentina | Pizza margherita | Pizza quatre fromages | Bruschetta tomate basilic | Osso buco à la milanaise | Pâtes au speck et au gorgonzola | Sandwich mortadelle, burrata et pistaches | Pizza au salami piquant | Spaghetti aux palourdes | Pâtes à la scamorza fumée et aux courgettes | Cannellonis ricotta et épinards | Tagliatelles à la truffe | Polenta grillée au parmesan | Polenta crémeuse aux champignons | Pâtes aux tomates séchées et à la ricotta | Pâtes au pesto maison | Raviolis au beurre de sauge | Focaccia au romarin | Gnocchis au pesto et aux tomates cerises | Raviolis maison ricotta et épinards | Raviolis maison au potimarron et à la sauge | Raviolis maison au bœuf, sauce tomate | Tortellinis maison à la viande | Tortellinis maison ricotta et citron | Raviolis sauce tomate et basilic | Calzone au jambon, champignons et mozzarella | Panzerotti frits à la tomate et mozzarella | Panini mozzarella, pesto et tomate | Soupe toscane aux haricots blancs | Pâtes à l’ail et à l’huile d’olive | Pâtes à la sauce tomate | Pâte à pizza maison | Pâtes carbonara de Lucas | Spaghetti bolognaise mijotée
+~it: ^(Risotto|Pizza|Lasagnes|Pâtes (?!de fruit|aux merguez|à la feta|au tzatziki|au chorizo|façon soupe|Alfredo|crémeuses au|crémeuses aux)|Gnocchis|Raviolis|Tortellinis|Linguine|Tiramisu|Panna cotta|Spaghetti|Penne|Tagliatelles|Carbonara)|à la milanaise|croûte de parmesan
+sm: Pâtes à la bolognaise | Lasagnes à la bolognaise | Tortellinis maison à la viande | Tiramisu | Panna cotta aux fraises
+va: Pâtes à la carbonara | Pâtes cacio e pepe | Saltimbocca d’escalopes de veau | Tiramisu | Panna cotta aux fraises
+mc: Socca niçoise | Pissaladière | Fougasse aux olives | Panisses frites | Tarte au citron
+si: Strudel aux pommes | Goulash de bœuf
+hr: Strudel aux pommes | Goulash de bœuf | Baklava | Chou farci
+
+# Espagne, Portugal
+es: Poulpe à la galicienne | Manchego, pâte de fruits et amandes | Cheesecake basque brûlé | Churros | Nougats aux amandes et au miel façon turrón | Croquettes de pommes de terre | Gaspacho andalou | Tortilla espagnole | Pan con tomate et jambon cru | Patatas bravas | Paella au poulet | Paella aux crevettes | Paella aux légumes | Cabillaud au chorizo et aux pois chiches | Lotte au chorizo et aux pois chiches | Gambas à l’ail et au persil | Crevettes à l’ail et au persil | Calamars frits | Soupe à l’ail et à l’œuf | Crevettes à l’ail
+~es: ^(?!Risotto|Quiche|Wrap|Pâtes).*chorizo|^Tortilla (?!croustillante)
+ad: Pan con tomate et jambon cru | Tortilla espagnole | Crème brûlée
+pt: Pastéis de nata | Accras de morue | Sardines grillées au citron | Lupins marinés à l’ail et au citron | Riz au lait à la vanille
+
+# Belgique, Suisse, Allemagne, Europe centrale
+be: Moules-frites | Welsh | Bœuf à la bière | Lapin à la bière | Gratin d’endives et jambon | Endives au jambon gratinées | Cheesecake aux speculoos | Gaufres maison | Gaufres de la foire | Frites maison à la casserole | Tomates farcies au thon, sans cuisson | Moules marinières | Choux de Bruxelles au four | Sablés à la mimolette
+~be: bière|^Gaufres|^Verrines .*spéculoos
+ch: Assiette de viande des Grisons, tomme et roquette | Rösti suisses | Raclette | Fondue savoyarde | Bircher muesli à la pomme | Gratin de cardons au gruyère | Crêplettes à la raclette | Meringues | Quiche au gruyère de papi
+~ch: raclette|gruyère
+lu: Salade de choucroute aux pommes et au lard | Tarte aux quetsches | Galettes de pommes de terre | Choucroute garnie
+li: Rösti suisses | Fondue savoyarde | Strudel aux pommes
+de: Forêt-noire | Bretzels moelleux au gros sel | Currywurst et sa sauce au curry | Choucroute garnie | Salade de choucroute aux pommes et au lard | Salade de pommes de terre tiède | Strudel aux pommes | Tarte aux quetsches | Chou rouge braisé aux pommes | Tarte salée à l’oignon et au bacon | Oie rôtie aux pommes | Galettes de pommes de terre | Kebab maison au poulet | Pain d’épices | Vin chaud aux épices
+at: Strudel aux pommes | Goulash de bœuf | Escalopes de veau à la milanaise | Gâteau roulé au pavot | Vin chaud aux épices | Salade de pommes de terre tiède
+nl: Croquettes de gouda | Gratin de chou-fleur à l’edam | Poulet sauce cacahuète | Tarte aux pommes | Nasi goreng, riz sauté indonésien | Soupe de pois cassés au lard
+hu: Goulash de bœuf | Goulash d’échine de porc | Goulash de veau | Poulet au paprika | Strudel aux pommes | Gâteau roulé au pavot | Chou farci
+cz: Goulash de bœuf | Goulash d’échine de porc | Gâteau roulé au pavot | Carpe au four à la bière | Galettes de pommes de terre | Strudel aux pommes
+sk: Goulash de bœuf | Galettes de pommes de terre | Gâteau roulé au pavot | Strudel aux pommes
+~hu,cz,sk: ^(Poulet|Dinde|Filet).*paprika|Goulash
+pl: Pierogis poêlés à la choucroute | Babka au chocolat | Gâteau roulé au pavot | Galettes de pommes de terre | Carpe au four à la bière | Chou farci
+
+# Europe du Nord
+gb: Fish and chips de cabillaud au four | Fish and chips de colin au four | Fish and chips de merlan au four | Fish and chips d’églefin au four | Petit-déjeuner anglais | Églefin poché au lait, pommes de terre et œuf | Banoffee en verrines | Lemon posset, crème au citron en 3 ingrédients | Lemon curd | Pudding au pain | Welsh | Chicken pot pie, tourte au poulet crémeuse | Poulet tikka masala | Crumble aux pommes | Crumble à la rhubarbe | Rôti de bœuf au four | Cake à la marmelade d’orange | Filet mignon Wellington | Hachis parmentier | Club sandwich au poulet
+~gb: ^(Crumble (?!salé)|Fish and chips)
+ie: Fish and chips de cabillaud au four | Purée de pommes de terre | Chou vert braisé aux pommes | Hachis parmentier | Crumble à la rhubarbe | Crumble aux pommes | Soupe de pois cassés au lard | Petit-déjeuner anglais | Pudding au pain
+se: Boulettes à la suédoise | Pommes de terre à la suédoise, façon Hasselback | Roulés à la cannelle | Tartare de saumon à l’aneth | Pommes de terre tièdes, crème et œufs de saumon | Pavés de chevreuil sauce aux airelles | Sauce aux airelles
+no: Saumon, crème au raifort et pommes de terre | Boulettes à la suédoise | Roulés à la cannelle | Toasts au saumon fumé | Tartare de saumon à l’aneth | Saumon, crème à l’aneth
+dk: Roulés à la cannelle | Toasts au saumon fumé | Harengs pommes à l’huile | Chou rouge braisé aux pommes
+fi: Roulés à la cannelle | Pavés de chevreuil sauce aux airelles | Boulettes à la suédoise | Tartare de saumon à l’aneth
+is: Skyr aux fruits et aux graines | Églefin poché au lait, pommes de terre et œuf | Roulés à la cannelle
+ee,lv,lt: Harengs pommes à l’huile | Galettes de pommes de terre
+
+ee: Roulés à la cannelle
+
+# Europe de l'Est, Russie, Caucase
+ru: Bœuf stroganoff | Champignons façon stroganoff | Blinis maison, tarama et œufs de lump | Caviar sur pommes de terre à la crème | Kacha de sarrasin aux champignons et à l’oignon | Smoothie au kéfir et aux fruits rouges
+ua: Pierogis poêlés à la choucroute | Kacha de sarrasin aux champignons et à l’oignon | Gâteau roulé au pavot | Galettes de pommes de terre | Blinis maison, tarama et œufs de lump | Chou farci
+by: Galettes de pommes de terre | Kacha de sarrasin aux champignons et à l’oignon | Blinis maison, tarama et œufs de lump
+~ru,ua,by: stroganoff|^Blinis
+ro,md: Polenta crémeuse aux champignons | Moussaka | Chou farci
+bg: Moussaka | Poivrons farcis à la viande | Baklava | Soupe froide de concombre | Salade de tomates et feta
+rs: Poivrons farcis à la viande | Moussaka | Baklava | Goulash de bœuf | Chou farci
+ba: Chou farci | Bourek au bœuf et au fromage | Baklava | Poivrons farcis à la viande
+mk,me: Poivrons farcis à la viande | Bourek au bœuf et au fromage | Baklava | Moussaka
+al,xk: Bourek au bœuf et au fromage | Baklava | Tres leches, gâteau aux trois laits | Poivrons farcis à la viande
+am: Lahmacun | Baklava | Dolmas, feuilles de vigne au riz
+az: Dolmas, feuilles de vigne au riz | Baklava
+cy: Halloumi grillé et légumes | Moussaka | Tzatziki | Dolmas, feuilles de vigne au riz | Baklava | Souvlakis de porc, sauce yaourt | Houmous maison
+
+# Grèce, Turquie, Proche-Orient
+gr: Tzatziki | Salade grecque | Dolmas, feuilles de vigne au riz | Moussaka | Spanakopita, feuilleté aux épinards et à la feta | Souvlakis de porc, sauce yaourt | Gyros maison au tzatziki | Poulet au citron à la grecque | Pitas au bœuf haché façon grecque | Pitas à l’agneau haché façon grecque | Crevettes à la tomate et à la feta | Baklava | Café frappé | Feta fouettée au miel et pistaches | Pâtes au tzatziki et au bœuf | Blinis maison, tarama et œufs de lump
+~gr: ^(Salade|Pâtes à la feta|Courgettes|Poivrons au four|Pizza).*feta
+tr: Soupe de lentilles corail à la turque | Œufs à la turque, yaourt et beurre pimenté | Lahmacun | Kebab maison au poulet | Kebab maison roulé au four | Menemen, œufs brouillés turcs à la tomate | Pide turque au bœuf haché | Iskender au bœuf, sauce tomate et yaourt | Adana kebab, brochettes d’agneau épicées | Kumpir, pomme de terre garnie à la turque | Dolmas, feuilles de vigne au riz | Baklava | Knafeh, dessert croustillant au fromage et à la pistache | Bourek au bœuf et au fromage | Boulgour pilaf aux légumes | Boulgour à la tomate et aux pois chiches | Halva au tahini | Galette kebab maison | Tzatziki
+~tr: kebab|^Boulgour
+lb: Taboulé libanais | Taboulé libanais au boulgour | Fattouche au sumac | Assiette mezze au houmous | Baba ganoush, crème d’aubergine fumée | Houmous maison | Falafels au four | Shawarma de poulet, sauce blanche à l’ail | Dolmas, feuilles de vigne au riz | Lahmacun | Kefta d’agneau haché aux herbes | Baklava | Knafeh, dessert croustillant au fromage et à la pistache | Halva au tahini
+~lb,ps,sy,jo,il: ^Houmous|^Caviar d’aubergine
+sy: Taboulé libanais au boulgour | Fattouche au sumac | Baba ganoush, crème d’aubergine fumée | Houmous maison | Falafels au four | Shawarma de poulet, sauce blanche à l’ail | Dolmas, feuilles de vigne au riz | Kefta d’agneau haché aux herbes | Baklava | Knafeh, dessert croustillant au fromage et à la pistache | Halva au tahini
+ps,jo: Taboulé libanais au boulgour | Fattouche au sumac | Baba ganoush, crème d’aubergine fumée | Houmous maison | Falafels au four | Shawarma de poulet, sauce blanche à l’ail | Dolmas, feuilles de vigne au riz | Knafeh, dessert croustillant au fromage et à la pistache | Baklava
+il: Shakshuka | Falafels au four | Houmous maison | Baba ganoush, crème d’aubergine fumée | Shawarma de poulet, sauce blanche à l’ail | Babka au chocolat | Halva au tahini | Steak de chou-fleur rôti
+~il: ^(Shakshuka|Chakchouka)
+iq: Dolmas, feuilles de vigne au riz | Houmous maison | Biryani au poulet | Kefta d’agneau haché aux herbes | Baklava | Shawarma de poulet, sauce blanche à l’ail
+ir: Dolmas, feuilles de vigne au riz | Baklava | Halva au tahini
+kw,bh,qa: Biryani au poulet | Houmous maison | Shawarma de poulet, sauce blanche à l’ail | Falafels au four
+ae: Chocolat de Dubaï à la pistache croustillante | Coupe de fraises au chocolat façon Dubaï | Shawarma de poulet, sauce blanche à l’ail | Houmous maison | Biryani au poulet | Falafels au four | Knafeh, dessert croustillant au fromage et à la pistache
+sa,om,ye: Biryani au poulet | Shawarma de poulet, sauce blanche à l’ail | Houmous maison | Samoussas aux légumes
+
+# Maghreb, Égypte
+ma: Msemen, crêpes feuilletées marocaines | Baghrir, crêpes mille trous | Sfenj, beignets marocains | Makrout aux dattes et au miel | Cornes de gazelle aux amandes | Thé à la menthe | Salade d’oranges à la cannelle et à la fleur d’oranger | Dattes fourrées à la pâte d’amande | Carottes râpées à l’orange et au cumin | Briouates au fromage et au miel | Harira | Harira marocaine | Couscous royal | Pastilla au poulet et aux amandes | Tajine de kefta aux œufs | Kefta mkaouara, boulettes à la tomate et aux œufs | Batbout, petits pains marocains à la poêle | Tajine de poulet au citron et aux olives | Tajine de bœuf aux pruneaux et aux amandes | Tajine de bœuf au citron et aux olives | Tajine d’agneau aux pruneaux et aux amandes | Tajine d’agneau au citron et aux olives | Tajine d’agneau aux coings | Tajine de poulet aux abricots secs | Kefta de bœuf haché aux herbes | Couscous au poulet | Couscous aux merguez | Bricks au poulet et fromage fondant | Tajine d’agneau aux pruneaux | Tajine de bœuf aux olives | Tajine pil-pil aux crevettes
+~ma: ^(Tajine|Couscous|Kefta)
+dz: Garantita, flan algérien aux pois chiches | Chorba à l’agneau et au vermicelle | Bourek au bœuf et au fromage | Makrout aux dattes et au miel | Couscous royal | Couscous aux merguez | Couscous au poulet | Chakchouka de grand-mère | Chakchouka aux merguez | Msemen, crêpes feuilletées marocaines | Baghrir, crêpes mille trous | Sfenj, beignets marocains | Cornes de gazelle aux amandes | Dattes fourrées à la pâte d’amande | Baklava | Thé à la menthe
+~dz: ^(Couscous|Chakchouka|Bricks)
+tn: Bricks au thon, œuf et fromage | Couscous de légumes à la harissa | Shakshuka | Chakchouka aux merguez | Couscous aux merguez | Couscous royal | Makrout aux dattes et au miel | Baklava | Sfenj, beignets marocains | Mloukhiya de bœuf | Dattes fourrées à la pâte d’amande | Thé à la menthe
+~tn: ^(Couscous|Chakchouka|Bricks)|harissa
+ly: Shakshuka | Couscous de légumes à la harissa | Baklava | Makrout aux dattes et au miel | Sfenj, beignets marocains
+~ly: ^(Couscous|Chakchouka)
+eg: Falafels au four | Houmous maison | Mloukhiya de bœuf | Dolmas, feuilles de vigne au riz | Knafeh, dessert croustillant au fromage et à la pistache | Shawarma de poulet, sauce blanche à l’ail
+mr: Thieboudienne simplifié | Couscous royal | Thé à la menthe
+
+# Afrique
+sn: Thieboudienne simplifié | Poulet yassa | Mafé de poulet | Mafé de bœuf | Mafé végétarien au gombo | Accras de morue | Salade de fonio à la mangue et à l’avocat
+gm: Thieboudienne simplifié | Poulet yassa | Mafé de poulet | Mafé de bœuf
+ml: Mafé de bœuf | Mafé de poulet | Mafé végétarien au gombo | Poulet yassa | Salade de fonio à la mangue et à l’avocat | Bananes plantain frites (alloco)
+gn: Mafé de bœuf | Mafé de poulet | Poulet yassa | Feuilles de manioc au coco (saka-saka) | Salade de fonio à la mangue et à l’avocat
+gw: Poulet yassa | Mafé de poulet
+bf: Mafé de bœuf | Mafé de poulet | Bananes plantain frites (alloco) | Salade de fonio à la mangue et à l’avocat
+~sn,gm,ml,gn: mafé|yassa
+ci: Bananes plantain frites (alloco) | Poisson grillé façon attiéké, à la semoule | Foufou de manioc et banane plantain | Mafé de bœuf | Mafé de poulet
+gh: Foufou de manioc et banane plantain | Bananes plantain frites (alloco) | Mafé de poulet
+tg,bj: Foufou de manioc et banane plantain | Bananes plantain frites (alloco)
+ng: Foufou de manioc et banane plantain | Bananes plantain frites (alloco) | Igname sautée à l’ail
+cm: Foufou de manioc et banane plantain | Bananes plantain frites (alloco) | Frites de manioc
+sl,lr: Feuilles de manioc au coco (saka-saka) | Foufou de manioc et banane plantain | Bananes plantain frites (alloco)
+cd,cg: Feuilles de manioc au coco (saka-saka) | Foufou de manioc et banane plantain | Bananes plantain frites (alloco)
+cf,ga,gq,ao: Feuilles de manioc au coco (saka-saka) | Foufou de manioc et banane plantain | Bananes plantain frites (alloco)
+et,er: Injeras, galettes de teff
+so,dj: Samoussas aux légumes
+ke,tz,ug: Samoussas aux légumes | Biryani au poulet | Chai latte
+za: Bobotie | Pavés d’autruche au poivre | Biryani au poulet | Samoussas aux légumes
+na: Pavés d’autruche au poivre | Bobotie
+mu: Bol renversé au poulet (chao fan mauricien) | Rougail saucisse | Biryani au poulet | Samoussas aux légumes
+re: Rougail saucisse | Samoussas aux légumes
+mg: Samoussas aux légumes
+km: Samoussas aux légumes | Feuilles de manioc au coco (saka-saka)
+
+# Asie du Sud
+in: Samoussas aux légumes | Lassi à la mangue | Chai latte | Poulet tikka masala | Poulet au beurre à l’indienne | Dahl de lentilles corail | Curry de pois chiches (chana masala) | Naans au fromage | Pain naan à la nigelle | Palak paneer | Aloo gobi | Biryani au poulet | Dal makhani aux lentilles noires | Dahl de haricots mungo | Dahl aux feuilles de curry et graines de moutarde | Korma végétarien aux noix de cajou | Naans garnis au poulet tikka | Naans farcis au butter chicken | Poulet tandoori au four | Keema de bœuf haché aux petits pois | Keema d’agneau haché aux petits pois | Curry d’agneau aux épices douces | Curry d’œufs | Dahl de lentilles corail et courgettes
+~in: ^Dahl|tikka|indienne|épices douces
+pk: Samoussas aux légumes | Biryani au poulet | Keema de bœuf haché aux petits pois | Keema d’agneau haché aux petits pois | Pain naan à la nigelle | Dahl de haricots mungo | Lassi à la mangue | Chai latte | Palak paneer | Curry de pois chiches (chana masala) | Poulet tandoori au four
+bd: Biryani au poulet | Dahl de lentilles corail | Samoussas aux légumes | Curry d’œufs | Lassi à la mangue
+np: Dahl de lentilles corail | Aloo gobi | Samoussas aux légumes | Chai latte
+lk: Dahl aux feuilles de curry et graines de moutarde | Dahl de lentilles corail | Curry d’œufs
+~pk,bd,np,lk: ^Dahl
+af: Pain naan à la nigelle | Baklava
+
+# Asie de l'Est
+cn: Riz cantonais | Bœuf aux oignons à la chinoise | Mapo tofu végétarien | Gyozas maison au porc | Dan dan noodles au porc épicé | Poulet laqué à la sauce hoisin | Bao au porc laqué | Poulet à l’aigre-doux | Filet mignon de porc à l’aigre-doux | Crevettes à l’aigre-doux | Poulet aux noix de cajou | Bœuf sauté aux pousses de bambou | Nouilles sautées aux germes de soja et au porc | Poitrine de porc laquée | Fraises et raisins caramélisés (tanghulu) | Salade de concombre croquante au sésame et piment | Poulet velours sauté à l’ail et au piment | Bœuf au brocoli façon traiteur | Tofu croustillant au piment et à l’ail | Lasagnes de dumplings au porc | Bœuf mongol à la sauce soja caramélisée
+~cn: ^(Nouilles sautées|Riz sauté (?!au kimchi|au chorizo)|Wok)|aigre-doux
+hk: Bubble waffle, gaufre à bulles | Mango sago, mangue, coco et tapioca | Riz cantonais | Nouilles sautées aux germes de soja et au porc | Poitrine de porc laquée
+tw: Bubble tea au sucre brun | Bao au porc laqué | Soupe de nouilles au bœuf | Mochis à la farine de riz gluant
+~hk,tw: ^(Nouilles sautées|Riz sauté (?!au kimchi|au chorizo))
+jp: Edamame à la fleur de sel | Tamagoyaki, omelette roulée japonaise | Takoyaki au poulpe | Salade d’algues au sésame | Cheesecake japonais au yaourt et spéculoos (2 ingrédients) | Mochis glacés à la mangue | Mochis à la farine de riz gluant | Tiramisu au thé matcha | Matcha latte | Pancakes soufflés japonais | Dorayaki à la pâte à tartiner | Taiyaki, gaufres poisson fourrées | Pain au lait japonais ultra moelleux (shokupan) | Cheesecake sans cuisson au yuzu | Ramen maison au poulet | Soupe miso au tofu | Okonomiyaki | Katsu curry | Omurice | Yakitoris au poulet | Tonkatsu, porc pané à la japonaise | Makis au saumon et à l’avocat | Chirashi au saumon | Daikon mijoté au miso | Onigiris au thon | Shiitakes sautés au soja et au sésame | Nouilles soba froides au sésame | Nouilles udon sautées au bœuf | Gyozas maison au porc | Gyozas du commerce poêlés, sauce soja | Palourdes au saké et au beurre | Temaki, cornets de nori au saumon fumé | Karaage, poulet frit japonais | Yakisoba au poulet | Oyakodon, bol de riz poulet et œuf | Gyudon, bol de riz au bœuf | Katsu sando au poulet | Egg sando, sandwich japonais aux œufs | Poulet teriyaki | Saumon teriyaki | Bœuf teriyaki | Tataki de saumon | Margose sautée à l’œuf et au tofu
+~jp: teriyaki|grillées au miso|[Uu]don|ramen|sushi
+kr: Corn dogs coréens au fromage | Lait à la fraise coréen | Café dalgona, mousse de café | Bento cake vanille et fraise | Bibimbap au bœuf | Bibimbap végétarien | Tteokbokki de gnocchis | Bulgogi, bœuf mariné à la coréenne | Riz sauté au kimchi et à l’œuf | Sandwich aux œufs coréen (street toast) | Nouilles au beurre, ail et gochujang | Poulet frit coréen, sauce sucrée-pimentée | Gimbap au bœuf et aux légumes
+~kr: Ramen crémeux|kimchi|gochujang
+
+# Asie du Sud-Est
+th: Mango sticky rice | Perles de tapioca au lait de coco | Mangoustans et mangue au lait de coco | Salade de papaye verte épicée | Curry de poulet au lait de coco | Pad thaï au poulet | Pad thaï au tofu | Pad thaï aux crevettes | Salade thaïe de bœuf | Curry massaman de bœuf | Soupe thaïe aux crevettes et au coco | Soupe tom kha au poulet et galanga | Curry vert au poulet et au combava | Curry vert thaï au poulet | Pad see ew au poulet | Riz sauté aux crevettes et à l’ananas | Poulet aux noix de cajou
+~th: ^Curry .*lait de coco|thaïe|citronnelle
+la: Salade de papaye verte épicée | Mango sticky rice | Rouleaux de printemps aux crevettes | Poulet à la citronnelle
+kh: Bœuf loc lac | Poulet à la citronnelle | Salade de papaye verte épicée | Rouleaux de printemps aux crevettes
+~la,kh: citronnelle
+vn: Nems au porc et aux crevettes | Bò bún | Pho au bœuf rapide | Rouleaux de printemps aux crevettes | Banh mi au porc croustillant | Poulet au caramel à la vietnamienne | Porc au caramel à l’eau de coco | Poulet à la citronnelle | Tofu à la citronnelle | Bœuf loc lac | Salade de papaye verte épicée | Crème caramel | Filet mignon au nuoc-mâm | Mangoustans et mangue au lait de coco | Perles de tapioca au lait de coco
+~vn: citronnelle|porc au caramel
+mm: Samoussas aux légumes | Curry d’œufs
+id: Nasi goreng, riz sauté indonésien | Poulet sauce cacahuète | Tofu sauce cacahuète | Tempeh laqué au soja et au gingembre | Crème de durian glacée
+~id,my,sg: ^Nouilles sauce cacahuète
+my: Laksa aux crevettes | Nasi goreng, riz sauté indonésien | Poulet sauce cacahuète | Crème de durian glacée | Crevettes sauce tamarin
+sg: Laksa aux crevettes | Nasi goreng, riz sauté indonésien | Poulet sauce cacahuète | Crème de durian glacée
+bn: Nasi goreng, riz sauté indonésien | Poulet sauce cacahuète
+ph: Mango sago, mangue, coco et tapioca | Taro au lait de coco | Crème caramel | Margose sautée à l’œuf et au tofu
+
+# Amérique du Nord
+us: Cheesecake new-yorkais | Banana split | Tarte au citron vert façon key lime pie | Tarte aux noix de pécan | Red velvet au glaçage cream cheese | Skillet cookie géant à partager | S’mores dip au chocolat et guimauves | Apple pie américaine | Cookies aux pépites de chocolat | Brownie aux noix | Carrot cake | Pain à la banane | Cookies géants façon New York | Donuts moelleux au glaçage | Monkey bread à la cannelle | Rice krispies aux guimauves | Cookies au beurre de cacahuète | Brookies, moitié brownie moitié cookie | Croissant roulé garni crème pistache (New York roll) | Blondies au chocolat blanc et aux noix de pécan | Pancakes aux myrtilles | Pancakes au lait fermenté | Milk-shake Oreo façon fast-food | Cookies américains | Gâteau renversé à l’ananas | Cookies avoine et cranberries
+us: Salade César au poulet | Mac and cheese | Coleslaw | Ailes de poulet au four façon Buffalo | Jambalaya | Club sandwich au poulet | Hot-dogs maison | Bagel saumon et fromage frais | Pulled pork au four | Cheeseburger maison | Burger maison classique | Smash burger aux oignons | Burger au poulet croustillant | Burger de bison au cheddar | Travers de porc caramélisés au four | Sandwich grillé au cheddar | Salade de riz sauvage, cranberries et noix de pécan | Sandwich Philly cheesesteak | Lobster roll, sandwich au homard | Seafood boil, crevettes et maïs sauce cajun | Loco moco, bol hawaïen au steak et à l’œuf | Poke bowl au thon | Chicken pot pie, tourte au poulet crémeuse | Poulet Général Tao | Pâtes Alfredo au poulet | Pâtes crémeuses au poulet cajun | Pâtes crémeuses aux crevettes, façon cajun | Tacos smash burger | Mini-burgers au four à partager | Chili con carne | Poulet à l’orange croustillant | Mozzarella sticks au miel pimenté | Chou-fleur croustillant façon Buffalo | Pain à l’ail gratiné au fromage | Cowboy caviar, salade de haricots et maïs | Corn ribs, côtes de maïs grillées | Sandwich italien haché | Potatoes épicées au four | Mac and cheese croustillant au four | Pulled beef, bœuf effiloché au four | Salade verte hachée « green goddess » | Dip aux cornichons, cheddar et bacon
+~us: [Bb]urger|^(Pancakes (?!soufflés)|Muffins|Banana bread|Cookies|Brownie|Cheesecake|Milk-shake)|Buffalo|cajun|barbecue|^Chili
+ca: Poutine | Poulet Général Tao | Banana bread au sirop d’érable | Salade de riz sauvage, cranberries et noix de pécan | Burger de bison au cheddar | Pancakes aux myrtilles | Lobster roll, sandwich au homard | Soupe de pois cassés au lard
+~ca: érable|^Pancakes (?!soufflés)
+mx: Guacamole maison | Elote, maïs grillé à la mexicaine | Tacos au bœuf haché | Tacos de bœuf | Tacos de poulet | Enchiladas au poulet | Quesadillas au poulet | Tacos au nopal et au fromage frais | Tacos de maïs au bœuf et haricots | Tacos birria au bœuf et leur bouillon | Salade mexicaine au maïs et haricots rouges | Fish tacos au cabillaud croustillant | Burritos aux haricots noirs | Burrito bowl au poulet et haricots noirs | Tres leches, gâteau aux trois laits | Churros | Flan au lait concentré | Trempette d’avocat et chips
+~mx: ^(Tacos (?!français)|Nachos|Quesadillas|Fajitas|Burrito|Chili)
+
+# Amérique centrale et Caraïbes
+gt,sv,hn: Tacos de maïs au bœuf et haricots | Tres leches, gâteau aux trois laits | Guacamole maison | Bananes plantain frites (alloco)
+ni,cr,pa: Tres leches, gâteau aux trois laits | Ceviche de cabillaud | Bananes plantain frites (alloco)
+bz: Ceviche cuit minute aux crevettes
+cu: Tres leches, gâteau aux trois laits | Flan au lait concentré | Virgin mojito, citron vert et menthe | Bananes plantain frites (alloco)
+do: Tres leches, gâteau aux trois laits | Flan au lait concentré | Bananes plantain frites (alloco) | Frites de manioc
+pr: Piña colada sans alcool | Flan au lait concentré | Tres leches, gâteau aux trois laits | Bananes plantain frites (alloco)
+ht: Accras de morue | Bananes plantain frites (alloco)
+gp,mq: Accras de morue | Crabe farci à l’antillaise | Colombo de poulet | Colombo d’échine de porc | Colombo de dinde | Gratin de chayotes (christophines) | Flan coco antillais | Bananes caramélisées au rhum | Bokit au poulet, sandwich frit antillais | Bananes plantain frites (alloco) | Langouste grillée au beurre d’ail et citron vert | Smoothie à la goyave | Smoothie au corossol | Gâteau à la noix de coco | Punch aux fruits sans alcool
+~gp,mq: Colombo
+gf: Accras de morue | Colombo de poulet
+jm: Bananes plantain frites (alloco) | Accras de morue
+tt,gy,sr: Curry de pois chiches (chana masala)
+tt,bb: Accras de morue
+lc,dm: Accras de morue | Bananes plantain frites (alloco)
+
+# Amérique du Sud
+co: Arepas au fromage | Empanadas au bœuf haché | Confiture de lait | Bananes plantain frites (alloco) | Tres leches, gâteau aux trois laits
+ve: Arepas au fromage | Empanadas au bœuf haché | Bananes plantain frites (alloco) | Tres leches, gâteau aux trois laits | Flan au lait concentré
+ec: Ceviche cuit minute aux crevettes | Empanadas au bœuf haché | Bananes plantain frites (alloco)
+pe: Ceviche de cabillaud | Ceviche cuit minute aux crevettes | Salade de quinoa, avocat et maïs | Porridge d’amarante aux fruits rouges | Quinoa aux légumes rôtis et au citron
+bo: Salade de quinoa, avocat et maïs | Quinoa aux légumes rôtis et au citron | Empanadas au bœuf haché
+~pe,bo: [Qq]uinoa
+br: Pão de queijo, petits pains au fromage brésiliens | Feijoada rapide | Brigadeiros | Açaï bowl | Salade de cœurs de palmier, avocat et crevettes | Frites de manioc | Flan au lait concentré | Mousse aux fruits de la passion
+ar: Bœuf grillé, sauce chimichurri | Empanadas au bœuf haché | Provolone grillé à l’origan | Confiture de lait | Flan au lait concentré
+uy: Bœuf grillé, sauce chimichurri | Empanadas au bœuf haché | Provolone grillé à l’origan | Confiture de lait
+py: Empanadas au bœuf haché | Confiture de lait
+cl: Empanadas au bœuf haché | Ceviche de cabillaud | Confiture de lait
+
+# Océanie
+au: Pavlova aux fruits rouges | Toasts à l’avocat et œuf | Fish and chips de cabillaud au four | Burger maison classique
+nz: Pavlova aux fruits rouges | Fish and chips de cabillaud au four
+~au,nz: ^Fish and chips
+pf: Poisson à la tahitienne | Taro au lait de coco
+fj,ws,to,ck: Poisson à la tahitienne | Taro au lait de coco
