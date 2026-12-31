@@ -331,3 +331,21 @@ Fais le coulis > fouetter:Mixe > melanger > Mixe la moitié de {fraises} avec {j
 Fais la crème > separer:Sépare / neige:Monte > melanger > Fouette les jaunes de {oeuf} avec le reste de {sucre}, ajoute {mascarpone}, puis les blancs montés en neige.
 Monte > tremper:Trempe / couches:Alterne > repos 240 Tiramisu > Trempe {biscuits-cuillere} dans le coulis. Alterne biscuits, crème et le reste des fraises coupées, puis laisse au frais.
 Finis > parsemer:Pistaches > melanger > Parsème de {pistaches} hachées.
+@Cannelés de Bordeaux|gouter|6|lait rhum|15|2|canele caneles cannele bordelais rhum vanille
+lait 500 ml, farine 125 g, sucre 220 g, oeuf 4 piece, beurre 50 g, rhum 4 cs, vanille 1 cc
+Fais la pâte > bouillir:Chauffe / fouetter:Mélange > bouillir 4 Lait > Chauffe {lait}, {vanille} et {beurre}. Verse-le tiède sur {farine} et {sucre} mélangés avec 2 œufs entiers et 2 jaunes de {oeuf}. Ajoute {rhum}.
+Repose > frigo:Au frais > repos 1440 Pâte > Laisse la pâte 24 heures au frais : c’est le secret des cannelés.
+%FOUR 230
+Enfourne > moule:Remplis / enfourner:Enfourne > four 60 Cannelés @230 > Beurre des moules, remplis-les presque à ras. Cuis 10 minutes à 230 °C, puis 50 minutes à 180 °C : la croûte doit être presque noire. Démoule chaud.
+@Brioche feuilletée au beurre|gouter|8|farine beurre|45|3|brioche feuilletee tourbillon cruffin lamination
+farine 400 g, levure-de-boulanger-seche 7 g, lait 180 ml, oeuf 2 piece, sucre 60 g, beurre 230 g, sel 1 cc
+Fais la pâte > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, {sucre}, {sel}, {lait} tiède, un œuf et 30 g de beurre pendant 10 minutes. Laisse lever, puis mets une heure au frais.
+Feuillette > etaler:Étale / frigo:Au frais > repos 90 Tours > Étale, enferme le reste de {beurre} froid et plat au centre. Étale et plie en trois, trois fois, avec 30 minutes au frais entre chaque tour.
+Façonne > etaler:Étale / servir:Roule > repos 100 Brioche > Étale, roule en boudin, coupe-le en tronçons, range-les debout dans un moule à cake et laisse gonfler. Dore avec le deuxième œuf de {oeuf}.
+%FOUR 175
+Enfourne > enfourner:Enfourne > four 35 Brioche @175 > Enfourne et couvre d’alu si elle colore trop vite.
+@Fraises Melba|dessert|4|fraises glace-a-la-vanille framboises|10|1|fraises melba coupe glace chantilly fraise melba
+fraises 400 g, glace-a-la-vanille 400 g, framboises 150 g, sucre-glace 40 g, creme-chantilly 120 g, amandes-effilees 30 g
+Fais le coulis > fouetter:Mixe > melanger > Mixe {framboises} avec {sucre-glace}, puis filtre.
+Grille les amandes > poele:Fais dorer > poele 3 Amandes > Dore {amandes-effilees} à sec.
+Monte > couches:Empile > melanger > Dans des coupes, mets {glace-a-la-vanille}, {fraises} coupées, le coulis, {creme-chantilly} et les amandes. Sers tout de suite.

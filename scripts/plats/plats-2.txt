@@ -134,12 +134,6 @@ Dore le guanciale > couper:En bâtonnets / poele:Fais dorer > poele 8 Guanciale 
 Fais la sauce > verser:Verse / mijoterpoele:Laisse mijoter > poele 15 Sauce > Verse {vin-blanc}, laisse évaporer, puis ajoute {tomates-pelees} écrasées et {piment}. Laisse épaissir.
 Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Égoutte > bouillir 9 Pâtes > Cuis {spaghetti} al dente dans une eau peu salée et garde un verre d’eau.
 Lie > melanger:Enrobe / parsemer:Pecorino > poele 2 Pâtes > Mélange les pâtes, la sauce, le guanciale et un peu d’eau de cuisson. Hors du feu, ajoute {pecorino} râpé.
-@Spaghetti alle vongole|plat|4|spaghetti palourdes|15|2|spaghetti vongole palourdes clams pasta
-spaghetti 400 g, palourdes 1200 g, ail 4 piece, vin-blanc 150 ml, huile-olive 6 cs, piment 1 pincee, persil 4 cs
-Dessable > repos:Fais tremper > repos 60 Palourdes > Trempe {palourdes} dans de l’eau très salée, puis rince. Jette celles qui restent ouvertes.
-Cuis les pâtes > bouillir:Cuis les pâtes > bouillir 8 Pâtes > Cuis {spaghetti} deux minutes de moins que sur le paquet et garde un verre d’eau.
-Ouvre les palourdes > poele:Fais revenir / mijoterpoele:Couvre > poele 5 Palourdes > Chauffe {ail} en lamelles et {piment} dans {huile-olive}. Ajoute les palourdes et {vin-blanc}, puis couvre à feu vif jusqu’à ce qu’elles s’ouvrent.
-Lie > melanger:Enrobe / parsemer:Persil > poele 2 Pâtes > Ajoute les pâtes et un peu d’eau de cuisson. Remue fort jusqu’à une sauce crémeuse, puis ajoute {persil}. Jette les coquilles fermées.
 @Gnocchis aux quatre fromages|plat|4|gnocchis gorgonzola|5|1|gnocchi quatre fromages 4 fromages quattro formaggi
 gnocchis 800 g, gorgonzola 100 g, mozzarella 125 g, parmesan 60 g, comte 80 g, creme 250 ml, muscade 1 pincee, noix 30 g
 Fais la sauce > fondre:Fais fondre > poele 6 Sauce > Chauffe {creme} à feu doux avec {gorgonzola}, {comte} râpé, {mozzarella} en dés et {muscade}. Remue jusqu’à une sauce lisse.
@@ -408,12 +402,6 @@ Prépare la base > melanger:Mélange > melanger > Mélange {ricotta}, {ail} râp
 Garnis > etaler:Étale / couches:Garnis > couper > Étale {pate-a-pizza}, tartine de ricotta et ajoute {mozzarella} égouttée en morceaux.
 Enfourne > enfourner:Enfourne > four 11 Pizzas @250 > Enfourne sur une plaque déjà brûlante, jusqu’à ce que le bord gonfle et dore.
 Finis > parsemer:Garnis > melanger > À la sortie, ajoute {jambon-cru}, {roquette}, {parmesan} en copeaux et {huile-olive}.
-@Pizza aux 4 fromages|plat|4|mozzarella gorgonzola buche-de-chevre|10|1|pizza 4 fromages quatre fromages quattro formaggi
-pate-a-pizza 2 piece, mozzarella 200 g, gorgonzola 100 g, buche-de-chevre 120 g, emmental 80 g, creme-fraiche-epaisse 100 g, origan 1 cc, miel 1 cs
-%FOUR 250
-Étale > etaler:Étale / louche:Tartine > couper > Étale {pate-a-pizza} et tartine de {creme-fraiche-epaisse}. Poivre.
-Garnis > couches:Garnis > couper > Répartis {mozzarella}, {gorgonzola}, {buche-de-chevre} en rondelles et {emmental} râpé, puis {origan}.
-Enfourne > enfourner:Enfourne > four 11 Pizzas @250 > Enfourne tout en haut, sur une plaque chaude. Ajoute un filet de {miel} à la sortie.
 @Pizza baguette au jambon et au fromage|plat|4|pain jambon-blanc mozzarella|10|1|pizza baguette pain pizza rapide enfants
 pain 4 piece, sauce-pizza 200 g, jambon-blanc 3 piece, mozzarella-rapee 200 g, champignon 100 g, olives-noires 40 g, origan 1 cc, huile-olive 1 cs
 %FOUR 200

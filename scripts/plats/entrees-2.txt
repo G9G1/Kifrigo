@@ -81,11 +81,6 @@ Fais la sauce > poele:Fais dorer / mijoter:Laisse réduire > bouillir 25 Sauce >
 Lie > melanger:Mélange > bouillir 4 Liaison > Écrase le reste du beurre avec {farine}, ajoute par petits morceaux et laisse épaissir. Poivre.
 Poche les œufs > pocher:Poche > bouillir 3 Œufs > Poche {oeuf} dans une eau frémissante vinaigrée, puis égoutte.
 Sers > couches:Dresse > melanger > Pose les œufs sur {pain} grillé et frotté d’ail, puis nappe de sauce.
-@Coleslaw crémeux|entree|4|chou-blanc carotte|15|1|coleslaw salade coleslaw kfc chou carotte
-chou-blanc 400 g, carotte 2 piece, oignon 0.5 piece, mayonnaise 5 cs, yaourt 100 g, vinaigre-de-cidre 1 cs, moutarde 1 cc, sucre 1 cs
-Râpe > couper:Râpe > couper > Émince {chou-blanc} très fin, râpe {carotte} et {oignon}.
-Fais la sauce > fouetter:Fouette > melanger > Fouette {mayonnaise}, {yaourt}, {vinaigre-de-cidre}, {moutarde}, {sucre} et ~.
-Repose > melanger:Mélange / frigo:Au frais > repos 60 Coleslaw > Mélange et laisse au frais : le chou s’attendrit.
 @Salade Waldorf, pomme, céleri et noix|entree|4|pomme celeri noix|15|1|waldorf salade pomme celeri noix
 pomme 2 piece, celeri 3 piece, noix 60 g, raisin 150 g, mayonnaise 4 cs, yaourt-grec 60 g, jus-de-citron 2 cs, salade-verte 80 g
 Coupe > couper:En dés > couper > Coupe {pomme} en dés avec {jus-de-citron}. Émince {celeri} et coupe {raisin} en deux.
@@ -152,12 +147,6 @@ Pane > couper:En bouquets / melanger:Enrobe > couper > Coupe {chou-fleur} en pet
 %FOUR 210
 Enfourne > enfourner:Dore > four 25 Chou-fleur @210 > Arrose de {huile-olive} et enfourne en retournant à mi-cuisson. À l’air fryer : 15 minutes à 190 °C.
 Sers > servir:Sers > melanger > Sers brûlant avec {sauce-blanche}.
-@Beignets de calamars frits|entree|4|calamars|15|1|beignets calamars calamar frit a la romaine
-calamars 500 g, farine 150 g, maizena 50 g, eau-gazeuse 200 ml, levure-chimique 1 cc, huile-neutre 600 ml, citrons 1 piece, mayonnaise 5 cs, ail 1 piece
-Fais la pâte > fouetter:Fouette > melanger > Fouette {farine}, {maizena}, {levure-chimique}, du sel et {eau-gazeuse} bien froide.
-Prépare > couper:En anneaux > couper > Coupe {calamars} en anneaux et sèche-les très bien, sinon l’huile saute.
-Frits > tremper:Trempe / cocotte:Fais frire > poele 8 Calamars > Trempe et frits dans {huile-neutre} à 180 °C, 2 minutes par fournée, pas plus.
-Sers > servir:Sers > melanger > Sale et sers avec {citrons} et {mayonnaise} mélangée à {ail} râpé.
 @Jalapeño poppers au fromage et au bacon|entree|4|piment-frais fromage-a-tartiner bacon|15|1|jalapeno poppers piments farcis fromage bacon
 piment-frais 8 piece, fromage-a-tartiner 150 g, cheddar 80 g, bacon 8 piece, ail-en-poudre 1 cc, miel 1 cs
 Prépare > couper:Ouvre > couper > Mets des gants. Coupe {piment-frais}, de gros jalapeños doux, en deux et retire les graines.
