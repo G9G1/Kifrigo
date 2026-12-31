@@ -136,6 +136,7 @@ Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Égoutte > bouillir 9 Pât
 Lie > melanger:Enrobe / parsemer:Pecorino > poele 2 Pâtes > Mélange les pâtes, la sauce, le guanciale et un peu d’eau de cuisson. Hors du feu, ajoute {pecorino} râpé.
 @Gnocchis aux quatre fromages|plat|4|gnocchis gorgonzola|5|1|gnocchi quatre fromages 4 fromages quattro formaggi
 gnocchis 800 g, gorgonzola 100 g, mozzarella 125 g, parmesan 60 g, comte 80 g, creme 250 ml, muscade 1 pincee, noix 30 g
+%FOUR 220
 Fais la sauce > fondre:Fais fondre > poele 6 Sauce > Chauffe {creme} à feu doux avec {gorgonzola}, {comte} râpé, {mozzarella} en dés et {muscade}. Remue jusqu’à une sauce lisse.
 Cuis les gnocchis > bouillir:Cuis / egoutter:Égoutte > bouillir 3 Gnocchis > Plonge {gnocchis} dans l’eau bouillante salée et sors-les dès qu’ils remontent.
 Gratine > couches:Verse / enfourner:Dore > four 8 Gratin @220 > Mélange avec la sauce, poivre, parsème de {parmesan} et de {noix}, puis passe sous le gril.
@@ -252,6 +253,7 @@ Finis > verser:Crème / mijoter:Couvre > bouillir 10 Lotte > Mixe la sauce, ajou
 @Homard Thermidor|plat|4|homard gruyere|30|3|homard thermidor lobster gratine
 homard 2 piece, beurre 50 g, farine 30 g, lait 250 ml, creme 100 ml, moutarde 1 cs, cognac 2 cs, echalotes 2 piece, gruyere 60 g, estragon 1 cs, oeuf 2 piece
 Cuis les homards > bouillir:Fais cuire > bouillir 8 Homards > Cuis {homard} dans l’eau bouillante très salée, laisse tiédir, coupe en deux dans la longueur. Retire la chair, coupe-la en dés et garde les carapaces.
+%FOUR 230
 Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 10 Sauce > Fais fondre {echalotes} hachées dans {beurre}, ajoute {farine}, puis {lait} et {creme} en fouettant. Hors du feu, ajoute {cognac}, {moutarde}, {estragon}, les jaunes de {oeuf} et ~.
 Garnis > louche:Garnis / parsemer:Fromage > couper > Mélange la chair avec la sauce, remplis les carapaces et couvre de {gruyere} râpé.
 Gratine > enfourner:Dore > four 8 Homards @230 > Passe sous le gril très chaud jusqu’à ce que ce soit doré.
@@ -260,6 +262,7 @@ boeuf-a-braiser 1200 g, biere 750 ml, oignon 4 piece, beurre 40 g, vergeoise 2 c
 Dore la viande > cocotte:Fais dorer > poele 12 Bœuf > Dore {boeuf-a-braiser} en gros cubes dans {beurre}, en plusieurs fois, puis réserve.
 Fonds les oignons > couper:Émince / cocotte:Fais fondre > poele 12 Oignons > Fais fondre {oignon} émincés, ajoute {vergeoise} et laisse caraméliser.
 Mijote > verser:Verse / mijoter:Couvre > bouillir 150 Carbonade > Remets la viande, verse {biere} brune, ajoute {thym}, {laurier} et ~. Tartine {pain} de {moutarde} et pose-le dessus. Couvre et laisse mijoter tout doucement.
+%FOUR 220
 Finis > melanger:Remue / enfourner:Frites > four 25 Frites @220 > Écrase le pain dans la sauce et ajoute {vinaigre-de-vin}. Sers avec {frites-surgelees} cuites au four.
 @Ficelle picarde|plat|4|jambon-blanc champignon|25|2|ficelle picarde crepe jambon champignons amiens
 jambon-blanc 4 piece, champignon 400 g, echalotes 2 piece, farine 125 g, oeuf 2 piece, lait 250 ml, creme-fraiche-epaisse 250 g, beurre 50 g, gruyere 100 g, muscade 1 pincee
@@ -464,7 +467,7 @@ aubergine 3 piece, miso 4 cs, mirin 3 cs, sucre 1 cs, huile-de-sesame 1 cs, huil
 %FOUR 210
 Rôtis > couper:Quadrille / enfourner:Enfourne > four 25 Aubergines @210 > Coupe {aubergine} en deux, quadrille la chair, badigeonne de {huile-neutre} et enfourne, chair vers le haut.
 Fais le glaçage > fouetter:Mélange > melanger > Mélange {miso}, {mirin}, {sucre} et {huile-de-sesame}.
-Laque > verserplat:Laque / enfourner:Dore > four 5 Glaçage @230 > Tartine les aubergines et passe sous le gril jusqu’à ce que ça bulle. Parsème de {graines-de-sesame} et de {oignons-nouveaux}.
+Laque > verserplat:Laque / enfourner:Dore > four 5 Glaçage @230 > Monte le four à 230 °C, tartine les aubergines et passe-les sous le gril jusqu’à ce que ça bulle. Parsème de {graines-de-sesame} et de {oignons-nouveaux}.
 @Quiche tortilla express au jambon|plat|2|tortillas-de-ble oeuf jambon-blanc|5|1|tortilla quiche wrap oeuf viral quiche sans pate
 tortillas-de-ble 1 piece, oeuf 3 piece, jambon-blanc 2 piece, creme 80 ml, emmental 50 g, tomates-cerises 80 g, ciboulette 1 cs
 %FOUR 190

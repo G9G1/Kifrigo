@@ -259,7 +259,7 @@ pate-feuilletee 1 piece, lait 500 ml, oeuf 6 piece, sucre 140 g, maizena 40 g, v
 Fais les croûtes > couper:Découpe / enfourner:Enfourne > four 20 Croûtes @190 > Fonce 6 petits cercles avec {pate-feuilletee}, pique le fond et enfourne avec des poids.
 Fais la crème > fouetter:Fouette / bouillir:Fais épaissir > bouillir 6 Crème > Fouette les jaunes de {oeuf}, 90 g de sucre et {maizena}. Verse {lait} chaud et {vanille}, fais épaissir, puis ajoute {beurre}.
 Allège > neige:Monte / melanger:Mélange > repos 60 Puits > Monte 3 blancs avec le reste de {sucre} et incorpore-les à la crème encore chaude. Remplis les croûtes en dôme.
-Caramélise > parsemer:Cassonade / enfourner:Dore > four 3 Caramel @240 > Poudre de {cassonade} et caramélise au chalumeau ou sous le gril.
+Caramélise > parsemer:Cassonade / enfourner:Dore > four 3 Caramel @240 > Poudre de {cassonade} et caramélise au chalumeau, ou sous le gril à 240 °C.
 @Nougatine aux amandes|gouter|6|amandes-effilees sucre|15|2|nougatine amandes caramel croquant
 amandes-effilees 200 g, sucre 250 g, sirop-de-glucose 60 g, beurre 20 g
 %FOUR 150
@@ -289,7 +289,7 @@ Fais le feuilletage > etaler:Étale / frigo:Au frais > repos 60 Rouleau > Étale
 Forme > ecraser:Pousse / louche:Garnis > couper > Pousse le centre de chaque tranche avec les pouces pour former un cône, remplis de farce et pince le bord.
 %FOUR 200
 Enfourne > enfourner:Enfourne > four 24 Sfogliatelle @200 > Enfourne jusqu’à ce que les feuilles s’ouvrent et dorent. Poudre de {sucre-glace}.
-@Ambassadeur, génoise à la crème et aux fruits confits|dessert|8|lait amandes|45|2|ambassadeur gateau patisserie creme kirsch pate amande
+@Ambassadeur, génoise à la crème et aux fruits confits|dessert|8|lait amandes|45|2|ambassadeur gateau patisserie creme kirsch massepain
 oeuf 6 piece, sucre 200 g, farine 120 g, lait 400 ml, maizena 35 g, cranberries-sechees 60 g, abricots-secs 60 g, rhum 3 cs, creme 150 ml, pate-d-amande 200 g
 %FOUR 180
 Cuis la génoise > fouetter:Fouette / enfourner:Enfourne > four 22 Génoise @180 > Fouette 4 œufs et 120 g de sucre jusqu’à ce que ça triple, ajoute {farine} et enfourne. Coupe en deux.

@@ -290,6 +290,8 @@ for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [
     if re.match('Tartare de saumon|Ceviche', h[0]): k['securite'] = CRU
     if re.match('Poisson à la tahitienne|Poke bowl|Makis|Chirashi|Poisson cru mariné', h[0]): k['securite'] = CRU
     if h[0].startswith('Huîtres nature'): k['securite'] = 'Huîtres crues : achetées vivantes, gardées au frigo et mangées le jour même. Déconseillées aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
+    if h[0].startswith('California'): k['securite'] = 'Surimi du rayon frais : garde les rolls au frigo et mange-les le jour même.'
+    if h[0].startswith(('Sashimi', 'Sushi burger', 'Saumon gravlax', 'Tataki de thon', 'Thon mi-cuit', 'Tartare de saumon')): k['securite'] = CRU
     if 'Tartare de bœuf' in h[0]: k['securite'] = 'Viande crue : demande au boucher un morceau pour tartare et mange-le aussitôt. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
     if h[0].startswith('Bulots mayonnaise'): k['securite'] += ' Mayonnaise à l’œuf cru : déconseillée aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
     if h[1] == 'entree' and set(ids) & {'foie-gras','rillettes','pate-de-campagne','coppa','viande-des-grisons','saucisson','truite-fumee','tarama','oeufs-de-lump','oeufs-de-saumon','caviar','surimi'}: k['securite'] = 'Produit froid du rayon frais : garde-le au frigo et respecte la date. Déconseillé aux femmes enceintes et aux personnes fragiles.'
@@ -301,7 +303,7 @@ for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [
         if x: k['principal'].append(x)
         elif not k['principal']: err.append(f'{h[0]} : principal {p}')
     if basique or h[0] in BASES: k['basique'] = 1
-    if h[0].startswith(('Œufs à la coque', 'Œufs mollets', 'Œufs au plat')): k['securite'] = 'Jaune coulant : prends des œufs très frais. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles, qui cuisent aussi le jaune.'
+    if h[0].startswith(('Œufs à la coque', 'Œufs mollets', 'Œufs au plat', 'Œufs bénédicte', 'Œuf parfait', 'Œufs en meurette', 'Œufs turcs')): k['securite'] = 'Jaune coulant : prends des œufs très frais. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles, qui cuisent aussi le jaune.'
     OUT.append(reperes(k, k['id']))
 for f in set(REP) - SERVIS: err.append('sources jamais utilisées ' + f)
 vus = {}; F2 = []
