@@ -1,5 +1,5 @@
 import { useEffect, useSyncExternalStore, useState } from 'react'
-import { notifier, reglerFond, sonneEnFond } from './alarme'
+import { debloquerLecteur, notifier, reglerFond, sonneVraiment } from './alarme'
 /** Chaque minuteur garde son heure de fin réelle : il reste juste après une veille ou un rechargement. */
 export interface Minuteur { id: string; nom: string; recette: string; total: number; fin?: number; reste?: number; sonne?: boolean }
 const CLE = 'kifrigo-minuteurs'
@@ -31,13 +31,21 @@ export function useTic(actif: boolean) {
 }
 let ctx: AudioContext | undefined
 /** Le son doit être débloqué par un geste, sinon iPhone et Android le refusent. */
-export function preparerSon() { try { ctx ??= new AudioContext(); void ctx.resume() } catch { /* pas de son */ } }
-export function biper() {
-  if (ctx?.state === 'running' && !sonneEnFond()) for (const [i, f] of [880, 1175, 880, 1175].entries()) {
+export function preparerSon() { debloquerLecteur(); try { ctx ??= new AudioContext(); void ctx.resume().catch(() => {}) } catch { /* pas de son */ } }
+/** Secours : quelques notes Web Audio si le lecteur n'a pas pu démarrer. */
+async function notes() {
+  if (!ctx || await sonneVraiment() || !liste.some(m => m.sonne)) return
+  // iOS suspend le contexte après un appel ou un passage en arrière-plan.
+  if (ctx.state !== 'running') { void ctx.resume().catch(() => {}); return }
+  for (const [i, f] of [880, 1175, 880, 1175].entries()) {
     const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime + i * 0.22
     o.frequency.value = f; o.type = 'triangle'; g.gain.setValueAtTime(0.0001, t); g.gain.exponentialRampToValueAtTime(0.5, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.2)
     o.connect(g).connect(ctx.destination); o.start(t); o.stop(t + 0.21)
   }
+}
+export function biper() {
+  syncFond() // relance le lecteur s'il a été interrompu
+  void notes()
   navigator.vibrate?.([300, 120, 300])
 }
 export function demarrerSurveillance() {
@@ -51,7 +59,8 @@ export function demarrerSurveillance() {
   }
   const i = setInterval(verifier, 500)
   document.addEventListener('visibilitychange', verifier)
-  document.addEventListener('pointerdown', () => { if (liste.length) { preparerSon(); syncFond() } })
+  // Au doigt, seule la fin du toucher compte comme un geste qui autorise le son.
+  for (const geste of ['touchend', 'click']) document.addEventListener(geste, () => { if (liste.length) { preparerSon(); syncFond() } })
   window.addEventListener('storage', e => { if (e.key === CLE) { liste = lire(); abonnes.forEach(f => f()) } })
   verifier()
   return () => clearInterval(i)

@@ -1,5 +1,8 @@
 import { useEffect, useState } from 'react'
 /**
+ * La sonnerie passe par un lecteur audio : sur iPhone, le bouton silencieux coupe Web Audio mais pas un
+ * lecteur. Web Audio ne sert que de secours, si le lecteur est refusé.
+ *
  * Alarme écran verrouillé. Un site gratuit ne peut pas programmer un réveil : on laisse jouer un son
  * presque inaudible, ce qui évite en général que le téléphone endorme l'app, puis on passe à l'alarme.
  * C'est un choix de l'utilisateur, car ce son peut couper la musique d'une autre application.
@@ -22,16 +25,39 @@ const veille = () => wav(10, t => Math.sin(2 * Math.PI * 40 * t) * 0.0012)
 const sonnerie = () => wav(2, t => { const k = Math.floor(t / 0.22), u = t - k * 0.22; return k > 3 || u > 0.2 ? 0 : Math.sin(2 * Math.PI * [880, 1175, 880, 1175][k] * t) * 0.6 * Math.min(1, u / 0.01) * Math.exp(-u * 9) })
 
 let lecteur: HTMLAudioElement | undefined, mode = '', sons: Record<string, string> = {}
-/** Vrai quand le lecteur s'occupe lui-même de la sonnerie. */
-export const sonneEnFond = () => mode === 'sonne' && !!lecteur && !lecteur.paused
+let debloque = false, depart: Promise<boolean> = Promise.resolve(false)
+const auPlus = (p: Promise<boolean>, ms = 400) => Promise.race([p, new Promise<boolean>(f => setTimeout(() => f(false), ms))])
+/** Vrai quand le lecteur joue vraiment la sonnerie. */
+export const sonneVraiment = async () => await auPlus(depart) && mode === 'sonne' && !!lecteur && !lecteur.paused
+/** « playback » fait sonner même en mode silencieux (iOS 17 et plus) ; « auto » laisse la musique tranquille le reste du temps. */
+function session(type: 'playback' | 'auto') {
+  const s = (navigator as Navigator & { audioSession?: { type: string } }).audioSession
+  if (s && s.type !== type) try { s.type = type } catch { /* non réglable */ }
+}
+/** À appeler pendant un geste : le lecteur pourra ensuite sonner seul. Muet, pour ne pas couper la musique. */
+export function debloquerLecteur() {
+  if (debloque || mode || typeof Audio === 'undefined') return
+  const l = lecteur ??= new Audio()
+  const son = sons.sonne ??= sonnerie()
+  l.muted = true; if (l.src !== son) l.src = son // le recharger annulerait un essai en cours
+  void l.play().then(() => { debloque = true; if (!mode) { l.pause(); l.muted = false } }).catch(() => { /* prochain geste */ })
+}
+/** Essai du son, avec le même chemin qu'un vrai minuteur : sonne seul 3 secondes après le geste. */
+export async function essayerSon(fini: () => void) {
+  const attendre = (ms: number) => new Promise(f => setTimeout(f, ms))
+  debloquerLecteur(); await attendre(3000)
+  reglerFond('sonne', 'essai du son'); const ok = await sonneVraiment()
+  await attendre(4000); fini()
+  return ok
+}
 export function reglerFond(voulu: '' | 'veille' | 'sonne', titre = '', arret?: () => void) {
-  if (!active || typeof Audio === 'undefined') voulu = ''
+  if ((!active && voulu === 'veille') || typeof Audio === 'undefined') voulu = ''
   if (voulu === mode && (!voulu || !lecteur?.paused)) return
-  mode = voulu
+  mode = voulu; session(voulu ? 'playback' : 'auto')
   if (!voulu) { lecteur?.pause(); if ('mediaSession' in navigator) navigator.mediaSession.metadata = null; return }
-  lecteur ??= new Audio(); lecteur.loop = true
+  lecteur ??= new Audio(); lecteur.loop = true; lecteur.muted = false
   lecteur.src = sons[voulu] ??= voulu === 'veille' ? veille() : sonnerie()
-  void lecteur.play().catch(() => { /* il faudra toucher l'écran */ })
+  depart = lecteur.play().then(() => debloque = true, () => false) // refusé : il faudra toucher l'écran
   if ('mediaSession' in navigator) {
     navigator.mediaSession.metadata = new MediaMetadata({ title: voulu === 'sonne' ? `C’est prêt : ${titre}` : `Minuteur : ${titre}`, artist: 'Kifrigo', artwork: [{ src: './logo-192.png', sizes: '192x192', type: 'image/png' }] })
     // Pause sur l'écran verrouillé : arrête l'alarme si elle sonne, sinon le minuteur continue.
