@@ -1,0 +1,351 @@
+# Desserts, boissons et apéros encore absents (1er janv. 2027).
+@Pavlova roulée aux framboises|dessert|8|oeuf framboises creme|20|2|pavlova roulee meringue roll framboise
+oeuf 5 piece, sucre 250 g, maizena 10 g, jus-de-citron 1 cs, creme 250 ml, mascarpone 125 g, framboises 250 g, sucre-glace 3 cs, pistaches 30 g
+%FOUR 160
+Monte la meringue > neige:Monte / melanger:Mélange > melanger > Fouette les blancs de {oeuf}, puis ajoute {sucre} cuillère par cuillère jusqu’à ce que ce soit ferme et brillant. Ajoute {maizena} et {jus-de-citron}.
+Enfourne > etaler:Étale / enfourner:Enfourne > four 25 Meringue @160 > Étale en rectangle sur une plaque tapissée de papier. Enfourne : le dessus doit être sec, l’intérieur moelleux. Retourne sur un papier couvert de la moitié de {sucre-glace} et laisse refroidir.
+Roule > fouetter:Fouette / servir:Roule > repos 60 Pavlova > Fouette {creme} et {mascarpone} bien froids avec le reste de sucre glace. Étale, ajoute les trois quarts de {framboises}, roule en t’aidant du papier et mets au frais. Décore du reste des fruits et de {pistaches}.
+@Cookies moelleux au citron|gouter|8|citrons beurre|15|1|cookies citron lemon cookies crinkle
+beurre 120 g, sucre 150 g, oeuf 1 piece, citrons 2 piece, farine 220 g, levure-chimique 5 g, sel 1 pincee, sucre-glace 60 g
+Fais la pâte > fouetter:Fouette / melanger:Mélange > repos 60 Pâte > Fouette {beurre} mou et {sucre}, puis {oeuf}, le zeste de {citrons} et 2 cuillères à soupe de leur jus. Ajoute {farine}, {levure-chimique} et {sel}. Laisse au frais.
+%FOUR 175
+Enfourne > boules:Roule / enfourner:Enfourne > four 11 Cookies @175 > Forme des boules, roule-les dans {sucre-glace} et enfourne. Ils doivent craqueler et rester très clairs.
+@Cheesecake au Nutella sans cuisson|dessert|8|pate-a-tartiner fromage-a-tartiner|20|1|cheesecake nutella sans cuisson no bake
+petits-beurre 200 g, beurre 80 g, fromage-a-tartiner 400 g, pate-a-tartiner 300 g, sucre-glace 40 g, creme 200 ml, noisettes 40 g
+Fais la base > ecraser:Écrase / etaler:Tasse > melanger > Écrase {petits-beurre}, mélange avec {beurre} fondu et tasse au fond d’un moule de 20 cm.
+Fais la crème > fouetter:Fouette > melanger > Fouette {fromage-a-tartiner}, les deux tiers de {pate-a-tartiner} et {sucre-glace}. Ajoute {creme} montée en chantilly.
+Laisse prendre > couches:Étale / frigo:Au frais > repos 360 Cheesecake > Verse sur la base et laisse au frais.
+Finis > verserplat:Nappe > melanger > Démoule, nappe du reste de pâte à tartiner tiédie et ajoute {noisettes} concassées.
+@Pain aux graines et aux céréales|gouter|10|farine-complete graines-de-tournesol|15|1|pain aux cereales graines maison pain complet
+farine-complete 300 g, farine 200 g, levure-de-boulanger-seche 6 g, sel 2 cc, miel 1 cs, graines-de-tournesol 50 g, graines-de-lin 30 g, graines-de-sesame 20 g, flocons-d-avoine 30 g, huile-olive 2 cs
+Pétris > melanger:Pétris > melanger 8 Pâte > Mélange {farine-complete}, {farine}, {levure-de-boulanger-seche} et {sel}. Ajoute {miel}, {huile-olive} et 330 ml d’eau tiède. Pétris, puis ajoute {graines-de-tournesol}, {graines-de-lin} et {graines-de-sesame}.
+Laisse lever > repos:Laisse lever > repos 90 Pâte > Couvre et laisse doubler.
+Façonne > boules:Façonne / repos:Laisse lever > repos 40 Pain > Mets en boudin dans un moule à cake huilé, parsème de {flocons-d-avoine} et laisse encore gonfler.
+%FOUR 210
+Enfourne > enfourner:Enfourne > four 38 Pain @210 > Enfourne jusqu’à ce que le pain sonne creux dessous. Laisse refroidir avant de trancher.
+@Brioche tressée au sucre perlé|gouter|8|farine beurre|25|2|brioche tressee sucre perle maison
+farine 400 g, levure-de-boulanger-seche 8 g, lait 130 ml, oeuf 3 piece, sucre 60 g, sel 1 cc, beurre 120 g, sucre-en-morceaux 40 g
+Pétris > melanger:Pétris > melanger 12 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sucre} et {sel}. Bats {oeuf} et garde 2 cuillères à soupe pour dorer. Ajoute le reste et {lait} tiède, pétris, puis ajoute {beurre} mou en morceaux jusqu’à ce que la pâte se décolle.
+Laisse lever > repos:Laisse lever > repos 90 Pâte > Couvre et laisse doubler.
+Tresse > couper:En trois / servir:Tresse > repos 60 Tresse > Roule trois longs boudins, tresse-les et laisse gonfler sur une plaque.
+%FOUR 170
+Enfourne > etaler:Dore / enfourner:Enfourne > four 28 Brioche @170 > Dore avec l’œuf gardé, parsème de {sucre-en-morceaux} concassé, ou de sucre perlé, et enfourne.
+@Bostock, brioche aux amandes gratinée|gouter|4|brioche poudre-d-amandes|15|1|bostock brioche amande brioche rassise
+brioche 320 g, poudre-d-amandes 80 g, beurre 70 g, sucre 70 g, oeuf 1 piece, sirop 4 cs, amandes-effilees 40 g, sucre-glace 1 cs
+%FOUR 180
+Fais la crème > fouetter:Fouette > melanger > Fouette {beurre} mou, {sucre}, {oeuf} et {poudre-d-amandes}.
+Garnis > tremper:Imbibe / etaler:Étale > couper > Imbibe les tranches de {brioche} avec {sirop}, étale la crème d’amandes et parsème de {amandes-effilees}.
+Enfourne > enfourner:Enfourne > four 15 Bostock @180 > Enfourne jusqu’à ce que le dessus soit doré. Saupoudre de {sucre-glace}.
+@Escargots feuilletés à la pistache|gouter|6|pate-feuilletee creme-de-pistache|15|1|escargot pistache chocolat roule feuillete
+pate-feuilletee 1 piece, creme-de-pistache 120 g, pepites-chocolat 60 g, oeuf 1 piece, pistaches 30 g
+Garnis > etaler:Étale / servir:Roule > repos 20 Rouleau > Étale {creme-de-pistache} sur {pate-feuilletee}, parsème de {pepites-chocolat}, roule serré et mets au congélateur.
+%FOUR 190
+Enfourne > couper:En tranches / enfourner:Enfourne > four 20 Escargots @190 > Coupe en tranches de 2 cm, aplatis-les un peu, dore avec {oeuf} battu et enfourne. Parsème de {pistaches} concassées.
+@Tresse feuilletée au Nutella|gouter|6|pate-feuilletee pate-a-tartiner|10|1|tresse nutella feuilletee etoile nutella
+pate-feuilletee 1 piece, pate-a-tartiner 180 g, oeuf 1 piece, noisettes 30 g, sucre-glace 1 cs
+%FOUR 190
+Garnis > etaler:Étale / couper:Incise > couper > Étale {pate-a-tartiner} au centre de {pate-feuilletee}, sur toute la longueur. Coupe les deux côtés en bandes et rabats-les en les croisant.
+Enfourne > enfourner:Enfourne > four 25 Tresse @190 > Dore avec {oeuf} battu, parsème de {noisettes} concassées et enfourne jusqu’à ce que ce soit bien doré. Saupoudre de {sucre-glace}.
+@Brioche à partager au Nutella|gouter|10|farine pate-a-tartiner|30|2|brioche nutella pull apart moelleuse etoile
+farine 450 g, levure-de-boulanger-seche 8 g, lait 200 ml, oeuf 2 piece, sucre 50 g, sel 1 cc, beurre 80 g, pate-a-tartiner 250 g, sucre-glace 1 cs
+Pétris > melanger:Pétris > melanger 10 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sucre} et {sel}. Bats {oeuf} et garde 2 cuillères à soupe pour dorer. Ajoute le reste et {lait} tiède, pétris, puis ajoute {beurre} mou.
+Laisse lever > repos:Laisse lever > repos 90 Pâte > Couvre et laisse doubler.
+Façonne > etaler:Garnis / boules:Referme > repos 40 Brioche > Divise en petites boules de 60 g, aplatis-les, mets une cuillère de {pate-a-tartiner} au centre, referme bien et serre-les dans un moule. Laisse gonfler.
+%FOUR 175
+Enfourne > enfourner:Enfourne > four 25 Brioche @175 > Dore avec l’œuf gardé et enfourne. Saupoudre de {sucre-glace} et sers tiède.
+@Gaufres protéinées à l’avoine et au skyr|gouter|2|flocons-d-avoine skyr|5|1|gaufres proteinees protein waffles avoine skyr
+flocons-d-avoine 100 g, skyr 150 g, oeuf 2 piece, levure-chimique 5 g, vanille 0.5 cc, myrtilles 100 g, miel 2 cc, huile-neutre 1 cc
+Mixe > ecraser:Mixe > melanger > Mixe {flocons-d-avoine}, {skyr}, {oeuf}, {levure-chimique} et {vanille} jusqu’à ce que ce soit lisse.
+Cuis > louche:Verse > poele 8 Gaufres > Huile un gaufrier très chaud avec {huile-neutre}, verse la pâte et cuis jusqu’à ce que les gaufres se décollent seules.
+Sers > parsemer:Fruits > melanger > Ajoute {myrtilles} et {miel}.
+@Gaufres de pommes de terre au fromage|plat|2|pomme-de-terre oeuf|15|1|gaufres de pommes de terre potato waffles
+pomme-de-terre 500 g, oeuf 2 piece, farine 40 g, comte 80 g, ciboulette 2 cs, creme-fraiche-epaisse 4 cs, saumon-fume 2 piece, huile-neutre 1 cs
+Râpe > couper:Râpe / egoutter:Presse > couper > Râpe {pomme-de-terre} et presse-les très fort dans un torchon.
+Mélange > melanger:Mélange > melanger > Mélange avec {oeuf}, {farine}, {comte} râpé, la moitié de {ciboulette} et ~.
+Cuis > louche:Verse > poele 12 Gaufres > Huile le gaufrier avec {huile-neutre} et cuis jusqu’à ce que ce soit bien doré et croustillant. Sers avec {creme-fraiche-epaisse}, {saumon-fume} et le reste de ciboulette.
+@Gaufres de patate douce|plat|2|patates-douces oeuf|15|1|gaufres de patate douce sweet potato waffles oeuf avocat
+patates-douces 400 g, oeuf 4 piece, farine 70 g, levure-chimique 4 g, paprika-fume 0.5 cc, avocats 1 piece, huile-neutre 1 cs, graines-de-sesame 1 cc
+Râpe > couper:Râpe / egoutter:Presse > couper > Râpe {patates-douces} finement et presse-la.
+Cuis > melanger:Mélange / louche:Verse > poele 10 Gaufres > Mélange avec la moitié de {oeuf}, {farine}, {levure-chimique}, {paprika-fume} et ~. Cuis dans un gaufrier huilé avec {huile-neutre}.
+Sers > casser:Casse les œufs / couches:Dresse > poele 4 Œufs > Cuis le reste des œufs au plat. Sers sur les gaufres avec {avocats} en lamelles et {graines-de-sesame}.
+@Pudding de chia au chocolat|dessert|2|graines-de-chia cacao|5|1|pudding chia chocolat chia pudding petit dejeuner
+graines-de-chia 50 g, boisson-a-l-amande 350 ml, cacao 2 cs, sirop-d-erable 2 cs, vanille 0.5 cc, framboises 80 g, chocolat-noir 10 g
+Mélange > fouetter:Fouette > melanger > Fouette {cacao}, {sirop-d-erable} et {vanille} avec un peu de {boisson-a-l-amande}, puis ajoute le reste et {graines-de-chia}.
+Laisse gonfler > frigo:Au frais > repos 240 Chia > Remue de nouveau après 10 minutes pour éviter les paquets, puis laisse au frais.
+Sers > parsemer:Fruits > melanger > Ajoute {framboises} et {chocolat-noir} en copeaux.
+@Granité au café et chantilly|dessert|4|cafe creme|10|1|granite cafe granita al caffe sicile
+cafe 400 ml, sucre 70 g, creme 150 ml, sucre-glace 1 cs
+Mélange > melanger:Mélange > melanger > Fais fondre {sucre} dans {cafe} fort et chaud, puis laisse refroidir.
+Congèle > frigo:Au congélateur > repos 180 Granité > Verse dans un plat large et mets au congélateur. Gratte à la fourchette toutes les 40 minutes pour faire des paillettes.
+Sers > fouetter:Monte > melanger > Fouette {creme} avec {sucre-glace} et pose-la sur le granité.
+@Bâtonnets glacés au yaourt et aux fruits rouges|dessert|6|yaourt-grec framboises|10|1|batonnets glaces yaourt popsicle fruits rouges frozen yogurt
+yaourt-grec 400 g, miel 3 cs, framboises 150 g, fraises 150 g, vanille 0.5 cc
+Prépare les fruits > ecraser:Écrase > couper > Écrase {framboises} et coupe {fraises} en tranches.
+Remplis > melanger:Mélange / couches:Alterne > melanger > Mélange {yaourt-grec}, {miel} et {vanille}. Alterne yaourt et fruits dans des moules à bâtonnets.
+Congèle > frigo:Au congélateur > repos 300 Bâtonnets > Plante les bâtons et congèle. Passe les moules sous l’eau tiède pour démouler.
+@Frappuccino maison au caramel|gouter|2|cafe lait caramel|5|1|frappuccino caramel starbucks cafe glace mixe
+cafe 200 ml, lait 200 ml, caramel 4 cs, sucre 1 cs, creme 120 ml, sucre-glace 1 cs
+Glace le café > frigo:Au congélateur > repos 180 Café > Verse {cafe} froid dans un bac à glaçons et congèle.
+Mixe > ecraser:Mixe > melanger > Mixe les glaçons de café, {lait}, {sucre} et la moitié de {caramel} jusqu’à ce que ce soit mousseux.
+Sers > fouetter:Monte / verserplat:Caramel > melanger > Fouette {creme} avec {sucre-glace}, pose-la dessus et nappe du reste de caramel.
+@Matcha glacé à la fraise|gouter|2|the-matcha fraises lait|10|1|iced matcha latte strawberry matcha fraise starbucks
+fraises 200 g, sucre 2 cs, the-matcha 2 cc, boisson-a-l-avoine 400 ml
+Prépare les fraises > ecraser:Écrase > melanger > Écrase {fraises} avec {sucre} et répartis-les au fond de deux grands verres.
+Fouette le matcha > fouetter:Fouette > melanger > Tamise {the-matcha} et fouette-le avec 6 cuillères à soupe d’eau chaude, mais pas bouillante, jusqu’à ce que ça mousse.
+Monte > couches:En couches > melanger > Ajoute des glaçons, verse {boisson-a-l-avoine} froid doucement, puis le matcha. Mélange avant de boire.
+@Latte glacé à la pistache|gouter|2|cafe creme-de-pistache lait|5|1|iced pistachio latte pistache cafe glace
+creme-de-pistache 4 cs, lait 350 ml, cafe 120 ml, creme 80 ml, pistaches 10 g
+Prépare les verres > etaler:Nappe > melanger > Étale la moitié de {creme-de-pistache} sur les bords de deux verres, puis ajoute des glaçons.
+Verse > verser:Verse > melanger > Verse {lait} froid, puis {cafe} serré et refroidi, tout doucement.
+Finis > fouetter:Fouette > melanger > Fouette {creme} avec le reste de crème de pistache, juste épaissie. Pose-la dessus avec {pistaches} concassées.
+@Pumpkin spice latte maison|gouter|2|potimarron lait cafe|5|1|pumpkin spice latte citrouille starbucks automne
+potimarron 100 g, lait 400 ml, cafe 120 ml, sirop-d-erable 2 cs, cannelle 0.5 cc, gingembre-en-poudre 0.25 cc, muscade 1 pincee, creme 100 ml
+Cuis le potimarron > couper:En dés / bouillir:Cuis > bouillir 12 Potimarron > Cuis {potimarron} en dés, égoutte et mixe en purée lisse.
+Chauffe > fouetter:Fouette > poele 5 Lait > Chauffe {lait}, la purée, {sirop-d-erable}, {cannelle}, {gingembre-en-poudre} et {muscade} sans faire bouillir, puis mixe pour que ça mousse.
+Sers > verser:Verse / fouetter:Monte > melanger > Verse sur {cafe} bien fort et ajoute {creme} fouettée.
+@Golden latte au curcuma et au miel|gouter|2|boisson-a-l-amande curcuma|5|1|golden latte lait d or curcuma
+boisson-a-l-amande 500 ml, curcuma 1 cc, cannelle 0.5 cc, gingembre-en-poudre 0.25 cc, poivre 1 pincee, miel 2 cc, huile-de-coco 1 cc
+Chauffe > fouetter:Fouette > poele 6 Lait > Chauffe doucement {boisson-a-l-amande}, {curcuma}, {cannelle}, {gingembre-en-poudre}, {poivre} et {huile-de-coco} en fouettant, sans faire bouillir.
+Sers > verser:Verse > melanger > Hors du feu, ajoute {miel}. Fouette encore pour faire mousser et sers très chaud.
+@Jus vert pomme, concombre et épinards|gouter|2|pomme concombre epinards|10|1|jus vert detox green juice
+pomme 2 piece, concombre 200 g, epinards 60 g, citrons 1 piece, gingembre 1 cc, menthe 1 cs
+Mixe > couper:En morceaux / ecraser:Mixe > melanger > Coupe {pomme} et {concombre}. Mixe-les longtemps avec {epinards}, {gingembre}, {menthe}, le jus de {citrons} et 300 ml d’eau froide.
+Filtre > egoutter:Filtre > melanger > Filtre si tu veux un jus clair et bois-le tout de suite, avec des glaçons.
+@Horchata mexicaine au riz et à la cannelle|gouter|4|riz-basmati cannelle|10|1|horchata mexique boisson riz cannelle
+riz-basmati 200 g, cannelle 2 cc, amandes 60 g, lait 400 ml, sucre 80 g, vanille 1 cc
+Trempe > repos:Laisse tremper > repos 480 Riz > Couvre {riz-basmati}, {amandes} et {cannelle} avec 800 ml d’eau tiède et laisse une nuit au frais.
+Mixe > ecraser:Mixe / egoutter:Filtre > melanger > Mixe longtemps, puis filtre dans un linge fin en pressant.
+Finis > melanger:Mélange > melanger > Ajoute {lait}, {sucre} et {vanille}. Sers très frais avec des glaçons.
+@Gâteau de Savoie|gouter|8|oeuf fecule-de-pomme-de-terre|15|2|gateau de savoie biscuit leger
+oeuf 5 piece, sucre 160 g, farine 70 g, fecule-de-pomme-de-terre 70 g, vanille 1 cc, sel 1 pincee, beurre 15 g, sucre-glace 2 cs
+%FOUR 165
+Fouette les jaunes > separer:Sépare / fouetter:Fouette > melanger > Sépare {oeuf}. Fouette les jaunes, {sucre} et {vanille} jusqu’à ce que ce soit presque blanc.
+Ajoute les blancs > neige:Monte / melanger:Mélange > melanger > Monte les blancs avec {sel}. Ajoute-les aux jaunes en même temps que {farine} et {fecule-de-pomme-de-terre} tamisées, sans casser les bulles.
+Enfourne > moule:Verse / enfourner:Enfourne > four 38 Gâteau @165 > Beurre un moule haut avec {beurre}, verse et enfourne sans ouvrir le four. Démoule tiède et saupoudre de {sucre-glace}.
+@Gâteau chocolat et betterave|gouter|8|betterave chocolat-noir|15|1|gateau chocolat betterave moelleux beetroot chocolate cake
+betterave 300 g, chocolat-noir 200 g, oeuf 3 piece, sucre 130 g, huile-neutre 80 ml, farine 120 g, cacao 2 cs, levure-chimique 8 g, sel 1 pincee, sucre-glace 1 cs
+%FOUR 175
+Mixe > ecraser:Mixe > melanger > Mixe {betterave} cuite en purée très lisse avec {huile-neutre}.
+Fais la pâte > bain:Fais fondre / melanger:Mélange > melanger > Fouette {oeuf} et {sucre}. Ajoute {chocolat-noir} fondu et la purée, puis {farine}, {cacao}, {levure-chimique} et {sel}.
+Enfourne > moule:Verse / enfourner:Enfourne > four 32 Gâteau @175 > Verse dans un moule de 22 cm et enfourne : le centre reste fondant. Saupoudre de {sucre-glace}.
+@Tarte poire et chocolat|dessert|8|poires chocolat-noir|20|1|tarte poire chocolat ganache
+pate-sablee 1 piece, poires 4 piece, chocolat-noir 200 g, creme 200 ml, oeuf 2 piece, sucre 40 g, amandes-effilees 30 g
+%FOUR 180
+Précuis le fond > foncer:Fonce / enfourner:Enfourne > four 12 Fond @180 > Garnis un moule de 24 cm avec {pate-sablee}, pique-la et précuis-la à blanc.
+Fais la crème > fondre:Fais fondre / fouetter:Fouette > melanger > Verse {creme} chaude sur {chocolat-noir}, mélange, puis ajoute {oeuf} et {sucre}.
+Garnis > couper:En lamelles / enfourner:Enfourne > four 25 Tarte @180 > Verse la crème sur le fond, pose {poires} en lamelles, parsème de {amandes-effilees} et enfourne : le centre doit trembler un peu.
+@Tarte façon Snickers|dessert|10|cacahuetes caramel chocolat-noir|30|2|tarte snickers caramel cacahuete chocolat
+pate-sablee 1 piece, cacahuetes 200 g, caramel 250 g, beurre-de-cacahuete 80 g, chocolat-au-lait 200 g, creme 180 ml, fleur-de-sel 0.5 cc
+%FOUR 180
+Cuis le fond > foncer:Fonce / enfourner:Enfourne > four 20 Fond @180 > Garnis un moule de 24 cm avec {pate-sablee}, pique-la et cuis-la entièrement à blanc.
+Garnis > fondre:Fais fondre / couches:Garnis > repos 30 Caramel > Chauffe {caramel} avec {beurre-de-cacahuete} et {fleur-de-sel}, ajoute les trois quarts de {cacahuetes} et verse sur le fond froid. Mets au frais.
+Nappe > fondre:Fais fondre / verserplat:Nappe > repos 120 Tarte > Verse {creme} chaude sur {chocolat-au-lait}, mélange et nappe le caramel. Ajoute le reste des cacahuètes et laisse prendre.
+@Tarte à la crème brûlée|dessert|8|creme oeuf|20|2|tarte creme brulee vanille caramelisee
+pate-sablee 1 piece, creme 400 ml, lait 100 ml, oeuf 5 piece, sucre 80 g, vanille 2 cc, cassonade 5 cs
+%FOUR 180
+Précuis le fond > foncer:Fonce / enfourner:Enfourne > four 15 Fond @180 > Garnis un moule de 24 cm avec {pate-sablee}, pique-la et précuis-la à blanc.
+Fais la crème > fouetter:Fouette > melanger > Fouette les jaunes de {oeuf} et {sucre} sans faire mousser. Verse {creme} et {lait} tièdes avec {vanille}.
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 40 Tarte @120 > Verse sur le fond et enfourne à 120 °C : le centre doit trembler. Laisse au moins 2 heures au frais.
+Caramélise > parsemer:Cassonade > poele 2 Caramel > Saupoudre de {cassonade} et passe le chalumeau, ou 2 minutes sous le gril très chaud, juste avant de servir.
+@Tarte au fromage blanc|dessert|8|fromage-blanc oeuf|15|1|tarte fromage blanc alsacienne kasekuche
+pate-brisee 1 piece, fromage-blanc 600 g, oeuf 4 piece, sucre 130 g, creme 150 ml, maizena 50 g, vanille 1 cc, citrons 1 piece
+%FOUR 175
+Fais l’appareil > fouetter:Fouette > melanger > Fouette {fromage-blanc} égoutté, les jaunes de {oeuf}, {sucre}, {creme}, {maizena}, {vanille} et le zeste de {citrons}.
+Allège > neige:Monte / melanger:Mélange > melanger > Monte les blancs en neige et ajoute-les doucement.
+Enfourne > foncer:Fonce / enfourner:Enfourne > four 50 Tarte @175 > Garnis un moule haut de 24 cm avec {pate-brisee}, verse et enfourne. Laisse refroidir dans le four entrouvert pour que la tarte ne retombe pas trop.
+@Tarte au saumon et aux épinards|plat|6|saumon epinards|15|1|tarte saumon epinards quiche
+pate-brisee 1 piece, saumon 300 g, epinards 400 g, oeuf 3 piece, creme 250 ml, emmental 60 g, moutarde 1 cs, muscade 1 pincee, beurre 15 g
+Fonds les épinards > poele:Fais tomber / egoutter:Presse > poele 5 Épinards > Fais tomber {epinards} dans {beurre}, puis presse-les pour retirer l’eau.
+%FOUR 185
+Garnis > foncer:Fonce / couches:Garnis > couper > Garnis un moule de 26 cm avec {pate-brisee} et tartine-la de {moutarde}. Répartis les épinards et {saumon} en cubes.
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 38 Tarte @185 > Fouette {oeuf}, {creme}, {muscade} et ~, verse, parsème de {emmental} et enfourne.
+@Tatin de tomates cerises|plat|4|tomates-cerises pate-feuilletee|10|1|tatin de tomates tarte tatin salee tomate
+tomates-cerises 600 g, pate-feuilletee 1 piece, miel 2 cs, vinaigre-balsamique 2 cs, huile-olive 2 cs, thym 1 cc, ail 2 piece, burrata 125 g, basilic 2 cs
+%FOUR 200
+Caramélise > poele:Caramélise > poele 8 Tomates > Chauffe {huile-olive}, {miel}, {vinaigre-balsamique} et {ail} écrasé dans une poêle qui va au four. Ajoute {tomates-cerises}, {thym} et ~, et laisse réduire le jus.
+Enfourne > couches:Couvre / enfourner:Enfourne > four 28 Tatin @200 > Couvre de {pate-feuilletee}, rentre les bords, pique et enfourne.
+Retourne > servir:Retourne > melanger > Attends 5 minutes et retourne sur un plat. Ajoute {burrata} déchirée et {basilic}.
+@Tatin d’endives au chèvre et au miel|plat|4|endives pate-feuilletee|10|1|tatin endives chevre miel
+endives 6 piece, pate-feuilletee 1 piece, beurre 30 g, miel 3 cs, jus-de-citron 1 cs, buche-de-chevre 150 g, noix 40 g, thym 1 cc
+Caramélise > couper:En deux / poele:Caramélise > poele 20 Endives > Coupe {endives} en deux. Dore-les dans {beurre} avec {miel}, {jus-de-citron} et ~, côté plat dessous, à couvert puis à découvert.
+%FOUR 200
+Enfourne > couches:Couvre / enfourner:Enfourne > four 28 Tatin @200 > Range-les côté plat dessous dans un moule, couvre de {pate-feuilletee} en rentrant les bords et enfourne.
+Finis > servir:Retourne / parsemer:Chèvre > melanger > Retourne, puis ajoute {buche-de-chevre} en rondelles, {noix} et {thym}.
+@Tatin d’oignons rouges au balsamique|plat|4|oignons-rouges pate-feuilletee|10|1|tatin oignons rouges echalotes balsamique
+oignons-rouges 5 piece, pate-feuilletee 1 piece, beurre 30 g, sucre-roux 2 cs, vinaigre-balsamique 4 cs, thym 1 cc, feta 80 g
+Caramélise > couper:En deux / poele:Caramélise > poele 22 Oignons > Coupe {oignons-rouges} en grosses rondelles sans les défaire. Dore-les à feu doux dans {beurre} et {sucre-roux}, puis ajoute {vinaigre-balsamique}, {thym} et ~.
+%FOUR 200
+Enfourne > couches:Couvre / enfourner:Enfourne > four 28 Tatin @200 > Serre-les dans un moule, couvre de {pate-feuilletee} en rentrant les bords et enfourne.
+Retourne > servir:Retourne > melanger > Attends 5 minutes, retourne et parsème de {feta} émiettée.
+@Cake au citron et graines de pavot|gouter|8|citrons farine|15|1|cake citron pavot lemon poppy seed
+farine 220 g, sucre 180 g, oeuf 3 piece, beurre 140 g, yaourt-grec 120 g, citrons 2 piece, graines-de-pavot 2 cs, levure-chimique 9 g, sucre-glace 120 g
+%FOUR 170
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Frotte le zeste de {citrons} avec {sucre}. Fouette avec {oeuf}, puis ajoute {beurre} fondu, {yaourt-grec}, {farine}, {levure-chimique} et {graines-de-pavot}.
+Enfourne > moule:Verse / enfourner:Enfourne > four 48 Cake @170 > Verse dans un moule à cake et enfourne jusqu’à ce qu’une lame ressorte sèche.
+Glace > verserplat:Nappe > melanger > Mélange {sucre-glace} avec un peu de jus de citron et nappe le cake froid.
+@Cake à la pistache et aux framboises|gouter|8|pistaches framboises|15|1|cake pistache framboise moelleux
+pistaches 120 g, farine 150 g, sucre 140 g, oeuf 3 piece, beurre 140 g, creme-de-pistache 60 g, levure-chimique 9 g, framboises 150 g, sucre-glace 60 g
+%FOUR 170
+Fais la pâte > ecraser:Mixe / melanger:Mélange > melanger > Mixe {pistaches} en poudre en gardant quelques morceaux. Fouette {oeuf} et {sucre}, puis ajoute {beurre} fondu, {creme-de-pistache}, {farine}, {levure-chimique} et la poudre.
+Enfourne > moule:Verse / enfourner:Enfourne > four 48 Cake @170 > Ajoute {framboises}, verse dans un moule à cake et enfourne.
+Glace > verserplat:Nappe > melanger > Délaye {sucre-glace} dans une cuillère d’eau, nappe le cake froid et ajoute les morceaux de pistache.
+@Cake marbré au matcha|gouter|8|the-matcha farine|20|1|cake matcha marbre matcha loaf
+farine 220 g, sucre 170 g, oeuf 3 piece, beurre 150 g, lait 80 ml, the-matcha 2 cs, levure-chimique 9 g, vanille 1 cc, chocolat-blanc 80 g
+%FOUR 170
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette {beurre} mou et {sucre}, ajoute {oeuf}, {lait}, puis {farine} et {levure-chimique}.
+Sépare > separer:En deux > melanger > Partage en deux. Ajoute {the-matcha} d’un côté et {vanille} de l’autre.
+Enfourne > moule:Alterne / enfourner:Enfourne > four 45 Cake @170 > Alterne les pâtes dans un moule à cake, trace un zigzag au couteau et enfourne. Nappe de {chocolat-blanc} fondu une fois froid.
+@Truffes coco et chocolat blanc|gouter|6|coco-rapee chocolat-blanc|15|1|truffes coco raffaello maison chocolat blanc
+chocolat-blanc 200 g, creme 70 ml, beurre 20 g, coco-rapee 120 g, amandes 20 piece
+Fais la ganache > bain:Fais fondre / melanger:Mélange > poele 4 Ganache > Fais fondre doucement {chocolat-blanc}, {creme} et {beurre}, puis ajoute la moitié de {coco-rapee}.
+Laisse prendre > frigo:Au frais > repos 180 Ganache > Laisse durcir au frigo.
+Roule > boules:Forme des boules > couper > Enferme chacune des {amandes} dans une petite boule et roule-la dans le reste de coco. Garde au frais.
+@Bananes glacées au chocolat|dessert|4|bananes chocolat-noir|15|1|banane chocolat glacee congelee cacahuete bark
+bananes 3 piece, beurre-de-cacahuete 4 cs, chocolat-noir 150 g, huile-de-coco 1 cs, cacahuetes 30 g, fleur-de-sel 1 pincee
+Assemble > couper:En rondelles / couches:Assemble > repos 60 Bananes > Coupe {bananes} en rondelles et colle-les deux par deux avec {beurre-de-cacahuete}. Mets au congélateur.
+Enrobe > bain:Fais fondre / tremper:Trempe > poele 3 Chocolat > Fais fondre {chocolat-noir} et {huile-de-coco}, trempe les bananes, puis parsème de {cacahuetes} concassées et de {fleur-de-sel}.
+Laisse prendre > frigo:Au congélateur > repos 30 Bouchées > Remets au congélateur et sors-les 5 minutes avant de les manger.
+@Bananes flambées au rhum|dessert|2|bananes rhum|5|1|bananes flambees rhum antilles
+bananes 3 piece, beurre 30 g, cassonade 3 cs, rhum 4 cs, vanille 0.5 cc, glace-a-la-vanille 150 g
+Caramélise > couper:En deux / poele:Fais dorer > poele 6 Bananes > Coupe {bananes} en deux dans la longueur. Dore-les dans {beurre}, puis ajoute {cassonade} et {vanille}.
+Flambe > verser:Rhum > poele 2 Rhum > Coupe la hotte, éloigne tout ce qui peut brûler, verse {rhum} tiédi et flambe avec une longue allumette. Laisse la flamme s’éteindre seule. Sans flamber, laisse simplement bouillir une minute.
+Sers > servir:Sers > melanger > Sers aussitôt avec {glace-a-la-vanille}.
+@Verrines de betterave et chèvre frais|entree|4|betterave chevre-frais|15|1|verrine betterave chevre apero
+betterave 400 g, chevre-frais 150 g, creme-fraiche-epaisse 80 g, vinaigre-balsamique 1 cs, huile-olive 1 cs, noix 30 g, ciboulette 1 cs
+Mixe > ecraser:Mixe > melanger > Mixe {betterave} cuite avec {vinaigre-balsamique}, {huile-olive} et ~.
+Fais la crème > fouetter:Fouette > melanger > Fouette {chevre-frais} et {creme-fraiche-epaisse}.
+Monte > couches:En couches / frigo:Au frais > repos 30 Verrines > Répartis la betterave, puis la crème. Mets au frais, et ajoute {noix} et {ciboulette} au dernier moment.
+@Verrines de concombre à la menthe et à la feta|entree|4|concombre feta|10|1|verrine concombre feta menthe apero ete
+concombre 500 g, yaourt-grec 200 g, feta 100 g, menthe 2 cs, jus-de-citron 1 cs, ail 1 piece, huile-olive 1 cs
+Mixe > couper:En morceaux / ecraser:Mixe > melanger > Garde un morceau de {concombre} pour décorer. Mixe le reste avec {yaourt-grec}, {ail}, {jus-de-citron}, la moitié de {menthe} et ~.
+Monte > couches:En couches / frigo:Au frais > repos 30 Verrines > Verse dans des verres et mets au frais. Ajoute {feta} émiettée, le concombre en petits dés, le reste de menthe et {huile-olive}.
+@Feuilletés au chèvre et au miel|entree|4|pate-feuilletee buche-de-chevre|10|1|feuillete chevre miel apero
+pate-feuilletee 1 piece, buche-de-chevre 180 g, miel 2 cs, noix 30 g, thym 1 cc, oeuf 1 piece, roquette 50 g
+%FOUR 200
+Garnis > couper:En carrés / couches:Garnis > couper > Coupe {pate-feuilletee} en carrés. Pose {buche-de-chevre} en rondelles, {miel}, {noix} et {thym}, puis rabats deux coins. Dore avec {oeuf} battu.
+Enfourne > enfourner:Enfourne > four 20 Feuilletés @200 > Enfourne jusqu’à ce que ce soit gonflé et doré. Sers avec {roquette}.
+@Feuilletés jambon et fromage|plat|4|pate-feuilletee jambon-blanc|10|1|feuillete jambon fromage friand
+pate-feuilletee 2 piece, jambon-blanc 4 piece, comte 150 g, creme-fraiche-epaisse 100 g, moutarde 1 cs, oeuf 1 piece, graines-de-sesame 1 cs
+%FOUR 200
+Garnis > etaler:Tartine / couches:Garnis > couper > Mélange {creme-fraiche-epaisse} et {moutarde}. Coupe {pate-feuilletee} en rectangles, tartine-en la moitié, ajoute {jambon-blanc} plié et {comte} râpé.
+Referme > couches:Referme > couper > Couvre avec les autres rectangles, soude à la fourchette, dore avec {oeuf} battu et ajoute {graines-de-sesame}.
+Enfourne > enfourner:Enfourne > four 24 Feuilletés @200 > Enfourne jusqu’à ce que ce soit bien doré.
+@Pinwheels, roulés de tortilla au saumon fumé|entree|4|tortillas-de-ble saumon-fume|10|1|pinwheels wraps apero roules tortilla saumon
+tortillas-de-ble 3 piece, fromage-a-tartiner 150 g, saumon-fume 6 piece, concombre 150 g, aneth 2 cs, jus-de-citron 1 cs, roquette 30 g
+Tartine > melanger:Mélange / etaler:Tartine > melanger > Mélange {fromage-a-tartiner}, {aneth} et {jus-de-citron}, puis tartine {tortillas-de-ble} jusqu’au bord.
+Roule > couches:Garnis / servir:Roule > repos 60 Rouleaux > Ajoute {saumon-fume}, {concombre} en fins bâtonnets et {roquette}. Roule très serré, emballe et mets au frais.
+Coupe > couper:En tranches > couper > Coupe en tranches de 2 cm et sers debout.
+@Brochettes tomate, mozzarella et basilic|entree|4|tomates-cerises mozzarella|10|1|brochettes tomate mozza caprese apero
+tomates-cerises 24 piece, mozzarella 250 g, basilic 4 cs, huile-olive 2 cs, vinaigre-balsamique 1 cs, fleur-de-sel 1 pincee
+Enfile > couper:En cubes / couches:Enfile > couper > Coupe {mozzarella} en petits cubes. Enfile sur des piques {tomates-cerises}, la mozzarella et {basilic}.
+Assaisonne > verserplat:Nappe > melanger > Nappe de {huile-olive} et de {vinaigre-balsamique}, puis ajoute {fleur-de-sel}.
+@Brochettes de melon, jambon cru et mozzarella|entree|4|melon jambon-cru|10|1|brochettes melon jambon cru apero
+melon 1 piece, jambon-cru 8 piece, mozzarella 200 g, menthe 2 cs, huile-olive 1 cs, poivre 0.5 cc
+Prépare > couper:En cubes > couper > Coupe {melon} en boules ou en cubes, et {mozzarella} en petits morceaux.
+Enfile > couches:Enfile > couper > Enfile le melon, {jambon-cru} plié et la mozzarella. Ajoute {huile-olive}, {poivre} et {menthe}. Sers bien frais.
+@Figues rôties au chèvre et au miel|entree|4|figues chevre-frais|10|1|figues roties chevre miel jambon cru
+figues 8 piece, chevre-frais 120 g, miel 2 cs, noix 40 g, jambon-cru 4 piece, thym 1 cc
+%FOUR 200
+Garnis > couper:Incise / couches:Garnis > couper > Incise {figues} en croix, ouvre-les et garnis de {chevre-frais}. Entoure-les d’une demi-tranche de {jambon-cru}.
+Enfourne > verserplat:Miel / enfourner:Enfourne > four 12 Figues @200 > Ajoute {miel}, {thym} et {noix}, puis enfourne jusqu’à ce qu’elles soient fondantes.
+@Asperges vertes roulées au bacon|entree|4|asperges bacon|10|1|asperges bacon four airfryer
+asperges 24 piece, bacon 12 piece, huile-olive 1 cs, parmesan 20 g, poivre 0.5 cc, jus-de-citron 1 cs
+%FOUR 200
+Roule > couper:Coupe la base / servir:Roule > couper > Coupe la base dure de {asperges}. Entoure-les deux par deux d’une tranche de {bacon}.
+Enfourne > enfourner:Enfourne > four 16 Asperges @200 > Ajoute {huile-olive} et {poivre}, et enfourne jusqu’à ce que le bacon soit croustillant. Finis avec {parmesan} et {jus-de-citron}.
+@Poivrons marinés à l’ail et à l’huile d’olive|entree|4|poivron-rouge|10|1|poivrons marines grilles antipasti
+poivron-rouge 4 piece, ail 2 piece, huile-olive 6 cs, vinaigre-de-vin 1 cs, basilic 2 cs, sel 0.5 cc
+%FOUR 230
+Grille > enfourner:Enfourne > four 35 Poivrons @230 > Enfourne {poivron-rouge} entiers en les tournant, jusqu’à ce que la peau soit noire par endroits.
+Pèle > repos:Laisse suer / couper:En lanières > repos 15 Poivrons > Enferme-les dans un saladier couvert, puis pèle-les et coupe-les en lanières.
+Marine > melanger:Mélange / frigo:Au frais > repos 120 Marinade > Mélange avec {huile-olive}, {vinaigre-de-vin}, {ail} en fines lamelles, {basilic} et {sel}, puis laisse au frais.
+@Galettes de lentilles corail aux épices|plat|2|lentilles-corail carotte|15|1|galettes lentilles corail vegetarien
+lentilles-corail 180 g, carotte 1 piece, oignon 0.5 piece, ail 1 piece, oeuf 1 piece, flocons-d-avoine 50 g, curry 2 cc, coriandre-fraiche 2 cs, huile-olive 3 cs, yaourt-grec 120 g, salade-verte 80 g
+Cuis les lentilles > bouillir:Cuis / egoutter:Égoutte > bouillir 10 Lentilles > Cuis {lentilles-corail} et égoutte-les très bien. Laisse tiédir.
+Fais la pâte > couper:Râpe / melanger:Mélange > repos 15 Pâte > Mélange avec {carotte} râpée, {oignon} et {ail} hachés, {oeuf}, {flocons-d-avoine}, {curry}, {coriandre-fraiche} et ~. Laisse gonfler.
+Dore > boules:Façonne / poele:Fais dorer > poele 9 Galettes > Forme des galettes et dore-les dans {huile-olive}. Sers avec {yaourt-grec} et {salade-verte}.
+@Gratin de poisson à la crème|plat|4|cabillaud pomme-de-terre|20|1|gratin poisson cabillaud creme pommes de terre
+cabillaud 600 g, pomme-de-terre 700 g, poireaux 1 piece, creme 300 ml, moutarde 1 cs, gruyere 80 g, chapelure 20 g, beurre 20 g, aneth 1 cs
+Cuis les pommes de terre > couper:En rondelles / bouillir:Cuis > bouillir 12 Pommes de terre > Coupe {pomme-de-terre} en rondelles et cuis-les à l’eau salée, puis égoutte.
+Fonds le poireau > couper:Émince / poele:Fais fondre > poele 10 Poireau > Émince {poireaux} et fais-les fondre dans {beurre}. Ajoute {creme}, {moutarde}, {aneth} et ~.
+%FOUR 200
+Enfourne > couches:Assemble / enfourner:Enfourne > four 22 Gratin @200 > Range les pommes de terre, {cabillaud} en gros morceaux et la crème. Parsème de {gruyere} râpé et de {chapelure}, puis enfourne.
+@Gratin de gnocchis à la tomate et à la mozzarella|plat|4|gnocchis mozzarella|10|1|gratin gnocchi alla sorrentina tomate mozzarella
+gnocchis 800 g, coulis-de-tomates 600 ml, ail 2 piece, huile-olive 2 cs, mozzarella 250 g, parmesan 40 g, basilic 3 cs
+Fais la sauce > mijoterpoele:Laisse mijoter > poele 12 Sauce > Fais revenir {ail} écrasé dans {huile-olive}, ajoute {coulis-de-tomates}, la moitié de {basilic} et ~.
+Cuis les gnocchis > bouillir:Cuis / egoutter:Égoutte > bouillir 3 Gnocchis > Cuis {gnocchis} dans l’eau salée jusqu’à ce qu’ils remontent.
+%FOUR 220
+Gratine > couches:Assemble / enfourner:Enfourne > four 14 Gratin @220 > Mélange gnocchis et sauce dans un plat, ajoute {mozzarella} égouttée en morceaux et {parmesan}, et enfourne jusqu’à ce que ça bulle. Finis avec le reste de basilic.
+@Carottes glacées au miel et au beurre|entree|4|carotte miel|5|1|carottes glacees miel accompagnement
+carotte 8 piece, beurre 40 g, miel 2 cs, thym 1 cc, jus-d-orange 4 cs
+Cuis > couper:En bâtons / mijoterpoele:Couvre > poele 18 Carottes > Coupe {carotte} en gros bâtons. Couvre d’eau à mi-hauteur avec {beurre}, {miel}, {thym} et ~, et cuis à petits bouillons.
+Glace > verser:Orange / poele:Laisse réduire > poele 6 Glaçage > Ajoute {jus-d-orange} et laisse réduire sans couvercle, en remuant, jusqu’à ce que les carottes brillent.
+@Fenouil braisé à l’orange|entree|4|fenouil oranges|10|1|fenouil braise orange accompagnement
+fenouil 3 piece, oranges 2 piece, huile-olive 3 cs, miel 1 cs, bouillon-de-legumes 150 ml, olives-noires 40 g, parmesan 30 g
+Dore > couper:En quartiers / poele:Fais dorer > poele 10 Fenouil > Coupe {fenouil} en quartiers et dore-les dans {huile-olive}.
+Braise > verser:Verse / mijoterpoele:Couvre > poele 25 Fenouil > Ajoute {bouillon-de-legumes}, {miel}, le jus de {oranges}, {olives-noires} et ~. Couvre et cuis à feu doux, puis laisse réduire. Parsème de {parmesan}.
+@Linguine aux fruits de mer|plat|4|linguine moules crevettes|20|2|pates fruits de mer frutti di mare spaghetti
+linguine 360 g, moules 800 g, crevettes 250 g, calamars 250 g, tomates-cerises 250 g, ail 4 piece, vin-blanc 150 ml, huile-olive 5 cs, piment 0.5 cc, persil 4 cs
+Ouvre les moules > egoutter:Rince / mijoter:Couvre > bouillir 5 Moules > Rince {moules} et ouvre-les à couvert avec {vin-blanc}. Jette celles qui restent fermées et filtre le jus.
+Cuis les pâtes > bouillir:Cuis les pâtes > bouillir 9 Pâtes > Cuis {linguine} dans l’eau salée, 2 minutes de moins que le paquet.
+Saisis > couper:En anneaux / poele:Saisis > poele 7 Fruits de mer > Chauffe {huile-olive} avec {ail} et {piment}. Saisis {calamars} en anneaux et {crevettes} décortiquées, puis ajoute {tomates-cerises} coupées et le jus des moules.
+Mélange > melanger:Mélange > poele 2 Pâtes > Ajoute les pâtes et les moules, et remue à feu vif jusqu’à ce que le jus enrobe tout. Goûte, puis ajoute ~ et {persil}.
+@Conchiglioni farcis ricotta et épinards|plat|4|conchiglioni ricotta epinards|25|1|conchiglioni farcis epinards ricotta grosses pates stuffed shells
+conchiglioni 300 g, ricotta 400 g, epinards 400 g, parmesan 50 g, oeuf 1 piece, muscade 1 pincee, coulis-de-tomates 600 ml, ail 2 piece, huile-olive 2 cs, mozzarella-rapee 120 g
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Égoutte > bouillir 10 Pâtes > Cuis {conchiglioni} dans l’eau salée, 3 minutes de moins que le paquet, et égoutte-les à l’envers.
+Fais la farce > poele:Fais tomber / melanger:Mélange > poele 5 Épinards > Fais tomber {epinards} dans la moitié de {huile-olive} avec {ail} haché, presse-les bien et hache-les. Mélange avec {ricotta}, {oeuf}, {muscade}, la moitié de {parmesan} et ~.
+%FOUR 190
+Enfourne > couches:Garnis / enfourner:Enfourne > four 25 Conchiglioni @190 > Verse {coulis-de-tomates} dans un plat avec le reste d’huile. Pose les pâtes farcies, parsème de {mozzarella-rapee} et du reste de parmesan, puis enfourne.
+@Gnocchis au saumon et à la crème citronnée|plat|4|gnocchis saumon|10|1|gnocchi saumon creme citron epinards
+gnocchis 800 g, saumon 400 g, epinards 150 g, creme 250 ml, citrons 1 piece, echalotes 2 piece, huile-olive 2 cs, parmesan 30 g, aneth 2 cs
+Dore les gnocchis > poele:Fais dorer > poele 8 Gnocchis > Dore {gnocchis} dans {huile-olive} jusqu’à ce qu’ils croustillent. Réserve.
+Fais la sauce > couper:En cubes / mijoterpoele:Laisse mijoter > poele 8 Sauce > Fais revenir {echalotes} hachées, ajoute {creme}, le zeste de {citrons} et {saumon} en cubes, jusqu’à ce que la chair s’effeuille.
+Finis > melanger:Mélange > poele 2 Gnocchis > Ajoute {epinards}, un peu de jus de citron et les gnocchis. Ajoute ~, {parmesan} et {aneth}.
+@Pain au chocolat maison en pâte feuilletée|gouter|4|pate-feuilletee chocolat-noir|10|1|pain au chocolat chocolatine viennoiserie rapide
+pate-feuilletee 1 piece, chocolat-noir 100 g, oeuf 1 piece, sucre 1 cs
+%FOUR 195
+Façonne > couper:En rectangles / servir:Roule > couper > Coupe {pate-feuilletee} en rectangles de la taille d’une main. Pose deux bâtons de {chocolat-noir} sur chacun, et roule avec la soudure dessous.
+Enfourne > etaler:Dore / enfourner:Enfourne > four 20 Pains au chocolat @195 > Dore avec {oeuf} battu, saupoudre de {sucre} et enfourne jusqu’à ce que ce soit gonflé et doré.
+@Cupcakes à la vanille et glaçage au beurre|gouter|12|farine beurre|25|2|cupcakes vanille glacage anniversaire
+farine 180 g, sucre 150 g, oeuf 2 piece, beurre 240 g, lait 100 ml, levure-chimique 7 g, vanille 2 cc, sucre-glace 250 g, vermicelles-colores 2 cs
+%FOUR 175
+Fais la pâte > fouetter:Fouette > melanger > Fouette la moitié de {beurre} mou et {sucre}. Ajoute {oeuf}, la moitié de {vanille}, {farine}, {levure-chimique} et {lait}.
+Enfourne > moule:Répartis / enfourner:Enfourne > four 18 Cupcakes @175 > Répartis dans des caissettes et enfourne. Laisse refroidir complètement.
+Glace > fouetter:Fouette longtemps > melanger 5 Glaçage > Fouette le reste du beurre mou jusqu’à ce qu’il blanchisse. Ajoute {sucre-glace} et le reste de vanille, poche sur les cupcakes et décore de {vermicelles-colores}.
+@Shortbread, sablés écossais au beurre|gouter|10|beurre farine|10|1|shortbread sables ecossais beurre
+farine 270 g, beurre 180 g, sucre 90 g, fleur-de-sel 0.5 cc
+Fais la pâte > melanger:Sable / frigo:Au frais > repos 30 Pâte > Sable {farine}, {beurre} froid, {fleur-de-sel} et les trois quarts de {sucre} du bout des doigts. Tasse dans un moule carré de 20 cm et mets au frais.
+%FOUR 160
+Enfourne > couper:Marque / enfourner:Enfourne > four 38 Shortbread @160 > Marque des bâtons au couteau, pique à la fourchette et enfourne : ils doivent rester clairs. Saupoudre du reste de sucre et recoupe à chaud.
+@Spätzle au fromage et oignons dorés|plat|4|farine oeuf emmental|20|2|spatzle fromage kasespatzle spaetzle oignons
+farine 350 g, oeuf 4 piece, lait 120 ml, muscade 1 pincee, emmental 200 g, oignon 3 piece, beurre 50 g, ciboulette 2 cs
+Fais la pâte > melanger:Bats la pâte > repos 20 Pâte > Mélange {farine}, {oeuf}, {lait}, {muscade} et ~. Bats-la jusqu’à ce qu’elle fasse des bulles et coule lentement.
+Dore les oignons > couper:En rondelles / poele:Fais dorer > poele 18 Oignons > Coupe {oignon} en fines rondelles et dore-les à feu doux dans {beurre}.
+Cuis les spätzle > louche:Presse / egoutter:Égoutte > bouillir 8 Spätzle > Presse la pâte à travers une passoire à gros trous au-dessus de l’eau salée bouillante. Ils sont cuits quand ils remontent.
+Mélange > couches:Alterne > poele 3 Fromage > Alterne spätzle et {emmental} râpé dans la poêle chaude, puis ajoute les oignons et {ciboulette}.
+@Chapatis, galettes indiennes à la farine complète|gouter|4|farine-complete|15|1|chapati roti galette indienne pain indien
+farine-complete 250 g, sel 0.5 cc, huile-neutre 1 cs, beurre-clarifie 2 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Mélange {farine-complete}, {sel}, {huile-neutre} et 150 ml d’eau tiède. Pétris 5 minutes et couvre.
+Cuis > etaler:Étale fin / poele:Cuis à sec > poele 14 Chapatis > Divise en boules de la taille d’un œuf et étale-les en disques très fins. Cuis-les à sec dans une poêle très chaude, une minute par face, en pressant pour les faire gonfler. Badigeonne de {beurre-clarifie}.
+@Loukoums à la rose|gouter|10|sucre maizena|20|3|loukoum rose turkish delight confiserie
+sucre 500 g, maizena 90 g, jus-de-citron 1 cs, eau-de-rose 2 cs, pistaches 60 g, sucre-glace 60 g
+Fais le sirop > bouillir:Fais bouillir > bouillir 12 Sirop > Fais bouillir {sucre}, {jus-de-citron} et 250 ml d’eau jusqu’à 115 °C.
+Épaissis > fouetter:Fouette / mijoterpoele:Remue > poele 35 Loukoums > Délaye les trois quarts de {maizena} dans 400 ml d’eau froide et chauffe en fouettant jusqu’à une crème épaisse. Verse le sirop petit à petit, puis cuis à feu très doux en remuant souvent, jusqu’à ce que la pâte soit dorée et se décolle.
+Laisse prendre > moule:Verse / repos:Laisse prendre > repos 480 Loukoums > Ajoute {eau-de-rose} et {pistaches}, verse dans un moule huilé et laisse une nuit.
+Coupe > couper:En cubes > couper > Coupe en cubes et roule-les dans {sucre-glace} mélangé au reste de maïzena.
+@Zlabia, spirales frites au miel|gouter|6|farine miel|15|3|zlabia zalabia jalebi ramadan miel
+farine 250 g, maizena 50 g, levure-de-boulanger-seche 5 g, yaourt 60 g, curcuma 0.25 cc, sel 1 pincee, huile-neutre 600 ml, miel 300 g, eau-de-fleur-d-oranger 2 cs
+Fais la pâte > fouetter:Fouette / repos:Laisse lever > repos 90 Pâte > Fouette {farine}, {maizena}, {levure-de-boulanger-seche}, {yaourt}, {curcuma}, {sel} et 280 ml d’eau tiède. Couvre jusqu’à ce que ce soit plein de bulles.
+Fris > louche:En spirale / poele:Fais frire > poele 15 Zlabia > Chauffe {huile-neutre} à 175 °C. Trace des spirales avec une bouteille à bec fin et dore-les des deux côtés, en plusieurs fois.
+Trempe > tremper:Trempe > melanger > Plonge-les encore chaudes dans {miel} tiédi avec {eau-de-fleur-d-oranger}, puis égoutte.
+@Mhadjeb, crêpes algériennes farcies|plat|4|semoule oignon tomate|40|3|mhadjeb mahjouba crepe algerienne tomate oignon
+semoule 350 g, farine 100 g, sel 1 cc, oignon 4 piece, tomate 4 piece, concentre-tomate 1 cs, piment-frais 1 piece, paprika 1 cc, huile-neutre 8 cs
+Fais la pâte > melanger:Pétris longtemps / repos:Laisse reposer > repos 60 Pâte > Mélange {semoule}, {farine}, {sel} et 280 ml d’eau tiède. Pétris 15 minutes jusqu’à ce que la pâte soit très élastique, huile-la et couvre.
+Fais la farce > couper:Émince / mijoterpoele:Laisse fondre > poele 25 Farce > Fais fondre {oignon} émincés dans un quart de {huile-neutre}. Ajoute {tomate} râpées, {concentre-tomate}, {piment-frais} et {paprika}, puis laisse sécher.
+Plie > etaler:Étale très fin / couches:Plie > couper > Étale chaque boule à la main sur un plan très huilé, presque transparente. Pose un peu de farce au centre et plie en carré.
+Cuis > poele:Fais dorer > poele 16 Mhadjeb > Dore-les 3 à 4 minutes par face dans une poêle chaude.
+@Saucisses, purée et sauce aux oignons (bangers and mash)|plat|4|saucisses-de-toulouse pomme-de-terre|15|1|bangers and mash saucisse puree oignons gravy
+saucisses-de-toulouse 4 piece, pomme-de-terre 1000 g, lait 150 ml, beurre 80 g, oignon 3 piece, farine 15 g, bouillon-de-boeuf 400 ml, sauce-worcestershire 1 cs, moutarde-a-l-ancienne 1 cs
+Fais la purée > bouillir:Cuis / ecraser:Écrase > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} à l’eau salée, puis écrase-les avec {lait} chaud et les trois quarts de {beurre}.
+Dore les saucisses > poele:Fais dorer > poele 16 Saucisses > Dore {saucisses-de-toulouse} à feu moyen jusqu’à cuisson à cœur, puis réserve.
+Fais la sauce > couper:Émince / mijoterpoele:Laisse réduire > poele 20 Sauce > Dore {oignon} émincés dans le gras et le reste du beurre. Saupoudre de {farine}, verse {bouillon-de-boeuf}, {sauce-worcestershire} et {moutarde-a-l-ancienne}, puis laisse épaissir.
