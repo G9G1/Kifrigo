@@ -2,8 +2,9 @@
   python3 scripts/nouveautes.py produits [n]      les n produits à regarder cette fois (les moins récemment vus)
   python3 scripts/nouveautes.py connu "nom" ...   les plats déjà dans l'app qui ressemblent à ce nom
   python3 scripts/nouveautes.py date <lien> ...   la date de publication d'une vidéo TikTok, lue dans son numéro
-  python3 scripts/nouveautes.py vus <produit> ... note ces produits comme regardés aujourd'hui"""
-import datetime, json, os, re, sys, unicodedata
+  python3 scripts/nouveautes.py vus <produit> ... note ces produits comme regardés aujourd'hui
+  python3 scripts/nouveautes.py ajouts            range les plats absents d'origin/main dans « Nouveautés » (src/data/ajouts.json)"""
+import datetime, json, os, re, subprocess, sys, unicodedata
 D = os.path.dirname(os.path.abspath(__file__)); DATA = f'{D}/../src/data/'; JOURNAL = f'{D}/nouveautes/journal.json'
 J = lambda f: json.load(open(DATA + f, encoding='utf-8'))
 sl = lambda s: re.sub(r'[^a-z0-9]+', ' ', unicodedata.normalize('NFD', s.lower().replace('œ', 'oe')).encode('ascii', 'ignore').decode()).strip()
@@ -40,5 +41,14 @@ def main(a):
         if faux: sys.exit('produits inconnus : ' + ' '.join(faux))
         j = journal(); j.update({i: datetime.date.today().isoformat() for i in a[1:]})
         json.dump(dict(sorted(j.items())), open(JOURNAL, 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(len(a) - 1, 'produits notés')
+    elif a[0] == 'ajouts':
+        la = lambda f: {r['id'] for r in json.loads(subprocess.check_output(['git', 'show', f'origin/main:src/data/{f}'], cwd=D))}
+        F = ('plats.json', 'recettes.json', 'videos.json'); vieux = set().union(*map(la, F)); ids = [r['id'] for f in F for r in J(f)]
+        try: A = J('ajouts.json')
+        except FileNotFoundError: A = {}
+        auj = datetime.date.today().isoformat(); deja = {i for d, l in A.items() if d != auj for i in l}; n = [i for i in ids if i not in vieux and i not in deja]
+        if n: A[auj] = n
+        A = {d: [i for i in l if i in set(ids)] for d, l in sorted(A.items(), reverse=True)[:12]}
+        json.dump(A, open(DATA + 'ajouts.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(len(n), 'nouveautés du', auj)
     else: sys.exit(__doc__)
 if __name__ == '__main__': main(sys.argv[1:])

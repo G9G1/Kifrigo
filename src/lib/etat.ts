@@ -24,11 +24,12 @@ export interface Etat {
   /** Le menu en préparation. */ menu: { entree?: string; plat?: string; dessert?: string; heure: string }
   /** Conseils déjà montrés. */ astuces: string[]
   /** Recettes ajoutées par l'utilisateur. */ perso: RecettePerso[]
+  /** Dernières fiches ouvertes, la plus récente d'abord. */ vus: string[]
 }
 export interface Categorie { id: string; nom: string }
 export interface Carnet { note?: number; texte?: string; fois?: number; dernier?: string }
 const CLE = 'kifrigo'
-const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], categories: [], rangement: {}, afaire: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, doubles: {}, echanges: {}, menu: { heure: '19:30' }, astuces: [], perso: [] }
+const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], categories: [], rangement: {}, afaire: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, doubles: {}, echanges: {}, menu: { heure: '19:30' }, astuces: [], perso: [], vus: [] }
 const objet = (x: unknown) => !!x && typeof x === 'object' && !Array.isArray(x)
 /** Remet d'aplomb un état ancien, abîmé ou venu d'une sauvegarde : un aliment disparu du catalogue ne doit jamais bloquer l'app. */
 export function assainir(x: Partial<Etat>): Etat {
@@ -40,6 +41,7 @@ export function assainir(x: Partial<Etat>): Etat {
   e.basiques = e.basiques.filter(connu); e.jamais = e.jamais.filter(id => connu(id) || !!FAMILLES[id])
   e.courses = e.courses.filter(c => objet(c) && typeof c.id === 'string' && c.personnes >= 1)
   e.afaire = e.afaire.filter(c => objet(c) && typeof c.id === 'string' && c.personnes >= 1)
+  e.vus = e.vus.filter(id => typeof id === 'string').slice(0, 20)
   e.categories = e.categories.filter(c => objet(c) && typeof c.id === 'string' && typeof c.nom === 'string' && c.nom.trim())
   e.rangement = Object.fromEntries(Object.entries(e.rangement).filter(([p, c]) => e.aimes.includes(p) && e.categories.some(x => x.id === c)))
   e.echanges = Object.fromEntries(Object.entries(e.echanges).map(([p, x]) => [p, objet(x) ? Object.fromEntries(Object.entries(x).filter(([, o]) => o === 'sans' || (objet(o) && connu(o.id) && typeof o.q === 'number'))) : {}]))
@@ -70,6 +72,7 @@ export const ecartes = (e: Pick<Etat, 'refus'>, jour = jourDe()) => Object.keys(
 export const ecarter = (id: string) => modifier(s => ({ refus: { ...Object.fromEntries(ecartes(s).map(x => [x, jourDe()])), [id]: jourDe() } }))
 export const reprendrePlat = (id: string) => modifier(s => { const r = { ...s.refus }; delete r[id]; return { refus: r } })
 export const noter = (id: string, x: Partial<Carnet>) => modifier(s => ({ carnet: { ...s.carnet, [id]: { ...s.carnet[id], ...x } } }))
+export const ouvert = (id: string) => { if (etat.vus[0] !== id) modifier(s => ({ vus: [id, ...s.vus.filter(x => x !== id)].slice(0, 20) })) }
 /** Un plat cuisiné sort des repas à faire. */
 export const cuisine = (id: string) => modifier(s => ({ afaire: s.afaire.filter(c => c.id !== id), carnet: { ...s.carnet, [id]: { ...s.carnet[id], fois: (s.carnet[id]?.fois ?? 0) + 1, dernier: jourDe() } } }))
 /** Une copie de tout, pour changer de téléphone. Rend faux si le fichier ne vient pas de Kifrigo. */

@@ -23,8 +23,9 @@ export function calculer(r: Recette, personnes: number): Calcul {
   let moule: string | undefined
   if (r.echelle.mode === 'entier') {
     f = Math.max(1, Math.round(voulu))
-    const nom = r.echelle.piece ?? 'préparation'
-    if (f !== voulu) notes.push(`Une ${nom} entière fait ${r.portions} parts. Prévois ${f} ${nom}${f > 1 ? 's' : ''}${f > voulu ? ' : il y aura des restes.' : ', avec des parts un peu plus petites.'}`)
+    const nom = r.echelle.piece, fin = f > voulu ? 'il y aura des restes.' : 'les parts seront un peu plus petites.'
+    if (f !== voulu && !nom) notes.push(f > 1 ? `Ce plat se prépare en entier, pour ${r.portions} parts. Fais-en ${f} : ${fin}` : `Ce plat se prépare en entier, pour ${r.portions} parts : ${fin}`)
+    else if (f !== voulu) notes.push(`Une ${nom} entière fait ${r.portions} parts. Prévois ${f} ${nom}${f > 1 ? 's' : ''}${f > voulu ? ' : il y aura des restes.' : ', avec des parts un peu plus petites.'}`)
     if (r.moule) moule = `${f > 1 ? f + ' × ' : ''}${r.moule.forme} de ${r.moule.cm} cm`
   } else if (r.echelle.mode === 'pivot') {
     const base = r.ingredients.find(i => i.id === r.echelle.ingredient)!.q

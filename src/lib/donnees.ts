@@ -6,6 +6,7 @@ import photosJson from '../data/photos-videos.json'
 import platsJson from '../data/leger/plats.json'
 import cadrageJson from '../data/leger/cadrage.json'
 import photosPlatsJson from '../data/leger/photos.json'
+import ajoutsJson from '../data/ajouts.json'
 import beauteJson from '../data/beaute.json'
 import quantitesJson from '../data/quantites-videos.json'
 import type { Equipement, Etape, Famille, Ingredient, LigneIngredient, Vignette, PhotoCreditee, Plat, QuantitesVideo, Recette, Video, Unite } from './types'
@@ -82,6 +83,10 @@ const PHOTOS_PLATS: Record<string, PhotoCreditee> = Object.fromEntries(Object.en
 const PHOTOS_AUTRES: Record<string, PhotoCreditee> = Object.fromEntries(Object.entries(pp.autres).map(([id, n]) => [id, credit(n)]))
 for (const [id, c] of Object.entries(cadrageJson as Record<string, number>)) { const p = PHOTOS[id] ?? RECETTES.find(r => r.id === id)?.photo; if (p) p.c = c }
 for (const r of RECETTES) if (PHOTOS_AUTRES[r.id]) r.photo = PHOTOS_AUTRES[r.id]
+/** Les plats ajoutés depuis 45 jours, comptés depuis le dernier ajout : la rangée « Nouveautés » n'est jamais vide. */
+const AJOUTS = ajoutsJson as Record<string, string[]>, DERNIER = Math.max(...Object.keys(AJOUTS).map(d => Date.parse(d)))
+const NEUFS = new Set(Object.entries(AJOUTS).filter(([d]) => DERNIER - Date.parse(d) <= 45 * 864e5).flatMap(([, l]) => l))
+export const nouveau = (p: { id: string }) => NEUFS.has(p.id)
 /** Le plat a sa propre photo, ou une très belle photo d'un plat du même genre. */
 export const bellePhoto = (p: { photo?: PhotoCreditee }) => !!p.photo && (!p.photo.semblable || !!p.photo.vedette)
 const NOTES = beauteJson as Record<string, number>
@@ -100,6 +105,16 @@ export function lesPlusBelles<T extends { photo?: PhotoCreditee; recette?: Recet
   const vues = new Map<string, number>()
   return l.map(p => ({ p, n: score(p) + 4 * beaute(p) })).sort((a, b) => b.n - a.n)
     .map(x => { const k = x.p.photo?.page ?? '', v = vues.get(k) ?? 0; vues.set(k, v + 1); return { p: x.p, n: x.n - 4 * v } }).sort((a, b) => b.n - a.n).map(x => x.p)
+}
+/** Évite les suites de plats jumeaux (six veloutés d'affilée) : le prochain plat a un autre genre que les sept d'avant et un autre aliment que les trois d'avant, tant que c'est possible. */
+export function varier<T extends { principal: string[]; type: string }>(l: T[], genre: (p: T) => string, max = 240): T[] {
+  const reste = l.slice(0, max), r: T[] = [], genres: string[] = []
+  while (reste.length) {
+    const g = genres.slice(-7), a = r.slice(-3).map(p => p.principal[0]), vue = reste.slice(0, 60)
+    const k = vue.findIndex(p => !g.includes(genre(p)) && !a.includes(p.principal[0])), k2 = k < 0 ? vue.findIndex(p => genre(p) !== g.at(-1) && p.principal[0] !== a.at(-1)) : k
+    const [p] = reste.splice(Math.max(0, k2), 1); r.push(p); genres.push(genre(p))
+  }
+  return [...r, ...l.slice(max)]
 }
 /** En plein écran sur ordinateur, la version 1920 px quand elle existe. */
 export const tresGrande = (p?: PhotoCreditee) => !p ? '' : p.xl ? p.immense.replace('/1280px-', '/1920px-') : p.immense

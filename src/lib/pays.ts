@@ -2,6 +2,7 @@ import paysJson from '../data/pays.json'
 import origines from '../data/origines.json'
 import { PLATS, accompagnement, lesPlusBelles } from './donnees'
 import { normaliser } from './liste-libre'
+import { rubriqueDe } from './rubriques'
 import type { Plat } from './types'
 
 export interface Pays { code: string; nom: string; continent: string; region: string; autres?: string }
@@ -23,6 +24,14 @@ export function memeEsprit(code: string, liste: Plat[] = PLATS) {
   if (!ESPRIT[code]) return []
   const r = new RegExp(ESPRIT[code]), s = ensembles.get(code)
   return lesPlusBelles(liste.filter(p => !p.recette?.perso && !s?.has(p.id) && !accompagnement(p) && r.test(p.nom)))
+}
+/** Une entrée, un plat et un dessert du pays, tirés parmi les plus beaux, sans deux fois le même aliment. Un goûter fait office de dessert, pas une boisson. */
+export function menuDuPays(l: Plat[], hasard = Math.random) {
+  const pris = new Set<string>(), bons = l.filter(p => p.recette && !p.recette.perso && !accompagnement(p))
+  const tirer = (...listes: Plat[][]) => { for (const x of listes) { const neufs = x.filter(p => !p.principal.some(i => pris.has(i))), t = (neufs.length ? neufs : x).slice(0, 8), p = t[Math.floor(hasard() * t.length)]; if (p) { p.principal.forEach(i => pris.add(i)); return p.id } } }
+  const de = (t: Plat['type']) => bons.filter(p => p.type === t)
+  const plat = tirer(de('plat')), entree = tirer(de('entree'), bons.filter(p => p.type === 'plat' && p.entree && p.id !== plat))
+  return { entree, plat, dessert: tirer(de('dessert'), de('gouter').filter(p => rubriqueDe(p, 'gouter') !== 'Smoothies et boissons')) }
 }
 /** Nombre de plats typiques par pays, parmi ceux qu'on peut proposer. */
 export function compterPays(liste: Plat[]) { const ids = new Set(liste.map(p => p.id)); return new Map(PAYS.map(p => [p.code, (TYPIQUES[p.code] ?? []).filter(i => ids.has(i)).length])) }

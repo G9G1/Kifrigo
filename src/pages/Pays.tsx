@@ -1,10 +1,10 @@
 import { useMemo, useState } from 'react'
 import { PLATS } from '../lib/donnees'
-import { useEtat } from '../lib/etat'
+import { modifier, useEtat } from '../lib/etat'
 import { proposables } from '../lib/filtres'
-import { CONTINENTS, PAYS, alphabetique, chercherPays, compterPays, drapeau, memeEsprit, paysDe, typiques, voisins, type Pays } from '../lib/pays'
+import { CONTINENTS, PAYS, alphabetique, chercherPays, compterPays, drapeau, memeEsprit, menuDuPays, paysDe, typiques, voisins, type Pays } from '../lib/pays'
 import type { Plat, TypeRecette } from '../lib/types'
-import { Bouton, Chercher, Puce } from '../ui/Commun'
+import { Bouton, Chercher, Puce, useAvis } from '../ui/Commun'
 import { Roue } from '../ui/Aide'
 import { Icone } from '../ui/Icones'
 import { aller } from '../ui/route'
@@ -48,7 +48,7 @@ export function ListePays() {
 
 /** Un pays : tout ce qui se mange là-bas, de l'entrée au dessert. */
 export function PagePays({ code }: { code: string }) {
-  const e = useEtat(), p = paysDe(code)
+  const e = useEtat(), avis = useAvis(), p = paysDe(code)
   if (memoire.code !== code) Object.assign(memoire, { code, type: undefined, montre: PAGE })
   const [type, setType] = useState(memoire.type), [montre, setMontre] = useState(memoire.montre)
   const ok = useMemo(() => proposables(PLATS, e), [e.allergies, e.jamais, e.equipement])
@@ -57,6 +57,7 @@ export function PagePays({ code }: { code: string }) {
   const sections = SECTIONS.map(([t, nom]) => [t, nom, l.filter(x => x.type === t)] as const).filter(x => x[2].length)
   const choisi = sections.some(s => s[0] === type) ? type : undefined, suite = choisi ? autres.filter(x => x.type === choisi) : autres
   const caches = typiques(code).length - l.length, choisir = (t?: TypeRecette) => { memoire.type = t; memoire.montre = PAGE; setType(t); setMontre(PAGE) }
+  const menu = () => { const avant = e.menu; modifier(s => ({ menu: { ...menuDuPays(l), heure: s.menu.heure } })); aller('/menu'); avis(`Soirée ${p.nom} : ton menu est prêt`, () => modifier(() => ({ menu: avant }))) }
   const detail = (_: Plat) => ({})
   return <>
     <header className={tete}><div className={cadre}><Roue className="bg-white/15 text-white" />
@@ -64,6 +65,7 @@ export function PagePays({ code }: { code: string }) {
       <div className="mt-3 flex items-center gap-4"><Drapeau code={code} className="shrink-0 text-[clamp(56px,17vw,110px)]" /><div className="min-w-0"><h1 lang="fr" className={`${Math.max(...p.nom.split(/[ -]/).map(m => m.length)) > 10 || p.nom.length > 20 ? 'text-[clamp(24px,7vw,64px)]' : 'text-[clamp(32px,9.4vw,80px)]'} !leading-none hyphens-auto [overflow-wrap:break-word]`}>{p.nom}</h1><p className="mt-2 text-lg" data-compteur={l.length}>{l.length ? recettes(l.length) : p.region}</p></div></div></div></header>
     {sections.length > 1 && <div className="onglets sticky top-0 z-20 bg-fond py-3" role="group" aria-label="Que montrer"><Puce actif={!choisi} onClick={() => choisir()}>Tout</Puce>{sections.map(([t, nom, x]) => <Puce key={t} actif={choisi === t} onClick={() => choisir(choisi === t ? undefined : t)}>{nom} <span className="opacity-70">{x.length}</span></Puce>)}</div>}
     <div className={`${cadre} space-y-12 pt-5`}>
+      {l.some(x => x.type === 'plat') && l.some(x => x.type !== 'plat') && !choisi && <button data-menu-pays onClick={menu} className="flex w-full items-center gap-4 rounded-[24px] bg-menthe p-4 pr-5 text-left text-[#12211b] transition-transform active:scale-[.98] min-[700px]:max-w-xl"><span className="grid size-12 shrink-0 place-items-center rounded-full bg-[#12211b] text-white"><Icone nom="de" t={26} /></span><span><span className="block text-lg font-bold">Composer le menu de la soirée</span><span className="block">Kifrigo choisit pour toi, tout prêt à l’heure</span></span></button>}
       {!l.length && <p className="max-w-prose text-lg">{caches ? 'Tes allergies, tes « jamais » ou ton matériel cachent toutes les recettes de ce pays.' : 'Kifrigo n’a pas encore de recette de ce pays.'} En attendant, voici les cuisines les plus proches.</p>}
       {sections.filter(s => !choisi || s[0] === choisi).map(([t, nom, x]) => <section key={t} data-section={t}><h2 className="mb-5 text-[30px] min-[900px]:text-5xl">{nom}</h2><Grille l={x} detail={detail} /></section>)}
       {l.length > 0 && caches > 0 && <p className="text-doux">{caches} autre{caches > 1 ? 's' : ''} recette{caches > 1 ? 's' : ''} cachée{caches > 1 ? 's' : ''} par tes allergies, tes « jamais » ou ton matériel.</p>}

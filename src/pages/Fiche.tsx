@@ -1,7 +1,8 @@
-import { useMemo, useRef, useState, type ReactNode } from 'react'
+import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { motion, useScroll, useTransform } from 'motion/react'
 import { ALLERGENES, CUISSONS, EQUIPEMENTS, INGREDIENTS, PLATS, allergenesDe, court, platParId, sansViande, bellePhoto } from '../lib/donnees'
-import { cuisine, disponibles, ecarter, ecartes, modifier, noter, reprendrePlat, useEtat } from '../lib/etat'
+import { cuisine, disponibles, ecarter, ecartes, modifier, noter, ouvert as retenir, reprendrePlat, useEtat } from '../lib/etat'
+import { airfryer, conseilAirfryer } from '../lib/airfryer'
 import { autorisee, manquants, proposables } from '../lib/filtres'
 import { surTikTok, videoDe } from '../lib/videos'
 import { pour } from '../lib/portions'
@@ -31,7 +32,7 @@ export function Fiche({ r: origine }: { r: Recette }) {
   const sens = n >= avant.current ? 1 : -1, [tech, setTech] = useState<Technique>(); avant.current = n
   /** L'ingrédient d'origine derrière la ligne affichée. */
   const source = (id: string) => echanges.find(([, o]) => o !== 'sans' && o.id === id)?.[0] ?? id
-  const [pretes, reessayer] = useEtapes()
+  const [pretes, reessayer] = useEtapes(), air = airfryer(p) ? conseilAirfryer(r) : undefined
   const temps = r.perso ? [['Temps total', r.temps.preparation]].filter(t => t[1]) as [string, number][] : [['Préparation', r.temps.preparation], ['Cuisson', r.temps.cuisson], ['Repos', r.temps.repos]].filter(t => t[1]) as [string, number][]
   return <article>
     <Entete p={p}><dl className="flex flex-wrap gap-x-9 gap-y-3">{temps.map(([n, t]) => <div key={n}><dt className="text-sm opacity-85">{n}</dt><dd className="chiffre text-2xl">{environ(t)}</dd></div>)}{r.perso ? <button onClick={() => aller(`/ajouter/${r.id}`)} className="min-h-11 rounded-full bg-white/15 px-5 font-semibold">Corriger la recette</button> : <div><dt className="text-sm opacity-85">Difficulté</dt><dd className="chiffre text-2xl">{['Facile', 'Moyen', 'Exigeant'][r.difficulte - 1]}</dd></div>}</dl></Entete>
@@ -56,6 +57,7 @@ export function Fiche({ r: origine }: { r: Recette }) {
           <h2 className="text-[34px] min-[900px]:text-5xl">Comment faire</h2>
           {!r.etapes.length && (r.perso ? <p className="mt-4 text-doux">Aucune étape écrite. Touche « Corriger la recette » pour en ajouter.</p> : pretes === 'ko' ? <p className="mt-4">Les étapes n’ont pas pu être chargées. <button className="min-h-11 font-semibold underline underline-offset-4" onClick={reessayer}>Réessayer</button></p> : <p className="mt-4 text-doux">Un instant…</p>)}
           <ol className="mt-5 space-y-7">{r.etapes.map((s, k) => <li key={k} className="grid grid-cols-[46px_1fr]"><span className="chiffre text-[40px] leading-[.9] text-tomate">{k + 1}</span><div><h3 className={r.perso ? 'hidden' : 'text-[21px]'}>{s.titre}{s.minuteur && <span className="ml-2 whitespace-nowrap font-sans text-sm font-semibold tracking-normal text-doux">{duree(Math.round(s.minuteur / 60 * 10) / 10)}</span>}</h3><p className="mt-1.5 text-[17px] leading-relaxed"><Phrase morceaux={composer(s.texte, c.ingredients, c.facteur)} ouvrir={setTech} /></p>{s.autrement && <p className="mt-2 text-doux"><strong className="text-encre">Ou {s.autrement.nom.toLowerCase()}.</strong> <Phrase morceaux={composer(s.autrement.texte, c.ingredients, c.facteur)} ouvrir={setTech} /></p>}</div></li>)}</ol>
+          {air && <p className="mt-8 rounded-[20px] bg-menthe p-5 text-[#12211b]" data-airfryer><strong>À l’airfryer.</strong> {air}</p>}
           {videoDe(p) && !r.perso && <p className="mt-8 text-doux">Les quantités de la vidéo peuvent être différentes : suis celles de Kifrigo.</p>}
           {r.securite && <p className="mt-8 rounded-[20px] bg-alerte-clair p-5"><strong className="text-alerte">Sécurité.</strong> {r.securite}</p>}
           {r.conseil && <p className="mt-3 rounded-[20px] bg-surface p-5"><strong>Bon à savoir.</strong> {r.conseil}</p>}
@@ -78,6 +80,7 @@ function Haut({ p }: { p: Plat }) {
 }
 /** Le haut de toutes les fiches : la photo du plat, son nom et sa vidéo, toujours au même endroit. */
 function Entete({ p, children }: { p: Plat; children: ReactNode }) {
+  useEffect(() => retenir(p.id), [p.id])
   const { scrollY } = useScroll(), bouge = mouvementActif(), y = useTransform(scrollY, [0, 700], [0, bouge && innerWidth < 900 ? 150 : 0])
   const v = videoDe(p), [ouvert, setOuvert] = useState(false), c = p.teinte
   const bouton = 'inline-flex min-h-14 items-center gap-3 rounded-full bg-white pl-2 pr-6 text-lg font-bold text-[#12211b] transition-transform active:scale-95 min-[900px]:hidden couche:inline-flex!'

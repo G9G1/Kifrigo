@@ -155,7 +155,7 @@ def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, 
     eq = ([['plaques']] if G & {'poele', 'bouillir'} else []) + ([['four']] if 'four' in G else [])
     oe = next((i['q'] for i in I if i['id'] == 'oeuf'), 0); pate = any(i in ids for i in ('pate-brisee', 'pate-sablee', 'pate-feuilletee'))
     un = next((i['q'] for i in I if i['id'] in ('pate-brisee', 'pate-sablee', 'pate-feuilletee')), 0)
-    if pate and un == 1 and type_ != 'gouter': ech = {'mode': 'entier', 'piece': 'quiche' if 'Quiche' in titre else 'tarte'}
+    if pate and un == 1 and type_ != 'gouter': ech = {'mode': 'entier', **({'piece': 'quiche' if 'Quiche' in titre else 'tarte'} if re.search('quiche|tart|tourte|tatin|flammekueche|pie', titre.lower()) else {})}
     elif 'four' in G and oe >= 2 and (moule or re.match('Cake|Flan|Clafoutis|Soufflé|Muffins|Gougères|Financiers|Madeleines|Pain d|Gâteau|Moelleux', titre)): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}
     elif oe >= 2 and (p >= 10 or re.match('Meringues|Raviolis maison|Tortellinis maison|Nougats|Brioche|Éclairs|Macarons|Chouquettes', titre)): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}
     elif oe >= 1 and re.match('Crookie|Corn dogs|Cloud bread|Pancakes soufflés|Mini-pancakes|Pancake géant|Porridge au four façon|Crème brûlée minute|Skillet cookie|Pão de queijo|Bretzels', titre): ech = {'mode': 'pivot', 'ingredient': 'oeuf'}

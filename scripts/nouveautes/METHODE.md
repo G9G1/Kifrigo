@@ -20,6 +20,7 @@ But : à chaque passage, ajouter à Kifrigo les plats qui tournent sur TikTok et
    Son pays : ajouter son nom exact dans `scripts/pays.txt`, sur la ligne de chaque pays où ce plat est vraiment cuisiné (rien dans le doute), puis `python3 scripts/pays.py`.
 9. Photos : une belle photo par plat, regardée à l'œil. Réutiliser `scripts/photos-unsplash.txt` ou y ajouter une photo Unsplash. Ranger le plat dans EXACTES (c'est ce plat) ou VOISINES (un plat proche) de `scripts/photos_unsplash.py`, puis :
    `git show c09f155:src/data/photos-plats.json > src/data/photos-plats.json && python3 scripts/photos_unsplash.py`
+   Puis `git fetch origin main && python3 scripts/nouveautes.py ajouts` : les plats entrent dans la rangée « Nouveautés » de l'accueil.
 10. Noter les produits regardés : `python3 scripts/nouveautes.py vus <produit> …` (seulement ceux vraiment cherchés).
 11. Vérifier chaque recette avant de publier. Gaëtan l'a demandé : une belle photo, une recette et des ingrédients justes.
     - Ingrédients : comparer à au moins une légende TikTok ou un article qui les donne. Rien d'essentiel ne manque, rien d'inventé. Sans source lisible, ne pas publier ce plat.
