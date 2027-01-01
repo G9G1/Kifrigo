@@ -1,0 +1,53 @@
+
+@Shepherd’s pie express à la patate douce|plat|4|agneau-hache patates-douces|15|1|shepherd pie cottage pie parmentier agneau patate douce anglais
+agneau-hache 500 g, patates-douces 900 g, oignon 1 piece, carotte 2 piece, petits-pois 150 g, concentre-tomate 2 cs, sauce-worcestershire 1 cs, bouillon-de-boeuf 200 ml, thym 1 cc, beurre 30 g, cheddar 80 g
+Fais la purée > bouillir:Fais cuire / ecraser:Écrase > bouillir 17 Patates douces > Cuis {patates-douces} en morceaux à l’eau salée, égoutte bien et écrase-les avec {beurre} et ~.
+Cuis la viande > couper:En petits dés / poele:Cuis la viande > poele 20 Viande > Fais revenir {oignon} et {carotte} en petits dés avec {agneau-hache}. Ajoute {concentre-tomate}, {sauce-worcestershire}, {thym} et {bouillon-de-boeuf}, laisse épaissir, puis ajoute {petits-pois}.
+%FOUR 200
+Gratine > couches:Superpose / enfourner:Enfourne > four 20 Shepherd’s pie @200 > Mets la viande dans un plat, couvre de purée et de {cheddar} râpé, puis enfourne jusqu’à ce que ce soit doré.
+@Poulet à l’aigre-doux au four, ananas et poivron|plat|4|blanc-poulet ananas-en-boite|15|1|poulet aigre doux sweet sour ananas four facile sans friture
+blanc-poulet 500 g, maizena 50 g, oeuf 1 piece, huile-neutre 3 cs, poivron-rouge 2 piece, oignon 1 piece, ananas-en-boite 200 g, ketchup 5 cs, vinaigre-de-riz 4 cs, sucre-roux 4 cs, sauce-soja 2 cs
+%FOUR 210
+Enrobe > couper:En cubes / tremper:Enrobe > melanger > Passe {blanc-poulet} en cubes dans {oeuf} battu, puis dans {maizena}, et arrose de {huile-neutre} sur une plaque.
+Enfourne > enfourner:Enfourne > four 15 Poulet @210 > Enfourne en retournant les morceaux à mi-cuisson.
+Fais la sauce > fouetter:Fouette > melanger > Fouette {ketchup}, {vinaigre-de-riz}, {sucre-roux} et {sauce-soja}.
+Laque > couper:En morceaux / enfourner:Enfourne > four 15 Poulet laqué @210 > Ajoute {poivron-rouge} et {oignon} en morceaux, {ananas-en-boite} égoutté et la sauce. Mélange et remets au four jusqu’à ce que ça brille.
+%RIZ riz-thai
+@Poulet Général Tao sans friture|plat|4|blanc-poulet|15|1|general tao tso poulet four airfryer leger sesame tiktok tik tok viral tendance
+blanc-poulet 500 g, maizena 60 g, oeuf 1 piece, huile-neutre 3 cs, sauce-soja 4 cs, miel 4 cs, vinaigre-de-riz 2 cs, concentre-tomate 1 cs, ail 3 piece, gingembre 1 cs, piment 0.5 cc, graines-de-sesame 2 cs, brocoli 400 g
+%FOUR 210
+Enrobe > couper:En cubes / tremper:Enrobe > melanger > Passe {blanc-poulet} en cubes dans {oeuf} battu, puis dans {maizena}. Étale sur une plaque et arrose de {huile-neutre}.
+Enfourne > enfourner:Enfourne > four 22 Poulet @210 > Enfourne en retournant les morceaux à mi-cuisson, jusqu’à ce qu’ils soient croustillants.
+Cuis le brocoli > couper:En bouquets / bouillir:Fais cuire > bouillir 5 Brocoli > Cuis {brocoli} en petits bouquets à l’eau salée.
+Laque > mijoterpoele:Laisse épaissir / melanger:Enrobe > poele 5 Sauce > Chauffe {sauce-soja}, {miel}, {vinaigre-de-riz}, {concentre-tomate}, {ail} haché, {gingembre} et {piment} jusqu’à ce que ce soit sirupeux. Enrobe le poulet et ajoute {graines-de-sesame}.
+%RIZ riz-thai
+@Bouillabaisse express au cabillaud et aux moules|plat|4|cabillaud moules fenouil|20|1|bouillabaisse facile rapide marseille soupe poisson rouille
+cabillaud 600 g, moules 500 g, crevettes 200 g, bouillon-de-legumes 1000 ml, concentre-tomate 2 cs, fenouil 1 piece, pomme-de-terre 600 g, tomate 3 piece, ail 3 piece, safran 1 pincee, huile-olive 3 cs, croutons 80 g, mayonnaise 4 cs, piment-de-cayenne 1 pincee
+Lance le bouillon > couper:En tranches / mijoter:Laisse mijoter > bouillir 25 Bouillon > Fais revenir {fenouil} émincé et les deux tiers de {ail} dans {huile-olive}. Ajoute {tomate} et {pomme-de-terre} en tranches, {bouillon-de-legumes}, {concentre-tomate} et la moitié de {safran}.
+Nettoie les moules > egoutter:Rince > couper > Rince {moules} et jette celles qui sont cassées ou qui restent ouvertes.
+Poche le poisson > pocher:Fais pocher > bouillir 8 Poisson > Pose {cabillaud} en gros morceaux, les moules et {crevettes} dans le bouillon et couvre. Jette les moules restées fermées.
+Fais la rouille express > ecraser:Écrase / melanger:Mélange > melanger > Mélange {mayonnaise}, le reste de l’ail écrasé, le reste du safran et {piment-de-cayenne}. Sers avec {croutons}.
+@Savarin au rhum et aux fruits rouges|dessert|8|farine fruits-rouges-surgeles rhum|25|2|savarin baba au rhum geant fruits chantilly
+farine 200 g, levure-chimique 10 g, oeuf 3 piece, sucre 350 g, beurre 80 g, lait 60 ml, rhum 100 ml, creme 300 ml, sucre-glace 30 g, fruits-rouges-surgeles 300 g
+%FOUR 180
+Fais la pâte > fouetter:Fouette > melanger > Fouette {oeuf} avec un tiers de {sucre} jusqu’à ce que ça blanchisse. Ajoute {lait}, {beurre} fondu, puis {farine} et {levure-chimique}.
+Enfourne > moule:Dans un moule couronne / enfourner:Enfourne > four 25 Savarin @180 > Verse dans un moule couronne beurré et enfourne.
+Imbibe > bouillir:Fais le sirop / verser:Arrose > bouillir 5 Sirop > Fais bouillir le reste du sucre avec un demi-litre d’eau. Ajoute {rhum} hors du feu, puis arrose le gâteau tiède petit à petit, jusqu’à ce qu’il boive tout le sirop.
+Garnis > fouetter:Monte la chantilly / couches:Garnis > melanger > Monte {creme} bien froide avec {sucre-glace}, mets-la au centre et couvre de {fruits-rouges-surgeles} décongelés, ou frais en saison.
+@Cornes de gazelle express aux feuilles de brick|gouter|8|feuilles-de-brick poudre-d-amandes|25|1|cornes de gazelle brick amande rapide ramadan kaab
+feuilles-de-brick 8 piece, poudre-d-amandes 250 g, sucre-glace 120 g, eau-de-fleur-d-oranger 4 cs, cannelle 0.5 cc, beurre 70 g, miel 3 cs
+Fais la farce > melanger:Mélange > melanger > Mélange {poudre-d-amandes}, les trois quarts de {sucre-glace}, {cannelle}, la moitié de {eau-de-fleur-d-oranger} et un tiers de {beurre} fondu.
+%FOUR 180
+Roule > couper:En deux / etaler:Roule > couper > Coupe {feuilles-de-brick} en deux, badigeonne du reste de beurre, pose un petit boudin de farce, roule et courbe en croissant.
+Enfourne > enfourner:Enfourne > four 12 Cornes @180 > Enfourne jusqu’à ce qu’elles soient dorées. Arrose de {miel} tiédi avec le reste de la fleur d’oranger et saupoudre du reste de sucre glace.
+@Halwa de semoule aux amandes|dessert|6|semoule beurre-clarifie|5|1|halwa halva semoule indien suji sooji rapide
+semoule 200 g, beurre-clarifie 100 g, sucre 150 g, lait 600 ml, cardamome 0.5 cc, amandes-effilees 40 g, raisins-secs 40 g
+Dore les fruits secs > poele:Fais dorer > poele 2 Amandes > Dore {amandes-effilees} et {raisins-secs} dans un peu de {beurre-clarifie}, puis réserve.
+Grille la semoule > poele:Remue sans arrêt > poele 8 Semoule > Fais griller {semoule} dans le reste du beurre, à feu doux, jusqu’à ce qu’elle blondisse et sente la noisette.
+Épaissis > verser:Verse / melanger:Remue > poele 6 Halwa > Verse {lait} chaud petit à petit, attention aux projections, puis ajoute {sucre} et {cardamome}. Remue jusqu’à ce que la pâte se décolle. Parsème des fruits secs.
+@Rfissa express au pain pita|plat|4|cuisse-poulet lentilles-vertes pain-pita|15|1|rfissa rapide facile trid poulet lentilles fenugrec maroc
+cuisse-poulet 4 piece, lentilles-vertes 250 g, oignon 3 piece, ail 3 piece, ras-el-hanout 1 cs, curcuma 1 cc, gingembre 1 cs, fenugrec 1 cs, coriandre-fraiche 4 cs, huile-olive 4 cs, pain-pita 4 piece
+Dore > couper:Émince / cocotte:Fais dorer > poele 12 Poulet > Dore {cuisse-poulet} et {oignon} émincés dans {huile-olive}. Ajoute {ail}, {ras-el-hanout}, {curcuma}, {gingembre} et {fenugrec}.
+Mijote > mijoter:Couvre > bouillir 45 Rfissa > Ajoute {lentilles-vertes} et la moitié de {coriandre-fraiche}, couvre largement d’eau et laisse mijoter. Sale en fin de cuisson : il doit rester beaucoup de bouillon.
+Grille le pain > couper:En morceaux / poele:Fais griller > poele 4 Pain > Déchire {pain-pita} en morceaux et fais-les griller à sec.
+Dresse > couches:Superpose / verser:Arrose > melanger > Étale le pain dans un grand plat, pose les lentilles, les oignons et le poulet, puis arrose de bouillon. Finis avec le reste de la coriandre.

@@ -1,0 +1,235 @@
+
+@Andouillettes au four, échalotes et vin blanc|plat|4|andouillette echalotes|10|1|andouillette four vin blanc troyes
+andouillette 4 piece, echalotes 6 piece, vin-blanc 200 ml, moutarde-a-l-ancienne 2 cs, creme-fraiche-epaisse 100 g, beurre 20 g, pomme-de-terre 800 g
+%FOUR 200
+Prépare > couper:Émince / couches:Garnis > couper > Étale {echalotes} émincées dans un plat avec {beurre} en morceaux. Pose {andouillette} piquées dessus et verse {vin-blanc}.
+Enfourne > enfourner:Enfourne > four 30 Andouillettes @200 > Enfourne en les retournant à mi-cuisson, jusqu’à ce qu’elles soient bien dorées.
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} à l’eau salée.
+Fais la sauce > melanger:Mélange > melanger > Mélange le jus du plat avec {moutarde-a-l-ancienne} et {creme-fraiche-epaisse}, puis nappe.
+@Baghrir express au blender|gouter|4|semoule miel|10|1|baghrir crepe mille trous rapide mixeur ramadan
+semoule 250 g, farine 60 g, levure-de-boulanger-seche 5 g, levure-chimique 8 g, sucre 1 cs, sel 1 pincee, beurre 60 g, miel 4 cs
+Mixe > ecraser:Mixe > repos 20 Pâte > Mixe longuement {semoule} fine, {farine}, {levure-de-boulanger-seche}, {sucre}, {sel} et de l’eau tiède (le double du poids de semoule). Ajoute {levure-chimique}, mixe encore et laisse mousser.
+Cuis > crepe:Verse / poele:D’un seul côté > poele 20 Baghrir > Verse une louche dans une poêle antiadhésive non grasse. Cuis d’un seul côté, à feu moyen, jusqu’à ce que le dessus soit sec et plein de trous.
+Nappe > fondre:Fais fondre / verserplat:Nappe > poele 3 Sirop > Fais fondre {beurre} et {miel}, puis nappe les crêpes tièdes.
+@Basboussa à la noix de coco|dessert|12|semoule coco-rapee|15|1|basboussa coco gateau semoule sirop ramadan namoura
+semoule 400 g, coco-rapee 100 g, sucre 300 g, yaourt 250 g, beurre 150 g, levure-chimique 10 g, amandes 30 g, citrons 0.5 piece, eau-de-fleur-d-oranger 1 cs
+%FOUR 180
+Fais la pâte > melanger:Mélange > repos 15 Pâte > Mélange {semoule}, {coco-rapee}, un tiers de {sucre}, {levure-chimique}, {yaourt} et {beurre} fondu. Étale dans un plat beurré et laisse gonfler.
+Enfourne > couper:Découpe / enfourner:Enfourne > four 35 Basboussa @180 > Dessine des losanges au couteau, pose une amande de {amandes} sur chacun et enfourne.
+Arrose > bouillir:Fais le sirop / verser:Arrose > bouillir 8 Sirop > Fais bouillir le reste du sucre, 250 ml d’eau et le jus de {citrons}. Ajoute {eau-de-fleur-d-oranger}, verse sur le gâteau chaud et laisse absorber.
+@Blinis express au yaourt, saumon et aneth|entree|4|farine saumon-fume yaourt|10|1|blinis rapide yaourt sans levee apero saumon
+yaourt 125 g, farine 120 g, levure-chimique 6 g, oeuf 1 piece, sel 1 pincee, beurre 15 g, saumon-fume 150 g, creme-fraiche-epaisse 120 g, aneth 2 cs, citrons 0.5 piece
+Fais la pâte > melanger:Mélange > repos 10 Pâte > Mélange {yaourt}, {oeuf}, {farine}, {levure-chimique} et {sel}, puis laisse gonfler.
+Cuis > louche:Dépose / poele:Retourne > poele 10 Blinis > Dépose des petites cuillerées de pâte dans {beurre} fondu. Retourne quand des bulles apparaissent.
+Garnis > couches:Garnis > melanger > Garnis de {creme-fraiche-epaisse}, de {saumon-fume}, de {aneth} et d’un peu de jus de {citrons}.
+@Bubble tea à la fraise|gouter|2|fraises perles-de-tapioca|15|1|bubble tea fraise lait perles tapioca rose tiktok tik tok viral tendance
+perles-de-tapioca 80 g, sucre-roux 2 cs, fraises 200 g, sucre 2 cs, lait 400 ml, the 2 cc
+Cuis les perles > bouillir:Fais cuire / egoutter:Égoutte > bouillir 25 Perles > Cuis {perles-de-tapioca} dans beaucoup d’eau bouillante, selon le paquet. Égoutte et mélange avec {sucre-roux}.
+Fais la purée de fraises > ecraser:Écrase / mijoterpoele:Fais fondre > poele 6 Fraises > Écrase {fraises} avec {sucre} et cuis-les quelques minutes. Laisse refroidir.
+Monte > couches:Superpose > melanger > Dans les verres, mets les perles, les fraises et des glaçons. Ajoute {the} infusé dans un peu d’eau et refroidi, puis {lait}.
+@Bugnes croustillantes lyonnaises|gouter|8|farine oeuf|25|1|bugnes fines croustillantes oreillettes merveilles carnaval lyon
+farine 300 g, oeuf 3 piece, beurre 60 g, sucre 40 g, sel 1 pincee, citrons 1 piece, rhum 1 cs, levure-chimique 4 g, huile-neutre 700 ml, sucre-glace 40 g
+Fais la pâte > melanger:Pétris / frigo:Au frais > repos 60 Pâte > Pétris {farine}, {levure-chimique}, {sucre}, {sel}, {oeuf}, {beurre} mou, {rhum} et le zeste de {citrons}. Laisse au frigo.
+Découpe > etaler:Étale / couper:Découpe > couper > Étale la pâte très fine, découpe des losanges, fends le centre et passe une pointe dedans.
+Fris > poele:Fais frire / egoutter:Égoutte > poele 12 Bugnes > Chauffe {huile-neutre} à 170 °C et fris les bugnes quelques secondes par face, en plusieurs fois. Égoutte et saupoudre de {sucre-glace}.
+@Corn dogs moitié saucisse, moitié mozzarella|plat|4|saucisses-de-francfort mozzarella farine|25|2|corn dog coreen mozzarella saucisse frites kdog tiktok tik tok viral tendance
+saucisses-de-francfort 4 piece, mozzarella 200 g, farine 220 g, levure-chimique 8 g, sucre 2 cs, sel 0.5 cc, oeuf 1 piece, lait 170 ml, chapelure 120 g, huile-neutre 800 ml, ketchup 4 cs, moutarde 2 cs
+Prépare les bâtons > couper:En bâtonnets / egoutter:Sèche > couper > Coupe {saucisses-de-francfort} en deux et {mozzarella} ferme en bâtons. Pique une moitié de saucisse et un bâton de fromage sur chaque brochette, puis sèche-les bien.
+Fais la pâte > fouetter:Fouette > repos 10 Pâte > Fouette {farine}, {levure-chimique}, {sucre}, {sel}, {oeuf} et {lait} jusqu’à une pâte épaisse. Mets-la dans un grand verre.
+Enrobe > tremper:Trempe > melanger > Trempe les brochettes dans la pâte, puis roule-les dans {chapelure}.
+Fris > poele:Fais frire > poele 14 Corn dogs > Chauffe {huile-neutre} à 170 °C et fris-les en les tournant jusqu’à ce qu’ils soient bien dorés. Sers avec {ketchup} et {moutarde}.
+@Côtelettes d’agneau en croûte d’herbes et moutarde|plat|4|cotes-d-agneau moutarde|15|1|cotelette agneau croute herbes persillade paques
+cotes-d-agneau 8 piece, moutarde 2 cs, chapelure 50 g, persil 4 cs, romarin 1 cs, ail 2 piece, parmesan 30 g, huile-olive 3 cs, haricots-verts 500 g
+Cuis les haricots > bouillir:Fais cuire > bouillir 9 Haricots verts > Cuis {haricots-verts} à l’eau salée, puis égoutte.
+%FOUR 210
+Saisis > poele:Saisis > poele 4 Agneau > Sale {cotes-d-agneau} et saisis-les dans un peu de {huile-olive}, une minute par face.
+Enrobe > etaler:Badigeonne / parsemer:Parsème > melanger > Mélange {chapelure}, {persil}, {romarin} et {ail} hachés, {parmesan} et le reste de l’huile. Badigeonne la viande de {moutarde} et presse la croûte dessus.
+Enfourne > enfourner:Enfourne > four 8 Agneau @210 > Enfourne jusqu’à ce que la croûte dore.
+@Rôti de dinde farci aux champignons et au comté|plat|6|roti-de-dinde champignon comte|20|2|dinde farcie champignon comte roti noel facile
+roti-de-dinde 1200 g, champignon 300 g, echalotes 2 piece, comte 120 g, jambon-cru 5 piece, beurre 40 g, thym 1 cc, vin-blanc 200 ml, pommes-de-terre-grenaille 800 g
+Dore les champignons > couper:Hache / poele:Fais dorer > poele 11 Champignons > Dore {champignon} et {echalotes} hachés dans la moitié de {beurre}, jusqu’à ce qu’il n’y ait plus d’eau. Ajoute {thym}.
+%FOUR 180
+Farcis > couper:Ouvre / couches:Garnis > couper > Ouvre {roti-de-dinde} comme un livre. Garnis de champignons et de {comte} en lamelles, referme, enroule de {jambon-cru} et ficelle.
+Enfourne > enfourner:Enfourne > four 70 Dinde @180 > Pose le rôti et {pommes-de-terre-grenaille} dans un plat avec le reste du beurre et {vin-blanc}. Enfourne, arrose souvent et vérifie qu’il fait 74 °C au cœur.
+@Huîtres chaudes au champagne|entree|4|huitres champagne|20|2|huitres gratinees champagne sabayon noel nouvel an
+huitres 24 piece, champagne 200 ml, echalotes 2 piece, oeuf 3 piece, creme-fraiche-epaisse 100 g, beurre 30 g, poivre 0.25 cc
+Ouvre les huîtres > egoutter:Garde le jus > couper > Ouvre {huitres}, garde le jus filtré et pose-les dans leur coquille sur un lit de gros sel.
+Fais réduire > couper:Hache / mijoterpoele:Laisse réduire > poele 9 Sauce > Fais fondre {echalotes} hachées dans {beurre}. Verse {champagne} et un peu de jus des huîtres, puis laisse réduire de moitié.
+Fais le sabayon > separer:Sépare / fouetter:Fouette > poele 5 Sabayon > À feu très doux, fouette les jaunes de {oeuf} avec la réduction jusqu’à ce que ce soit mousseux. Ajoute {creme-fraiche-epaisse} et {poivre}.
+%FOUR 240
+Gratine > verserplat:Nappe / enfourner:Enfourne > four 5 Huîtres @240 > Nappe les huîtres et passe-les sous le gril, le temps de dorer.
+@Katsudon au poulet pané|plat|4|blanc-poulet oeuf riz-a-sushi|20|2|katsudon poulet chicken katsu don oeuf riz japonais
+blanc-poulet 600 g, farine 40 g, oeuf 6 piece, chapelure 120 g, huile-neutre 250 ml, oignon 2 piece, dashi 300 ml, sauce-soja 4 cs, mirin 4 cs, sucre 1 cs, oignons-nouveaux 2 piece
+%RIZ riz-a-sushi
+Pane > casser:Bats / tremper:Pane > melanger > Aplatis {blanc-poulet}. Passe-les dans {farine}, un tiers de {oeuf} battus, puis {chapelure}.
+Fris > poele:Fais frire > poele 11 Poulet > Fris-les dans {huile-neutre} bien chaude, jusqu’à cuisson à cœur, puis coupe en tranches.
+Fais le bouillon > couper:Émince / mijoterpoele:Laisse mijoter > poele 8 Oignons > Cuis {oignon} émincés dans {dashi}, {sauce-soja}, {mirin} et {sucre}.
+Ajoute les œufs > verser:Verse > poele 4 Œufs > Pose le poulet sur les oignons, verse le reste des œufs battus et couvre jusqu’à ce qu’ils soient pris. Glisse sur le riz et ajoute {oignons-nouveaux}.
+@Knafeh à la crème et aux vermicelles|dessert|8|vermicelles creme mozzarella|20|2|knafeh kunafa creme ashta kadaif facile vermicelles tiktok tik tok viral tendance
+vermicelles 250 g, beurre 130 g, lait 400 ml, creme 200 ml, maizena 50 g, mozzarella 150 g, sucre 220 g, jus-de-citron 1 cs, eau-de-fleur-d-oranger 2 cs, pistaches 50 g
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 7 Crème > Fouette {lait}, {creme}, {maizena} et 30 g de sucre sur le feu jusqu’à épaississement. Ajoute la moitié de {eau-de-fleur-d-oranger}.
+%FOUR 190
+Monte > ecraser:Casse / couches:Superpose > melanger > Casse {vermicelles} très fins, ou du kadaïf, et enrobe-les de {beurre} fondu. Tasse la moitié dans un moule, étale la crème et {mozzarella} râpée, puis couvre du reste.
+Enfourne > enfourner:Enfourne > four 35 Knafeh @190 > Enfourne jusqu’à ce que le dessus soit bien doré et croustillant.
+Arrose > bouillir:Fais le sirop / verser:Arrose > bouillir 7 Sirop > Fais bouillir {sucre} (ce qu’il en reste), 150 ml d’eau et {jus-de-citron}. Ajoute le reste de la fleur d’oranger, verse sur le knafeh chaud et parsème de {pistaches}.
+@Kouign-amann express en pâte feuilletée|gouter|6|pate-feuilletee beurre-demi-sel|10|1|kouign amann rapide facile feuilletee kouignette caramel tiktok tik tok viral tendance
+pate-feuilletee 2 piece, beurre-demi-sel 80 g, sucre 100 g
+%FOUR 190
+Roule > etaler:Tartine et roule > melanger > Tartine {pate-feuilletee} de {beurre-demi-sel} mou, saupoudre des trois quarts de {sucre}, roule en boudin et coupe en tranches.
+Enfourne > moule:Dans des moules / enfourner:Enfourne > four 30 Kouign-amann @190 > Beurre et sucre des moules à muffins avec le reste, pose une tranche dans chacun et enfourne jusqu’à ce que ce soit bien caramélisé.
+Démoule > repos:Laisse tiédir > repos 5 Kouign-amann > Démoule encore tiède, avant que le caramel durcisse. Attention, il brûle.
+@Feuilleté de saumon façon koulibiac express|plat|4|saumon riz pate-feuilletee|20|1|koulibiac rapide facile saumon riz feuillete
+pate-feuilletee 2 piece, saumon 500 g, riz 120 g, epinards 250 g, oeuf 1 piece, creme-fraiche-epaisse 80 g, aneth 2 cs, citrons 0.5 piece
+Cuis le riz > bouillir:Fais cuire > bouillir 11 Riz > Cuis {riz} à l’eau salée, égoutte et laisse tiédir.
+Cuis les épinards > poele:Fais tomber > poele 5 Épinards > Fais tomber {epinards}, presse-les bien et mélange avec le riz, {creme-fraiche-epaisse}, {aneth}, le jus de {citrons} et ~.
+%FOUR 200
+Forme > couper:Découpe / etaler:Plie > melanger > Découpe {pate-feuilletee} en grands rectangles. Garnis de riz et de {saumon} en pavés, plie et soude les bords.
+Enfourne > jaune:Dore / enfourner:Enfourne > four 25 Feuilletés @200 > Dore avec {oeuf} battu et enfourne.
+@Lotte à l’armoricaine express|plat|4|lotte tomates-concassees|15|1|lotte armoricaine americaine facile rapide cognac tomate
+lotte 800 g, farine 30 g, huile-olive 3 cs, echalotes 3 piece, ail 2 piece, cognac 4 cs, vin-blanc 150 ml, tomates-concassees 400 g, concentre-tomate 1 cs, piment-de-cayenne 1 pincee, creme 80 ml, persil 2 cs
+%RIZ riz-basmati
+Saisis > tremper:Farine / poele:Saisis > poele 7 Lotte > Passe {lotte} en gros morceaux dans {farine}, saisis-la dans {huile-olive}, puis verse {cognac} et laisse s’évaporer. Réserve.
+Fais la sauce > couper:Hache / mijoterpoele:Laisse mijoter > poele 17 Sauce > Fais revenir {echalotes} et {ail} hachés. Ajoute {vin-blanc}, {tomates-concassees}, {concentre-tomate}, {piment-de-cayenne} et ~. Laisse épaissir.
+Finis > melanger:Mélange > poele 8 Lotte > Remets la lotte, ajoute {creme} et laisse mijoter à feu doux. Ajoute {persil}.
+@Makrout aux dattes au four|gouter|12|semoule dattes|30|2|makrout four sans friture dattes ramadan algerien
+semoule 500 g, beurre-clarifie 170 g, sel 1 pincee, eau-de-fleur-d-oranger 3 cs, dattes 400 g, cannelle 1 cc, huile-neutre 1 cs, miel 250 g
+Fais la pâte > melanger:Mélange > repos 30 Pâte > Mélange {semoule}, {sel} et {beurre-clarifie} fondu. Ajoute les deux tiers de {eau-de-fleur-d-oranger} et un peu d’eau, sans pétrir, et laisse reposer.
+Fais la farce > ecraser:Écrase > melanger > Écrase {dattes} dénoyautées avec {cannelle} et {huile-neutre}, puis forme des boudins.
+%FOUR 180
+Forme > boules:Façonne / couper:Découpe > couper > Enferme les boudins de dattes dans la pâte, aplatis un peu et coupe en losanges.
+Enfourne > enfourner:Enfourne > four 30 Makrout @180 > Enfourne jusqu’à ce qu’ils soient dorés, puis trempe-les encore chauds dans {miel} tiédi avec le reste de la fleur d’oranger.
+@Pâtes façon marry me chicken|plat|4|penne blanc-poulet tomates-sechees|10|1|marry me chicken pasta pates poulet cremeux tomates sechees tiktok tik tok viral tendance
+penne 350 g, blanc-poulet 500 g, tomates-sechees 100 g, ail 3 piece, origan 1 cc, piment 0.25 cc, bouillon-de-poulet 150 ml, creme 250 ml, parmesan 70 g, huile-olive 2 cs, basilic 3 cs
+Cuis les pâtes > bouillir:Fais cuire / egoutter:Garde un verre d’eau > bouillir 10 Pâtes > Cuis {penne} à l’eau salée et garde un verre d’eau de cuisson.
+Dore le poulet > couper:En lanières / poele:Fais dorer > poele 10 Poulet > Dore {blanc-poulet} en lanières dans {huile-olive}, avec ~, jusqu’à cuisson à cœur.
+Fais la sauce > couper:Hache / mijoterpoele:Laisse mijoter > poele 7 Sauce > Ajoute {ail} haché, {tomates-sechees} en morceaux, {origan} et {piment}. Verse {bouillon-de-poulet} et {creme}, puis ajoute {parmesan}.
+Mélange > melanger:Mélange > poele 2 Pâtes > Ajoute les pâtes, un peu d’eau de cuisson et {basilic}.
+@Moules marinières à la crème|plat|4|moules creme-fraiche-epaisse|15|1|moules marinieres creme vin blanc frites facile
+moules 2500 g, echalotes 3 piece, ail 2 piece, beurre 40 g, vin-blanc 250 ml, creme-fraiche-epaisse 200 g, persil 4 cs, frites-surgelees 700 g
+%FOUR 210
+Cuis les frites > enfourner:Enfourne > four 25 Frites @210 > Enfourne {frites-surgelees} bien étalées et remue-les à mi-cuisson.
+Nettoie > egoutter:Rince > couper > Gratte et rince {moules}. Jette celles qui sont cassées ou qui restent ouvertes quand tu les tapes.
+Ouvre les moules > cocotte:Fais fondre / mijoter:Couvre > bouillir 9 Moules > Fais fondre {echalotes} et {ail} hachés dans {beurre}, verse {vin-blanc}, fais bouillir, ajoute les moules et couvre. Secoue souvent. Jette celles qui restent fermées.
+Finis > melanger:Mélange > poele 2 Sauce > Ajoute {creme-fraiche-epaisse}, {persil} et du poivre, et mélange.
+@Petit salé aux lentilles express à la saucisse de Morteau|plat|4|lentilles-vertes saucisses-de-morteau|10|1|petit sale lentilles morteau rapide saucisse lentilles
+lentilles-vertes 350 g, saucisses-de-morteau 2 piece, poitrine-de-porc 200 g, carotte 3 piece, oignon 2 piece, clous-de-girofle 2 piece, bouquet-garni 1 piece, moutarde 2 cs, persil 2 cs
+Cuis les saucisses > bouillir:Fais pocher > bouillir 40 Saucisses > Plonge {saucisses-de-morteau} dans l’eau froide sans les piquer et laisse frémir.
+Cuis les lentilles > couper:En rondelles / cocotte:Couvre d’eau > bouillir 30 Lentilles > Dore {poitrine-de-porc} en gros lardons dans une cocotte. Ajoute {carotte} en rondelles, {oignon} piqués de {clous-de-girofle}, {bouquet-garni} et {lentilles-vertes}. Couvre largement d’eau.
+Finis > couper:En tranches / melanger:Mélange > melanger > Sale en fin de cuisson. Pose les saucisses en tranches, ajoute {persil} et sers avec {moutarde}.
+@Pommes dauphine au comté|entree|4|pomme-de-terre comte farine|25|2|pommes dauphine fromage comte maison airfryer
+pomme-de-terre 500 g, beurre 50 g, farine 80 g, oeuf 2 piece, comte 80 g, muscade 1 pincee, sel 0.5 cc, huile-neutre 700 ml
+Fais la purée > bouillir:Fais cuire / ecraser:Écrase > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} en morceaux, égoutte, puis sèche la purée une minute sur le feu.
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 5 Pâte > Fais bouillir {beurre}, {sel} et un peu plus d’eau que de farine. Verse {farine} d’un coup, remue sur le feu, puis ajoute {oeuf} un par un hors du feu.
+Mélange > melanger:Mélange > melanger > Mélange la pâte et la purée avec {comte} râpé et {muscade}.
+Fris > boules:Forme des boules / poele:Fais frire > poele 12 Pommes dauphine > Chauffe {huile-neutre} à 170 °C. Dépose des petites boules et fris-les en plusieurs fois jusqu’à ce qu’elles gonflent et dorent.
+@Crevettes façon Général Tao|plat|4|crevettes|15|1|general tao crevette croustillant sucre epice
+crevettes 600 g, maizena 80 g, oeuf 1 piece, huile-neutre 6 cs, ail 3 piece, gingembre 1 cs, sauce-soja 4 cs, vinaigre-de-riz 2 cs, sucre-roux 3 cs, ketchup 2 cs, piment 0.5 cc, oignons-nouveaux 3 piece, graines-de-sesame 1 cs
+%RIZ riz-thai
+Enrobe > tremper:Enrobe > melanger > Sèche {crevettes} décortiquées, passe-les dans {oeuf} battu, puis dans {maizena}.
+Dore > poele:Fais dorer > poele 7 Crevettes > Dore-les dans {huile-neutre} bien chaude, en plusieurs fois, puis égoutte.
+Fais la sauce > mijoterpoele:Laisse épaissir / melanger:Enrobe > poele 6 Sauce > Chauffe {ail} haché, {gingembre}, {sauce-soja}, {vinaigre-de-riz}, {sucre-roux}, {ketchup} et {piment} jusqu’à ce que ce soit sirupeux. Enrobe les crevettes, puis ajoute {oignons-nouveaux} et {graines-de-sesame}.
+@Poulet kung pao express au miel|plat|4|blanc-poulet noix-de-cajou|10|1|kung pao poulet cajou miel rapide doux
+blanc-poulet 600 g, maizena 1 cs, sauce-soja 5 cs, miel 2 cs, vinaigre-de-riz 1 cs, ail 3 piece, piment 0.5 cc, poivron-rouge 2 piece, noix-de-cajou 80 g, huile-neutre 2 cs, oignons-nouveaux 3 piece
+%RIZ riz-thai
+Dore le poulet > couper:En cubes / poele:Fais dorer > poele 9 Poulet > Mélange {blanc-poulet} en cubes avec {maizena} et une cuillère de sauce soja, puis dore-le dans {huile-neutre} jusqu’à cuisson à cœur.
+Ajoute les légumes > couper:En dés / poele:Fais sauter > poele 5 Légumes > Ajoute {poivron-rouge} en dés, {ail} haché et {piment}.
+Laque > verser:Verse / mijoterpoele:Laisse briller > poele 4 Sauce > Verse le reste de {sauce-soja}, {miel} et {vinaigre-de-riz}. Laisse briller, puis ajoute {noix-de-cajou} et {oignons-nouveaux}.
+@Poulet yassa au four|plat|4|cuisse-poulet oignon citrons|15|1|yassa poulet four facile senegal dakar
+cuisse-poulet 4 piece, oignon 5 piece, citrons 3 piece, moutarde 3 cs, ail 3 piece, huile-d-arachide 4 cs, piment-frais 1 piece, bouillon-de-poulet 200 ml, olives-vertes 80 g, laurier 2 piece
+Marine > couper:Émince / frigo:Au frais > repos 120 Poulet > Mélange {oignon} émincés, le jus de {citrons}, {moutarde}, {ail} écrasé, {huile-d-arachide} et ~ avec {cuisse-poulet}.
+%FOUR 200
+Enfourne > enfourner:Enfourne > four 30 Poulet @200 > Étale les oignons et leur marinade dans un plat, pose le poulet dessus, peau vers le haut, et enfourne.
+Finis > verser:Verse / enfourner:Enfourne > four 25 Yassa @200 > Ajoute {bouillon-de-poulet}, {olives-vertes}, {laurier} et {piment-frais} entier. Remue les oignons et poursuis jusqu’à ce que la viande se détache de l’os.
+%RIZ riz-thai
+@Pâtes à la vodka et aux crevettes|plat|4|rigatoni crevettes concentre-tomate|10|1|pates vodka sauce rosee crevette spicy vodka pasta tiktok tik tok viral tendance
+rigatoni 350 g, crevettes 400 g, echalotes 2 piece, ail 3 piece, concentre-tomate 5 cs, piment 0.5 cc, creme 250 ml, parmesan 60 g, beurre 20 g, huile-olive 2 cs, basilic 2 cs
+Cuis les pâtes > bouillir:Fais cuire / egoutter:Garde un verre d’eau > bouillir 11 Pâtes > Cuis {rigatoni} à l’eau salée et garde un verre d’eau de cuisson.
+Saisis > poele:Saisis > poele 4 Crevettes > Saisis {crevettes} décortiquées dans la moitié de {huile-olive}, puis réserve.
+Fais la sauce > couper:Hache / mijoterpoele:Laisse mijoter > poele 11 Sauce > Fais revenir {echalotes} et {ail} hachés dans le reste de l’huile. Ajoute {concentre-tomate} et {piment}, caramélise deux minutes, verse un petit verre de vodka si tu veux, laisse-le s’évaporer, puis ajoute {creme}.
+Mélange > melanger:Mélange > poele 2 Pâtes > Ajoute les pâtes, {beurre}, {parmesan}, un peu d’eau de cuisson et les crevettes. Finis avec {basilic}.
+@Pâté en croûte express au canard et aux figues|entree|8|porc-hache magret-de-canard pate-brisee|30|2|pate en croute canard figue noel facile
+pate-brisee 2 piece, porc-hache 500 g, magret-de-canard 1 piece, figues-sechees 100 g, pistaches 40 g, echalotes 2 piece, cognac 3 cs, oeuf 2 piece, quatre-epices 1 cc, sel 1.5 cc, poivre 0.5 cc
+Fais la farce > couper:En dés / frigo:Au frais > repos 60 Farce > Retire la peau de {magret-de-canard} et coupe-le en dés. Mélange avec {porc-hache}, {echalotes} hachées, {figues-sechees} en morceaux, {pistaches}, {cognac}, un œuf ({oeuf} au total), {quatre-epices}, {sel} et {poivre}.
+%FOUR 180
+Monte > foncer:Fonce / etaler:Couvre > melanger > Tapisse un moule à cake avec les trois quarts de {pate-brisee}, tasse la farce, couvre du reste et fais une cheminée au centre.
+Enfourne > jaune:Dore / enfourner:Enfourne > four 75 Pâté @180 > Dore avec l’œuf restant battu et enfourne. Vérifie qu’il fait 72 °C au centre.
+Laisse reposer > frigo:Au frais > repos 720 Pâté > Laisse refroidir, puis une nuit au frigo avant de couper.
+@Rognons au cognac et aux champignons|plat|4|rognons champignon|15|1|rognons cognac champignon creme veau
+rognons 700 g, champignon 300 g, echalotes 2 piece, beurre 40 g, cognac 4 cs, creme-fraiche-epaisse 200 g, moutarde 1 cs, persil 3 cs
+%RIZ riz
+Prépare > couper:En morceaux / egoutter:Sèche > couper > Retire le gras et les parties blanches de {rognons}, coupe-les en morceaux et sèche-les bien.
+Saisis > poele:Saisis / egoutter:Égoutte > poele 6 Rognons > Saisis-les dans la moitié de {beurre}, à feu vif, puis égoutte-les et jette le jus.
+Fais la sauce > couper:Émince / mijoterpoele:Laisse réduire > poele 12 Sauce > Dore {champignon} et {echalotes} émincés dans le reste du beurre. Verse {cognac}, laisse s’évaporer, puis ajoute {creme-fraiche-epaisse}, {moutarde} et ~.
+Finis > melanger:Mélange > poele 4 Rognons > Remets les rognons, cuis-les à cœur et ajoute {persil}.
+@Rougail saucisse express à la tomate en boîte|plat|4|saucisses-de-toulouse tomates-concassees|10|1|rougail saucisse rapide facile reunion creole
+saucisses-de-toulouse 6 piece, oignon 2 piece, ail 3 piece, gingembre 1 cs, tomates-concassees 400 g, curcuma 1 cc, thym 1 cc, piment 0.5 cc, huile-neutre 1 cs, haricots-rouges 250 g
+%RIZ riz-basmati
+Dore > couper:En rondelles / cocotte:Fais dorer > poele 11 Saucisses > Dore {saucisses-de-toulouse} en grosses rondelles dans {huile-neutre}.
+Mijote > couper:Émince / mijoter:Laisse mijoter > bouillir 20 Rougail > Ajoute {oignon} émincés, {ail} haché, {gingembre}, {curcuma}, {thym} et {piment}, puis {tomates-concassees} et un demi-verre d’eau. Laisse épaissir.
+Chauffe les haricots > bouillir:Chauffe > bouillir 4 Haricots > Réchauffe {haricots-rouges} dans leur jus et sers avec le riz.
+@Salade lyonnaise au saumon fumé|entree|4|salade-verte saumon-fume oeuf|15|1|salade lyonnaise saumon oeuf poche croutons sans porc
+salade-verte 250 g, saumon-fume 150 g, oeuf 4 piece, croutons 80 g, pomme-de-terre 300 g, huile-olive 4 cs, vinaigre-de-vin 2 cs, moutarde 1 cs, ciboulette 2 cs
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 15 Pommes de terre > Cuis {pomme-de-terre} en petits dés à l’eau salée.
+Poche les œufs > casser:Casse / pocher:Fais pocher > bouillir 4 Œufs > Casse {oeuf} un par un dans une tasse et glisse-les dans l’eau frémissante vinaigrée, jusqu’à ce que le blanc soit bien pris.
+Dresse > fouetter:Fouette / couches:Dresse > melanger > Fouette {huile-olive}, {vinaigre-de-vin}, {moutarde} et du poivre. Mélange avec {salade-verte}, puis ajoute pommes de terre, {croutons}, {saumon-fume}, œufs et {ciboulette}.
+@Saucisson feuilleté façon brioché express|plat|4|saucisses-de-morteau pate-feuilletee|10|1|saucisson brioche rapide facile feuillete morteau
+saucisses-de-morteau 1 piece, pate-feuilletee 1 piece, moutarde-a-l-ancienne 2 cs, oeuf 1 piece, graines-de-pavot 1 cs, salade-verte 150 g
+Cuis la saucisse > bouillir:Fais pocher > bouillir 40 Saucisse > Plonge {saucisses-de-morteau} dans l’eau froide sans la piquer, laisse frémir, retire la peau et laisse tiédir.
+%FOUR 200
+Enroule > etaler:Enveloppe > melanger > Tartine {pate-feuilletee} de {moutarde-a-l-ancienne}, enroule la saucisse et pose la soudure dessous.
+Enfourne > jaune:Dore / enfourner:Enfourne > four 27 Saucisson @200 > Dore avec {oeuf} battu, ajoute {graines-de-pavot} et enfourne. Sers en tranches avec {salade-verte}.
+@Soufflé au fromage et au jambon|plat|4|oeuf jambon-blanc emmental|20|2|souffle fromage jambon facile
+oeuf 4 piece, beurre 50 g, farine 50 g, lait 350 ml, muscade 1 pincee, emmental 120 g, jambon-blanc 2 piece, salade-verte 100 g
+%BECHAMEL
+Ajoute le fromage > separer:Sépare / melanger:Mélange > melanger > Hors du feu, ajoute les jaunes de {oeuf}, {emmental} râpé et {jambon-blanc} haché.
+%FOUR 190
+Monte les blancs > neige:Monte en neige > melanger > Monte les blancs en neige ferme et mélange-les tout doucement à la sauce.
+Enfourne > moule:Remplis / enfourner:Enfourne > four 30 Soufflé @190 > Verse dans un moule haut bien beurré et enfourne sans ouvrir le four. Sers aussitôt avec {salade-verte}.
+@Petits soufflés au chèvre et à la ciboulette|entree|4|oeuf chevre-frais|15|2|souffle fromage chevre individuel ramequin
+oeuf 4 piece, beurre 40 g, farine 40 g, lait 250 ml, muscade 1 pincee, chevre-frais 150 g, ciboulette 2 cs
+%BECHAMEL
+Ajoute le fromage > separer:Sépare / melanger:Mélange > melanger > Hors du feu, ajoute les jaunes de {oeuf}, {chevre-frais} et {ciboulette}.
+%FOUR 200
+Monte les blancs > neige:Monte en neige > melanger > Monte les blancs en neige ferme et mélange-les tout doucement à la sauce.
+Enfourne > ramequins:Remplis / enfourner:Enfourne > four 15 Soufflés @200 > Remplis des ramequins bien beurrés aux trois quarts et enfourne sans ouvrir le four. Sers aussitôt.
+@Steak au poivre flambé au cognac|plat|2|steak poivre cognac|10|2|steak au poivre flambe cognac pave filet frites
+steak 400 g, poivre 1 cs, beurre 25 g, huile-neutre 1 cs, echalotes 1 piece, cognac 3 cs, fond-de-veau 1 cs, creme 100 ml, pommes-de-terre-grenaille 400 g, ail 1 piece
+Cuis les pommes de terre > mijoterpoele:Couvre / poele:Fais dorer > poele 25 Pommes de terre > Dore {pommes-de-terre-grenaille} coupées en deux dans {huile-neutre} avec {ail}, d’abord à couvert, puis sans.
+Saisis > ecraser:Concasse / poele:Saisis > poele 6 Steaks > Presse {poivre} concassé sur {steak}. Saisis-les dans {beurre} très chaud, 2 à 3 minutes par face, sale et réserve.
+Fais la sauce > couper:Hache / mijoterpoele:Laisse réduire > poele 6 Sauce > Fais revenir {echalotes} hachées. Verse {cognac} loin de la flamme et de la hotte, laisse s’évaporer, puis ajoute {fond-de-veau}, un demi-verre d’eau et {creme}. Laisse épaissir.
+@Thiéboudienne au poulet (thiebou guinar)|plat|6|cuisse-poulet riz-thai|30|2|thieb poulet thiebou guinar riz rouge senegal dakar tiep
+cuisse-poulet 6 piece, riz-thai 500 g, oignon 2 piece, poivron-vert 1 piece, ail 5 piece, persil 5 cs, concentre-tomate 5 cs, carotte 4 piece, chou-blanc 400 g, aubergine 1 piece, manioc 300 g, piment-frais 1 piece, nuoc-mam 2 cs, huile-d-arachide 5 cs
+Parfume le poulet > ecraser:Mixe / piquer:Pique > melanger > Mixe {ail}, {persil} et ~. Entaille {cuisse-poulet} et glisse ce mélange dans les fentes.
+Dore > cocotte:Fais dorer > poele 20 Poulet > Dore le poulet dans {huile-d-arachide}. Ajoute {oignon} et {poivron-vert} hachés, puis {concentre-tomate}, et remue jusqu’à ce qu’elle fonce.
+Cuis les légumes > couper:En gros morceaux / mijoter:Couvre d’eau > bouillir 40 Légumes > Ajoute {carotte}, {chou-blanc}, {aubergine} et {manioc} en gros morceaux, {piment-frais} entier et {nuoc-mam}. Couvre d’eau, laisse mijoter, puis retire viande et légumes.
+Cuis le riz > egoutter:Rince / mijoter:Couvre > bouillir 22 Riz > Rince {riz-thai}, cuis-le à couvert dans le bouillon, qui doit juste le recouvrir. Dresse le tout sur un grand plat.
+@Tripes à la mode de Caen facile|plat|4|tripes cidre|15|1|tripes mode de caen cidre calvados normandie
+tripes 1000 g, carotte 4 piece, oignon 2 piece, poireaux 1 piece, ail 3 piece, cidre 500 ml, cognac 3 cs, bouquet-garni 1 piece, quatre-epices 0.5 cc, pomme-de-terre 800 g, moutarde 2 cs
+%FOUR 150
+Monte > couper:En rondelles / couches:Superpose > melanger > Dans une cocotte, alterne {carotte}, {oignon} et {poireaux} en rondelles, {ail} et {tripes} déjà nettoyées et précuites par le boucher, en carrés. Ajoute {bouquet-garni}, {quatre-epices} et ~.
+Enfourne > verser:Verse / enfourner:Couvre > four 180 Tripes @150 > Verse {cidre} et {cognac} ou du calvados, complète d’eau à hauteur, couvre bien et enfourne.
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} à l’eau salée. Sers avec les tripes et {moutarde}.
+@Truffade aux lardons et à la salade|plat|4|pomme-de-terre tomme lardons|15|1|truffade lardons auvergne tomme pomme de terre facile
+pomme-de-terre 1000 g, tomme 350 g, lardons 200 g, ail 2 piece, salade-verte 200 g, noix 40 g, huile-olive 2 cs, vinaigre-de-vin 1 cs
+Dore les lardons > poele:Fais dorer > poele 7 Lardons > Dore {lardons} dans une grande poêle, puis réserve et garde le gras.
+Cuis les pommes de terre > couper:En fines rondelles / mijoterpoele:Couvre > poele 25 Pommes de terre > Cuis {pomme-de-terre} en fines rondelles dans ce gras, à couvert, en remuant de temps en temps. Ajoute {ail} haché à la fin.
+Fais filer > melanger:Mélange > poele 5 Fromage > Ajoute {tomme} fraîche en lamelles et les lardons. Remue jusqu’à ce que le fromage file, puis laisse dorer dessous. Poivre.
+Sers > fouetter:Fouette > melanger > Assaisonne {salade-verte} avec {huile-olive} et {vinaigre-de-vin}, et ajoute {noix}.
+@Bœuf stroganoff express à la viande hachée|plat|4|boeuf-hache champignon|10|1|stroganoff boeuf hache rapide facile une poele champignon tiktok tik tok viral tendance
+boeuf-hache 500 g, champignon 300 g, oignon 1 piece, ail 2 piece, farine 1 cs, paprika 1 cs, moutarde 1 cs, bouillon-de-boeuf 300 ml, creme-fraiche-epaisse 150 g, beurre 20 g, persil 2 cs
+%PATES tagliatelles
+Cuis la viande > couper:Hache / poele:Cuis la viande > poele 10 Viande > Cuis {oignon} haché et {boeuf-hache} dans {beurre}, jusqu’à ce qu’il n’y ait plus de rose.
+Ajoute les champignons > couper:Émince / poele:Fais dorer > poele 8 Champignons > Ajoute {champignon} émincés et {ail} haché, puis {farine} et {paprika}.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse mijoter > poele 8 Sauce > Verse {bouillon-de-boeuf}, laisse épaissir, puis ajoute {moutarde}, {creme-fraiche-epaisse} et ~ à feu doux. Sers sur les pâtes avec {persil}.
+@Langue de bœuf sauce madère|plat|6|langue-de-boeuf champignon|20|2|langue de boeuf madere champignons grand mere
+langue-de-boeuf 1500 g, carotte 3 piece, oignon 1 piece, bouquet-garni 1 piece, champignon 300 g, echalotes 2 piece, beurre 50 g, farine 40 g, marsala 150 ml, concentre-tomate 1 cs, pomme-de-terre 1000 g, lait 200 ml
+Cuis la langue > cocotte:Couvre d’eau / mijoter:Laisse frémir > bouillir 180 Langue > Rince {langue-de-boeuf}, couvre-la d’eau froide avec {carotte}, {oignon}, {bouquet-garni} et du sel. Laisse frémir jusqu’à ce que la pointe du couteau entre sans effort.
+Fais la purée > bouillir:Fais cuire / ecraser:Écrase > bouillir 20 Purée > Cuis {pomme-de-terre} à l’eau salée, puis écrase-les avec {lait} chaud et ~.
+Fais la sauce > couper:Émince / fouetter:Remue > poele 20 Sauce > Dore {champignon} et {echalotes} émincés dans {beurre}. Ajoute {farine}, {concentre-tomate}, {marsala} ou du madère, puis un demi-litre de bouillon de la langue. Laisse épaissir.
+Sers > eplucher:Retire la peau / verserplat:Nappe > couper > Retire la peau tant que c’est chaud, coupe en tranches et nappe de sauce.
+@Poulet façon boucané au four|plat|4|cuisse-poulet|15|1|poulet boucane four antilles martinique guadeloupe creole fume
+cuisse-poulet 4 piece, citrons-verts 2 piece, ail 4 piece, oignons-nouveaux 4 piece, thym 2 cc, paprika-fume 1 cs, quatre-epices 0.5 cc, sucre-roux 1 cs, piment-frais 0.5 piece, huile-neutre 3 cs
+Marine > ecraser:Mixe / frigo:Au frais > repos 240 Poulet > Mixe {ail}, {oignons-nouveaux}, {thym}, {paprika-fume}, {quatre-epices}, {sucre-roux}, {piment-frais}, {huile-neutre}, le jus de {citrons-verts} et ~. Enrobe {cuisse-poulet} entaillées.
+%FOUR 180
+Enfourne > enfourner:Enfourne > four 45 Poulet @180 > Pose le poulet sur une grille et enfourne en le retournant à mi-cuisson. Passe-le sous le gril à la fin pour le faire griller.
+%RIZ riz-basmati

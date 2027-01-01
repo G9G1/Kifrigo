@@ -568,3 +568,52 @@ nl: Stroopwafels, gaufres fines au caramel
 be: Gaufres de Bruxelles légères et croustillantes
 ir: Tahdig, riz persan à la croûte dorée
 se: Kanelbullar, brioches suédoises à la cannelle
+
+# Plus de versions des plats connus
+fr: Bouchées à la reine express, croûtes toutes prêtes | Bouchées à la reine aux fruits de mer | Vol-au-vent au saumon et aux poireaux | Bouchées à la reine au veau et aux champignons | Bouchées à la reine, Saint-Jacques et crevettes | Bouchées à la reine au jambon et aux champignons | Vol-au-vent au poulet, aux morilles et au vin blanc | Bouchées à la reine aux ris de veau | Bouchées à la reine aux quenelles et aux champignons | Bouchées feuilletées aux escargots, crème à l’ail | Vol-au-vent végétariens aux légumes de printemps | Bouchées à la reine à la dinde et aux marrons | Bouchées à la reine au boudin blanc et à la pomme | Mini-bouchées apéro au poulet et au curry | Vol-au-vent géant au poulet à partager | Saucisson brioché lyonnais | Friands au fromage | Langue de bœuf, sauce piquante aux cornichons | Ris de veau à la crème et aux champignons | Escalopes de dinde à la normande | Escalopes de veau à la normande | Blanquette de poulet à l’ancienne | Blanquette de dinde aux petits légumes | Tartiflette au saumon fumé | Tartiflette au poulet | Cassoulet express aux saucisses | Poulet stroganoff | Paupiettes de veau à la tomate et aux olives | Paupiettes de dinde à la moutarde | Cordons bleus maison à la raclette | Pain de viande aux œufs durs | Souris d’agneau aux épices et aux abricots | Moules à la normande | Canard aux olives | Œufs cocotte au saumon fumé | Œufs cocotte au foie gras | Œufs cocotte aux champignons et au comté | Œufs mimosa au thon | Œufs mimosa à l’avocat et au saumon | Camembert rôti aux lardons et à l’ail | Camembert rôti aux noix et aux figues | Flammekueche au saumon fumé | Flammekueche au chèvre et au miel | Coquilles Saint-Jacques gratinées à la bretonne | Courgettes farcies au chèvre et à la menthe | Courgettes farcies au thon et à la tomate | Aubergines farcies végétariennes au boulgour | Poivrons farcis au riz et au thon | Poivrons farcis au quinoa et à la feta | Aligot aux saucisses grillées | Lapin à la moutarde et au cidre | Gratin de fruits de mer et de poireaux | Sole meunière aux amandes et au citron | Parmentier de canard à la patate douce | Éclairs à la vanille | Éclairs à la pistache | Éclairs aux fraises et à la chantilly | Religieuses au café | Choux craquelin à la vanille | Choux à la crème au chocolat | Paris-brest à la pistache | Profiteroles au caramel beurre salé | Saint-honoré express aux choux du commerce | Financiers à la pistache | Financiers aux framboises | Madeleines au citron glacées | Madeleines à la pistache et à la framboise | Galette des rois au chocolat | Galette des rois aux pommes | Galette des rois pistache et framboise | Brioche des rois aux fruits confits | Pavlova à la mangue et aux fruits de la passion | Mille-feuille aux framboises | Mille-feuille au praliné | Flan pâtissier au chocolat | Flan pâtissier à la noix de coco | Tarte au flan vanille et caramel | Tarte bourdaloue au chocolat | Île flottante au caramel beurre salé | Forêt-noire en verrines | Fraisier en verrines | Opéra express en carré | Tiramisu aux poires et au caramel | Fondant au caramel beurre salé | Moelleux au chocolat blanc, cœur framboise | Cannelés au chocolat | Cannelés vanille sans repos | Chouquettes fourrées à la crème | Croque-madame au saumon fumé | Foie de veau à l’anglaise, bacon et pommes vapeur | Framboisier en verrines | Gougères au bleu et aux noix | Navarin d’agneau printanier express | Pissaladière feuilletée express | Salade niçoise au thon frais mi-cuit | Salade piémontaise au poulet | Salade de chèvre chaud, lardons et pommes | Poulet au poivre, sauce crémeuse | Tourte au poulet et aux champignons | Brandade de morue gratinée à la patate douce | Chou farci végétarien aux champignons et au riz | Mini-quiches lorraines apéro | Saumon en croûte feuilletée aux épinards | Soupe de poisson express à la rouille | Filet mignon en croûte au jambon cru et au comté | Jambon braisé au miel et à l’ananas | Jambon braisé sauce madère et champignons | Tripes à la tomate et au vin blanc | Chapon farci aux cèpes et aux marrons | Cuisses de canard confites à l’orange
+ru: Koulibiac de saumon
+us: Chili blanc au poulet et aux haricots blancs | Œufs bénédicte au saumon fumé | Œufs bénédicte au bacon et à l’avocat | Carrot cake moelleux sans glaçage | Club sandwich au saumon fumé | Club sandwich au thon et à l’œuf | Grilled cheese aux oignons caramélisés | Bagel au poulet, au curry et à la mangue | Bagel avocat, œuf et bacon | Burger au porc effiloché façon pulled pork et coleslaw | Roulés à la cannelle et à la pomme | Salade César au poulet croustillant | Salade César aux crevettes | Poke bowl au saumon, avocat et mangue | Poke bowl au poulet croustillant | Poke bowl aux crevettes et à l’ananas | Saumon façon marry me | Pâtes Alfredo aux crevettes | Chili con carne au chocolat noir
+gr: Moussaka végétarienne aux lentilles | Moussaka express à la poêle | Gyros de poulet, pita et tzatziki | Gyros au bœuf façon kebab maison | Souvlakis de poulet, citron et origan
+gb: Trifle aux fruits rouges et à la vanille | Trifle au chocolat et aux cerises | Mini-Wellington de bœuf en portions
+it: Babas au limoncello | Calzone aux épinards et à la ricotta | Calzone au poulet, au pesto et à la mozzarella | Focaccia aux tomates cerises et aux olives | Focaccia garnie mortadelle, burrata et pistache | Bruschetta à la burrata et au jambon cru | Bruschetta aux champignons et au parmesan | Arancini à la bolognaise | Arancini aux champignons et à la mozzarella, au four | Poivre et fromage façon cacio e pepe aux gnocchis | Osso buco de dinde | Parmigiana d’aubergines sans friture | Piccata de veau au citron | Saltimbocca de poulet à la sauge | Cannellonis au saumon et aux épinards
+gr,tr: Baklava aux noix et au miel
+es: Churros au four à la cannelle | Patatas bravas au four et aïoli | Tortilla espagnole au chorizo
+mx: Enchiladas au bœuf haché | Enchiladas aux haricots noirs et à la patate douce | Guacamole à la mangue et à la grenade | Nachos au bœuf, cheddar et guacamole
+ar: Empanadas au poulet et au fromage | Empanadas au thon et à la tomate
+kh: Poulet loc lac
+in: Poulet korma crémeux aux amandes | Biryani aux crevettes | Biryani à l’agneau | Samoussas au bœuf haché | Samoussas au poulet, au curry et au fromage | Brochettes de poulet tandoori | Crevettes tikka masala
+ma: Pastilla aux fruits de mer | Mini-pastillas au poulet et aux amandes
+sn: Poisson yassa
+jp: Onigiris au saumon | Onigiris grillés sauce soja (yaki onigiri) | Yakitoris bœuf et fromage | Yakitoris de boulettes de poulet (tsukune) | Gyudon, bol de riz au bœuf et aux oignons | Dorayaki à la crème de marrons | Okonomiyaki aux crevettes | Takoyaki au fromage et aux crevettes | Tempura de légumes | Gyozas aux crevettes et à la ciboulette
+kr: Gimbap au thon mayo | Bibimbap au poulet | Bulgogi de porc épicé (jeyuk bokkeum) | Poulet frit coréen au miel et à l’ail | Tteokbokki crémeux façon rosé
+vn: Nems au poulet | Nems aux légumes | Rouleaux de printemps au poulet, sauce cacahuète | Rouleaux de printemps avocat et mangue | Banh mi au poulet grillé | Banh mi au tofu croustillant | Bò bún au poulet et à la citronnelle | Pho au poulet
+gp,mq: Accras de crevettes | Accras de légumes à la carotte et au giraumon
+gp: Bokit à la morue
+se: Boulettes suédoises au poulet, sauce crème
+cn: Canard laqué express au miel et aux cinq épices | Crevettes kung pao | Porc à l’aigre-doux et à l’ananas | Riz cantonais aux crevettes | Bao au poulet croustillant
+cn,us: Chou-fleur croustillant façon Général Tao
+lb: Chawarma de bœuf, sauce tahini | Wrap falafel, houmous et crudités
+dz: Chorba frik au poulet
+re: Rougail de poulet fumé à la réunionnaise
+
+fr: Andouillettes au four, échalotes et vin blanc | Blinis express au yaourt, saumon et aneth | Bugnes croustillantes lyonnaises | Côtelettes d’agneau en croûte d’herbes et moutarde | Rôti de dinde farci aux champignons et au comté | Huîtres chaudes au champagne | Kouign-amann express en pâte feuilletée | Feuilleté de saumon façon koulibiac express | Lotte à l’armoricaine express | Moules marinières à la crème | Petit salé aux lentilles express à la saucisse de Morteau | Pommes dauphine au comté | Pâté en croûte express au canard et aux figues | Rognons au cognac et aux champignons | Salade lyonnaise au saumon fumé | Saucisson feuilleté façon brioché express | Soufflé au fromage et au jambon | Petits soufflés au chèvre et à la ciboulette | Steak au poivre flambé au cognac | Tripes à la mode de Caen facile | Truffade aux lardons et à la salade | Langue de bœuf sauce madère
+dz,ma: Baghrir express au blender | Makrout aux dattes au four
+eg: Basboussa à la noix de coco
+tw: Bubble tea à la fraise
+kr: Corn dogs moitié saucisse, moitié mozzarella
+jp: Katsudon au poulet pané
+ps,lb: Knafeh à la crème et aux vermicelles
+us: Pâtes façon marry me chicken
+it: Pâtes à la vodka et aux crevettes
+cn,us: Crevettes façon Général Tao
+cn: Poulet kung pao express au miel
+sn: Poulet yassa au four | Thiéboudienne au poulet (thiebou guinar)
+re: Rougail saucisse express à la tomate en boîte
+ru: Bœuf stroganoff express à la viande hachée
+gp,mq: Poulet façon boucané au four
+gb: Shepherd’s pie express à la patate douce
+cn,us: Poulet Général Tao sans friture
+cn: Poulet à l’aigre-doux au four, ananas et poivron
+fr: Bouillabaisse express au cabillaud et aux moules | Savarin au rhum et aux fruits rouges
+ma: Cornes de gazelle express aux feuilles de brick | Rfissa express au pain pita
+in: Halwa de semoule aux amandes

@@ -1552,6 +1552,36 @@
 "synonymes": [],
 "viande": true
 },
+"ris-de-veau": {
+"nom": "ris de veau",
+"pluriel": "ris de veau",
+"emoji": "🥩",
+"rayon": "Viandes",
+"allergenes": [],
+"synonymes": [],
+"viande": true
+},
+"langue-de-boeuf": {
+"nom": "langue de bœuf",
+"pluriel": "langue de bœuf",
+"emoji": "🥩",
+"rayon": "Viandes",
+"allergenes": [],
+"synonymes": [],
+"viande": true
+},
+"tripes": {
+"nom": "tripes",
+"pluriel": "tripes",
+"emoji": "🍖",
+"rayon": "Viandes",
+"allergenes": [],
+"synonymes": [
+"gras-double",
+"tripoux"
+],
+"viande": true
+},
 "blanc-poulet": {
 "nom": "blancs de poulet",
 "pluriel": "blancs de poulet",
@@ -3207,6 +3237,20 @@
 ],
 "synonymes": []
 },
+"croutes-a-bouchees-feuilletees": {
+"nom": "croûtes à bouchées feuilletées",
+"pluriel": "croûtes à bouchées feuilletées",
+"emoji": "🥧",
+"rayon": "Frais",
+"allergenes": [
+"gluten"
+],
+"synonymes": [
+"vol-au-vent",
+"bouchées à la reine",
+"croûtes feuilletées"
+]
+},
 "pate-sablee": {
 "nom": "pâte sablée",
 "pluriel": "pâte sablée",
@@ -3369,6 +3413,22 @@
 "gluten"
 ],
 "synonymes": []
+},
+"quenelles": {
+"nom": "quenelles",
+"pluriel": "quenelles",
+"emoji": "🥖",
+"rayon": "Frais",
+"allergenes": [
+"gluten",
+"oeufs",
+"lait"
+],
+"synonymes": [
+"quenelles de volaille",
+"quenelles de brochet",
+"quenelles nature"
+]
 },
 "raviolis": {
 "nom": "raviolis",

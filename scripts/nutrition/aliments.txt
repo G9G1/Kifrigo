@@ -77,7 +77,7 @@ brochet | 27011  # Brochet, cru
 brocoli | 20057  # Brocoli, cru
 buche-de-chevre | 12812  # Fromage de chèvre bûche
 bulots | 10019 | m=0.4  # Bulot ou buccin, cru
-burrata | 12072  # Burrata
+burrata | 12072 | p=125  # Burrata
 butternut | 20138  # Courge butternut (doubeurre), chair sans peau, crue
 cabillaud | 26043  # Cabillaud, cru
 cacahuetes | 15001  # Cacahuète, sans sel ajouté
@@ -135,7 +135,7 @@ chou-kale | 20346  # Chou kale, cru
 chou-rave | 20065  # Chou-rave, cru
 chou-romanesco | 20280  # Chou romanesco ou brocoli à pomme, cru
 chou-rouge | 20014  # Chou rouge, cru
-chou-vert | 20069  # Chou vert, cru
+chou-vert | 20069 | p=900  # Chou vert, cru
 choucroute | =20/1.1/3/0.2  # valeurs usuelles
 choux-de-bruxelles | 20058  # Chou de Bruxelles, cru
 chutney-de-mangue | =240/0.5/58/0.3  # valeurs usuelles
@@ -222,8 +222,8 @@ epices-a-couscous | 11081  # Epice (aliment moyen)
 epices-mexicaines | 11081 | d=0.45  # Epice (aliment moyen)
 epinards | 20059  # Épinard, cru
 epoisses | 12038  # Époisses
-escalope-de-dinde | 36304  # Dinde, escalope crue
-escalope-de-veau | 6521  # Veau, escalope crue
+escalope-de-dinde | 36304 | p=130  # Dinde, escalope crue
+escalope-de-veau | 6521 | p=130  # Veau, escalope crue
 escargots | 10008 | p=6  # Escargot, cru
 espadon | 26082  # Espadon, cru
 estragon | =55/3.8/5/0.7 | d=0.2  # valeurs usuelles
@@ -432,7 +432,7 @@ mures | 13029  # Mûre (de ronce), crue
 muscade | 11048  # Noix de muscade
 myrtilles | 13028  # Myrtille, crue
 naan | =290/9/50/6 | p=90  # valeurs usuelles
-navets | 20064  # Navet, pelé, cru
+navets | 20064 | p=120  # Navet, pelé, cru
 nectarines | 13399  # Nectarine ou brugnon, chair et peau, sans noyau, crue (aliment moyen)
 nefles | 13564  # Nèfle du Japon, chair et peau, sans noyau, crue
 nigelle | 11081 | d=0.6  # Epice (aliment moyen)
@@ -637,7 +637,7 @@ sirop-d-erable | 31034 | d=1.32  # Sirop d'érable
 sirop-de-glucose | =320/0/80/0  # valeurs usuelles
 skyr | =63/11/4/0.2  # valeurs usuelles
 soba | 9863  # Pâtes ou nouilles asiatiques sèches, au blé et aux oeufs, nature, crues
-sole | 26058  # Sole, crue
+sole | 26058 | p=300 | m=0.5  # Sole, crue
 son-d-avoine | 9640  # Son d'avoine
 sorbet | 39524  # Sorbet, en bac
 soupe-en-brique | 25969  # Soupe (aliment moyen)
@@ -716,3 +716,8 @@ yuzu | 13009 | p=40  # Citron, chair sans peau, sans pépins, cru
 zaatar | 11081 | d=0.4  # Epice (aliment moyen)
 conchiglioni | 9810  # Pâtes sèches, standard, crues
 creme-de-pistache | =570/9/46/39  # valeurs usuelles
+croutes-a-bouchees-feuilletees | 23426 | p=25  # Pâte feuilletée, pur beurre, cuite
+quenelles | 8910 | p=60  # Quenelle de volaille, à cuire
+ris-de-veau | =120/17/0/5  # valeurs usuelles
+langue-de-boeuf | 40202 | m=0.8  # Langue, boeuf, crue
+tripes | =85/15/0/2.7  # valeurs usuelles

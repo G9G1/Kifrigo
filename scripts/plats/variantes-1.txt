@@ -1,0 +1,167 @@
+
+@Bouchées à la reine express, croûtes toutes prêtes|plat|4|blanc-poulet champignon|15|1|bouchee a la reine boucher vol au vent poulet champignons rapide facile
+croutes-a-bouchees-feuilletees 8 piece, blanc-poulet 400 g, champignon 300 g, echalotes 1 piece, beurre 60 g, farine 40 g, lait 500 ml, muscade 1 pincee, persil 2 cs, huile-neutre 1 cs
+%FOUR 180
+Dore la garniture > couper:En petits dés / poele:Fais dorer > poele 12 Garniture > Chauffe {huile-neutre}, dore {blanc-poulet} en petits dés, puis ajoute {echalotes} hachée et {champignon} émincés. Cuis jusqu’à ce qu’il n’y ait plus d’eau.
+%BECHAMEL
+Chauffe les croûtes > enfourner:Enfourne > four 6 Croûtes @180 > Enfourne {croutes-a-bouchees-feuilletees} vides, chapeaux à côté, pour qu’elles soient bien croustillantes.
+Garnis > melanger:Mélange / louche:Garnis > melanger > Mélange la garniture, la béchamel et {persil}. Remplis les croûtes au dernier moment et pose les chapeaux.
+@Bouchées à la reine aux fruits de mer|plat|4|crevettes moules coquilles-saint-jacques|25|2|bouchee a la reine boucher vol au vent fruits de mer noel
+croutes-a-bouchees-feuilletees 8 piece, crevettes 250 g, moules 500 g, coquilles-saint-jacques 8 piece, champignon 200 g, echalotes 2 piece, vin-blanc 150 ml, beurre 60 g, farine 40 g, creme 200 ml, jus-de-citron 1 cs, persil 2 cs
+Ouvre les moules > egoutter:Rince / cocotte:Couvre > bouillir 6 Moules > Chauffe {vin-blanc} et {echalotes} hachées, ajoute {moules} nettoyées et couvre. Jette celles qui restent fermées, décoquille les autres et filtre le jus.
+%FOUR 180
+Saisis > egoutter:Sèche / poele:Saisis > poele 8 Fruits de mer > Dans un tiers de {beurre}, dore {champignon} émincés. Ajoute {crevettes} décortiquées et {coquilles-saint-jacques} en morceaux, deux minutes, puis réserve.
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 8 Sauce > Fais fondre le reste du beurre, ajoute {farine}, puis le jus des moules en fouettant. Ajoute {creme}, {jus-de-citron} et du poivre. Goûte avant de saler.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees} vides au four. Mélange les fruits de mer, la sauce et {persil}, puis remplis les croûtes.
+@Vol-au-vent au saumon et aux poireaux|plat|4|saumon poireaux|20|1|bouchee a la reine boucher vol au vent saumon poireau
+croutes-a-bouchees-feuilletees 8 piece, saumon 450 g, poireaux 3 piece, beurre 40 g, farine 30 g, creme 250 ml, fumet-de-poisson 200 ml, aneth 2 cs, jus-de-citron 1 cs
+Fais fondre les poireaux > couper:En rondelles / mijoterpoele:Fais fondre > poele 15 Poireaux > Cuis {poireaux} en fines rondelles dans {beurre}, à couvert et à feu doux.
+%FOUR 180
+Lie > verser:Verse / fouetter:Remue > poele 5 Sauce > Ajoute {farine}, mélange, puis verse {fumet-de-poisson} et {creme}. Remue jusqu’à ce que ça épaississe.
+Ajoute le saumon > couper:En cubes / mijoterpoele:Cuis doucement > poele 5 Saumon > Ajoute {saumon} en cubes, {jus-de-citron} et ~. Cuis à feu doux sans trop remuer.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees} au four, remplis-les et ajoute {aneth}.
+@Bouchées à la reine au veau et aux champignons|plat|4|blanquette-de-veau champignon|25|2|bouchee a la reine boucher vol au vent veau traditionnelle
+croutes-a-bouchees-feuilletees 8 piece, blanquette-de-veau 600 g, champignon 250 g, carotte 1 piece, oignon 1 piece, bouquet-garni 1 piece, beurre 50 g, farine 50 g, creme 150 ml, oeuf 2 piece, jus-de-citron 1 cs
+Cuis le veau > couper:En petits cubes / cocotte:Couvre d’eau > bouillir 75 Veau > Couvre d’eau froide {blanquette-de-veau} en petits cubes, {carotte}, {oignon} et {bouquet-garni}. Écume et laisse frémir jusqu’à ce que la viande soit tendre.
+%FOUR 180
+Dore les champignons > couper:Émince / poele:Fais dorer > poele 8 Champignons > Dore {champignon} émincés dans un peu de {beurre}.
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 10 Sauce > Fais fondre le reste du beurre, ajoute {farine}, puis un demi-litre de bouillon filtré en fouettant. Ajoute la viande, les champignons et ~.
+Lie hors du feu > separer:Sépare / melanger:Mélange > melanger > Mélange les jaunes de {oeuf} et {creme}. Verse hors du feu avec {jus-de-citron}, puis réchauffe sans faire bouillir.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees} au four et remplis-les généreusement.
+@Bouchées à la reine, Saint-Jacques et crevettes|plat|4|coquilles-saint-jacques crevettes|20|2|bouchee a la reine boucher vol au vent noix de saint jacques noel fete
+croutes-a-bouchees-feuilletees 8 piece, coquilles-saint-jacques 16 piece, crevettes 200 g, poireaux 2 piece, beurre 50 g, vin-blanc 100 ml, creme 250 ml, maizena 1 cs, ciboulette 2 cs, citrons 1 piece
+Fais fondre les poireaux > couper:Émince / mijoterpoele:Fais fondre > poele 12 Poireaux > Cuis {poireaux} finement émincés dans la moitié de {beurre}, à couvert.
+%FOUR 180
+Fais la sauce > verser:Verse / fouetter:Fouette > poele 7 Sauce > Verse {vin-blanc} et laisse réduire. Ajoute {creme} et {maizena} délayée dans un peu d’eau, puis remue jusqu’à épaississement.
+Saisis > egoutter:Sèche / poele:Saisis > poele 4 Saint-Jacques > Dans le reste du beurre très chaud, saisis {coquilles-saint-jacques} et {crevettes} décortiquées, une à deux minutes par face.
+Garnis > enfourner:Enfourne / couches:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees}, remplis-les de poireaux à la crème, pose les fruits de mer, {ciboulette} et le zeste de {citrons}. Ajoute ~.
+@Bouchées à la reine au jambon et aux champignons|plat|4|jambon-blanc champignon|15|1|bouchee a la reine boucher vol au vent jambon bechamel facile
+croutes-a-bouchees-feuilletees 8 piece, jambon-blanc 4 piece, champignon 300 g, beurre 50 g, farine 40 g, lait 500 ml, muscade 1 pincee, comte 80 g
+%FOUR 180
+Dore > couper:Émince / poele:Fais dorer > poele 8 Champignons > Dore à sec {champignon} émincés avec un peu de sel, jusqu’à ce que l’eau soit partie.
+%BECHAMEL
+Mélange > couper:En petits carrés / melanger:Mélange > melanger > Ajoute {jambon-blanc} en petits carrés, les champignons et la moitié de {comte} râpé.
+Gratine > louche:Garnis / enfourner:Enfourne > four 12 Bouchées @180 > Remplis {croutes-a-bouchees-feuilletees}, parsème du reste du fromage et enfourne jusqu’à ce que le dessus soit doré.
+@Vol-au-vent au poulet, aux morilles et au vin blanc|plat|4|blanc-poulet morilles|20|2|bouchee a la reine boucher vol au vent poulet morilles fete noel
+croutes-a-bouchees-feuilletees 8 piece, blanc-poulet 450 g, morilles 30 g, echalotes 2 piece, beurre 40 g, vin-blanc 150 ml, creme 300 ml, fond-de-veau 1 cs, persil 2 cs
+Réhydrate > tremper:Fais tremper > repos 30 Morilles > Couvre {morilles} séchées d’eau tiède. Rince-les bien et garde l’eau, filtrée.
+Dore le poulet > couper:En dés / poele:Fais dorer > poele 9 Poulet > Dore {blanc-poulet} en dés dans {beurre}, puis réserve.
+Cuis les morilles > couper:Hache / mijoterpoele:Laisse mijoter > poele 20 Morilles > Fais revenir {echalotes} hachées, ajoute les morilles et {vin-blanc}, laisse réduire. Verse un verre d’eau de trempage et cuis au moins 15 minutes : une morille se mange toujours bien cuite.
+%FOUR 180
+Fais la sauce > verser:Verse > poele 7 Sauce > Ajoute {creme}, {fond-de-veau}, le poulet et ~. Laisse épaissir.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees} au four, remplis-les et ajoute {persil}.
+@Bouchées à la reine aux ris de veau|plat|4|ris-de-veau champignon|30|3|bouchee a la reine boucher vol au vent ris de veau fete noel
+croutes-a-bouchees-feuilletees 8 piece, ris-de-veau 500 g, champignon 250 g, echalotes 2 piece, beurre 60 g, farine 40 g, bouillon-de-poulet 400 ml, creme 200 ml, cognac 2 cs, vinaigre-blanc 1 cs
+Fais dégorger > tremper:Fais tremper / frigo:Au frais > repos 120 Ris de veau > Couvre {ris-de-veau} d’eau très froide et change l’eau une fois. Laisse au réfrigérateur.
+Blanchis > bouillir:Fais blanchir / eplucher:Retire la peau > bouillir 8 Ris de veau > Mets-les dans l’eau froide avec {vinaigre-blanc} et compte 8 minutes de frémissement. Rafraîchis, retire la petite peau et coupe en dés.
+%FOUR 180
+Dore > couper:Émince / poele:Fais dorer > poele 14 Garniture > Dore les dés dans un tiers de {beurre}, puis {champignon} émincés et {echalotes} hachées. Verse {cognac} et laisse s’évaporer.
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 9 Sauce > Fais fondre le reste du beurre, ajoute {farine}, puis {bouillon-de-poulet} en fouettant. Ajoute {creme}, la garniture et ~.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees} et remplis-les.
+@Bouchées à la reine aux quenelles et aux champignons|plat|4|quenelles champignon|15|1|bouchee a la reine boucher vol au vent quenelle volaille alsace
+croutes-a-bouchees-feuilletees 8 piece, quenelles 300 g, champignon 300 g, blanc-poulet 200 g, beurre 50 g, farine 50 g, bouillon-de-poulet 500 ml, creme 150 ml, muscade 1 pincee
+%FOUR 180
+Dore > couper:En dés / poele:Fais dorer > poele 11 Garniture > Dans un peu de {beurre}, dore {blanc-poulet} en petits dés, puis {champignon} émincés.
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 9 Sauce > Fais fondre le reste du beurre, ajoute {farine}, puis {bouillon-de-poulet} en fouettant. Termine avec {creme}, {muscade} et ~.
+Chauffe les quenelles > couper:En rondelles / mijoterpoele:Laisse gonfler > poele 8 Quenelles > Ajoute {quenelles} en rondelles, le poulet et les champignons. Laisse gonfler à feu doux.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees} et remplis-les à ras bord.
+@Bouchées feuilletées aux escargots, crème à l’ail|entree|4|escargots|15|1|bouchee a la reine boucher vol au vent escargot ail persil
+croutes-a-bouchees-feuilletees 4 piece, escargots 24 piece, champignon 150 g, ail 3 piece, beurre 40 g, vin-blanc 80 ml, creme 200 ml, persil 4 cs
+%FOUR 180
+Dore > couper:Hache / poele:Fais revenir > poele 7 Champignons > Dore {champignon} en petits dés dans {beurre}, puis ajoute {ail} haché une minute.
+Cuis les escargots > egoutter:Rince / mijoterpoele:Laisse mijoter > poele 9 Escargots > Ajoute {escargots} rincés et {vin-blanc}, laisse réduire, puis verse {creme} et ~. Laisse épaissir.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees}, ajoute {persil} haché dans la sauce et remplis-les.
+@Vol-au-vent végétariens aux légumes de printemps|plat|4|asperges petits-pois carotte|20|1|bouchee a la reine boucher vol au vent vegetarien legumes printemps
+croutes-a-bouchees-feuilletees 8 piece, asperges 300 g, petits-pois 200 g, carotte 3 piece, oignons-nouveaux 3 piece, beurre 50 g, farine 40 g, bouillon-de-legumes 400 ml, creme 150 ml, estragon 1 cs, parmesan 40 g
+Cuis les légumes > couper:En petits morceaux / bouillir:Fais cuire > bouillir 7 Légumes > Cuis à l’eau salée {carotte} en petits dés, puis au bout de 3 minutes {asperges} en tronçons et {petits-pois}. Garde-les un peu croquants.
+%FOUR 180
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 10 Sauce > Fais fondre {beurre} avec {oignons-nouveaux} émincés, ajoute {farine}, puis {bouillon-de-legumes} en fouettant. Ajoute {creme}, {parmesan} et ~.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees}. Mélange légumes, sauce et {estragon}, puis remplis-les.
+@Bouchées à la reine à la dinde et aux marrons|plat|4|escalope-de-dinde chataignes|15|1|bouchee a la reine boucher vol au vent dinde marrons noel restes
+croutes-a-bouchees-feuilletees 8 piece, escalope-de-dinde 400 g, chataignes 200 g, champignon 200 g, echalotes 2 piece, beurre 40 g, farine 30 g, bouillon-de-poulet 300 ml, creme 200 ml, thym 1 cc
+%FOUR 180
+Dore > couper:En dés / poele:Fais dorer > poele 13 Garniture > Dore {escalope-de-dinde} en petits dés dans {beurre}, puis {champignon} et {echalotes} émincés.
+Lie > verser:Verse / fouetter:Remue > poele 7 Sauce > Ajoute {farine}, mélange, verse {bouillon-de-poulet} et {creme}, puis {thym} et ~. Remue jusqu’à épaississement.
+Ajoute les marrons > ecraser:Émiette > poele 3 Marrons > Ajoute {chataignes} cuites, grossièrement émiettées.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees} au four et remplis-les.
+@Bouchées à la reine au boudin blanc et à la pomme|plat|4|boudin-blanc pomme|15|1|bouchee a la reine boucher vol au vent boudin blanc noel
+croutes-a-bouchees-feuilletees 8 piece, boudin-blanc 4 piece, pomme 2 piece, champignon 200 g, beurre 40 g, cidre 100 ml, creme 250 ml, moutarde-a-l-ancienne 1 cs
+%FOUR 180
+Dore la pomme > couper:En dés / poele:Fais dorer > poele 9 Pomme > Dore {pomme} et {champignon} en petits dés dans la moitié de {beurre}, puis réserve.
+Dore le boudin > couper:En rondelles / poele:Fais dorer > poele 7 Boudin blanc > Retire la peau de {boudin-blanc}, coupe-le en rondelles et dore-les doucement dans le reste du beurre.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse réduire > poele 6 Sauce > Verse {cidre}, laisse réduire, puis ajoute {creme}, {moutarde-a-l-ancienne}, la pomme, les champignons et ~.
+Garnis > enfourner:Enfourne / louche:Garnis > four 6 Croûtes @180 > Réchauffe {croutes-a-bouchees-feuilletees} et remplis-les.
+@Mini-bouchées apéro au poulet et au curry|entree|6|blanc-poulet curry|20|1|bouchee a la reine boucher vol au vent apero aperitif poulet curry
+pate-feuilletee 2 piece, blanc-poulet 300 g, oignon 1 piece, pomme 1 piece, curry 2 cc, creme-fraiche-epaisse 150 g, oeuf 1 piece, huile-neutre 1 cs, ciboulette 2 cs
+%FOUR 200
+Fais les croûtes > couper:Découpe / enfourner:Enfourne > four 15 Croûtes @200 > Découpe {pate-feuilletee} en petits ronds. Évide la moitié en anneaux, pose-les sur les ronds pleins collés avec {oeuf} battu, dore et enfourne.
+Dore le poulet > couper:En tout petits dés / poele:Fais dorer > poele 11 Poulet > Chauffe {huile-neutre}, fais revenir {oignon} haché et {pomme} en tout petits dés, puis {blanc-poulet}, lui aussi en tout petits dés.
+Finis > melanger:Mélange / louche:Garnis > poele 4 Garniture > Ajoute {curry}, {creme-fraiche-epaisse} et ~, laisse épaissir, puis garnis les mini-croûtes. Ajoute {ciboulette}.
+@Vol-au-vent géant au poulet à partager|plat|6|blanc-poulet champignon|30|2|bouchee a la reine boucher geante vol au vent a partager xxl
+pate-feuilletee 2 piece, blanc-poulet 600 g, champignon 400 g, carotte 2 piece, petits-pois 150 g, oeuf 1 piece, beurre 60 g, farine 60 g, bouillon-de-poulet 600 ml, creme 200 ml, muscade 1 pincee
+%FOUR 200
+Fais la grande croûte > couper:Découpe / enfourner:Enfourne > four 30 Croûte @200 > Garde un disque entier de {pate-feuilletee}. Dans l’autre, découpe un grand anneau, colle-le sur le bord avec {oeuf} battu et pique le centre. Dore tout, pose le rond retiré à côté comme chapeau et enfourne.
+Cuis le poulet > couper:En dés / bouillir:Fais pocher > bouillir 14 Poulet > Poche {blanc-poulet} en gros dés, {carotte} en petits dés et {petits-pois} dans {bouillon-de-poulet}. Garde le bouillon.
+Fais la sauce > poele:Fais dorer / fouetter:Fouette > poele 14 Sauce > Dore {champignon} émincés dans {beurre}, ajoute {farine}, puis le bouillon en fouettant. Ajoute {creme}, {muscade} et ~.
+Garnis > louche:Garnis > melanger > Mélange le poulet, les légumes et la sauce. Remplis la grande croûte à table et pose le chapeau.
+@Koulibiac de saumon|plat|6|saumon riz|35|3|koulibiak coulibiac saumon en croute russe noel
+pate-feuilletee 2 piece, saumon 700 g, riz 150 g, epinards 300 g, champignon 200 g, oeuf 4 piece, echalotes 2 piece, beurre 40 g, aneth 3 cs, creme-fraiche-epaisse 200 g, citrons 1 piece
+Cuis le riz et les œufs > bouillir:Fais cuire > bouillir 11 Riz > Cuis {riz} à l’eau salée. À part, cuis trois œufs pendant 10 minutes. Laisse refroidir.
+Fais la garniture > couper:Hache / poele:Fais revenir > poele 12 Garniture > Dans {beurre}, fais revenir {echalotes} et {champignon} hachés, puis {epinards} jusqu’à ce que toute l’eau soit partie. Mélange avec le riz, la moitié de {aneth} et ~.
+%FOUR 200
+Monte > etaler:Étale / couches:Superpose > melanger > Sur une feuille de {pate-feuilletee}, superpose la moitié du riz, {saumon} salé et sans peau, les œufs durs en rondelles et le reste du riz. Couvre de la seconde pâte et soude les bords avec un œuf battu (il faut {oeuf} en tout).
+Enfourne > jaune:Dore / enfourner:Enfourne > four 40 Koulibiac @200 > Dore toute la pâte, fais une petite cheminée au centre et enfourne. Baisse à 180 °C si elle colore trop vite.
+Fais la sauce > melanger:Mélange > melanger > Mélange {creme-fraiche-epaisse}, le jus de {citrons}, le reste de l’aneth et ~. Laisse reposer le koulibiac 10 minutes avant de couper.
+@Saucisson brioché lyonnais|plat|6|saucisses-de-morteau|30|2|saucisson brioche lyon saucisse en brioche
+saucisses-de-morteau 1 piece, farine 350 g, oeuf 4 piece, beurre 150 g, levure-de-boulanger-seche 7 g, lait 60 ml, sucre 15 g, sel 1 cc, salade-verte 150 g, moutarde 2 cs
+Cuis le saucisson > bouillir:Fais pocher > bouillir 40 Saucisson > Plonge {saucisses-de-morteau}, ou un gros saucisson à cuire, dans l’eau froide. Laisse frémir sans percer, puis retire la peau et laisse refroidir.
+Fais la brioche > melanger:Pétris > melanger > Mélange {levure-de-boulanger-seche} et {lait} tiède. Pétris avec {farine}, {sucre}, {sel} et trois œufs, puis ajoute {beurre} mou petit à petit jusqu’à une pâte lisse.
+Laisse lever > repos:Laisse lever > repos 90 Pâte > Couvre et laisse doubler dans un endroit tiède.
+Enroule > etaler:Étale / moule:Dans un moule > repos 40 Brioche > Étale la pâte, farine légèrement le saucisson, enroule-le dedans et pose la soudure en dessous, dans un moule à cake. Laisse lever encore.
+%FOUR 180
+Enfourne > jaune:Dore / enfourner:Enfourne > four 35 Brioche @180 > Sur {oeuf} en tout, bats le dernier, dore la brioche et enfourne. Sers en tranches avec {salade-verte} et {moutarde}.
+@Friands au fromage|plat|4|comte pate-feuilletee|15|1|friand fromage bechamel boulangerie feuillete gruyere
+pate-feuilletee 2 piece, comte 200 g, beurre 30 g, farine 30 g, lait 250 ml, muscade 1 pincee, oeuf 1 piece
+%BECHAMEL
+Ajoute le fromage > melanger:Mélange > repos 20 Garniture > Ajoute {comte} râpé hors du feu. Laisse refroidir : la garniture doit être épaisse.
+%FOUR 200
+Forme les friands > couper:Découpe / etaler:Garnis > melanger > Découpe {pate-feuilletee} en rectangles. Pose la garniture au centre de la moitié des rectangles, couvre avec les autres et soude bien à la fourchette.
+Enfourne > jaune:Dore / enfourner:Enfourne > four 22 Friands @200 > Dore avec {oeuf} battu, strie le dessus au couteau et enfourne.
+@Langue de bœuf, sauce piquante aux cornichons|plat|6|langue-de-boeuf|25|2|langue de boeuf sauce piquante cornichon grand mere
+langue-de-boeuf 1500 g, carotte 4 piece, oignon 2 piece, bouquet-garni 1 piece, clous-de-girofle 3 piece, beurre 40 g, farine 40 g, concentre-tomate 2 cs, vinaigre-de-vin 3 cs, cornichons 80 g, capres 2 cs, pomme-de-terre 1000 g
+Fais dégorger > tremper:Fais tremper / frigo:Au frais > repos 120 Langue > Couvre {langue-de-boeuf} d’eau froide, au réfrigérateur, puis rince.
+Cuis > cocotte:Couvre d’eau / mijoter:Laisse frémir > bouillir 180 Langue > Mets-la dans une grande marmite avec {carotte}, un des oignons piqué de {clous-de-girofle}, {bouquet-garni} et du sel. Couvre d’eau et laisse frémir : la pointe du couteau doit entrer sans effort.
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} à l’eau salée.
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 15 Sauce > Sur {oignon}, hache le dernier et dore-le dans {beurre}. Ajoute {farine}, {concentre-tomate}, {vinaigre-de-vin}, puis un demi-litre de bouillon en fouettant. Laisse épaissir et ajoute {cornichons} en rondelles et {capres}.
+Sers > eplucher:Retire la peau / verserplat:Nappe > couper > Retire la peau de la langue pendant qu’elle est chaude, coupe-la en tranches et nappe de sauce.
+@Ris de veau à la crème et aux champignons|plat|4|ris-de-veau champignon|25|3|ris de veau creme morilles fete
+ris-de-veau 800 g, champignon 300 g, echalotes 2 piece, farine 30 g, beurre 60 g, vin-blanc 120 ml, creme 250 ml, fond-de-veau 1 cs, vinaigre-blanc 1 cs, persil 2 cs
+Fais dégorger > tremper:Fais tremper / frigo:Au frais > repos 120 Ris de veau > Couvre {ris-de-veau} d’eau très froide, au réfrigérateur, et change l’eau une fois.
+Blanchis > bouillir:Fais blanchir / eplucher:Retire la peau > bouillir 6 Ris de veau > Mets-les dans l’eau froide avec {vinaigre-blanc} et compte 6 minutes de frémissement. Rafraîchis, retire la peau et coupe en tranches épaisses.
+Dore > poele:Fais dorer > poele 12 Ris de veau > Passe-les dans {farine}, puis dore-les dans {beurre} mousseux en les arrosant. Réserve.
+Fais la sauce > couper:Émince / mijoterpoele:Laisse réduire > poele 15 Sauce > Dans la même poêle, dore {champignon} et {echalotes} émincés. Verse {vin-blanc}, laisse réduire, puis ajoute {creme}, {fond-de-veau} et ~.
+Sers > verserplat:Nappe > poele 2 Ris de veau > Réchauffe les ris de veau dans la sauce et ajoute {persil}.
+@Escalopes de dinde à la normande|plat|4|escalope-de-dinde champignon|10|1|escalope normande creme champignons cidre
+escalope-de-dinde 600 g, champignon 300 g, echalotes 1 piece, beurre 40 g, cidre 150 ml, creme-fraiche-epaisse 250 g, persil 2 cs
+%PATES tagliatelles
+Dore la dinde > poele:Fais dorer > poele 9 Dinde > Sale {escalope-de-dinde} et dore-les dans {beurre}, 4 minutes par face. Réserve.
+Cuis les champignons > couper:Émince / poele:Fais dorer > poele 9 Champignons > Dans la même poêle, dore {champignon} et {echalotes} émincés.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse réduire > poele 7 Sauce > Verse {cidre}, laisse réduire de moitié, puis ajoute {creme-fraiche-epaisse}, ~ et la dinde. Termine avec {persil} et sers sur les pâtes.
+@Escalopes de veau à la normande|plat|4|escalope-de-veau pomme|15|1|escalope normande veau creme calvados pommes
+escalope-de-veau 600 g, pomme 2 piece, champignon 200 g, beurre 50 g, cidre 150 ml, creme-fraiche-epaisse 200 g, pomme-de-terre 800 g, persil 2 cs
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} en morceaux à l’eau salée.
+Dore les pommes > couper:En quartiers / poele:Fais dorer > poele 8 Pommes > Dore {pomme} en quartiers dans la moitié de {beurre}, puis réserve.
+Dore le veau > poele:Fais dorer > poele 5 Veau > Sale {escalope-de-veau} et dore-les dans le reste du beurre, 2 minutes par face. Réserve.
+Fais la sauce > couper:Émince / mijoterpoele:Laisse réduire > poele 12 Sauce > Dore {champignon} émincés, verse {cidre} et laisse réduire. Ajoute {creme-fraiche-epaisse} et ~, remets la viande et les pommes, puis ajoute {persil}.
+@Blanquette de poulet à l’ancienne|plat|4|blanc-poulet champignon carotte|15|1|blanquette poulet facile rapide
+blanc-poulet 600 g, carotte 4 piece, champignon 250 g, oignon 1 piece, bouquet-garni 1 piece, bouillon-de-poulet 800 ml, beurre 40 g, farine 40 g, creme-fraiche-epaisse 150 g, oeuf 2 piece, jus-de-citron 1 cs
+%RIZ riz
+Cuis le poulet > couper:En cubes / mijoter:Laisse frémir > bouillir 25 Poulet > Mets {blanc-poulet} en gros cubes, {carotte} en rondelles, {oignon} en quartiers, {champignon} coupés en deux et {bouquet-garni} dans {bouillon-de-poulet}. Laisse frémir, puis égoutte en gardant le bouillon.
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 8 Sauce > Fais fondre {beurre}, ajoute {farine}, puis le bouillon petit à petit en fouettant.
+Lie hors du feu > separer:Sépare / melanger:Mélange > melanger > Mélange les jaunes de {oeuf}, {creme-fraiche-epaisse} et {jus-de-citron}. Verse dans la sauce hors du feu, ajoute viande, légumes et ~. Réchauffe sans faire bouillir.
+@Blanquette de dinde aux petits légumes|plat|4|escalope-de-dinde carotte petits-pois|15|1|blanquette dinde legere economique
+escalope-de-dinde 700 g, carotte 4 piece, poireaux 2 piece, petits-pois 150 g, bouillon-de-legumes 800 ml, maizena 3 cs, creme 200 ml, jus-de-citron 1 cs, laurier 1 piece, estragon 1 cs
+%RIZ riz-basmati
+Cuis > couper:En cubes / mijoter:Laisse frémir > bouillir 25 Blanquette > Mets {escalope-de-dinde} en cubes, {carotte} et {poireaux} en rondelles et {laurier} dans {bouillon-de-legumes}. Laisse frémir et ajoute {petits-pois} les cinq dernières minutes.
+Lie > fouetter:Fouette / verser:Verse > poele 6 Sauce > Garde la moitié du bouillon. Ajoute {maizena} délayée dans un peu d’eau froide, puis {creme}, et remue jusqu’à épaississement.
+Finis > melanger:Mélange > melanger > Ajoute {jus-de-citron}, {estragon} et ~. Sers avec le riz.
