@@ -1,18 +1,20 @@
 import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useMotionValue, useTransform, type PanInfo } from 'motion/react'
-import { INGREDIENTS, PLATS, accompagnement, estType, lienPlat, platParId, tempsTotal, beaute, bellePhoto, tresGrande } from '../lib/donnees'
-import { bascule, datesParBase, disponibles, ecarter, ecartes, jourDe, modifier, reprendrePlat, useEtat } from '../lib/etat'
+import { INGREDIENTS, PLATS, accompagnement, estType, lienPlat, platParId, tempsTotal, beaute, bellePhoto, nouveau, tresGrande, varier } from '../lib/donnees'
+import { datesParBase, disponibles, ecarter, ecartes, jourDe, reprendrePlat, useEtat } from '../lib/etat'
 import { manquants, melanger, perime, proposables } from '../lib/filtres'
 import { nettoyer } from '../lib/semaine'
 import { environ } from '../lib/quantites'
 import { envieDuMoment, saisonFroide } from '../lib/saison'
 import { lignes } from '../lib/courses'
 import type { Plat, TypeRecette } from '../lib/types'
+import { ranger as mettreFavori } from '../lib/favoris'
+import { demander } from '../ui/demande'
 import { Bouton, Carte, PastilleVideo, Puce, Visuel, noms, useAvis } from '../ui/Commun'
-import { parFamille, ranger } from '../lib/rubriques'
+import { parFamille, ranger, rubriqueDe } from '../lib/rubriques'
 import { Astuce, Roue } from '../ui/Aide'
 import { CarteRestes } from '../ui/Restes'
-import { voirType } from './Recettes'
+import { voirNouveautes, voirType } from './Recettes'
 import { compterPays } from '../lib/pays'
 import { Drapeau, lesPlusFournis } from './Pays'
 import { Defile } from '../ui/Defile'
@@ -51,7 +53,11 @@ export function Accueil() {
   const cePlat = platParId(nettoyer(e.semaine)[jourDe()] ?? ''), acheter = useMemo(() => e.courses.length || e.ajouts.length ? lignes(e).filter(l => !l.deja && !l.pris).length : 0, [e])
   const nbMenu = (['entree', 'plat', 'dessert'] as const).filter(r => e.menu[r] && platParId(e.menu[r]!)).length
   const nbPays = useMemo(() => compterPays(ok), [ok])
+  const afaire = e.afaire.map(c => platParId(c.id)).filter(p => !!p)
   const aimes = ok.filter(p => e.aimes.includes(p.id))
+  const neufs = useMemo(() => { const l = beaux.filter(nouveau).filter(p => !accompagnement(p)).sort((a, b) => beaute(b) - beaute(a)).slice(0, 60); return varier(melanger(l, jour()), p => rubriqueDe(p, p.type)).slice(0, 16) }, [beaux])
+  const vus = e.vus.map(platParId).filter(p => !!p).slice(0, 12)
+  const refaire = ok.filter(p => (e.carnet[p.id]?.note ?? 0) >= 4 && e.carnet[p.id].fois && e.carnet[p.id].dernier !== jourDe()).slice(0, 12)
   return <>
     <Vedette key={'photo-' + onglet} ok={beaux} onglet={onglet} changer={changer} />
     {onglet === 'plat' ? <Familles key="liste-plat" l={ok} /> : onglet !== 'tout' ? <Rubriques key={'liste-' + onglet} l={ok} t={onglet} /> : <div className="space-y-14 pt-10 min-[900px]:space-y-20 min-[900px]:pt-16">
@@ -69,6 +75,8 @@ export function Accueil() {
         </button>
         <div className="mt-3 grid grid-cols-2 gap-3 min-[900px]:grid-cols-3">{([['de', 'Surprends-moi', 'Un plat au hasard, pour vous', surprise], ['semaine', 'La semaine', soirs ? `${soirs} dîner${soirs > 1 ? 's' : ''} prévu${soirs > 1 ? 's' : ''}` : '7 dîners, une seule liste', () => aller('/semaine')], ['menu', 'Un menu complet', nbMenu ? `${nbMenu} choisi${nbMenu > 1 ? 's' : ''} sur 3, on continue ?` : 'Entrée, plat, dessert, prêts à l’heure', () => aller('/menu')]] as [string, string, string, () => void][]).map(([i, t, d, f]) => <button key={t} onClick={f} className="group last:col-span-2 last:flex-row last:items-center min-[900px]:last:col-span-1 flex flex-col items-start gap-3 rounded-[28px] bg-surface p-4 text-left transition-transform active:scale-[.97] min-[900px]:flex-row min-[900px]:items-center min-[900px]:p-6"><span className="grid size-13 place-items-center rounded-full bg-menthe text-[#12211b] transition-transform duration-300 group-hover:rotate-12"><Icone nom={i} t={26} /></span><span><span className="block font-titre text-[21px] font-extrabold leading-none [font-stretch:85%] min-[900px]:text-3xl">{t}</span><span className="mt-1.5 block text-sm text-doux">{d}</span></span></button>)}</div>
       </section>
+      {afaire.length > 0 && <Rangee titre="Repas à faire" vers="/a-faire">{afaire.map(p => <Haute key={p.id} p={p} detail="Les courses sont faites" bon />)}</Rangee>}
+      {neufs.length > 0 && <Rangee titre="Nouveautés" tout={voirNouveautes}>{neufs.map(p => <Haute key={p.id} p={p} />)}</Rangee>}
       <section data-soiree>
         <div className="mb-4 flex items-end justify-between gap-3 px-[var(--marge)]"><h2 className="text-[30px] min-[900px]:text-5xl">Une soirée, un pays</h2><button onClick={() => aller('/pays')} className="min-h-11 shrink-0 font-semibold underline decoration-2 underline-offset-4">Tous les pays</button></div>
         <div className="onglets">{lesPlusFournis(nbPays, 16).map(p => <button key={p.code} data-pays={p.code} onClick={() => aller('/pays/' + p.code)} className="flex w-[112px] flex-col items-center gap-2 rounded-[22px] bg-surface px-2 pb-3.5 pt-4 text-center transition-transform active:scale-95"><Drapeau code={p.code} className="text-[46px]" /><span className="font-semibold leading-tight">{p.nom}</span></button>)}</div>
@@ -76,6 +84,8 @@ export function Accueil() {
       {vite.length > 0 && <Rangee titre="À utiliser vite">{vite.map(({ p, d }) => <Haute key={p.id} p={p} detail={`${noms(d)} : ${textePeremption(dates[d[0]])}`} />)}</Rangee>}
       {stocke && frigo.length > 0 && <Rangee titre="Avec votre frigo" vers="/recettes/stock">{frigo.map(({ p, m }) => <Haute key={p.id} p={p} detail={m.length ? `Il manque : ${noms(m)}` : 'Tout est là'} bon={!m.length} />)}</Rangee>}
       {aimes.length > 0 && <Rangee titre="Vos favoris" vers="/aimes" sens={-1}>{aimes.slice(0, 16).map(p => <Haute key={p.id} p={p} />)}</Rangee>}
+      {refaire.length > 0 && <Rangee titre="Vous avez adoré">{refaire.map(p => <Haute key={p.id} p={p} detail={'★'.repeat(e.carnet[p.id].note!)} />)}</Rangee>}
+      {vus.length > 2 && <Rangee titre="Vus récemment" sens={-1}>{vus.map(p => <Haute key={p.id} p={p} />)}</Rangee>}
       <Rangee titre="Prêt en 30 minutes" sens={-1}>{express.map(p => <Haute key={p.id} p={p} />)}</Rangee>
       <Rangee titre={saisonFroide() ? 'Des plats qui tiennent chaud' : 'Du frais et du grillé'}>{saison.map(p => <Haute key={p.id} p={p} />)}</Rangee>
       <section className="px-[var(--marge)] pb-6"><Bouton className="w-full min-[600px]:w-auto" onClick={() => aller('/recettes')}>Chercher dans toutes les recettes</Bouton></section>
@@ -137,7 +147,7 @@ function Vedette({ ok, onglet, changer }: { ok: Plat[]; onglet: Onglet; changer:
   // La photo suivante est prête avant d'apparaître.
   useEffect(() => { const s = file[(i + 1) % Math.max(1, file.length)]; if (s) { const im = new Image(); im.crossOrigin = 'anonymous'; im.src = innerWidth > 1300 ? tresGrande(s.photo) : s.photo![innerWidth > 700 ? 'immense' : 'grande'] } }, [i, file])
   const non = () => { const q = p; setSens('non'); setTimeout(() => ecarter(q.id), 0); avis('D’accord, il reviendra demain', () => reprendrePlat(q.id)) }
-  const oui = () => { if (aime) { modifier(s => ({ aimes: bascule(s.aimes, p.id) })); return } modifier(s => ({ aimes: [...s.aimes, p.id] })); setCoeur(c => c + 1); avis('Ajouté aux favoris'); setTimeout(() => { setCoeur(0); va((i + 1) % file.length, 'oui') }, auto ? 750 : 300) }
+  const oui = () => { const id = p.id; if (aime) return demander(id); mettreFavori(id); setCoeur(c => c + 1); setTimeout(() => { demander(id); setCoeur(0); va((i + 1) % file.length, 'oui') }, auto ? 750 : 300) }
   const x = useMotionValue(0), opNon = useTransform(x, [-110, -30], [1, 0]), opOui = useTransform(x, [30, 110], [0, 1])
   const lache = (_: unknown, d: PanInfo) => { setTire(false); if (d.offset.x < -90 || d.velocity.x < -600) non(); else if ((d.offset.x > 90 || d.velocity.x > 600) && !aime) oui() }
   const ouvrir = () => aller(lienPlat(p), img.current)
@@ -161,7 +171,7 @@ function Vedette({ ok, onglet, changer }: { ok: Plat[]; onglet: Onglet; changer:
         <div className="mb-2.5 flex max-w-xl items-center gap-2"><div className="h-[3px] flex-1 overflow-hidden rounded-full bg-white/25">{auto && <div key={p.id} className={`jauge h-full bg-white ${marche ? '' : 'fige'}`} style={{ animationDuration: PAUSE_ENTRE + 'ms', animationPlayState: marche ? 'running' : 'paused' }} />}</div>{auto && file.length > 1 && <button aria-label={arret ? 'Relancer le défilement' : 'Arrêter le défilement'} onClick={() => setArret(!arret)} className="grid size-11 shrink-0 place-items-center rounded-full bg-black/40"><Icone nom={arret ? 'lecture' : 'pause'} t={18} /></button>}</div>
         <div className="flex max-w-xl gap-2.5">
           <button onClick={non} className="inline-flex min-h-14 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-black/40 px-4 font-semibold transition-transform active:scale-90"><Icone nom="croix" t={20} />Non<span className="-ml-1.5 max-[359px]:hidden couche:hidden!">, pas ça</span></button>
-          <button onClick={oui} aria-pressed={aime} aria-label={aime ? 'Retirer des favoris' : 'J’aime, mettre en favori'} className={`relative grid size-14 shrink-0 place-items-center rounded-full transition-transform active:scale-90 ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/40'}`}><Icone nom="coeur" t={26} plein={aime} />
+          <button onClick={oui} aria-pressed={aime} aria-label={aime ? 'En favori : changer de catégorie ou retirer' : 'J’aime, mettre en favori'} className={`relative grid size-14 shrink-0 place-items-center rounded-full transition-transform active:scale-90 ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/40'}`}><Icone nom="coeur" t={26} plein={aime} />
             {auto && coeur > 0 && [...Array(9)].map((_, k) => <motion.span key={k} aria-hidden="true" className="absolute text-[#ff5a43]" initial={{ x: 0, y: 0, scale: .4, opacity: 1 }} animate={{ x: Math.cos(k * 2.4) * (50 + k * 9), y: -60 - k * 22, scale: [0.4, 1.4, .9], rotate: (k % 2 ? 1 : -1) * 30, opacity: [1, 1, 0] }} transition={{ duration: .75, ease: 'easeOut', delay: k * .015 }}><Icone nom="coeur" t={26} plein /></motion.span>)}</button>
           <button onClick={ouvrir} className="min-h-14 min-w-0 flex-1 whitespace-nowrap rounded-full bg-white px-3 font-bold max-[350px]:px-1 max-[350px]:text-[14px] text-[#12211b] transition-transform active:scale-95">{p.recette ? 'Voir la recette' : 'Voir la vidéo'}</button>
         </div></div></div>

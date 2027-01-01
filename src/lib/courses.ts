@@ -43,9 +43,10 @@ export async function copier(texte: string) {
     const ok = document.execCommand('copy'); t.remove(); return ok
   }
 }
-/** Fin des courses : ce qui est pris rejoint la cuisine, la liste repart de zéro. */
+/** Fin des courses : ce qui est pris rejoint la cuisine, la liste repart de zéro et les plats passent dans « Repas à faire ». */
 export function terminer(e: Etat): Partial<Etat> {
   const stock = { ...e.stock }
   for (const id of e.pris) if (INGREDIENTS[id] && !stock[id] && !e.basiques.includes(id)) stock[id] = {}
-  return { stock, courses: [], pris: [], deja: {}, ajouts: [] }
+  const afaire = [...e.afaire.filter(a => !e.courses.some(c => c.id === a.id)), ...e.courses]
+  return { stock, afaire, courses: [], pris: [], deja: {}, ajouts: [] }
 }

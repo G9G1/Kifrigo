@@ -1,0 +1,505 @@
+# Grands classiques et plats vus sur TikTok qui manquaient à la recherche (1er janv. 2027).
+@Tournedos Rossini au foie gras|plat|4|steak foie-gras|15|2|tournedos rossini filet de boeuf foie gras
+steak 640 g, foie-gras 160 g, pain-de-mie 4 piece, beurre 40 g, fond-de-veau 250 ml, cognac 3 cs, truffe 10 g
+Toaste le pain > couper:Découpe / poele:Fais dorer > poele 4 Pain > Taille {pain-de-mie} en ronds et dore-les dans la moitié de {beurre}. Garde-les au chaud.
+Saisis la viande > poele:Saisis > poele 6 Tournedos > Prends {steak} en 4 pavés épais. Saisis-les 3 minutes par face dans le reste du beurre, puis laisse reposer sous un papier alu.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse réduire > poele 6 Sauce > Verse {cognac} dans la poêle, gratte les sucs, ajoute {fond-de-veau} et laisse réduire de moitié. Ajoute ~.
+Monte > couches:Empile > melanger > Pose la viande sur le pain, puis une tranche de {foie-gras} et des lamelles de {truffe}. Nappe de sauce et sers aussitôt.
+@Entrecôte sauce bordelaise|plat|4|steak vin-rouge echalotes|10|2|entrecote bordelaise sauce vin rouge
+steak 800 g, vin-rouge 300 ml, echalotes 4 piece, beurre 60 g, fond-de-veau 200 ml, thym 1 cc, laurier 1 piece, persil 2 cs
+Fais la réduction > couper:Hache / bouillir:Laisse réduire > bouillir 12 Réduction > Mets {echalotes} hachées, {vin-rouge}, {thym} et {laurier} dans une casserole. Laisse réduire jusqu’à ce qu’il reste un fond sirupeux.
+Finis la sauce > verser:Verse / fouetter:Fouette > bouillir 6 Sauce > Ajoute {fond-de-veau} et laisse épaissir. Hors du feu, fouette avec la moitié de {beurre} et ~.
+Saisis la viande > poele:Saisis > poele 6 Entrecôte > Fais mousser le reste du beurre et saisis {steak} en tranches épaisses, 2 à 3 minutes par face. Laisse reposer 5 minutes.
+Sers > verserplat:Nappe / parsemer:Persil > melanger > Tranche la viande, nappe de sauce et parsème de {persil}.
+@Côte de bœuf au beurre, à l’ail et au thym|plat|4|steak beurre|5|2|cote de boeuf cowboy steak tomahawk ribeye beurre
+steak 1200 g, beurre 80 g, ail 4 piece, thym 1 cs, huile-neutre 2 cs, fleur-de-sel 1 cc
+%FOUR 120
+Cuis doucement > enfourner:Enfourne > four 35 Viande @120 > Sors {steak}, en une belle côte épaisse, une heure avant. Sale-la et enfourne-la sur une grille, jusqu’à 48 °C à cœur.
+Saisis > poele:Saisis > poele 4 Croûte > Fais fumer {huile-neutre} dans une grosse poêle. Saisis la côte 1 à 2 minutes par face, et les bords aussi.
+Arrose au beurre > fondre:Fais mousser > poele 2 Beurre > Ajoute {beurre}, {ail} écrasé et {thym}. Penche la poêle et arrose la viande à la cuillère.
+Repose > repos:Laisse reposer > repos 8 Viande > Laisse reposer sous un papier alu. Tranche et parsème de {fleur-de-sel} et de poivre.
+@Rosbif au four et son jus|plat|6|roti-de-boeuf|10|1|rosbif roast beef roti de boeuf saignant
+roti-de-boeuf 1200 g, moutarde 2 cs, ail 4 piece, echalotes 4 piece, beurre 40 g, huile-olive 2 cs, thym 1 cc, bouillon-de-boeuf 200 ml
+%FOUR 220
+Prépare > frotter:Enduis > couper > Sors {roti-de-boeuf} une heure avant. Enduis-le de {moutarde}, de {thym} et de ~.
+Dore > cocotte:Fais dorer > poele 6 Rosbif > Dore-le de tous les côtés dans {huile-olive}.
+Enfourne > enfourner:Enfourne > four 28 Rosbif @220 > Mets-le dans un plat avec {echalotes} coupées en deux, {ail} et {beurre}. Compte 12 à 14 minutes par 500 g pour une viande rosée.
+Repose et sers > repos:Laisse reposer / verser:Déglace > repos 10 Rosbif > Laisse reposer la viande sous un papier alu. Verse {bouillon-de-boeuf} chaud dans le plat, gratte les sucs et sers ce jus à côté.
+@Paupiettes de veau à la crème et aux champignons|plat|4|escalope-de-veau champignon|25|2|paupiettes de veau champignons creme
+escalope-de-veau 560 g, porc-hache 250 g, oeuf 1 piece, persil 3 cs, echalotes 3 piece, champignon 300 g, vin-blanc 150 ml, creme 200 ml, beurre 30 g, moutarde 1 cs
+Fais la farce > melanger:Mélange > melanger > Mélange {porc-hache}, {oeuf}, {persil} haché, la moitié de {echalotes} hachées et ~.
+Roule > etaler:Aplatis / servir:Ficelle > couper > Aplatis {escalope-de-veau}, pose une boule de farce au centre, referme et ficelle.
+Dore > cocotte:Fais dorer > poele 8 Paupiettes > Dore les paupiettes de tous les côtés dans {beurre}, puis ajoute le reste des échalotes.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 35 Paupiettes > Verse {vin-blanc} et un verre d’eau, ajoute {champignon} émincés, couvre et laisse mijoter à feu doux.
+Finis la sauce > verser:Crème > bouillir 5 Sauce > Ajoute {creme} et {moutarde}, puis laisse épaissir sans couvercle.
+@Rouelle de porc au miel et à la moutarde|plat|6|roti-de-porc miel|10|1|rouelle de porc four miel moutarde
+roti-de-porc 1600 g, miel 4 cs, moutarde-a-l-ancienne 3 cs, sauce-soja 3 cs, ail 4 piece, oignon 3 piece, pommes-de-terre-grenaille 1000 g, bouillon-de-legumes 300 ml, thym 1 cc
+%FOUR 160
+Fais la marinade > fouetter:Mélange > melanger > Mélange {miel}, {moutarde-a-l-ancienne}, {sauce-soja}, {ail} écrasé et {thym}.
+Garnis le plat > couper:Émince > couper > Pose {roti-de-porc}, en une rouelle entière, sur {oignon} émincés. Badigeonne de marinade et verse {bouillon-de-legumes} autour.
+Cuis longtemps > enfourner:Enfourne > four 90 Rouelle @160 > Couvre d’alu et enfourne.
+Ajoute les pommes de terre > enfourner:Enfourne > four 60 Pommes de terre @180 > Ajoute {pommes-de-terre-grenaille}, sale-les, monte le four à 180 °C et finis sans alu, en arrosant deux ou trois fois.
+@Poulet chasseur aux champignons|plat|4|cuisse-poulet champignon|15|1|poulet chasseur sauce chasseur
+cuisse-poulet 4 piece, champignon 300 g, echalotes 3 piece, vin-blanc 150 ml, concentre-tomate 2 cs, fond-de-veau 250 ml, beurre 30 g, estragon 1 cs, persil 2 cs
+Dore le poulet > cocotte:Fais dorer > poele 12 Poulet > Sale {cuisse-poulet} et dore-les dans {beurre}, puis réserve.
+Fais revenir > couper:Émince / poele:Fais dorer > poele 8 Champignons > Dore {champignon} en lamelles et {echalotes} hachées dans la même cocotte.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 35 Poulet > Ajoute {concentre-tomate}, {vin-blanc} et {fond-de-veau}. Remets le poulet, couvre et laisse mijoter.
+Sers > parsemer:Herbes > melanger > Goûte, poivre et ajoute {estragon} et {persil} hachés.
+@Poulet boucané créole|plat|4|cuisse-poulet citrons-verts|15|1|poulet boucane antillais sauce chien fume bbq
+cuisse-poulet 4 piece, citrons-verts 3 piece, ail 5 piece, oignons-nouveaux 4 piece, piment-frais 1 piece, thym 1 cs, paprika-fume 2 cc, huile-neutre 5 cs, persil 3 cs
+Marine > ecraser:Écrase / frigo:Au frais > repos 240 Poulet > Entaille {cuisse-poulet}. Frotte-les avec {thym}, {paprika-fume}, la moitié de {ail} écrasé, le jus de deux citrons, 2 cuillères d’huile et ~.
+Grille doucement > poele:Grille > poele 40 Poulet > Cuis au barbecue, à couvert et loin des braises, en retournant souvent. Sans barbecue : 45 minutes au four à 180 °C.
+Fais la sauce chien > couper:Hache / melanger:Mélange > melanger > Mélange le reste de l’ail, {oignons-nouveaux}, {persil} et {piment-frais} hachés, le jus du dernier citron de {citrons-verts}, le reste de {huile-neutre} et 4 cuillères d’eau chaude.
+Sers > verserplat:Nappe > melanger > Nappe le poulet bien doré de sauce chien et sers avec du riz.
+@Poulet Marengo|plat|4|cuisse-poulet tomate champignon|15|1|poulet marengo tomate olives
+cuisse-poulet 4 piece, tomate 4 piece, champignon 250 g, oignon 1 piece, ail 2 piece, vin-blanc 200 ml, concentre-tomate 1 cs, huile-olive 3 cs, bouquet-garni 1 piece, persil 2 cs
+Dore le poulet > cocotte:Fais dorer > poele 12 Poulet > Sale {cuisse-poulet} et dore-les dans {huile-olive}.
+Fais la base > couper:Émince > poele 6 Base > Ajoute {oignon} émincé, {ail} haché et {champignon} en quartiers.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 40 Poulet > Ajoute {tomate} en dés, {concentre-tomate}, {vin-blanc}, {bouquet-garni} et ~. Couvre et laisse mijoter.
+Sers > parsemer:Persil > melanger > Retire le bouquet, parsème de {persil} et sers avec des pâtes fraîches.
+@Bouchées à la reine au poulet|plat|4|blanc-poulet champignon|25|2|bouchee a la reine vol au vent poulet quenelles alsace
+blanc-poulet 400 g, champignon 250 g, pate-feuilletee 2 piece, oeuf 1 piece, beurre 50 g, farine 50 g, bouillon-de-poulet 500 ml, creme 150 ml, jus-de-citron 1 cs, muscade 1 pincee
+%FOUR 200
+Fais les croûtes > couper:Découpe / enfourner:Enfourne > four 22 Croûtes @200 > Découpe {pate-feuilletee} en 12 ronds. Évide-en 8 en anneaux, empile-les par deux sur les ronds pleins, dore avec {oeuf} battu et enfourne.
+Cuis le poulet > bouillir:Fais pocher > bouillir 15 Poulet > Poche {blanc-poulet} dans {bouillon-de-poulet} frémissant, puis coupe-le en dés. Garde le bouillon.
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 10 Sauce > Dore {champignon} émincés dans {beurre}, ajoute {farine}, puis verse le bouillon en fouettant. Ajoute {creme}, {muscade} et ~.
+Garnis > louche:Garnis > poele 3 Garniture > Remets le poulet et {jus-de-citron} dans la sauce. Remplis les croûtes chaudes et laisse déborder.
+@Rôti de dinde farci aux marrons|plat|6|roti-de-dinde chataignes|15|1|dinde aux marrons noel dinde farcie
+roti-de-dinde 1200 g, chataignes 500 g, lardons 150 g, echalotes 4 piece, beurre 60 g, vin-blanc 150 ml, bouillon-de-poulet 250 ml, thym 1 cc, miel 1 cs
+%FOUR 170
+Dore > cocotte:Fais dorer > poele 8 Dinde > Dore {roti-de-dinde} dans la moitié de {beurre}, dans une cocotte qui va au four.
+Mouille > verser:Verse > couper > Ajoute {echalotes} coupées en deux, {thym}, {vin-blanc}, {bouillon-de-poulet} et ~.
+Enfourne > enfourner:Enfourne > four 60 Dinde @170 > Couvre et enfourne, en arrosant toutes les 20 minutes.
+Ajoute les marrons > poele:Fais dorer / enfourner:Enfourne > four 20 Marrons @170 > Dore {lardons} et {chataignes} cuites avec {miel} et le reste du beurre, puis ajoute-les dans la cocotte. Finis sans couvercle.
+@Chapon rôti aux marrons et au foie gras|plat|6|poulet-entier chataignes foie-gras|20|2|chapon de noel farci roti
+poulet-entier 1 piece, chataignes 600 g, foie-gras 100 g, porc-hache 300 g, oeuf 1 piece, cognac 3 cs, beurre 80 g, pommes-de-terre-grenaille 800 g, thym 1 cs
+%FOUR 160
+Fais la farce > melanger:Mélange > melanger > Mélange {porc-hache}, {oeuf}, {cognac}, {foie-gras} en dés, un tiers des châtaignes émiettées et ~.
+Farcis > frotter:Beurre > couper > Prends pour {poulet-entier} un chapon de 3 kg. Remplis-le de farce, ficelle, puis masse-le avec {beurre} mou et {thym}.
+Rôtis > enfourner:Enfourne > four 150 Chapon @160 > Enfourne avec un verre d’eau dans le plat. Arrose toutes les 20 minutes et couvre d’alu si la peau colore trop.
+Ajoute la garniture > enfourner:Enfourne > four 45 Garniture @180 > Ajoute {pommes-de-terre-grenaille} et le reste de {chataignes} autour, monte à 180 °C et finis la cuisson.
+Repose > repos:Laisse reposer > repos 20 Chapon > Vérifie qu’il fait 74 °C au cœur de la cuisse et de la farce, puis laisse reposer sous un alu.
+@Agneau de 7 heures|plat|6|gigot-d-agneau|15|1|gigot de 7 heures agneau confit slow cooked lamb
+gigot-d-agneau 2200 g, oignon 4 piece, carotte 6 piece, ail 12 piece, vin-blanc 400 ml, bouillon-de-legumes 400 ml, tomates-pelees 400 g, romarin 1 cs, laurier 2 piece, huile-olive 3 cs
+%FOUR 120
+Dore > cocotte:Fais dorer > poele 15 Gigot > Sale et poivre {gigot-d-agneau}, puis dore-le de tous les côtés dans {huile-olive}, dans une grande cocotte en fonte.
+Garnis > couper:En morceaux / verser:Verse > couper > Ajoute {oignon} et {carotte} en gros morceaux, {ail} en chemise, {tomates-pelees}, {romarin}, {laurier}, {vin-blanc} et {bouillon-de-legumes}.
+Confis > enfourner:Enfourne > four 420 Gigot @120 > Ferme bien le couvercle et enfourne. Retourne la viande à mi-cuisson.
+Sers à la cuillère > verserplat:Nappe > bouillir 10 Jus > Pose la viande dans un plat, elle se défait toute seule. Fais réduire le jus et nappe.
+@Méchoui d’épaule d’agneau au four|plat|6|epaule-d-agneau|15|1|mechoui agneau four maroc algerie
+epaule-d-agneau 1800 g, beurre 80 g, ail 5 piece, cumin 1 cs, paprika 1 cs, ras-el-hanout 1 cc, coriandre-en-poudre 1 cc, huile-olive 3 cs, oignon 3 piece, fleur-de-sel 1 cc
+Frotte d’épices > ecraser:Écrase / frigo:Au frais > repos 240 Agneau > Mélange {beurre} mou, {ail} écrasé, {cumin}, {paprika}, {ras-el-hanout}, {coriandre-en-poudre}, {huile-olive} et ~. Entaille {epaule-d-agneau} et masse-la bien.
+%FOUR 150
+Confis > enfourner:Enfourne > four 210 Agneau @150 > Pose la viande sur {oignon} en rondelles, verse deux verres d’eau, couvre d’alu et enfourne.
+Dore > enfourner:Dore > four 20 Croûte @220 > Enlève l’alu, arrose de jus et finis à 220 °C, jusqu’à ce que la peau croustille.
+Sers > parsemer:Sel et cumin > melanger > Effiloche avec les doigts et parsème de {fleur-de-sel} et d’un peu de cumin.
+@Filet de bœuf Wellington|plat|6|roti-de-boeuf champignon|40|3|boeuf wellington beef wellington noel
+roti-de-boeuf 1000 g, champignon 500 g, pate-feuilletee 1 piece, jambon-cru 8 piece, moutarde 2 cs, echalotes 3 piece, beurre 30 g, huile-neutre 2 cs, thym 1 cc, oeuf 1 piece
+Saisis le bœuf > poele:Saisis > poele 6 Bœuf > Sale et poivre {roti-de-boeuf}, un filet bien rond, et saisis-le de tous les côtés dans {huile-neutre}. Badigeonne-le de {moutarde} et laisse refroidir.
+Fais la duxelles > couper:Hache / poele:Fais sécher > poele 15 Champignons > Hache {champignon} et {echalotes} très fin. Cuis-les dans {beurre} avec {thym} jusqu’à ce qu’il n’y ait plus d’eau.
+Emballe > etaler:Étale / frigo:Au frais > repos 30 Rouleau > Étale {jambon-cru} sur du film, tartine de champignons, roule autour du bœuf bien serré et mets au frais.
+Enrobe de pâte > etaler:Enroule / jaune:Dore > couper > Retire le film, enroule dans {pate-feuilletee}, soude les bords, dore avec {oeuf} battu et trace des stries.
+%FOUR 200
+Enfourne > enfourner:Enfourne > four 35 Wellington @200 > Enfourne jusqu’à 50 °C à cœur pour une viande rosée.
+Repose > repos:Laisse reposer > repos 10 Wellington > Laisse reposer avant de couper en tranches épaisses.
+@Pain de viande au bacon, sauce barbecue|plat|6|boeuf-hache bacon|15|1|meatloaf pain de viande americain bbq
+boeuf-hache 800 g, bacon 10 piece, oignon 1 piece, oeuf 2 piece, chapelure 80 g, lait 100 ml, sauce-worcestershire 1 cs, ketchup 4 cs, sauce-barbecue 6 cs, paprika-fume 1 cc
+%FOUR 180
+Mélange > melanger:Mélange > melanger > Mélange {boeuf-hache}, {oignon} haché fin, {oeuf}, {chapelure}, {lait}, {sauce-worcestershire}, {ketchup}, {paprika-fume} et ~, sans trop travailler.
+Façonne > moule:Tapisse > couper > Tapisse un moule à cake avec {bacon}, remplis de viande et rabats les tranches.
+Enfourne > enfourner:Enfourne > four 45 Pain de viande @180 > Enfourne, puis démoule sur une plaque et jette le gras.
+Laque > verserplat:Laque / enfourner:Enfourne > four 15 Laquage @200 > Badigeonne de {sauce-barbecue} et finis à 200 °C, jusqu’à ce que ça brille. Laisse reposer 10 minutes.
+@Burger au poulet frit façon fast-food|plat|4|blanc-poulet pain-burger|20|2|chicken burger crispy mcchicken poulet croustillant
+blanc-poulet 500 g, pain-burger 4 piece, lait-fermente 200 ml, farine 180 g, maizena 40 g, paprika 1 cs, ail-en-poudre 1 cc, huile-neutre 500 ml, mayonnaise 6 cs, iceberg 0.5 piece, cornichons 60 g
+Marine > couper:Coupe / frigo:Au frais > repos 60 Poulet > Coupe {blanc-poulet} en 4 escalopes épaisses. Plonge-les dans {lait-fermente} avec ~.
+Pane > melanger:Enrobe > melanger > Mélange {farine}, {maizena}, {paprika} et {ail-en-poudre}. Verse 3 cuillères de marinade dedans pour faire des grumeaux, puis enrobe le poulet en appuyant fort.
+Frits > cocotte:Fais frire > poele 10 Poulet > Frits dans {huile-neutre} à 170 °C, 5 minutes par face, puis égoutte sur une grille.
+Monte > couches:Empile > melanger > Toaste {pain-burger}, tartine de {mayonnaise}, puis empile {iceberg} ciselée, le poulet et {cornichons}.
+@Veggie burger aux haricots noirs|plat|4|haricots-noirs pain-burger|20|1|veggie burger vegetarien steak de haricots noirs
+haricots-noirs 400 g, pain-burger 4 piece, mais-en-boite 100 g, oignons-rouges 1 piece, chapelure 60 g, oeuf 1 piece, cumin 1 cc, paprika-fume 1 cc, huile-olive 3 cs, avocats 1 piece, tomate 1 piece, sauce-barbecue 4 cs, salade-verte 60 g
+Fais les steaks > ecraser:Écrase / melanger:Mélange > melanger > Écrase {haricots-noirs} bien séchés à la fourchette. Ajoute {mais-en-boite}, la moitié de {oignons-rouges} hachée, {chapelure}, {oeuf}, {cumin}, {paprika-fume} et ~.
+Repose > boules:Forme / frigo:Au frais > repos 20 Steaks > Forme 4 galettes et mets-les au frais pour qu’elles se tiennent.
+Dore > poele:Fais dorer > poele 10 Steaks > Dore les galettes dans {huile-olive}, 5 minutes par face, sans les bouger.
+Monte > couches:Empile > melanger > Garnis {pain-burger} toastés de {sauce-barbecue}, {salade-verte}, la galette, {tomate} en rondelles, {avocats} en lamelles et le reste de l’oignon.
+@Burger mac and cheese croustillant|plat|4|boeuf-hache macaronis cheddar pain-burger|30|2|mac and cheese burger viral
+boeuf-hache 500 g, macaronis 200 g, cheddar 200 g, lait 200 ml, beurre 20 g, farine 20 g, oeuf 2 piece, chapelure 120 g, pain-burger 4 piece, huile-neutre 300 ml, sauce-barbecue 4 cs
+Fais les mac and cheese > bouillir:Cuis / melanger:Mélange > bouillir 9 Macaronis > Cuis {macaronis}. Fais une sauce épaisse avec {beurre}, {farine} et {lait}, puis ajoute {cheddar} râpé et les pâtes.
+Fige > etaler:Étale / frigo:Au frais > repos 120 Mac and cheese > Étale sur 2 cm dans un plat, laisse durcir au frais, puis découpe 4 ronds.
+Pane et frits > poele:Fais dorer > poele 6 Galettes > Passe les ronds dans {oeuf} battus puis {chapelure}. Dore-les dans {huile-neutre}, 3 minutes par face.
+Cuis la viande > poele:Saisis > poele 7 Steaks > Forme 4 steaks avec {boeuf-hache}, sale, poivre et cuis-les à cœur.
+Monte > couches:Empile > melanger > Dans {pain-burger} toastés, empile {sauce-barbecue}, le steak et la galette croustillante.
+@Bucatini all’amatriciana|plat|4|spaghetti guanciale tomates-pelees|5|1|amatriciana pates guanciale tomate pecorino
+spaghetti 400 g, guanciale 150 g, tomates-pelees 400 g, pecorino 80 g, vin-blanc 80 ml, piment 1 pincee
+Dore le guanciale > couper:En bâtonnets / poele:Fais dorer > poele 8 Guanciale > Coupe {guanciale} en bâtonnets et dore-le sans matière grasse. Mets-le de côté, garde le gras.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse mijoter > poele 15 Sauce > Verse {vin-blanc}, laisse évaporer, puis ajoute {tomates-pelees} écrasées et {piment}. Laisse épaissir.
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Égoutte > bouillir 9 Pâtes > Cuis {spaghetti} al dente dans une eau peu salée et garde un verre d’eau.
+Lie > melanger:Enrobe / parsemer:Pecorino > poele 2 Pâtes > Mélange les pâtes, la sauce, le guanciale et un peu d’eau de cuisson. Hors du feu, ajoute {pecorino} râpé.
+@Gnocchis aux quatre fromages|plat|4|gnocchis gorgonzola|5|1|gnocchi quatre fromages 4 fromages quattro formaggi
+gnocchis 800 g, gorgonzola 100 g, mozzarella 125 g, parmesan 60 g, comte 80 g, creme 250 ml, muscade 1 pincee, noix 30 g
+%FOUR 220
+Fais la sauce > fondre:Fais fondre > poele 6 Sauce > Chauffe {creme} à feu doux avec {gorgonzola}, {comte} râpé, {mozzarella} en dés et {muscade}. Remue jusqu’à une sauce lisse.
+Cuis les gnocchis > bouillir:Cuis / egoutter:Égoutte > bouillir 3 Gnocchis > Plonge {gnocchis} dans l’eau bouillante salée et sors-les dès qu’ils remontent.
+Gratine > couches:Verse / enfourner:Dore > four 8 Gratin @220 > Mélange avec la sauce, poivre, parsème de {parmesan} et de {noix}, puis passe sous le gril.
+@Pâtes crémeuses aux 4 fromages|plat|4|penne gorgonzola|5|1|pates 4 fromages quatre fromages quattro formaggi
+penne 400 g, gorgonzola 80 g, emmental 80 g, chevre-frais 80 g, parmesan 50 g, creme 200 ml, ail 1 piece
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Garde un verre d’eau > bouillir 10 Pâtes > Cuis {penne} dans l’eau bouillante salée et garde un verre d’eau de cuisson.
+Fais la sauce > fondre:Fais fondre > poele 5 Sauce > Chauffe {creme} avec {ail} écrasé. À feu doux, fais fondre {gorgonzola}, {emmental} râpé et {chevre-frais}.
+Lie > melanger:Enrobe / parsemer:Parmesan > poele 2 Pâtes > Ajoute les pâtes, un peu d’eau de cuisson et {parmesan}. Poivre bien et sers aussitôt.
+@Risotto à la milanaise au safran|plat|4|riz-risotto safran|5|2|risotto milanais milanese safran
+riz-risotto 320 g, safran 2 pincee, oignon 1 piece, vin-blanc 120 ml, bouillon-de-boeuf 1100 ml, beurre 70 g, parmesan 80 g
+Infuse le safran > verser:Verse > repos 10 Safran > Fais tremper {safran} dans une louche de bouillon chaud.
+Nacre le riz > couper:Hache / poele:Fais revenir > poele 6 Riz > Fais fondre {oignon} haché très fin dans la moitié de {beurre}. Ajoute {riz-risotto} et remue 2 minutes, puis verse {vin-blanc}.
+Cuis > louche:Louche par louche > bouillir 17 Risotto > Verse {bouillon-de-boeuf} chaud, louche par louche, en remuant. Ajoute le safran à mi-cuisson.
+Lie > melanger:Mélange > repos 2 Risotto > Hors du feu, ajoute le reste du beurre bien froid et {parmesan}. Remue fort, couvre 2 minutes et sers coulant.
+@Ribollita, soupe toscane au chou et au pain|plat|4|haricots-blancs chou-kale pain|20|1|ribollita soupe toscane tuscan bean soup
+haricots-blancs 400 g, chou-kale 250 g, pain 4 piece, carotte 2 piece, celeri 2 piece, oignon 1 piece, ail 3 piece, tomates-pelees 400 g, bouillon-de-legumes 1000 ml, huile-olive 5 cs, thym 1 cc, parmesan 40 g
+Fais le soffritto > couper:En dés / cocotte:Fais fondre > poele 12 Légumes > Fais fondre {oignon}, {carotte} et {celeri} en petits dés dans la moitié de {huile-olive}, puis ajoute {ail} haché.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 30 Soupe > Ajoute {tomates-pelees}, {thym}, {bouillon-de-legumes} et la moitié de {haricots-blancs} écrasée. Sale et laisse mijoter.
+Ajoute le chou > couper:Émince > bouillir 15 Chou > Ajoute {chou-kale} sans les côtes et le reste des haricots.
+Épaissis > couches:Ajoute le pain > bouillir 5 Pain > Déchire {pain} rassis dans la soupe et laisse-le se défaire. Sers avec {parmesan}, du poivre et le reste de l’huile.
+@Tataki de thon au sésame|plat|4|thon-frais graines-de-sesame|15|2|tataki de thon mi-cuit sesame
+thon-frais 500 g, graines-de-sesame 60 g, sauce-soja 5 cs, jus-de-citron 2 cs, huile-de-sesame 1 cs, miel 1 cs, gingembre 10 g, huile-neutre 2 cs, oignons-nouveaux 2 piece, riz-thai 280 g
+%RIZ riz-thai
+Fais la sauce > fouetter:Mélange > melanger > Mélange {sauce-soja}, {jus-de-citron}, {huile-de-sesame}, {miel} et {gingembre} râpé.
+Enrobe > melanger:Enrobe > melanger > Sèche bien {thon-frais}, badigeonne-le d’une cuillère de sauce et roule-le dans {graines-de-sesame}.
+Saisis > poele:Saisis > poele 2 Thon > Chauffe fort {huile-neutre} et saisis le thon 30 secondes par face : le cœur reste cru.
+Tranche > couper:Tranche > couper > Tranche en lamelles, nappe de sauce et parsème de {oignons-nouveaux} émincés.
+@Thon mi-cuit, salsa mangue et avocat|plat|4|thon-frais mangue avocats|20|1|thon mi-cuit salsa mangue avocat
+thon-frais 600 g, mangue 1 piece, avocats 1 piece, oignons-rouges 1 piece, citrons-verts 2 piece, coriandre-fraiche 3 cs, huile-olive 4 cs, piment-d-espelette 1 cc
+Fais la salsa > couper:En dés / melanger:Mélange > melanger > Coupe {mangue}, {avocats} et {oignons-rouges} en petits dés. Ajoute le jus de {citrons-verts}, {coriandre-fraiche} et la moitié de {huile-olive}. Sale.
+Saisis > poele:Saisis > poele 3 Thon > Frotte {thon-frais} avec {piment-d-espelette} et ~. Saisis-le dans le reste de l’huile, 1 minute 30 par face.
+Sers > couper:Tranche > couper > Tranche épais, le cœur doit être rose, et sers avec la salsa.
+@Bourride de lotte à l’aïoli|plat|4|lotte ail|30|2|bourride setoise lotte aioli
+lotte 800 g, poireaux 200 g, carotte 2 piece, fenouil 200 g, oignon 1 piece, ail 4 piece, vin-blanc 200 ml, fumet-de-poisson 500 ml, oeuf 2 piece, huile-olive 200 ml, jus-de-citron 1 cs, pain 4 piece
+Fais le fond > couper:Émince / cocotte:Fais fondre > poele 10 Légumes > Fais fondre {poireaux}, {carotte}, {fenouil} et {oignon} émincés dans 2 cuillères d’huile.
+Mouille > verser:Verse > bouillir 15 Bouillon > Verse {vin-blanc} et {fumet-de-poisson}, sale et laisse frémir.
+Fais l’aïoli > separer:Sépare / fouetter:Monte > melanger > Écrase {ail}, ajoute les jaunes de {oeuf}, puis verse le reste de {huile-olive} en filet en fouettant. Finis avec {jus-de-citron} et du sel.
+Cuis la lotte > spatule:Dépose > bouillir 10 Lotte > Poche {lotte} en médaillons dans le bouillon frémissant, puis sors-la.
+Lie > fouetter:Fouette > bouillir 3 Sauce > Verse une louche de bouillon sur la moitié de l’aïoli en fouettant, remets dans la casserole et laisse épaissir sans bouillir. Sers avec {pain} grillé et le reste d’aïoli.
+@Bar en croûte de sel|plat|4|bar|10|1|bar en croute de sel loup poisson
+bar 1200 g, sel 2000 g, oeuf 2 piece, citrons 2 piece, thym 1 cs, laurier 2 piece, huile-olive 4 cs
+%FOUR 200
+Prépare la croûte > separer:Sépare / melanger:Mélange > melanger > Prends {sel} en gros sel gris. Mélange-le avec les blancs de {oeuf} et 3 cuillères d’eau.
+Garnis > couches:Recouvre > couper > Glisse {thym}, {laurier} et la moitié de {citrons} en rondelles dans {bar} vidé, mais pas écaillé. Pose-le sur un lit de sel et recouvre-le complètement.
+Enfourne > enfourner:Enfourne > four 30 Bar @200 > Enfourne, puis laisse reposer 5 minutes.
+Casse la croûte > casser:Casse > couper > Casse la croûte à table, retire la peau et sers les filets avec {huile-olive} et le reste de citron.
+@Noix de Saint-Jacques poêlées au beurre|plat|4|coquilles-saint-jacques beurre|10|1|noix de saint jacques poelees scallops
+coquilles-saint-jacques 500 g, beurre 60 g, huile-olive 1 cs, ail 1 piece, jus-de-citron 2 cs, persil 2 cs, poireaux 500 g, creme 150 ml
+Fais fondre les poireaux > couper:Émince / poele:Fais fondre > poele 15 Poireaux > Fais fondre {poireaux} émincés dans la moitié de {beurre}, puis ajoute {creme} et ~.
+Sèche > egoutter:Sèche > couper > Éponge très bien {coquilles-saint-jacques} : c’est ce qui les fait dorer. Sale-les au dernier moment.
+Saisis > poele:Saisis > poele 3 Saint-Jacques > Chauffe fort {huile-olive}. Saisis les noix 1 minute 30, retourne-les, puis ajoute le reste du beurre et {ail} écrasé. Arrose 1 minute.
+Sers > parsemer:Persil > melanger > Pose les noix sur les poireaux et ajoute {jus-de-citron} et {persil}.
+@Gambas flambées au cognac|plat|4|gambas cognac|10|2|gambas flambees cognac pastis ail persil
+gambas 16 piece, ail 4 piece, huile-olive 3 cs, beurre 30 g, cognac 4 cs, creme 100 ml, piment-d-espelette 1 cc, persil 3 cs
+Saisis > poele:Saisis > poele 4 Gambas > Saisis {gambas} dans {huile-olive} bien chaude, 2 minutes par face, avec du sel.
+Flambe > verser:Verse > poele 1 Flambage > Éteins la hotte, éloigne-toi, verse {cognac} chaud et enflamme-le. Laisse les flammes s’éteindre seules.
+Fais la sauce > fondre:Fais fondre > poele 3 Sauce > Ajoute {beurre}, {ail} haché, {creme} et {piment-d-espelette}. Laisse épaissir.
+Sers > parsemer:Persil > melanger > Parsème de {persil} et sers avec du pain pour saucer.
+@Encornets farcis à la sétoise|plat|4|calamars porc-hache|35|2|encornets farcis calamars farcis setoise
+calamars 800 g, porc-hache 300 g, ail 4 piece, persil 4 cs, oeuf 1 piece, chapelure 50 g, tomates-pelees 800 g, oignon 1 piece, vin-blanc 150 ml, huile-olive 3 cs, piment 1 pincee
+Fais la farce > couper:Hache / melanger:Mélange > melanger > Vide {calamars}, hache les tentacules. Mélange-les avec {porc-hache}, la moitié de {ail} haché, {persil}, {oeuf}, {chapelure} et ~.
+Farcis > servir:Referme > couper > Remplis les corps aux deux tiers, car ils rétrécissent, et ferme avec un cure-dent.
+Dore > cocotte:Fais dorer > poele 8 Encornets > Dore les encornets dans {huile-olive}, puis ajoute {oignon} émincé et le reste de l’ail.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 45 Encornets > Ajoute {vin-blanc}, {tomates-pelees} et {piment}. Couvre et laisse mijoter à feu doux.
+@Fideuà aux fruits de mer|plat|4|vermicelles crevettes moules|20|2|fideua paella de vermicelles fruits de mer
+vermicelles 300 g, crevettes 300 g, moules 500 g, calamars 250 g, tomate 2 piece, oignon 1 piece, ail 3 piece, poivron-rouge 1 piece, safran 1 pincee, paprika 2 cc, fumet-de-poisson 900 ml, huile-olive 5 cs, citrons 1 piece
+Dore les vermicelles > poele:Fais dorer > poele 4 Vermicelles > Dore {vermicelles} secs dans la moitié de {huile-olive} en remuant, puis réserve.
+Fais la base > couper:Hache / poele:Fais revenir > poele 12 Base > Saisis {calamars} en anneaux dans le reste d’huile. Ajoute {oignon}, {ail}, {poivron-rouge} et {tomate} hachés, puis {paprika}.
+Cuis sans remuer > verser:Verse / mijoterpoele:Sans remuer > poele 12 Fideuà > Ajoute les vermicelles, {fumet-de-poisson} chaud, {safran} et du sel. Pose {crevettes} et {moules} dessus à mi-cuisson.
+Repose > repos:Laisse reposer > repos 5 Fideuà > Monte le feu 1 minute pour faire croûter le fond, couvre d’un torchon, puis sers avec {citrons}.
+@Zarzuela de poissons et fruits de mer|plat|4|lotte crevettes moules|25|2|zarzuela de mariscos espagne ragout poisson
+lotte 500 g, crevettes 300 g, moules 500 g, calamars 250 g, oignon 1 piece, ail 4 piece, tomates-concassees 400 g, vin-blanc 150 ml, fumet-de-poisson 400 ml, amandes 40 g, safran 1 pincee, paprika 1 cc, huile-olive 4 cs, persil 3 cs
+Saisis > cocotte:Saisis > poele 8 Poissons > Saisis {lotte} en morceaux et {calamars} en anneaux dans {huile-olive}, puis réserve.
+Fais la sauce > couper:Hache / mijoter:Laisse épaissir > bouillir 18 Sauce > Dans la même cocotte, fais fondre {oignon} et la moitié de {ail} hachés. Ajoute {tomates-concassees}, {paprika}, {vin-blanc} et {fumet-de-poisson}.
+Ajoute la picada > ecraser:Écrase > melanger > Écrase {amandes} grillées avec le reste d’ail, {safran} et la moitié de {persil}. Verse dans la sauce.
+Finis > couches:Ajoute / mijoter:Couvre > bouillir 7 Fruits de mer > Remets le poisson, ajoute {crevettes} et {moules}, couvre jusqu’à ce que les moules s’ouvrent. Parsème du reste de persil.
+@Vindaloo de porc|plat|4|echine-de-porc vinaigre-de-vin|20|2|vindaloo curry fort goa porc
+echine-de-porc 800 g, vinaigre-de-vin 80 ml, ail 6 piece, gingembre 25 g, piment-de-cayenne 1 cc, paprika 1 cs, cumin 2 cc, coriandre-en-poudre 1 cs, curcuma 1 cc, cannelle 1 cc, oignon 2 piece, tomates-concassees 200 g, huile-neutre 3 cs, riz-basmati 280 g
+Marine > ecraser:Écrase / frigo:Au frais > repos 120 Porc > Mixe {vinaigre-de-vin}, {ail}, {gingembre}, {piment-de-cayenne}, {paprika}, {cumin}, {coriandre-en-poudre}, {curcuma} et {cannelle}. Enrobe {echine-de-porc} en cubes et sale.
+Dore > couper:Émince / cocotte:Fais dorer > poele 15 Oignons > Dore bien {oignon} émincés dans {huile-neutre}, puis ajoute la viande et sa marinade.
+Mijote > mijoter:Laisse mijoter > bouillir 60 Vindaloo > Ajoute {tomates-concassees} et un verre d’eau. Couvre et laisse mijoter jusqu’à ce que la viande soit fondante.
+%RIZ riz-basmati
+@Rogan josh, curry d’agneau du Cachemire|plat|4|epaule-d-agneau yaourt|20|2|rogan josh curry agneau cachemire
+epaule-d-agneau 800 g, yaourt 200 g, oignon 2 piece, ail 4 piece, gingembre 20 g, cardamome 1 cc, cannelle 1 cc, paprika 2 cs, cumin 2 cc, coriandre-en-poudre 2 cc, garam-masala 1 cc, beurre-clarifie 40 g, tomates-concassees 200 g, coriandre-fraiche 3 cs, riz-basmati 280 g
+Dore l’agneau > cocotte:Fais dorer > poele 10 Agneau > Dore {epaule-d-agneau} en cubes dans {beurre-clarifie}, puis réserve.
+Fais la base > couper:Émince / poele:Fais dorer > poele 12 Base > Dore {oignon} émincés avec {cardamome} et {cannelle}. Ajoute {ail} et {gingembre} râpés, {paprika}, {cumin} et {coriandre-en-poudre}.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 75 Agneau > Remets la viande, ajoute {tomates-concassees}, puis {yaourt} cuillère par cuillère. Ajoute un verre d’eau, sale, couvre et laisse mijoter.
+Finis > parsemer:Coriandre > melanger > Ajoute {garam-masala} et {coriandre-fraiche}.
+%RIZ riz-basmati
+@Curry rouge thaï au bœuf|plat|4|steak lait-coco|15|1|curry rouge thai boeuf red curry
+steak 500 g, pate-de-curry-rouge 3 cs, lait-coco 400 ml, poivron-rouge 1 piece, haricots-verts 200 g, pousses-de-bambou 150 g, nuoc-mam 2 cs, sucre-roux 1 cs, basilic-thai 4 cs, huile-neutre 2 cs, riz-thai 280 g
+%RIZ riz-thai
+Réveille la pâte de curry > poele:Fais revenir > poele 3 Curry > Fais revenir {pate-de-curry-rouge} dans {huile-neutre} avec 4 cuillères de {lait-coco}, jusqu’à ce que l’huile remonte.
+Mijote > couper:Émince / mijoter:Laisse mijoter > bouillir 8 Légumes > Verse le reste du lait de coco, ajoute {poivron-rouge} en lanières, {haricots-verts}, {pousses-de-bambou}, {nuoc-mam} et {sucre-roux}.
+Ajoute le bœuf > couper:En lamelles > bouillir 3 Bœuf > Ajoute {steak} en fines lamelles et arrête dès qu’il n’est plus rouge. Finis avec {basilic-thai}.
+@Saag paneer, épinards et fromage indien|plat|4|epinards paneer|15|1|saag paneer palak paneer epinards
+epinards 700 g, paneer 250 g, oignon 1 piece, ail 3 piece, gingembre 15 g, cumin 1 cc, garam-masala 2 cc, curcuma 1 cc, creme 100 ml, beurre-clarifie 40 g, riz-basmati 280 g
+Dore le paneer > couper:En dés / poele:Fais dorer > poele 6 Paneer > Dore {paneer} en cubes dans la moitié de {beurre-clarifie}, puis réserve.
+Cuis les épinards > bouillir:Plonge / egoutter:Presse > bouillir 2 Épinards > Plonge {epinards} dans l’eau bouillante salée, égoutte, presse et mixe grossièrement.
+Fais la base > couper:Hache / poele:Fais revenir > poele 8 Base > Fais dorer {oignon} haché dans le reste du beurre, puis ajoute {ail}, {gingembre}, {cumin}, {curcuma} et {garam-masala}.
+Finis > melanger:Mélange > poele 6 Saag > Ajoute les épinards, {creme}, ~ et le paneer. Réchauffe doucement.
+%RIZ riz-basmati
+@Lotte à l’américaine|plat|4|lotte tomates-concassees cognac|20|2|lotte a l americaine armoricaine sauce
+lotte 800 g, tomates-concassees 400 g, concentre-tomate 2 cs, echalotes 3 piece, ail 2 piece, carotte 1 piece, cognac 4 cs, vin-blanc 200 ml, fumet-de-poisson 200 ml, creme 80 ml, farine 2 cs, huile-olive 3 cs, estragon 1 cs, piment-de-cayenne 1 pincee
+Saisis > poele:Saisis > poele 5 Lotte > Farine {lotte} en médaillons avec {farine} et saisis-les dans {huile-olive}. Verse {cognac}, flambe à distance, puis réserve.
+Fais la sauce > couper:Hache / mijoter:Laisse mijoter > bouillir 25 Sauce > Fais fondre {echalotes}, {ail} et {carotte} hachés. Ajoute {concentre-tomate}, {tomates-concassees}, {vin-blanc}, {fumet-de-poisson} et {piment-de-cayenne}.
+Finis > verser:Crème / mijoter:Couvre > bouillir 10 Lotte > Mixe la sauce, ajoute {creme} et ~. Remets la lotte et cuis à feu doux. Parsème de {estragon}.
+@Homard Thermidor|plat|4|homard gruyere|30|3|homard thermidor lobster gratine
+homard 2 piece, beurre 50 g, farine 30 g, lait 250 ml, creme 100 ml, moutarde 1 cs, cognac 2 cs, echalotes 2 piece, gruyere 60 g, estragon 1 cs, oeuf 2 piece
+Cuis les homards > bouillir:Fais cuire > bouillir 8 Homards > Cuis {homard} dans l’eau bouillante très salée, laisse tiédir, coupe en deux dans la longueur. Retire la chair, coupe-la en dés et garde les carapaces.
+%FOUR 230
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 10 Sauce > Fais fondre {echalotes} hachées dans {beurre}, ajoute {farine}, puis {lait} et {creme} en fouettant. Hors du feu, ajoute {cognac}, {moutarde}, {estragon}, les jaunes de {oeuf} et ~.
+Garnis > louche:Garnis / parsemer:Fromage > couper > Mélange la chair avec la sauce, remplis les carapaces et couvre de {gruyere} râpé.
+Gratine > enfourner:Dore > four 8 Homards @230 > Passe sous le gril très chaud jusqu’à ce que ce soit doré.
+@Carbonade flamande à la bière|plat|6|boeuf-a-braiser biere|20|1|carbonade flamande boeuf biere stoofvlees
+boeuf-a-braiser 1200 g, biere 750 ml, oignon 4 piece, beurre 40 g, vergeoise 2 cs, pain 2 piece, moutarde 3 cs, vinaigre-de-vin 1 cs, thym 1 cc, laurier 2 piece, frites-surgelees 900 g
+Dore la viande > cocotte:Fais dorer > poele 12 Bœuf > Dore {boeuf-a-braiser} en gros cubes dans {beurre}, en plusieurs fois, puis réserve.
+Fonds les oignons > couper:Émince / cocotte:Fais fondre > poele 12 Oignons > Fais fondre {oignon} émincés, ajoute {vergeoise} et laisse caraméliser.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 150 Carbonade > Remets la viande, verse {biere} brune, ajoute {thym}, {laurier} et ~. Tartine {pain} de {moutarde} et pose-le dessus. Couvre et laisse mijoter tout doucement.
+%FOUR 220
+Finis > melanger:Remue / enfourner:Frites > four 25 Frites @220 > Écrase le pain dans la sauce et ajoute {vinaigre-de-vin}. Sers avec {frites-surgelees} cuites au four.
+@Ficelle picarde|plat|4|jambon-blanc champignon|25|2|ficelle picarde crepe jambon champignons amiens
+jambon-blanc 4 piece, champignon 400 g, echalotes 2 piece, farine 125 g, oeuf 2 piece, lait 250 ml, creme-fraiche-epaisse 250 g, beurre 50 g, gruyere 100 g, muscade 1 pincee
+Fais les crêpes > fouetter:Fouette / crepe:Cuis > poele 10 Crêpes > Fouette {farine}, {oeuf}, {lait} et du sel. Cuis 4 grandes crêpes avec un peu de beurre.
+Fais la duxelles > couper:Hache / poele:Fais sécher > poele 12 Champignons > Hache {champignon} et {echalotes}. Cuis-les dans le reste de {beurre} jusqu’à ce que l’eau s’évapore, puis ajoute un tiers de la crème et ~.
+Roule > etaler:Garnis > couper > Pose {jambon-blanc} sur chaque crêpe, tartine de champignons et roule. Range dans un plat.
+%FOUR 200
+Gratine > verserplat:Nappe / enfourner:Dore > four 18 Ficelles @200 > Mélange le reste de {creme-fraiche-epaisse} avec {muscade}, nappe, parsème de {gruyere} et enfourne.
+@Croziflette aux crozets et au reblochon|plat|4|macaronis reblochon lardons|15|1|croziflette crozets reblochon savoie
+macaronis 350 g, reblochon 1 piece, lardons 200 g, oignon 2 piece, creme 200 ml, vin-blanc 100 ml, beurre 20 g
+Cuis les pâtes > bouillir:Cuis / egoutter:Égoutte > bouillir 12 Pâtes > La vraie recette prend des crozets de Savoie. Sans eux, de petites pâtes comme {macaronis} font l’affaire. Cuis-les dans l’eau salée.
+Fais la garniture > couper:Émince / poele:Fais dorer > poele 10 Garniture > Dore {lardons} et {oignon} émincés dans {beurre}, puis verse {vin-blanc} et laisse évaporer.
+%FOUR 200
+Enfourne > couches:Couvre / enfourner:Dore > four 20 Croziflette @200 > Mélange pâtes, garniture, {creme} et du poivre dans un plat. Pose {reblochon} coupé en deux dans l’épaisseur, croûte vers le haut, et enfourne.
+@Gratin de fruits de mer|plat|4|coquilles-saint-jacques crevettes moules|20|2|gratin de fruits de mer cassolette
+coquilles-saint-jacques 250 g, crevettes 250 g, moules 500 g, vin-blanc 150 ml, echalotes 2 piece, beurre 50 g, farine 40 g, creme 200 ml, gruyere 60 g, chapelure 30 g, persil 2 cs
+Ouvre les moules > cocotte:Couvre > bouillir 5 Moules > Ouvre {moules} avec {vin-blanc} et {echalotes} hachées. Filtre le jus et garde-le. Décoquille les moules.
+Fais la sauce > fondre:Fais fondre / fouetter:Fouette > poele 8 Sauce > Fais fondre {beurre}, ajoute {farine}, puis le jus des moules et {creme}. Fouette jusqu’à ce que ça épaississe. Poivre.
+%FOUR 210
+Gratine > couches:Garnis / enfourner:Dore > four 14 Gratin @210 > Mélange les moules, {crevettes} et {coquilles-saint-jacques} crues avec la sauce. Répartis dans des plats, parsème de {gruyere}, {chapelure} et {persil}, puis enfourne.
+@Quenelles sauce Nantua|plat|4|farine crevettes tomates-concassees|30|2|quenelles nature sauce nantua lyon
+farine 150 g, lait 250 ml, beurre 90 g, oeuf 4 piece, muscade 1 pincee, crevettes 200 g, tomates-concassees 200 g, creme 250 ml, cognac 2 cs, gruyere 50 g
+Fais la pâte > cocotte:Dessèche / melanger:Mélange > poele 6 Pâte > Fais bouillir {lait} avec la moitié de {beurre} et du sel. Verse {farine} d’un coup, dessèche en remuant, puis ajoute {oeuf} un par un et {muscade}. Mets une heure au frais.
+Poche > boules:Façonne / pocher:Poche > bouillir 10 Quenelles > Roule la pâte en boudins sur un plan fariné et poche-les dans l’eau frémissante. Égoutte.
+Fais la sauce > poele:Fais revenir / fouetter:Mixe > poele 12 Sauce > Fais revenir {crevettes} dans le reste du beurre, verse {cognac}, ajoute {tomates-concassees} et {creme}. Laisse mijoter, puis mixe et poivre.
+%FOUR 190
+Gratine > verserplat:Nappe / enfourner:Enfourne > four 25 Quenelles @190 > Couvre les quenelles de sauce et de {gruyere}. Elles gonflent au four : laisse de la place et sers aussitôt.
+@Sandwich Reuben au corned-beef et à la choucroute|plat|4|corned-beef choucroute|10|1|reuben sandwich pastrami corned beef
+corned-beef 400 g, choucroute 250 g, pain-complet 8 piece, emmental 160 g, mayonnaise 6 cs, ketchup 2 cs, cornichons 40 g, raifort 1 cs, beurre 40 g
+Fais la sauce > couper:Hache / melanger:Mélange > melanger > Mélange {mayonnaise}, {ketchup}, {raifort} et {cornichons} hachés.
+Garnis > couches:Empile > melanger > Tartine {pain-complet} de sauce. Empile {emmental}, {corned-beef} en tranches, puis {choucroute} bien pressée, et referme.
+Grille > poele:Fais dorer > poele 8 Sandwichs > Beurre l’extérieur avec {beurre} et dore à feu moyen, 4 minutes par face, en appuyant. Le fromage doit couler.
+@Sloppy joe, burger de bœuf en sauce|plat|4|boeuf-hache pain-burger|10|1|sloppy joe burger effiloche sauce tomate
+boeuf-hache 500 g, pain-burger 4 piece, oignon 1 piece, poivron-vert 1 piece, ail 2 piece, ketchup 6 cs, concentre-tomate 2 cs, moutarde 1 cs, sucre-roux 1 cs, sauce-worcestershire 1 cs, cheddar 80 g
+Cuis la viande > couper:Hache / poele:Fais dorer > poele 10 Viande > Dore {boeuf-hache} en l’émiettant, puis ajoute {oignon}, {poivron-vert} et {ail} hachés.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse épaissir > poele 12 Sauce > Ajoute {ketchup}, {concentre-tomate}, {moutarde}, {sucre-roux}, {sauce-worcestershire}, ~ et un demi-verre d’eau. Laisse épaissir.
+Garnis > louche:Garnis > melanger > Remplis {pain-burger} toastés de viande bien chaude et ajoute {cheddar} râpé.
+@Po’boy aux crevettes croustillantes|plat|4|crevettes pain|20|1|po boy shrimp sandwich nouvelle orleans
+crevettes 500 g, pain 4 piece, lait-fermente 150 ml, farine-de-mais 120 g, farine 80 g, paprika 1 cs, piment-de-cayenne 1 cc, huile-neutre 400 ml, mayonnaise 6 cs, moutarde-a-l-ancienne 1 cs, capres 1 cs, iceberg 0.5 piece, tomate 2 piece
+Fais la rémoulade > melanger:Mélange > melanger > Mélange {mayonnaise}, {moutarde-a-l-ancienne} et {capres} hachées.
+Pane > melanger:Enrobe > melanger > Trempe {crevettes} décortiquées dans {lait-fermente}, puis dans {farine-de-mais}, {farine}, {paprika}, {piment-de-cayenne} et ~ mélangés.
+Frits > cocotte:Fais frire > poele 4 Crevettes > Frits dans {huile-neutre} à 180 °C, 2 minutes, et égoutte.
+Monte > couches:Empile > melanger > Ouvre {pain}, des morceaux de baguette, tartine de sauce et garnis de {iceberg} ciselée, de {tomate} en rondelles et de crevettes.
+@Buddha bowl au quinoa et pois chiches rôtis|plat|4|quinoa pois-chiches patates-douces avocats|20|1|buddha bowl bowl healthy vegetarien
+quinoa 240 g, pois-chiches 400 g, patates-douces 500 g, avocats 2 piece, chou-rouge 200 g, epinards 100 g, huile-olive 4 cs, paprika-fume 2 cc, tahini 4 cs, jus-de-citron 3 cs, sirop-d-erable 1 cs, graines-de-sesame 1 cs
+%FOUR 200
+Rôtis > couper:En dés / enfourner:Enfourne > four 28 Légumes @200 > Mélange {patates-douces} en dés et {pois-chiches} bien séchés avec {huile-olive}, {paprika-fume} et ~. Étale sur une plaque et enfourne.
+Cuis le quinoa > bouillir:Cuis / egoutter:Égoutte > bouillir 12 Quinoa > Rince {quinoa} et cuis-le dans deux fois son volume d’eau salée.
+Fais la sauce > fouetter:Mélange > melanger > Mélange {tahini}, {jus-de-citron}, {sirop-d-erable} et 4 cuillères d’eau.
+Dresse > couches:Dresse / parsemer:Sésame > couper > Range dans des bols quinoa, légumes rôtis, {chou-rouge} émincé, {epinards} et {avocats} en lamelles. Nappe de sauce et parsème de {graines-de-sesame}.
+@Porc croustillant aux cinq épices (crispy pork belly)|plat|4|poitrine-de-porc cinq-epices|15|2|crispy pork belly porc croustillant siu yuk air fryer
+poitrine-de-porc 1000 g, cinq-epices 2 cc, sucre 1 cc, sel 1 cs, vinaigre-blanc 2 cs, riz-thai 280 g, sauce-soja 4 cs, concombre 1 piece
+Pique et sèche > piquerviande:Pique / frigo:Au frais > repos 720 Porc > Pique toute la peau de {poitrine-de-porc}. Frotte seulement la chair avec {cinq-epices}, {sucre} et du poivre. Laisse sécher au frais, sans couvrir, toute la nuit.
+Prépare la croûte > frotter:Frotte > couper > Badigeonne la peau de {vinaigre-blanc} et couvre-la avec {sel}.
+%FOUR 180
+Cuis > enfourner:Enfourne > four 50 Porc @180 > Emballe les côtés dans de l’alu, peau à l’air, et enfourne. À l’air fryer : 30 minutes à 180 °C.
+Fais craquer > enfourner:Dore > four 15 Couenne @230 > Gratte le sel, monte à 230 °C et surveille jusqu’à ce que la peau gonfle. Laisse reposer 10 minutes, coupe et sers avec {sauce-soja} et {concombre} en rondelles.
+%RIZ riz-thai
+@Feuilleté tressé au saumon et aux poireaux|plat|4|saumon poireaux|20|1|feuillete saumon poireaux saumon en croute tresse tiktok noel
+saumon 400 g, poireaux 300 g, pate-feuilletee 1 piece, mascarpone 150 g, emmental 50 g, aneth 1 cs, huile-olive 1 cs, oeuf 1 piece
+Fonds les poireaux > couper:Émince / poele:Fais fondre > poele 12 Poireaux > Fais fondre {poireaux} émincés dans {huile-olive}. Hors du feu, ajoute {mascarpone}, {aneth} et ~, puis laisse refroidir.
+Garnis > etaler:Déroule / couches:Garnis > couper > Pose {saumon} en cubes au centre de {pate-feuilletee}, couvre de poireaux et de {emmental} râpé.
+Tresse > couper:Entaille / jaune:Dore > couper > Coupe des bandes de chaque côté et rabats-les une à une, à gauche puis à droite. Dore avec {oeuf} battu.
+%FOUR 190
+Enfourne > enfourner:Enfourne > four 25 Feuilleté @190 > Enfourne jusqu’à ce que la pâte soit bien dorée, et laisse tiédir 5 minutes.
+@Msemen farcis à la viande hachée|plat|4|farine semoule boeuf-hache|45|2|msemen farci viande hachee ramadan mhajeb batbout farci
+farine 350 g, semoule 150 g, boeuf-hache 350 g, oignon 2 piece, poivron-rouge 1 piece, concentre-tomate 1 cs, cumin 1 cc, paprika 2 cc, coriandre-fraiche 4 cs, beurre 40 g, huile-neutre 60 ml
+Pétris la pâte > melanger:Pétris / repos:Laisse reposer > repos 60 Pâte > Pétris {farine}, {semoule}, 300 ml d’eau tiède et une cuillère à café de sel pendant 10 minutes. Forme 8 boules, huile-les et couvre.
+Fais la farce > couper:Hache / poele:Fais revenir > poele 15 Farce > Fais fondre {oignon} et {poivron-rouge} en petits dés. Ajoute {boeuf-hache}, {concentre-tomate}, {cumin}, {paprika} et ~. Finis avec {coriandre-fraiche} et laisse refroidir.
+Plie > etaler:Étale / couches:Plie > couper > Avec les mains huilées de {huile-neutre} et de {beurre} fondu, étale chaque boule très finement. Pose de la farce au centre et plie en carré.
+Cuis > poele:Fais dorer > poele 16 Msemen > Cuis à la poêle à feu moyen, 4 minutes par face, jusqu’à ce qu’ils soient dorés et feuilletés.
+@Msemen express aux feuilles de brick et au fromage|plat|4|feuilles-de-brick boeuf-hache fromage-fondu|15|1|msemen brick vache qui rit kiri viande hachee ramadan express
+feuilles-de-brick 8 piece, boeuf-hache 400 g, fromage-fondu 4 piece, oignon 1 piece, tomates-concassees 100 g, cumin 1 cc, paprika 1 cc, coriandre-fraiche 3 cs, lait 200 ml, oeuf 1 piece, huile-olive 4 cs
+Fais la farce > couper:Hache / poele:Fais revenir > poele 12 Farce > Dore {boeuf-hache} avec {oignon} haché, {cumin}, {paprika} et ~. Ajoute {tomates-concassees}, laisse sécher, puis ajoute {coriandre-fraiche}.
+Trempe > fouetter:Fouette / tremper:Trempe > melanger > Fouette {lait}, {oeuf} et {huile-olive}. Trempe une feuille de {feuilles-de-brick}.
+Plie > couches:Plie > couper > Mets de la farce et une portion de {fromage-fondu} au centre, plie en carré, puis enveloppe dans une deuxième feuille trempée.
+Cuis > poele:Fais dorer > poele 12 Msemen > Cuis à la poêle à feu moyen, sans ajouter de gras, 3 minutes par face.
+@Sushi burger au saumon|plat|4|riz-a-sushi saumon avocats|30|2|sushi burger riz saumon avocat
+riz-a-sushi 320 g, saumon 300 g, avocats 1 piece, concombre 0.5 piece, vinaigre-de-riz 4 cs, sucre 1 cs, mayonnaise 4 cs, sriracha 1 cc, graines-de-sesame 2 cs, algue-nori 1 piece, sauce-soja 3 cs
+Prépare le riz > bouillir:Cuis le riz / melanger:Assaisonne > bouillir 12 Riz > Rince {riz-a-sushi} et cuis-le à couvert dans 380 ml d’eau. Ajoute {vinaigre-de-riz}, {sucre} et du sel, puis laisse tiédir.
+Forme les pains > boules:Forme > couper > Les mains mouillées, tasse le riz en 8 palets dans un cercle ou un petit bol. Parsème-en 4 de {graines-de-sesame}.
+Garnis > couper:Tranche / couches:Empile > couper > Mélange {mayonnaise} et {sriracha}. Sur un palet, pose la sauce, {avocats}, {concombre} et {saumon} cru très frais en tranches fines.
+Referme > servir:Sers > melanger > Couvre avec un palet au sésame, entoure d’une bande de {algue-nori} et sers avec {sauce-soja}.
+@California rolls au surimi et à l’avocat|plat|4|riz-a-sushi surimi avocats|35|2|california roll sushi maki surimi avocat
+riz-a-sushi 320 g, surimi 200 g, avocats 1 piece, concombre 0.5 piece, algue-nori 4 piece, vinaigre-de-riz 4 cs, sucre 1 cs, graines-de-sesame 3 cs, mayonnaise 2 cs, sauce-soja 4 cs, wasabi 1 cc
+Prépare le riz > bouillir:Cuis le riz / melanger:Assaisonne > bouillir 12 Riz > Rince {riz-a-sushi}, cuis-le à couvert dans 380 ml d’eau, puis ajoute {vinaigre-de-riz}, {sucre} et du sel. Laisse tiédir.
+Étale > etaler:Étale > couper > Étale le riz sur {algue-nori}, parsème de {graines-de-sesame} et retourne la feuille sur une natte couverte de film.
+Garnis > couches:Garnis > couper > Pose au centre {surimi} mélangé à {mayonnaise}, puis {avocats} et {concombre} en bâtonnets.
+Roule et coupe > couper:Tranche > couper > Roule en serrant et coupe chaque rouleau en 8 avec un couteau mouillé. Sers avec {sauce-soja} et {wasabi}.
+@Sashimi de saumon et de thon|plat|4|saumon thon-frais|15|1|sashimi saumon thon poisson cru
+saumon 300 g, thon-frais 300 g, daikon 200 g, sauce-soja 6 cs, wasabi 2 cc, citrons-verts 1 piece, riz-a-sushi 280 g
+Prépare le poisson > frigo:Au frais > repos 20 Poisson > Demande {saumon} et {thon-frais} à manger crus, ou congèle-les 7 jours avant. Garde-les bien au froid.
+%RIZ riz-a-sushi
+Râpe le daikon > couper:Râpe > couper > Râpe {daikon} en longs fils et plonge-les dans l’eau glacée, puis égoutte.
+Tranche > couper:Tranche > couper > Avec un long couteau, tranche le poisson en lamelles d’un petit centimètre, d’un seul geste.
+Dresse > servir:Dresse > melanger > Pose sur le daikon avec {citrons-verts} en rondelles. Sers avec {sauce-soja} et {wasabi}.
+@Tempura de crevettes et de légumes|plat|4|crevettes patates-douces courgette|25|2|tempura crevettes legumes beignets japonais
+crevettes 400 g, patates-douces 250 g, courgette 1 piece, farine 150 g, maizena 40 g, oeuf 1 piece, eau-gazeuse 250 ml, huile-neutre 700 ml, sauce-soja 5 cs, mirin 3 cs, dashi 150 ml
+Fais la sauce > bouillir:Chauffe > bouillir 3 Sauce > Chauffe {dashi}, {sauce-soja} et {mirin}, puis laisse tiédir.
+Coupe > couper:Tranche > couper > Coupe {patates-douces} et {courgette} en rondelles fines. Décortique {crevettes} en gardant la queue et sèche tout.
+Fais la pâte > melanger:Mélange à peine > melanger > Mélange {farine}, {maizena}, {oeuf} et {eau-gazeuse} glacée en trois tours de baguettes. Laisse des grumeaux.
+Frits > tremper:Trempe / cocotte:Fais frire > poele 12 Tempura > Trempe et frits par petites quantités dans {huile-neutre} à 175 °C, 2 à 3 minutes. Sers aussitôt.
+@Xiao long bao, raviolis à la soupe|plat|4|porc-hache farine gelatine|60|3|xiao long bao soup dumplings raviolis soupe
+porc-hache 300 g, farine 300 g, bouillon-de-poulet 200 ml, gelatine 3 piece, gingembre 15 g, oignons-nouveaux 2 piece, sauce-soja 2 cs, huile-de-sesame 1 cs, sucre 1 cc, vinaigre-de-riz 4 cs, chou-chinois 100 g
+Fais la gelée > fondre:Fais fondre / frigo:Au frais > repos 180 Gelée > Fais fondre {gelatine} ramollie dans {bouillon-de-poulet} chaud, laisse prendre au frais, puis hache la gelée en petits dés.
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine} avec 160 ml d’eau tiède pendant 8 minutes, puis couvre.
+Fais la farce > melanger:Mélange > melanger > Mélange {porc-hache}, {gingembre} râpé, {oignons-nouveaux}, {sauce-soja}, {huile-de-sesame}, {sucre}, du poivre et la gelée.
+Plie > etaler:Étale / servir:Plisse > couper > Étale de petits disques fins, pose une cuillère de farce et referme en plissant tout autour.
+Cuis à la vapeur > bouillir:À la vapeur > bouillir 9 Raviolis > Cuis dans un panier tapissé de {chou-chinois}. Sers avec {vinaigre-de-riz}. Perce d’abord, le bouillon brûle.
+@Bol façon egg roll au porc et au chou|plat|4|porc-hache chou-blanc|10|1|egg roll bowl spring roll bowl tiktok keto
+porc-hache 500 g, chou-blanc 400 g, carotte 2 piece, ail 3 piece, gingembre 15 g, sauce-soja 4 cs, huile-de-sesame 1 cs, vinaigre-de-riz 1 cs, mayonnaise 3 cs, sriracha 1 cs, oignons-nouveaux 3 piece, graines-de-sesame 1 cs
+Dore la viande > poele:Fais dorer > poele 8 Porc > Dore {porc-hache} en l’émiettant, puis ajoute {ail} et {gingembre} hachés.
+Ajoute les légumes > couper:Émince / poele:Fais sauter > poele 7 Légumes > Ajoute {chou-blanc} et {carotte} en fines lanières, {sauce-soja} et {vinaigre-de-riz}. Fais sauter à feu vif, le chou doit rester croquant.
+Finis > verser:Nappe / parsemer:Sésame > melanger > Ajoute {huile-de-sesame}. Mélange {mayonnaise} et {sriracha}, nappe, puis parsème de {oignons-nouveaux} et de {graines-de-sesame}.
+@Bol façon rouleau de printemps|plat|4|vermicelles-de-riz crevettes|20|1|spring roll bowl rouleau de printemps bol tiktok
+vermicelles-de-riz 200 g, crevettes 300 g, carotte 2 piece, concombre 1 piece, chou-rouge 150 g, menthe 4 cs, coriandre-fraiche 3 cs, beurre-de-cacahuete 80 g, sauce-soja 2 cs, citrons-verts 2 piece, miel 1 cs, cacahuetes 40 g
+Cuis les vermicelles > repos:Couvre d’eau bouillante / egoutter:Rince > repos 5 Vermicelles > Couvre {vermicelles-de-riz} d’eau bouillante, puis rince à l’eau froide.
+Fais la sauce > fouetter:Fouette > melanger > Fouette {beurre-de-cacahuete}, {sauce-soja}, {miel}, le jus de {citrons-verts} et 4 cuillères d’eau tiède.
+Coupe les légumes > couper:En bâtonnets > couper > Coupe {carotte} et {concombre} en bâtonnets et {chou-rouge} en fines lanières.
+Dresse > couches:Dresse / parsemer:Cacahuètes > melanger > Dans des bols, range vermicelles, légumes, {crevettes} cuites, {menthe} et {coriandre-fraiche}. Nappe de sauce et parsème de {cacahuetes}.
+@Salade façon Big Mac|plat|4|boeuf-hache iceberg cheddar|15|1|big mac salad salade burger tiktok
+boeuf-hache 500 g, iceberg 1 piece, cheddar 120 g, tomate 2 piece, cornichons 80 g, oignons-rouges 1 piece, mayonnaise 5 cs, ketchup 2 cs, moutarde 1 cs, vinaigre-blanc 1 cs, paprika 1 cc, graines-de-sesame 2 cs
+Fais la sauce > melanger:Mélange > melanger > Mélange {mayonnaise}, {ketchup}, {moutarde}, {vinaigre-blanc}, {paprika} et une cuillère de cornichons hachés.
+Cuis la viande > poele:Fais dorer > poele 9 Viande > Dore {boeuf-hache} à feu vif avec ~, en l’émiettant.
+Dresse > couper:Émince / parsemer:Sésame > couper > Dans un grand saladier, mélange {iceberg} émincée, {tomate} en dés, {oignons-rouges} émincé, {cornichons} en rondelles et {cheddar} râpé. Ajoute la viande, la sauce et {graines-de-sesame}.
+@Haricots blancs « marry me » à la crème et aux tomates séchées|plat|4|haricots-blancs tomates-sechees epinards|10|1|marry me beans haricots blancs tomates sechees creme tiktok
+haricots-blancs 800 g, tomates-sechees 100 g, epinards 150 g, ail 4 piece, echalotes 1 piece, creme 200 ml, bouillon-de-legumes 150 ml, parmesan 60 g, origan 1 cc, piment 1 pincee, huile-olive 2 cs, pain 4 piece
+Fais la base > couper:Hache / poele:Fais revenir > poele 6 Base > Fais revenir {echalotes}, {ail} et {tomates-sechees} hachés dans {huile-olive} avec {origan} et {piment}.
+Mijote > verser:Verse / mijoterpoele:Laisse mijoter > poele 10 Haricots > Ajoute {haricots-blancs} rincés, {bouillon-de-legumes} et {creme}. Écrase quelques haricots pour épaissir.
+Finis > melanger:Mélange > poele 2 Épinards > Ajoute {epinards} et {parmesan}, poivre, et sers avec {pain} grillé pour saucer.
+@Ramen instantané au fromage et à l’œuf|plat|2|nouilles-instantanees cheddar oeuf|5|1|cheesy ramen coreen fromage nouilles instantanees viral
+nouilles-instantanees 2 piece, cheddar 60 g, oeuf 2 piece, lait 150 ml, gochujang 1 cc, oignons-nouveaux 1 piece, beurre 10 g
+Cuis > bouillir:Cuis les nouilles > bouillir 3 Nouilles > Cuis {nouilles-instantanees} dans 500 ml d’eau, en ne mettant que la moitié du sachet d’épices.
+Rends crémeux > verser:Verse / fondre:Fais fondre > bouillir 2 Sauce > Ajoute {lait}, {gochujang}, {beurre} et {cheddar}. Remue jusqu’à ce que ça nappe.
+Ajoute les œufs > pocher:Poche > bouillir 3 Œufs > Casse {oeuf} dans le bouillon, couvre sans remuer et parsème de {oignons-nouveaux}.
+@Pizza blanche à la ricotta et à la mozzarella|plat|4|ricotta mozzarella|10|1|pizza bianca pizza blanche ricotta base creme
+pate-a-pizza 2 piece, ricotta 250 g, mozzarella 250 g, parmesan 40 g, ail 2 piece, huile-olive 3 cs, roquette 60 g, citrons 1 piece, jambon-cru 6 piece
+%FOUR 250
+Prépare la base > melanger:Mélange > melanger > Mélange {ricotta}, {ail} râpé, un peu de zeste de {citrons} et ~.
+Garnis > etaler:Étale / couches:Garnis > couper > Étale {pate-a-pizza}, tartine de ricotta et ajoute {mozzarella} égouttée en morceaux.
+Enfourne > enfourner:Enfourne > four 11 Pizzas @250 > Enfourne sur une plaque déjà brûlante, jusqu’à ce que le bord gonfle et dore.
+Finis > parsemer:Garnis > melanger > À la sortie, ajoute {jambon-cru}, {roquette}, {parmesan} en copeaux et {huile-olive}.
+@Pizza baguette au jambon et au fromage|plat|4|pain jambon-blanc mozzarella|10|1|pizza baguette pain pizza rapide enfants
+pain 4 piece, sauce-pizza 200 g, jambon-blanc 3 piece, mozzarella-rapee 200 g, champignon 100 g, olives-noires 40 g, origan 1 cc, huile-olive 1 cs
+%FOUR 200
+Garnis > couper:Ouvre / couches:Garnis > couper > Ouvre {pain}, des demi-baguettes, en deux. Étale {sauce-pizza}, puis ajoute {jambon-blanc} en lanières, {champignon} en lamelles et {mozzarella-rapee}.
+Assaisonne > parsemer:Origan > melanger > Ajoute {olives-noires}, {origan} et {huile-olive}.
+Enfourne > enfourner:Dore > four 12 Baguettes @200 > Enfourne jusqu’à ce que le fromage bouillonne et que le pain croustille.
+@Garbure du Sud-Ouest au confit de canard|plat|6|confit-de-canard chou-vert haricots-blancs|30|1|garbure gasconne bearnaise soupe
+confit-de-canard 3 piece, chou-vert 500 g, haricots-blancs 400 g, pomme-de-terre 500 g, carotte 3 piece, navets 300 g, poireaux 300 g, ail 4 piece, jambon-cru 4 piece, bouquet-garni 1 piece
+Fais revenir > cocotte:Fais revenir > poele 8 Base > Fais fondre 2 cuillères de graisse du confit. Fais revenir {poireaux} émincés, {ail} et {jambon-cru} en lanières.
+Mijote > couper:En morceaux / mijoter:Laisse mijoter > bouillir 60 Garbure > Ajoute {carotte}, {navets} et {pomme-de-terre} en morceaux, {bouquet-garni} et 2 litres d’eau. Laisse mijoter à petit feu.
+Ajoute le chou > couper:Émince > bouillir 30 Chou > Ajoute {chou-vert} émincé, {haricots-blancs} cuits et {confit-de-canard}. La cuillère doit presque tenir debout.
+Sers > louche:Sers > melanger > Goûte avant de saler, poivre, effiloche le canard et sers très chaud.
+@Pâté lorrain|plat|6|echine-de-porc vin-blanc|30|2|pate lorrain tourte viande marinee lorraine
+echine-de-porc 700 g, pate-feuilletee 2 piece, vin-blanc 250 ml, echalotes 3 piece, ail 1 piece, persil 3 cs, laurier 1 piece, thym 1 cc, oeuf 1 piece
+Marine > couper:En lanières / frigo:Au frais > repos 720 Viande > Coupe {echine-de-porc} en petites lanières. Couvre de {vin-blanc}, {echalotes} et {ail} hachés, {persil}, {thym}, {laurier} et ~. Laisse au frais toute la nuit.
+Monte > egoutter:Égoutte / couches:Garnis > couper > Égoutte très bien la viande. Étale-la au centre de la moitié de {pate-feuilletee}, couvre avec le reste, soude les bords et perce une cheminée.
+%FOUR 190
+Enfourne > jaune:Dore / enfourner:Enfourne > four 45 Pâté lorrain @190 > Dore avec {oeuf} battu, strie et enfourne jusqu’à ce que la pâte soit bien dorée. Sers tiède avec une salade.
+@Tourte forestière aux champignons|plat|6|champignon|25|2|tourte aux champignons forestiere vegetarienne
+champignon 600 g, pate-feuilletee 2 piece, cepes 150 g, echalotes 3 piece, ail 2 piece, creme-fraiche-epaisse 200 g, comte 100 g, oeuf 2 piece, beurre 30 g, persil 3 cs
+Cuis les champignons > couper:Émince / poele:Fais dorer > poele 15 Champignons > Dore {champignon} et {cepes} émincés dans {beurre} à feu vif, jusqu’à ce que l’eau s’évapore. Ajoute {echalotes} et {ail} hachés.
+Lie > melanger:Mélange > melanger > Hors du feu, ajoute {creme-fraiche-epaisse}, {comte} râpé, {persil}, un des œufs et ~. Laisse tiédir.
+Monte > foncer:Fonce / etaler:Couvre > couper > Fonce un moule avec la moitié de {pate-feuilletee}, garnis, couvre et soude. Dore avec le deuxième œuf de {oeuf} et perce le centre.
+%FOUR 190
+Enfourne > enfourner:Enfourne > four 40 Tourte @190 > Enfourne en bas du four pour que le dessous cuise bien, puis laisse tiédir 10 minutes.
+@Tartare de saumon et avocat|plat|4|saumon avocats|20|1|tartare avocat saumon tartare
+saumon 500 g, avocats 2 piece, echalotes 1 piece, citrons-verts 2 piece, ciboulette 3 cs, huile-olive 3 cs, sauce-soja 1 cs, graines-de-sesame 1 cs, pain 4 piece
+Prépare le saumon > couper:En dés > couper > Prends {saumon} très frais, à manger cru, ou congèle-le 7 jours avant. Coupe-le en petits dés bien froids.
+Assaisonne > couper:Hache / melanger:Mélange > melanger > Mélange avec {echalotes} hachées, {ciboulette}, {huile-olive}, {sauce-soja}, la moitié du jus de {citrons-verts} et ~.
+Prépare l’avocat > couper:En dés > couper > Coupe {avocats} en dés et arrose avec le reste du jus.
+Dresse > couches:Dresse / parsemer:Sésame > melanger > Dans un cercle, tasse l’avocat puis le saumon. Parsème de {graines-de-sesame} et sers avec {pain} grillé.
+@Gözleme, galettes turques aux épinards et à la feta|plat|4|farine epinards feta|30|1|gozleme galette turque epinards feta
+farine 350 g, epinards 250 g, feta 200 g, yaourt 100 g, oignon 1 piece, huile-olive 4 cs, piment 1 pincee, menthe 2 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, {yaourt}, 130 ml d’eau tiède, une cuillère d’huile et du sel. Divise en 4 et couvre.
+Fais la farce > couper:Hache / melanger:Mélange > melanger > Mélange {epinards} crus hachés, {feta} émiettée, {oignon} haché fin, {menthe} et {piment}. Poivre.
+Garnis > etaler:Étale / couches:Plie > couper > Étale chaque boule très finement, garnis une moitié et replie en demi-lune.
+Dore > poele:Fais dorer > poele 16 Gözleme > Cuis dans une poêle avec le reste de {huile-olive}, 2 minutes par face, en appuyant.
+@Manakish au zaatar et au fromage|plat|4|farine zaatar halloumi|20|1|manakish manouche zaatar pizza libanaise
+farine 400 g, levure-de-boulanger-seche 1 cc, zaatar 4 cs, huile-olive 80 ml, halloumi 200 g, tomate 2 piece, concombre 1 piece, menthe 2 cs, sucre 1 cc
+Fais la pâte > melanger:Pétris / repos:Laisse lever > repos 75 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, {sucre}, 240 ml d’eau tiède, une cuillère d’huile et une cuillère à café de sel pendant 8 minutes. Couvre et laisse doubler.
+%FOUR 240
+Garnis > etaler:Étale / louche:Tartine > couper > Étale 4 galettes. Mélange {zaatar} avec le reste de {huile-olive}, tartine, puis ajoute {halloumi} râpé.
+Enfourne > enfourner:Enfourne > four 9 Manakish @240 > Enfourne sur une plaque brûlante, jusqu’à ce que les bords soient dorés.
+Sers > couper:Tranche > couper > Sers avec {tomate} et {concombre} en rondelles et {menthe}, plié en deux.
+@Imam bayildi, aubergines farcies turques|plat|4|aubergine tomate|25|1|imam bayildi aubergines farcies turquie
+aubergine 4 piece, tomate 4 piece, oignon 3 piece, ail 5 piece, poivron-vert 1 piece, huile-olive 100 ml, concentre-tomate 1 cs, sucre 1 cc, persil 5 cs
+Dore les aubergines > couper:Pèle en rayures / poele:Fais dorer > poele 14 Aubergines > Pèle {aubergine} une bande sur deux et dore-les entières dans la moitié de {huile-olive}. Fends-les sans les couper.
+Fais la farce > couper:Émince / poele:Fais fondre > poele 15 Farce > Fais fondre {oignon} émincés dans le reste d’huile avec {ail} et {poivron-vert} hachés. Ajoute {tomate} en dés, {sucre}, {persil} et ~.
+%FOUR 180
+Enfourne > couches:Garnis / enfourner:Enfourne > four 40 Aubergines @180 > Remplis les aubergines, verse {concentre-tomate} délayé dans un verre d’eau et enfourne. Sers tiède ou froid.
+@Aubergines grillées au miso|plat|4|aubergine miso|10|1|nasu dengaku aubergine miso japonaise
+aubergine 3 piece, miso 4 cs, mirin 3 cs, sucre 1 cs, huile-de-sesame 1 cs, huile-neutre 3 cs, graines-de-sesame 1 cs, oignons-nouveaux 2 piece, riz-rond 280 g
+%RIZ riz-rond
+%FOUR 210
+Rôtis > couper:Quadrille / enfourner:Enfourne > four 25 Aubergines @210 > Coupe {aubergine} en deux, quadrille la chair, badigeonne de {huile-neutre} et enfourne, chair vers le haut.
+Fais le glaçage > fouetter:Mélange > melanger > Mélange {miso}, {mirin}, {sucre} et {huile-de-sesame}.
+Laque > verserplat:Laque / enfourner:Dore > four 5 Glaçage @230 > Monte le four à 230 °C, tartine les aubergines et passe-les sous le gril jusqu’à ce que ça bulle. Parsème de {graines-de-sesame} et de {oignons-nouveaux}.
+@Quiche tortilla express au jambon|plat|2|tortillas-de-ble oeuf jambon-blanc|5|1|tortilla quiche wrap oeuf viral quiche sans pate
+tortillas-de-ble 1 piece, oeuf 3 piece, jambon-blanc 2 piece, creme 80 ml, emmental 50 g, tomates-cerises 80 g, ciboulette 1 cs
+%FOUR 190
+Fonce > foncer:Fonce > couper > Pose {tortillas-de-ble} dans un petit plat rond, bords relevés.
+Garnis > fouetter:Fouette / verser:Verse > melanger > Fouette {oeuf}, {creme}, {ciboulette} et ~. Ajoute {jambon-blanc} en lanières et {tomates-cerises} coupées en deux, verse et couvre de {emmental} râpé.
+Enfourne > enfourner:Enfourne > four 22 Quiche @190 > Enfourne jusqu’à ce que le centre soit pris. À l’air fryer : 14 minutes à 170 °C.
+@Stroganoff de champignons aux tagliatelles|plat|4|champignon tagliatelles|10|1|mushroom stroganoff champignons vegetarien
+champignon 600 g, tagliatelles 350 g, oignon 1 piece, ail 3 piece, paprika-fume 2 cc, moutarde 1 cs, bouillon-de-legumes 250 ml, creme-fraiche-epaisse 200 g, beurre 30 g, persil 3 cs, sauce-worcestershire 1 cs
+%PATES tagliatelles
+Dore les champignons > couper:Émince / poele:Fais dorer > poele 12 Champignons > Dore {champignon} émincés à feu vif dans {beurre}, sans les saler, puis ajoute {oignon} et {ail} hachés.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse épaissir > poele 6 Sauce > Ajoute {paprika-fume}, {moutarde}, {sauce-worcestershire} et {bouillon-de-legumes}. Laisse réduire, puis ajoute {creme-fraiche-epaisse} et ~.
+Sers > parsemer:Persil > melanger > Mélange avec les pâtes et parsème de {persil}.
+@Pâtes poulet, brocoli et parmesan en one pot|plat|4|blanc-poulet brocoli penne|10|1|one pot poulet brocoli parmesan pates tiktok
+blanc-poulet 400 g, brocoli 300 g, penne 300 g, champignon 150 g, ail 2 piece, creme-legere 100 ml, bouillon-de-poulet 900 ml, parmesan 40 g, huile-olive 1 cs, thym 1 cc
+Dore le poulet > couper:En dés / cocotte:Fais dorer > poele 7 Poulet > Dore {blanc-poulet} en morceaux dans {huile-olive}, puis ajoute {champignon} émincés et {ail} haché.
+Cuis tout ensemble > verser:Verse / mijoter:Laisse mijoter > bouillir 12 Pâtes > Ajoute {penne}, {thym} et {bouillon-de-poulet}. Remue souvent. Ajoute {brocoli} en petits bouquets 5 minutes avant la fin.
+Lie > melanger:Mélange > poele 2 Sauce > Ajoute {creme-legere} et {parmesan}, poivre et laisse épaissir 2 minutes.
+@One pot de riz au poulet et aux poireaux|plat|4|blanc-poulet riz poireaux|10|1|one pot rice chicken riz poulet poireaux tiktok
+blanc-poulet 450 g, riz 280 g, poireaux 300 g, carotte 2 piece, oignon 1 piece, ail 2 piece, bouillon-de-poulet 600 ml, huile-olive 2 cs, fromage-ail-et-fines-herbes 80 g
+Dore le poulet > couper:En dés / cocotte:Fais dorer > poele 7 Poulet > Dore {blanc-poulet} en dés dans {huile-olive}, puis ajoute {oignon} et {ail} hachés.
+Ajoute les légumes > couper:Émince > poele 6 Légumes > Ajoute {poireaux} émincés et {carotte} en petits dés.
+Cuis le riz > verser:Verse / mijoter:Couvre > bouillir 14 Riz > Ajoute {riz} et {bouillon-de-poulet}. Couvre et cuis à feu doux, sans remuer.
+Finis > melanger:Mélange > repos 4 Riz > Hors du feu, ajoute {fromage-ail-et-fines-herbes} et du poivre, couvre et laisse reposer.
+@Poulet croustillant miel et sriracha à l’air fryer|plat|4|blanc-poulet maizena miel|15|1|poulet croustillant air fryer miel sriracha chinois tiktok
+blanc-poulet 500 g, maizena 60 g, paprika 2 cc, ail-en-poudre 2 cc, huile-neutre 2 cs, miel 4 cs, sauce-soja 3 cs, sriracha 1 cs, vinaigre-de-riz 1 cs, graines-de-sesame 1 cs, riz-thai 280 g
+%RIZ riz-thai
+Enrobe > couper:En dés / melanger:Enrobe > melanger > Mélange {blanc-poulet} en cubes avec {maizena}, {paprika}, {ail-en-poudre}, {huile-neutre} et ~.
+%FOUR 210
+Cuis > enfourner:Enfourne > four 18 Poulet @210 > Étale sans superposer et retourne à mi-cuisson. À l’air fryer : 12 minutes à 190 °C.
+Laque > fondre:Chauffe / melanger:Enrobe > poele 3 Sauce > Fais bouillir {miel}, {sauce-soja}, {sriracha} et {vinaigre-de-riz}. Enrobe le poulet et parsème de {graines-de-sesame}.
+@Salade landaise aux gésiers et au magret|plat|4|gesiers magret-de-canard salade-verte|15|1|salade landaise gesiers magret foie gras perigourdine
+gesiers 300 g, magret-de-canard 1 piece, salade-verte 120 g, foie-gras 80 g, pain-de-mie 3 piece, tomates-cerises 150 g, pignons-de-pin 30 g, vinaigre-balsamique 2 cs, huile-de-noix 4 cs, moutarde 1 cc
+Cuis le magret > couper:Quadrille / poele:Côté peau > poele 14 Magret > Quadrille la peau de {magret-de-canard}, pose-le côté peau dans une poêle froide, cuis 10 minutes puis retourne 4 minutes. Laisse reposer et tranche.
+Dore les gésiers > poele:Fais dorer > poele 6 Gésiers > Réchauffe {gesiers} confits émincés dans un peu de graisse, puis dore {pain-de-mie} en croûtons à côté.
+Assaisonne > fouetter:Fouette > melanger > Fouette {moutarde}, {vinaigre-balsamique}, {huile-de-noix} et ~. Enrobe {salade-verte} et {tomates-cerises}.
+Dresse > couches:Dresse / parsemer:Pignons > melanger > Ajoute gésiers, magret et croûtons tièdes, puis {foie-gras} en copeaux et {pignons-de-pin}.
+@Salade périgourdine au foie gras et aux noix|entree|4|foie-gras gesiers noix|15|1|salade perigourdine gesiers noix foie gras
+gesiers 250 g, foie-gras 120 g, mache 120 g, noix 50 g, haricots-verts 200 g, vinaigre-de-cidre 2 cs, huile-de-noix 4 cs, echalotes 1 piece, pain-de-mie 4 piece
+Cuis les haricots > bouillir:Cuis / egoutter:Égoutte > bouillir 8 Haricots > Cuis {haricots-verts} dans l’eau salée, puis passe-les sous l’eau froide.
+Réchauffe les gésiers > poele:Fais dorer > poele 6 Gésiers > Dore {gesiers} confits tranchés.
+Dresse > fouetter:Fouette / couches:Dresse > melanger > Fouette {vinaigre-de-cidre}, {huile-de-noix}, {echalotes} hachée et ~. Mélange avec {mache} et les haricots. Ajoute gésiers, {noix} et {foie-gras} en tranches. Sers avec {pain-de-mie} toasté.
+@Cassolettes de lotte et de moules au safran|plat|4|lotte moules champignon|20|2|cassolette de lotte et moules
+lotte 500 g, moules 500 g, champignon 250 g, poireaux 300 g, vin-blanc 150 ml, creme 200 ml, beurre 40 g, safran 1 pincee, jus-de-citron 1 cs, ciboulette 2 cs
+Ouvre les moules > cocotte:Couvre > bouillir 5 Moules > Ouvre {moules} avec {vin-blanc}, à couvert et à feu vif. Filtre le jus et décoquille.
+Fais la base > couper:Émince / poele:Fais fondre > poele 12 Légumes > Fais fondre {poireaux} et {champignon} émincés dans {beurre}.
+Cuis la lotte > verser:Verse / mijoterpoele:Laisse mijoter > poele 9 Lotte > Ajoute {lotte} en médaillons, le jus des moules, {creme} et {safran}. Laisse frémir.
+Sers > parsemer:Ciboulette > melanger > Remets les moules, ajoute {jus-de-citron} et du poivre. Sers en cassolettes avec {ciboulette}.

@@ -6,12 +6,13 @@ import { demarrerSurveillance, useMinuteurs } from './lib/minuteurs'
 import { useEcranAllume } from './lib/alarme'
 import { afficherVersion, useVersionPrete } from './lib/version'
 import { Avis } from './ui/Commun'
+import { DemandeCategorie } from './ui/Favoris'
 import { Icone } from './ui/Icones'
 import { BarreMinuteurs } from './ui/Minuteurs'
 import { aller, enArriere, positionDe, retour, useRoute } from './ui/route'
 import { Accueil } from './pages/Accueil'
 import { Cuisine } from './pages/Cuisine'
-import { Courses } from './pages/Courses'
+import { Courses, RepasAFaire } from './pages/Courses'
 import { Aimes, Recettes, recommencer } from './pages/Recettes'
 import { Fiche, PageVideo } from './pages/Fiche'
 import { ListePays, PagePays } from './pages/Pays'
@@ -49,10 +50,10 @@ export function App() {
     if (page === 'decouvrir') return <Decouvrir finir={() => retour('/')} mot="C’est compris" />
     if (page === 'cuisiner' && id === 'menu') return <><CuisinerMenu etape={Number(n) || 0} /><BarreMinuteurs sauf={`menu-${Number(n) || 0}`} decalage="calc(92px + env(safe-area-inset-bottom))" /></>
     if (page === 'cuisiner' && recette) return <><Cuisiner key={recette.id} r={recette} etape={Number(n) || 0} /><BarreMinuteurs sauf={`${recette.id}-${Number(n) || 0}`} decalage="calc(92px + env(safe-area-inset-bottom))" /></>
-    const actif = page === 'recette' || page === 'video' ? '/recettes' : page === 'semaine' ? '/courses' : page === 'ajouter' ? '/aimes' : page === 'menu' ? '/recettes' : ONGLETS.some(o => o.r === '/' + page) ? '/' + page : page === 'reglages' || page === 'aide' ? '' : '/'
+    const actif = page === 'recette' || page === 'video' ? '/recettes' : page === 'semaine' || page === 'a-faire' ? '/courses' : page === 'ajouter' ? '/aimes' : page === 'menu' ? '/recettes' : ONGLETS.some(o => o.r === '/' + page) ? '/' + page : page === 'reglages' || page === 'aide' ? '' : '/'
     return <>
       <main className="pb-[calc(var(--nav)+96px)]">
-        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'menu' ? <Menu /> : page === 'aimes' ? <Aimes /> : page === 'ajouter' ? <Ajouter key={route} id={id} lien={n && decodeURIComponent(n)} /> : page === 'reglages' ? <Reglages /> : page === 'aide' ? <Aide /> : page === 'pays' ? id ? <PagePays key={id} code={id} /> : <ListePays /> : <Accueil />}
+        {page === 'recette' && recette ? <Fiche key={recette.id} r={recette} /> : page === 'video' && plat ? <PageVideo key={plat.id} p={plat} /> : page === 'cuisine' ? <Cuisine /> : page === 'recettes' ? <Recettes /> : page === 'courses' ? <Courses /> : page === 'semaine' ? <Semaine /> : page === 'a-faire' ? <RepasAFaire /> : page === 'menu' ? <Menu /> : page === 'aimes' ? <Aimes /> : page === 'ajouter' ? <Ajouter key={route} id={id} lien={n && decodeURIComponent(n)} /> : page === 'reglages' ? <Reglages /> : page === 'aide' ? <Aide /> : page === 'pays' ? id ? <PagePays key={id} code={id} /> : <ListePays /> : <Accueil />}
       </main>
       <BarreMinuteurs decalage={page === 'recette' ? 'calc(var(--nav) + 72px)' : 'var(--nav)'} />
       {nouvelle && page !== 'ajouter' && <button onClick={afficherVersion} className="fixed inset-x-0 top-[calc(10px+env(safe-area-inset-top))] z-40 mx-auto min-h-12 w-fit rounded-full bg-menthe px-5 font-bold text-[#12211b] shadow-[0_14px_34px_-12px_rgb(0_0_0/.7)]">Du nouveau dans Kifrigo : afficher</button>}
@@ -64,5 +65,5 @@ export function App() {
           </a>) })}
       </nav></>
   }
-  return <MotionConfig reducedMotion={etat.mouvement ? 'user' : 'always'}><Avis>{contenu()}</Avis></MotionConfig>
+  return <MotionConfig reducedMotion={etat.mouvement ? 'user' : 'always'}><Avis>{contenu()}<DemandeCategorie /></Avis></MotionConfig>
 }

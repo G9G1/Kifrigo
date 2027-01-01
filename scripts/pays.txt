@@ -456,3 +456,77 @@ bo,ec: Arroz con leche costaricien
 ck: Po’e, pudding polynésien banane et vanille
 mh,fm: Poisson grillé, citron vert et riz coco de Micronésie et des Marshall
 fm: Chukuchuk, boules de riz à la noix de coco
+
+# Vrais plats pour les pays qui en avaient peu (scripts/plats/pays-petits.txt)
+cv,st,pt,br: Canja, soupe de poulet et riz du Cap-Vert
+cv: Jagacida, riz aux haricots de Lima et au chorizo | Brinhola, beignets de banane du Cap-Vert
+td: Dou-louf, jarret de bœuf en daube du Tchad | Bouillie de mil au citron et à la cacahuète du Tchad
+sc: Cari de poisson créole des Seychelles à la coco | Poisson grillé créole des Seychelles | Satini de papaye verte des Seychelles
+zm,mw,zw: Nshima et ragoût de poulet de Zambie
+bw,ls,sz,za: Dikgobe, maïs et haricots mijotés du Botswana
+mz: Crevettes piri-piri à la bière du Mozambique | Galinha à zambeziana, poulet grillé au lait de coco
+so,dj: Suqaar, bœuf sauté aux poivrons de Somalie | Suugo suqaar, pâtes somaliennes à la viande épicée | Canjeero, crêpes alvéolées de Somalie
+sd,ss: Shorba, soupe d’agneau à la cacahuète du Soudan
+az: Piti, ragoût d’agneau aux pois chiches d’Azerbaïdjan | Qutab, crêpes fines aux herbes d’Azerbaïdjan | Dushbara, mini raviolis en bouillon d’Azerbaïdjan | Shekerbura, chaussons aux noisettes et à la cardamome
+ge: Lobio, haricots rouges aux noix de Géorgie | Chakhokhbili, poulet géorgien à la tomate et aux herbes | Badrijani, roulés d’aubergine aux noix de Géorgie
+mv: Bis keemiya, chaussons au thon et au chou des Maldives | Garudhiya, bouillon de thon des Maldives et riz | Saagu bondibai, perles de tapioca à la coco et cardamome
+mm: Ohn no khao swè, nouilles birmanes au poulet et à la coco
+nr: Curry de fruit à pain de Nauru
+pg: Petits pains au potiron de Papouasie
+tv: Galettes de thon et taro de Tuvalu
+sb: Omelette kaikai aux nouilles des îles Salomon
+ki: Ika vapeur au gingembre et légumes verts des Kiribati
+vu: Poulet satay à la coco du Vanuatu
+pw: Ulkoy, beignets de crevettes et potiron des Palaos | Demok, soupe coco aux feuilles et au crabe des Palaos
+mh: Tarte aux noix de macadamia des îles Marshall
+fm: Salade de thon et riz de Micronésie
+fr: Bougna de poulet à la coco de Nouvelle-Calédonie
+ck: Coco-paw, papaye, avoine et yaourt des îles Cook
+fj: Vudi vakasoso, bananes plantain farcies à la coco des Fidji
+to: Otai, boisson fraîche pastèque et coco des Tonga
+pf: Firi firi, beignets tahitiens au lait de coco
+mt: Timpana, tourte de macaronis de Malte | Bragioli, paupiettes de bœuf maltaises au vin rouge | Ħobż biż-żejt, pain maltais tomate, thon et câpres
+si: Jota, soupe slovène de haricots et choucroute | Štruklji, roulé slovène au fromage blanc | Gibanica du Prekmurje, gâteau aux pommes, noix et pavot | Kremšnita de Bled, feuilleté à la crème vanille
+li: Ribel, semoule de maïs dorée du Liechtenstein
+bs: Beignets de conque des Bahamas | Chicken souse, bouillon de poulet citronné des Bahamas
+bs,bb,gd,kn: Rum cake, gâteau au rhum des Caraïbes
+bz: Garnaches, tostadas aux haricots du Belize | Fry jacks, petits pains frits du Belize
+gd: Glace à la muscade de la Grenade
+kn: Morue mijotée, plantains et boulettes coco de Saint-Kitts
+sr: Saoto, soupe de poulet garnie du Suriname | Moksi alesi, riz coco mélangé du Suriname
+
+# Classiques ajoutés après la demande « un max de recettes » (janvier 2027)
+fr: Royal au chocolat, trianon croustillant praliné | Framboisier à la crème mousseline | Saint-honoré aux choux caramélisés | Religieuses au chocolat | Éclairs au café | Kouign-amann breton | Babas au rhum et chantilly | Charlotte au chocolat | Charlotte aux poires et à la vanille | Bavarois aux framboises | Pithiviers à la frangipane | Gâteau nantais au rhum | Palets bretons au beurre salé | Langues de chat | Florentins aux amandes et au chocolat | Roses des sables au chocolat | Chouchous, cacahuètes caramélisées | Mendiants au chocolat et fruits secs | Orangettes au chocolat noir | Croissants suisses, crème et pépites de chocolat | Bugnes moelleuses de mardi gras | Nougat glacé aux fruits secs et au miel | Vacherin glacé vanille et framboise | Omelette norvégienne flambée | Café liégeois | Soufflés au Grand Marnier façon orange | Soufflés au chocolat | Pommes d’amour | Dacquoise aux noisettes et crème pralinée | Moka au café et crème au beurre | Marquise au chocolat | Reine de Saba, gâteau chocolat et amandes | Concorde, meringue et mousse au chocolat | Polonaise, brioche meringuée aux fruits confits | Pets de nonne au sucre | Bredele, petits biscuits de Noël alsaciens | Kougelhopf aux raisins et aux amandes | Streusel alsacien, brioche au crumble | Tarte au café et ganache montée | Puits d’amour | Nougatine aux amandes | Gâteau battu picard | Ambassadeur, génoise à la crème et aux fruits confits | Cannelés de Bordeaux | Brioche feuilletée au beurre | Fraises Melba | Savane maison, marbré chocolat façon zèbre | Napolitain maison | Montecaos à la cannelle | Tournedos Rossini au foie gras | Entrecôte sauce bordelaise | Côte de bœuf au beurre, à l’ail et au thym | Rosbif au four et son jus | Paupiettes de veau à la crème et aux champignons | Rouelle de porc au miel et à la moutarde | Poulet chasseur aux champignons | Poulet Marengo | Bouchées à la reine au poulet | Rôti de dinde farci aux marrons | Chapon rôti aux marrons et au foie gras | Agneau de 7 heures | Bourride de lotte à l’aïoli | Bar en croûte de sel | Noix de Saint-Jacques poêlées au beurre | Gambas flambées au cognac | Encornets farcis à la sétoise | Lotte à l’américaine | Homard Thermidor | Ficelle picarde | Croziflette aux crozets et au reblochon | Gratin de fruits de mer | Quenelles sauce Nantua | Garbure du Sud-Ouest au confit de canard | Pâté lorrain | Tourte forestière aux champignons | Salade landaise aux gésiers et au magret | Salade périgourdine au foie gras et aux noix | Cassolettes de lotte et de moules au safran | Friands à la viande | Pâté en croûte au poulet et aux pistaches | Terrine de campagne maison | Terrine de poisson aux deux saumons | Rillettes aux deux saumons | Œufs en meurette, sauce au vin rouge | Champignons à la grecque | Vichyssoise, velouté froid de poireaux | Madeleines salées au chorizo et à la feta | Grand aïoli provençal | Pommes duchesse | Pommes dauphine maison | Pommes de terre sarladaises | Tian de légumes provençal | Piperade basquaise aux œufs | Pain surprise de fête | Cassolettes de Saint-Jacques à la crème et au vin blanc | Palmiers salés à la tapenade | Sauce béarnaise
+gp,mq,re: Poulet boucané créole
+it: Semifreddo au miel et à la pistache | Panettone aux raisins et à l’orange | Bomboloni, beignets italiens à la crème | Maritozzi, brioches romaines à la chantilly | Sfogliatelle à la ricotta et à l’orange | Sabayon aux fruits rouges | Bucatini all’amatriciana | Gnocchis aux quatre fromages | Pâtes crémeuses aux 4 fromages | Risotto à la milanaise au safran | Ribollita, soupe toscane au chou et au pain | Pizza blanche à la ricotta et à la mozzarella | Frittata aux courgettes et à la feta | Gressins aux graines | Fruits givrés au citron
+jp: Daifuku, mochis fourrés à la fraise | Castella, gâteau japonais au miel | Tataki de thon au sésame | Sashimi de saumon et de thon | Tempura de crevettes et de légumes | Aubergines grillées au miso
+us: Angel cake, gâteau nuage aux blancs d’œufs | Chiffon cake au citron | Pound cake à la vanille | Fudge au chocolat et aux noix | Dutch baby, crêpe soufflée au four | Lemon bars, carrés fondants au citron | Whoopies au chocolat | Cake pops au chocolat | Sandwichs glacés aux cookies | Pop-tarts maison à la fraise | Dirt cake, dessert de terre aux biscuits et aux vers | Puppy chow, céréales au chocolat et cacahuète | Cobbler aux pêches | Strawberry shortcakes | Cookies crinkles au chocolat | Cookies red velvet au cœur cream cheese | Muffins au double chocolat | Pain de viande au bacon, sauce barbecue | Burger mac and cheese croustillant | Sandwich Reuben au corned-beef et à la choucroute | Sloppy joe, burger de bœuf en sauce | Po’boy aux crevettes croustillantes | California rolls au surimi et à l’avocat | Œufs bénédicte, sauce hollandaise | Salade Waldorf, pomme, céleri et noix | Jalapeño poppers au fromage et au bacon | Onion rings croustillants | Dip chaud aux épinards et aux artichauts
+gb: Crumpets anglais | Filet de bœuf Wellington | Cocktail de crevettes et avocat
+in: Kulfi, glace indienne à la pistache | Vindaloo de porc | Rogan josh, curry d’agneau du Cachemire | Saag paneer, épinards et fromage indien | Pakoras de légumes, beignets indiens | Raita, sauce au yaourt et au concombre
+de: Stollen, brioche de Noël à la pâte d’amande | Forêt blanche
+at: Linzertorte, tarte aux épices et confiture de framboises
+be: Gaufres liégeoises au sucre perlé | Carbonade flamande à la bière
+ma: Msemen farcis à la viande hachée | Ghriba aux amandes, biscuits craquelés marocains | Sellou, douceur marocaine aux amandes et au sésame | M’hanncha, serpent aux amandes | Zellige, gâteau sans cuisson cacahuète et chocolat | Méchoui d’épaule d’agneau au four
+dz: Griouech, rubans croustillants au miel | Montecaos à la cannelle | M’hanncha, serpent aux amandes | Méchoui d’épaule d’agneau au four
+tr: Gözleme, galettes turques aux épinards et à la feta | Imam bayildi, aubergines farcies turques
+lb: Fattoush, salade libanaise au pain grillé | Manakish au zaatar et au fromage
+sy,ps,jo: Manakish au zaatar et au fromage | Fattoush, salade libanaise au pain grillé
+th: Curry rouge thaï au bœuf
+cn: Xiao long bao, raviolis à la soupe | Ha kao, raviolis vapeur aux crevettes | Porc croustillant aux cinq épices (crispy pork belly)
+es: Fideuà aux fruits de mer | Zarzuela de poissons et fruits de mer
+se: Saumon gravlax à l’aneth | Tarte au Daim façon IKEA
+no: Saumon gravlax à l’aneth
+
+# Dernière série TikTok (1er janv. 2027)
+us: Petits sandwichs soudés beurre de cacahuète et confiture | Crevettes dynamite, sauce crémeuse pimentée | Soupe taco au bœuf et aux haricots | Soupe de brocoli au cheddar dans un pain creusé | Frites de poulet à l’ail et au parmesan | Tacos au poulet buffalo | Bouchées de steak au beurre à l’ail | Lasagnes de tortillas façon tacos | Boat dip, sauce tomate pimentée et cheddar | Frog bread, petits pains grenouilles | Cookie pie, tarte cookie au cœur coulant | Tarte à l’eau façon années 30 | Sandwich chopped cheese new-yorkais | Walking tacos, tacos dans un sachet de chips | Blooming onion, fleur d’oignon croustillante
+mx: Taquitos croustillants au poulet et au fromage
+it: Pizza fritta napolitaine
+kr: Œufs marinés à la coréenne (mayak gyeran) | Dubai chewy cookie, boule de guimauve à la pistache | Café viennois à la coréenne (einspänner) | Glace mousseuse façon bingsu aux fraises | Bol de riz au thon mayo à la coréenne
+jp: Sando aux fraises et à la chantilly
+at: Café viennois à la coréenne (einspänner)
+ph: Latte glacé violet à l’ube
+fr: Mousse au chocolat à l’eau, un seul ingrédient | Torsades feuilletées au parmesan | Pommes paillasson | Fondant baulois au caramel beurre salé | Pâte de coings | Tarte soleil au pesto et au fromage
+es: Pâte de coings
+pt: Pâte de coings
+ma: Harcha, galettes marocaines à la semoule | Bissara, soupe de fèves marocaine | Amlou, crème d’amandes grillées au miel
+eg: Bissara, soupe de fèves marocaine

@@ -43,7 +43,7 @@ for (const r of [...recettes, ...plats]) {
     if (e.minuteur !== undefined && !(e.minuteur >= 15 && e.minuteur <= 24 * 3600)) err(r, `étape ${n + 1} : durée invraisemblable`)
     if (e.minuteur && !e.nomMinuteur) err(r, `étape ${n + 1} : minuteur sans nom`)
     if (e.four !== undefined && !(e.four >= 100 && e.four <= 250)) err(r, `étape ${n + 1} : température invraisemblable`)
-    if (e.geste === 'four') { if (!e.minuteur) prechauffe = e.four; else if (prechauffe !== e.four) err(r, `étape ${n + 1} : préchauffage absent ou différent`) }
+    if (e.geste === 'four') { if (!e.minuteur) prechauffe = e.four; else if (prechauffe !== e.four && !(prechauffe && e.texte.includes(`${e.four} °C`))) err(r, `étape ${n + 1} : préchauffage absent ou différent`) }
     for (const a of Object.keys(e.astuces ?? {})) if (!EQUIP.includes(a)) err(r, `équipement inconnu ${a}`)
   }
   for (const i of ids) if (!cites.has(i)) err(r, `${i} n'est utilisé dans aucune étape`)

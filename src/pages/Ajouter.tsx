@@ -32,7 +32,7 @@ export function Ajouter({ id, lien }: { id?: string; lien?: string }) {
     } else avis(ancienne ? 'Recette corrigée' : 'Recette ajoutée')
     remplacer(lienPlat(platParId(x.id)!))
   }
-  const effacer = () => { const avant = { perso: e.perso, aimes: e.aimes, courses: e.courses }; remplacer('/aimes'); modifier(s => ({ perso: s.perso.filter(p => p.id !== r.id), aimes: s.aimes.filter(x => x !== r.id), courses: s.courses.filter(c => c.id !== r.id) })); avis('Recette effacée', () => modifier(() => avant)) }
+  const effacer = () => { const avant = { perso: e.perso, aimes: e.aimes, rangement: e.rangement, courses: e.courses, afaire: e.afaire }; remplacer('/aimes'); modifier(s => ({ perso: s.perso.filter(p => p.id !== r.id), aimes: s.aimes.filter(x => x !== r.id), courses: s.courses.filter(c => c.id !== r.id), afaire: s.afaire.filter(c => c.id !== r.id) })); avis('Recette effacée', () => modifier(() => avant)) }
   return <div className="mx-auto max-w-[760px] px-[var(--marge)] pt-[calc(20px+env(safe-area-inset-top))] min-[900px]:pt-12">
     <Rond nom="retour" label="Retour" onClick={() => retour('/aimes')} className="-ml-2 mb-3 bg-surface" />
     <h1 className="text-[clamp(40px,11vw,80px)]">{ancienne ? 'Corriger la recette' : 'Ta recette'}</h1>

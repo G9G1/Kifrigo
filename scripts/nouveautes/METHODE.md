@@ -15,11 +15,13 @@ But : à chaque passage, ajouter à Kifrigo les plats qui tournent sur TikTok et
 4. Trier : `python3 scripts/nouveautes.py connu "<nom>" "<nom anglais>"`. Ne garder que les plats qui manquent vraiment. Une simple variante d'un plat déjà là ne compte pas. Viser 10 à 20 plats ; moins si rien de nouveau ne vaut le coup.
 5. Écrire les recettes dans `scripts/plats/nouveautes.txt`, sous une ligne « # <date> ». Avec nos mots et nos quantités, jamais en recopiant une légende. Penser aux quantités pour 2 (œufs entiers), aux cuissons à cœur et aux aliments crus.
 6. Un ingrédient inconnu s'ajoute dans `scripts/catalogue.py`, puis `python3 scripts/catalogue.py`.
+   Ajouter aussi sa ligne (calories et protéines) dans `scripts/nutrition/aliments.txt`, avec un code de `scripts/nutrition/ciqual.tsv`, puis `python3 scripts/nutrition.py`. À relancer aussi si un plat compte un aliment à la pièce pour la première fois.
 7. `python3 scripts/plats.py` : 0 erreur attendue.
 8. Autres noms (anglais, argot) dans `src/data/tiktok.json`, avec « tiktok tik tok viral tendance » pour un plat viral.
    Son pays : ajouter son nom exact dans `scripts/pays.txt`, sur la ligne de chaque pays où ce plat est vraiment cuisiné (rien dans le doute), puis `python3 scripts/pays.py`.
 9. Photos : une belle photo par plat, regardée à l'œil. Réutiliser `scripts/photos-unsplash.txt` ou y ajouter une photo Unsplash. Ranger le plat dans EXACTES (c'est ce plat) ou VOISINES (un plat proche) de `scripts/photos_unsplash.py`, puis :
    `git show c09f155:src/data/photos-plats.json > src/data/photos-plats.json && python3 scripts/photos_unsplash.py`
+   Puis `git fetch origin main && python3 scripts/nouveautes.py ajouts` : les plats entrent dans la rangée « Nouveautés » de l'accueil.
 10. Noter les produits regardés : `python3 scripts/nouveautes.py vus <produit> …` (seulement ceux vraiment cherchés).
 11. Vérifier chaque recette avant de publier. Gaëtan l'a demandé : une belle photo, une recette et des ingrédients justes.
     - Ingrédients : comparer à au moins une légende TikTok ou un article qui les donne. Rien d'essentiel ne manque, rien d'inventé. Sans source lisible, ne pas publier ce plat.

@@ -1,0 +1,351 @@
+# Desserts et goûters vus sur TikTok et classiques qui manquaient encore (1er janv. 2027).
+@Choux façon Ferrero Rocher|dessert|6|chocolat-au-lait praline noisettes|60|3|choux ferrero rocher ganache montee tiktok craquelin
+farine 110 g, beurre 90 g, oeuf 3 piece, chocolat-au-lait 300 g, creme 300 ml, praline 100 g, noisettes 80 g, huile-neutre 2 cs, sucre 5 g
+Fais la ganache > fondre:Fais fondre / frigo:Au frais > repos 240 Ganache > Verse un tiers de {creme} bouillante sur la moitié de {chocolat-au-lait}, mélange, ajoute le reste de crème froide et mets au frais.
+Fais la pâte à choux > cocotte:Dessèche / melanger:Mélange > poele 5 Pâte > Fais bouillir 200 ml d’eau avec {beurre} et {sucre}. Verse {farine} d’un coup, dessèche, puis ajoute {oeuf} battus petit à petit.
+%FOUR 180
+Cuis les choux > pointe:Dresse / enfourner:Enfourne > four 32 Choux @180 > Dresse 12 choux et enfourne sans ouvrir la porte. Laisse refroidir.
+Garnis > fouetter:Monte / pointe:Garnis > melanger > Fouette la ganache froide. Remplis les choux de {praline} et de ganache, avec une noisette entière au cœur.
+Glace > fondre:Fais fondre / tremper:Trempe > repos 15 Glaçage > Fais fondre le reste du chocolat avec {huile-neutre} et {noisettes} hachées, tiédis à 30 °C et trempe le dessus des choux.
+@Dôme mousse au chocolat, cœur caramel|dessert|6|chocolat-noir caramel|40|2|dome chocolat coeur caramel entremets mousse demi sphere
+chocolat-noir 250 g, creme 400 ml, caramel 120 g, gelatine 2 piece, lait 100 ml, petits-beurre 150 g, beurre 60 g, cacao 2 cs, fleur-de-sel 1 pincee
+Fais la mousse > fondre:Fais fondre / fouetter:Monte > melanger > Fais fondre {chocolat-noir} avec {lait} chaud et {gelatine} ramollie. À 40 °C, ajoute {creme} montée souple, en trois fois.
+Monte > moule:Remplis / frigo:Au congélateur > repos 300 Dômes > Remplis des demi-sphères à moitié, ajoute {caramel} et {fleur-de-sel}, couvre de mousse et congèle.
+Fais le socle > ecraser:Écrase / melanger:Mélange > repos 30 Socles > Mixe {petits-beurre} avec {beurre} fondu, tasse en 6 disques et mets au frais.
+Démoule > parsemer:Cacao > repos 120 Décongélation > Démoule les dômes gelés sur les socles, poudre de {cacao} et laisse 2 heures au réfrigérateur.
+@Dôme mangue, passion et coco|dessert|6|mangue fruits-de-la-passion lait-coco|40|2|dome mangue coco passion exotique entremets
+mangue 1 piece, fruits-de-la-passion 4 piece, lait-coco 250 ml, creme 250 ml, sucre 80 g, gelatine 5 piece, biscuits-sables 150 g, beurre 60 g, coco-rapee 40 g
+Fais le cœur > fouetter:Mixe / fondre:Fais fondre > repos 120 Cœur > Mixe {mangue}, ajoute {fruits-de-la-passion} et un tiers de {sucre}. Chauffe un peu avec 2 feuilles de gélatine ramollies, coule en petits palets et congèle.
+Fais la mousse > fouetter:Monte > melanger > Chauffe un peu de {lait-coco} avec le reste du sucre et de {gelatine}, ajoute le reste froid, puis {creme} montée.
+Monte > moule:Remplis / frigo:Au congélateur > repos 300 Dômes > Remplis des demi-sphères de mousse, enfonce un cœur, lisse et congèle.
+Finis > couches:Pose / parsemer:Coco > repos 120 Décongélation > Mixe {biscuits-sables} avec {beurre} fondu et tasse en disques. Pose les dômes, enrobe de {coco-rapee} et laisse au frais.
+@Brownie façon Dubaï, pistache et kadaïf|dessert|6|chocolat-noir pistaches|20|2|brownie dubai chocolat dubai pistache kadaif viral
+chocolat-noir 250 g, beurre 150 g, oeuf 3 piece, sucre 150 g, farine 80 g, pistaches 200 g, huile-neutre 4 cs, pate-filo 100 g, chocolat-au-lait 150 g, sucre-glace 40 g
+%FOUR 175
+Cuis le brownie > fondre:Fais fondre / enfourner:Enfourne > four 22 Brownie @175 > Fais fondre {chocolat-noir} et 120 g de {beurre}. Ajoute {sucre}, {oeuf} puis {farine}, verse dans un moule carré et enfourne. Laisse refroidir.
+Fais le croustillant > couper:Cisaille / poele:Fais dorer > poele 8 Kadaïf > Coupe {pate-filo} en fils et dore-les dans le reste du beurre.
+Fais la crème > fouetter:Mixe / melanger:Mélange > melanger > Mixe longtemps {pistaches} avec {huile-neutre} et {sucre-glace}, puis mélange avec les fils croustillants. Étale sur le brownie.
+Glace > versechoco:Nappe / frigo:Au frais > repos 60 Brownie > Nappe de {chocolat-au-lait} fondu, laisse durcir et coupe avec un couteau chaud.
+@Cookies façon Dubaï à la pistache|gouter|6|pistaches chocolat-au-lait|30|2|cookie dubai chocolat dubai pistache kadaif
+farine 280 g, beurre 150 g, cassonade 120 g, sucre 60 g, oeuf 2 piece, levure-chimique 1 cc, chocolat-au-lait 200 g, pistaches 150 g, pate-filo 80 g, huile-neutre 2 cs
+Fais le cœur > poele:Fais dorer / fouetter:Mixe > repos 60 Cœurs > Dore {pate-filo} coupée en fils dans un peu de beurre. Mixe {pistaches} avec {huile-neutre}, mélange, forme 10 boules et congèle.
+Fais la pâte > melanger:Mélange > melanger > Mélange {beurre} mou, {cassonade} et {sucre}, puis {oeuf}, {farine}, {levure-chimique} et {chocolat-au-lait} haché.
+Farcis > boules:Forme / frigo:Au frais > repos 30 Cookies > Enferme chaque cœur dans une boule de pâte et mets au frais.
+%FOUR 185
+Enfourne > enfourner:Enfourne > four 13 Cookies @185 > Enfourne : le centre doit rester mou. Laisse 10 minutes sur la plaque.
+@Cheesecake façon Dubaï|dessert|8|fromage-a-tartiner pistaches|30|2|cheesecake dubai pistache kadaif chocolat
+biscuits-au-chocolat 200 g, beurre 100 g, fromage-a-tartiner 500 g, creme 250 ml, sucre-glace 90 g, pistaches 180 g, huile-neutre 3 cs, pate-filo 80 g, chocolat-au-lait 150 g
+Fais la base > ecraser:Écrase > repos 30 Base > Mixe {biscuits-au-chocolat} avec les deux tiers de {beurre} fondu, tasse dans un moule et mets au frais.
+Fais le croustillant > poele:Fais dorer / fouetter:Mixe > poele 8 Kadaïf > Dore {pate-filo} coupée en fils dans le reste du beurre. Mixe {pistaches} avec {huile-neutre} et mélange les deux. Étale sur la base.
+Fais la crème > fouetter:Monte > melanger > Fouette {creme} bien froide, puis ajoute {fromage-a-tartiner} et {sucre-glace}. Verse sur le croustillant.
+Finis > frigo:Au frais / versechoco:Nappe > repos 360 Cheesecake > Laisse prendre 6 heures, puis nappe de {chocolat-au-lait} fondu.
+@Cookies red velvet au cœur cream cheese|gouter|6|chocolat-blanc fromage-a-tartiner|25|2|cookie red velvet coeur fondant cream cheese
+farine 260 g, cacao 2 cs, beurre 130 g, cassonade 120 g, sucre 60 g, oeuf 2 piece, colorant-alimentaire 1 cc, levure-chimique 1 cc, chocolat-blanc 150 g, fromage-a-tartiner 150 g, sucre-glace 40 g
+Fais les cœurs > melanger:Mélange / frigo:Au congélateur > repos 60 Cœurs > Mélange {fromage-a-tartiner} et {sucre-glace}, dépose 10 noix et congèle.
+Fais la pâte > melanger:Mélange > melanger > Mélange {beurre} mou, {cassonade} et {sucre}, puis {oeuf} et {colorant-alimentaire} rouge. Ajoute {farine}, {cacao}, {levure-chimique} et {chocolat-blanc} en morceaux.
+Farcis > boules:Forme > repos 30 Cookies > Enferme un cœur gelé dans chaque boule de pâte et mets au frais.
+%FOUR 180
+Enfourne > enfourner:Enfourne > four 13 Cookies @180 > Enfourne et sors-les quand les bords sont pris mais le centre encore tendre.
+@Muffins au double chocolat|gouter|6|chocolat-noir cacao|10|1|muffin chocolat double chocolat bakery starbucks
+farine 220 g, cacao 50 g, sucre 150 g, levure-chimique 2 cc, oeuf 2 piece, yaourt 150 g, huile-neutre 100 ml, lait 100 ml, chocolat-noir 180 g
+%FOUR 210
+Mélange > melanger:Mélange > melanger > Mélange {farine}, {cacao}, {sucre} et {levure-chimique}. Ajoute {oeuf}, {yaourt}, {huile-neutre} et {lait} battus, sans trop travailler, puis les deux tiers de {chocolat-noir} haché.
+Repose > moule:Remplis > repos 15 Pâte > Remplis 10 caissettes à ras bord et ajoute le reste du chocolat.
+Enfourne > enfourner:Enfourne > four 18 Muffins @210 > Enfourne 5 minutes à 210 °C pour les faire gonfler, puis baisse à 180 °C.
+@Pop-tarts maison à la fraise|gouter|6|confiture|30|1|pop tarts maison confiture fraise glacage americain
+farine 280 g, beurre 170 g, sucre 1 cs, oeuf 1 piece, confiture 150 g, sucre-glace 150 g, lait 2 cs, vermicelles-colores 2 cs
+Fais la pâte > melanger:Sable / frigo:Au frais > repos 60 Pâte > Sable {farine}, {beurre} froid et {sucre}. Ajoute 60 ml d’eau glacée, rassemble et mets au frais.
+Garnis > etaler:Étale / couches:Garnis > couper > Étale, découpe 16 rectangles, mets {confiture} de fraise sur 8, couvre, soude à la fourchette et dore avec {oeuf} battu. Pique le dessus.
+%FOUR 185
+Enfourne > enfourner:Enfourne > four 22 Pop-tarts @185 > Enfourne jusqu’à ce qu’ils soient dorés, puis laisse refroidir.
+Glace > fouetter:Mélange / parsemer:Vermicelles > repos 20 Glaçage > Mélange {sucre-glace} et {lait}, étale et parsème de {vermicelles-colores}.
+@Ghriba aux amandes, biscuits craquelés marocains|gouter|6|poudre-d-amandes|15|1|ghriba ghoriba biscuits marocains amandes aid
+poudre-d-amandes 300 g, sucre-glace 150 g, oeuf 2 piece, levure-chimique 1 cc, citrons 1 piece, eau-de-fleur-d-oranger 1 cs, semoule 30 g
+Fais la pâte > melanger:Mélange > repos 20 Pâte > Mélange {poudre-d-amandes}, 100 g de {sucre-glace}, {semoule}, {levure-chimique}, le zeste de {citrons}, {eau-de-fleur-d-oranger} et {oeuf}.
+%FOUR 175
+Façonne > boules:Forme > couper > Mains humides, forme des boules, roule-les dans le reste du sucre glace et aplatis-les un peu.
+Enfourne > enfourner:Enfourne > four 14 Ghriba @175 > Enfourne : ils doivent craqueler et rester moelleux.
+@Montecaos à la cannelle|gouter|6|farine cannelle|15|1|montecaos mantecados biscuits sables cannelle pied noir
+farine 300 g, sucre-glace 120 g, huile-neutre 130 ml, cannelle 2 cc, sel 1 pincee
+%FOUR 160
+Fais la pâte > melanger:Sable > melanger > Mélange {farine}, {sucre-glace}, {sel} et la moitié de {cannelle}. Verse {huile-neutre} petit à petit, jusqu’à ce que la pâte se tienne.
+Façonne > boules:Forme > couper > Serre des boules de la taille d’une noix, pose sur une plaque et ajoute une pincée de cannelle.
+Enfourne > enfourner:Enfourne > four 22 Montecaos @160 > Enfourne sans laisser colorer. Attends qu’ils soient froids pour les toucher.
+@M’hanncha, serpent aux amandes|dessert|6|poudre-d-amandes miel|30|2|mhancha m hanncha serpent amandes marocain ramadan
+poudre-d-amandes 300 g, sucre 100 g, beurre 120 g, eau-de-fleur-d-oranger 3 cs, cannelle 1 cc, pate-filo 10 piece, oeuf 1 piece, miel 100 g, amandes-effilees 30 g
+Fais la farce > melanger:Mélange > melanger > Mélange {poudre-d-amandes}, {sucre}, {cannelle}, {eau-de-fleur-d-oranger}, {oeuf} et la moitié de {beurre} fondu. Roule en boudins fins.
+Roule > etaler:Beurre / servir:Enroule > couper > Beurre {pate-filo}, enroule les boudins dedans et forme une grande spirale serrée dans un moule rond.
+%FOUR 180
+Enfourne > enfourner:Enfourne > four 32 M’hanncha @180 > Enfourne jusqu’à ce que le dessus soit bien doré.
+Nappe > verserplat:Nappe / parsemer:Amandes > repos 30 M’hanncha > Verse {miel} tiède sur le gâteau chaud et parsème de {amandes-effilees}.
+@Sellou, douceur marocaine aux amandes et au sésame|gouter|8|farine amandes graines-de-sesame|30|1|sellou sfouf zmita ramadan maroc
+farine 400 g, amandes 250 g, graines-de-sesame 200 g, beurre-clarifie 180 g, miel 120 g, sucre-glace 80 g, cannelle 1 cs, anis-etoile 1 piece
+%FOUR 170
+Grille la farine > enfourner:Dore > four 35 Farine @170 > Étale {farine} sur une plaque et dore-la, en remuant souvent, jusqu’à une couleur noisette. Tamise.
+Grille les graines > poele:Fais dorer / fouetter:Mixe > poele 12 Amandes > Dore {amandes} et {graines-de-sesame} séparément. Garde-en un peu et mixe le reste avec {anis-etoile} en poudre.
+Mélange > melanger:Mélange > melanger > Mélange tout avec {cannelle}, {sucre-glace}, {beurre-clarifie} fondu et {miel}, jusqu’à une pâte sableuse qui se tient.
+Dresse > servir:Dresse > repos 30 Sellou > Forme un dôme dans une assiette, décore avec les amandes gardées et sers avec du thé. Se garde un mois.
+@Griouech, rubans croustillants au miel|gouter|8|farine miel|50|2|griouech griwech gateau algerien miel sesame aid
+farine 400 g, beurre 80 g, oeuf 1 piece, eau-de-fleur-d-oranger 3 cs, levure-chimique 1 cc, vinaigre-blanc 1 cs, huile-neutre 700 ml, miel 400 g, graines-de-sesame 3 cs
+Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 45 Pâte > Sable {farine}, {levure-chimique} et {beurre} fondu. Ajoute {oeuf}, {vinaigre-blanc}, {eau-de-fleur-d-oranger} et environ 100 ml d’eau, puis pétris.
+Façonne > etaler:Étale / couper:Entaille > couper > Étale finement, coupe des rectangles, entaille-les en bandes et croise-les entre elles.
+Frits > cocotte:Fais frire > poele 15 Griouech > Frits dans {huile-neutre} à 170 °C, par petites fournées, jusqu’à ce qu’ils soient dorés.
+Enrobe > tremper:Trempe / parsemer:Sésame > repos 10 Miel > Plonge-les encore chauds dans {miel} tiède, égoutte et parsème de {graines-de-sesame}.
+@Zellige, gâteau sans cuisson cacahuète et chocolat|gouter|8|cacahuetes chocolat-au-lait miel|25|1|zellige gateau sans cuisson aid ramadan tiktok cacahuetes biscuits
+cacahuetes 400 g, petits-beurre 220 g, miel 270 g, chocolat-au-lait 320 g, chocolat-blanc 200 g, huile-neutre 2 cs, graines-de-sesame 2 cs
+Fais la base > ecraser:Mixe / melanger:Mélange > melanger > Mixe {cacahuetes} grillées et {petits-beurre}, puis ajoute {miel} jusqu’à une pâte qui se tient.
+Tasse > moule:Tasse / frigo:Au frais > repos 30 Base > Tasse sur 2 cm dans un cadre et mets au frais.
+Nappe > versechoco:Nappe > repos 60 Chocolat > Nappe de {chocolat-au-lait} fondu avec {huile-neutre}. Trace des motifs avec {chocolat-blanc} fondu et parsème de {graines-de-sesame}.
+Coupe > couper:Découpe > couper > Coupe en losanges avec un couteau chaud, avant que le chocolat soit trop dur.
+@Gâteau croustillant au riz soufflé et chocolat|dessert|8|cereales mascarpone cacao|35|2|gateau viral riz souffle chocolat krunchoco chocolate crunch cake tiktok
+oeuf 4 piece, sucre 160 g, beurre 100 g, farine 110 g, cacao 40 g, levure-chimique 1 cc, creme 400 ml, mascarpone 100 g, vanille 1 cc, cereales 120 g, chocolat-noir 150 g
+%FOUR 180
+Cuis le biscuit > fouetter:Fouette / enfourner:Enfourne > four 18 Biscuit @180 > Fouette {oeuf} et 120 g de {sucre} jusqu’à ce que ça triple. Ajoute {farine}, 15 g de cacao, {levure-chimique} et {beurre} fondu. Enfourne et laisse refroidir.
+Fais la chantilly > fouetter:Monte > melanger > Fouette {creme} et {mascarpone} bien froids avec le reste du sucre et {vanille}.
+Fais le croustillant > fondre:Fais fondre / melanger:Enrobe > repos 20 Riz soufflé > Enrobe {cereales} de riz soufflé avec {chocolat-noir} fondu, laisse durcir, puis roule dans le reste de {cacao}.
+Monte > couches:Empile > repos 60 Gâteau > Imbibe le biscuit d’un peu de lait, couvre de chantilly et recouvre entièrement de riz soufflé au chocolat.
+@Gâteau sans cuisson façon Kinder Bueno|dessert|8|pate-a-tartiner mascarpone noisettes|30|1|gateau kinder bueno sans cuisson kinder white tiktok
+biscuits-cuillere 200 g, petits-beurre 150 g, lait 200 ml, pate-a-tartiner 220 g, creme 400 ml, mascarpone 250 g, sucre-glace 25 g, vanille 1 cc, noisettes 60 g
+Fais la crème > fouetter:Monte > melanger > Fouette {creme} et {mascarpone} bien froids avec {sucre-glace}, {vanille} et la moitié de {pate-a-tartiner}, jusqu’à une chantilly ferme.
+Monte > tremper:Trempe / couches:Empile > couper > Dans un cercle, pose {biscuits-cuillere} trempés dans {lait}, une couche de crème, {petits-beurre}, puis le reste de crème.
+Laisse prendre > frigo:Au frais > repos 480 Gâteau > Laisse au frais toute la nuit, puis retire le cercle.
+Finis > versechoco:Nappe / parsemer:Noisettes > melanger > Nappe avec le reste de pâte à tartiner tiédie et parsème de {noisettes} grillées.
+@Gâteau croustillant corn flakes et chocolat blanc|gouter|8|cereales chocolat-blanc|15|1|gateau corn flakes chocolat blanc sans cuisson tiktok
+cereales 120 g, chocolat-blanc 400 g, lait-concentre-sucre 200 g, beurre-demi-sel 60 g, sucre-roux 80 g, miel 1 cs
+Fais le caramel > fondre:Fais fondre > poele 6 Caramel > Chauffe {beurre-demi-sel}, {sucre-roux}, {miel} et {lait-concentre-sucre} en remuant sans arrêt, jusqu’à ce que ça épaississe.
+Mélange > melanger:Enrobe > melanger > Enrobe {cereales} de caramel avec un quart du chocolat fondu.
+Monte > versechoco:Nappe / couches:Empile > repos 90 Gâteau > Coule la moitié du reste de {chocolat-blanc} fondu dans un moule en silicone, laisse prendre, tasse les céréales et couvre avec l’autre moitié.
+Coupe > couper:Coupe > couper > Laisse 10 minutes à température ambiante et coupe en barres.
+@Gâteau sans cuisson au spéculoos|dessert|8|speculoos chocolat-blanc|20|1|gateau speculoos sans cuisson biscoff aid
+speculoos 350 g, chocolat-blanc 200 g, beurre 80 g, creme 250 ml, mascarpone 200 g, sucre-glace 30 g
+Fais la base > ecraser:Écrase > repos 30 Base > Mixe 250 g de {speculoos} avec {beurre} fondu, tasse dans un moule et mets au frais.
+Fais la mousse > fondre:Fais fondre / fouetter:Monte > melanger > Fouette {creme}, {mascarpone} et {sucre-glace}. Ajoute {chocolat-blanc} fondu et tiède.
+Laisse prendre > couches:Étale / frigo:Au frais > repos 300 Gâteau > Étale la mousse, parsème du reste de biscuits émiettés et laisse 5 heures au frais.
+@Entremets spéculoos, fraise et chocolat au lait|dessert|8|speculoos fraises chocolat-au-lait|50|2|entremets speculoos fraise chocolat sans cuisson tiktok
+speculoos 200 g, beurre 70 g, chocolat-au-lait 160 g, lait 100 ml, creme 450 ml, gelatine 5 piece, fraises 450 g, sucre 50 g, mascarpone 100 g
+Fais la base > ecraser:Écrase > repos 30 Base > Mixe {speculoos} avec {beurre} fondu et tasse dans un cercle de 20 cm.
+Fais la mousse > fondre:Fais fondre / fouetter:Monte > repos 120 Mousse > Verse {lait} chaud et 2 feuilles de gélatine ramollies sur {chocolat-au-lait}. Ajoute 200 ml de crème montée, verse et congèle 2 heures.
+Fais l’insert fraise > fouetter:Mixe / fondre:Chauffe > repos 60 Insert > Mixe 200 g de {fraises} avec {sucre}, chauffe avec le reste de {gelatine} et coule sur la mousse.
+Finis > fouetter:Monte / couches:Garnis > repos 180 Entremets > Fouette le reste de {creme} avec {mascarpone}, étale, laisse prendre et couvre de fraises coupées.
+@Yogurt toast, toast à la crème de yaourt et fruits rouges|gouter|2|yaourt-grec pain-de-mie|5|1|yogurt toast custard toast tiktok yaourt pain air fryer
+pain-de-mie 4 piece, yaourt-grec 120 g, oeuf 1 piece, miel 2 cs, vanille 1 cc, framboises 60 g, myrtilles 60 g
+%FOUR 190
+Fais la crème > fouetter:Fouette > melanger > Fouette {yaourt-grec}, {oeuf}, {miel} et {vanille}.
+Garnis > ecraser:Creuse / louche:Garnis > couper > Creuse le centre de {pain-de-mie} avec le dos d’une cuillère, remplis de crème, puis ajoute {framboises} et {myrtilles}.
+Enfourne > enfourner:Dore > four 12 Toasts @190 > Enfourne jusqu’à ce que la crème soit prise et le pain doré. À l’air fryer : 8 minutes à 175 °C.
+@Croffles, croissants cuits au gaufrier|gouter|2|croissants|5|1|croffle croissant gaufre coreen tiktok
+croissants 4 piece, sucre 2 cs, beurre 10 g, creme-chantilly 80 g, fraises 120 g, sirop-d-erable 2 cs
+Prépare > parsemer:Sucre > couper > Aplatis {croissants}, crus ou de la veille, et enrobe-les de {sucre}.
+Cuis > poele:Presse > poele 5 Croffles > Beurre le gaufrier avec {beurre}, presse et cuis jusqu’à ce que le sucre caramélise.
+Sers > couches:Garnis > melanger > Garnis de {creme-chantilly}, de {fraises} et de {sirop-d-erable}.
+@Bomboloni, beignets italiens à la crème|gouter|6|farine lait|40|2|bombolone bomboloni beignet creme italien
+farine 350 g, levure-de-boulanger-seche 7 g, lait 450 ml, oeuf 4 piece, sucre 160 g, beurre 60 g, maizena 30 g, vanille 1 cc, huile-neutre 700 ml
+Fais la pâte > melanger:Pétris / repos:Laisse lever > repos 120 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, 130 ml de lait tiède, 2 œufs entiers et 50 g de sucre. Ajoute {beurre} mou, pétris encore 8 minutes et laisse doubler.
+Fais la crème > fouetter:Fouette / bouillir:Fais épaissir > bouillir 6 Crème > Fouette les jaunes des œufs restants de {oeuf} avec 60 g de sucre et {maizena}. Verse le reste de {lait} chaud et {vanille}, puis fais épaissir. Laisse refroidir.
+Façonne > etaler:Étale / couper:Découpe > repos 45 Beignets > Étale sur 1,5 cm, découpe des ronds et laisse regonfler.
+Frits > cocotte:Fais frire > poele 10 Bomboloni > Frits dans {huile-neutre} à 170 °C, 2 minutes par face. Roule dans le reste de {sucre} et remplis de crème.
+@Maritozzi, brioches romaines à la chantilly|gouter|6|farine creme|35|2|maritozzo maritozzi brioche chantilly rome tiktok
+farine 350 g, levure-de-boulanger-seche 7 g, lait 150 ml, oeuf 2 piece, miel 50 g, beurre 60 g, oranges 1 piece, creme 400 ml, mascarpone 100 g, sucre-glace 60 g
+Fais la pâte > melanger:Pétris / repos:Laisse lever > repos 120 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, {lait} tiède, un œuf, {miel} et le zeste de {oranges}. Ajoute {beurre} mou, pétris 8 minutes et laisse doubler.
+Façonne > boules:Forme > repos 50 Brioches > Forme 8 boules, laisse regonfler et dore avec le deuxième œuf de {oeuf} battu.
+%FOUR 180
+Enfourne > enfourner:Enfourne > four 16 Maritozzi @180 > Enfourne, puis laisse complètement refroidir.
+Garnis > fouetter:Monte / spatule:Lisse > melanger > Fouette {creme}, {mascarpone} et les deux tiers de {sucre-glace}. Ouvre les brioches, remplis-les largement, lisse à la spatule et poudre avec le reste.
+@Fruits givrés au citron|dessert|4|citrons|20|1|citron givre fruits givres sorbet citron
+citrons 6 piece, sucre 180 g, oeuf 1 piece, menthe 1 cs
+Vide les citrons > couper:Évide / frigo:Au congélateur > couper > Coupe un chapeau à 4 des {citrons}, vide-les à la cuillère et mets les écorces au congélateur. Presse la chair et les deux autres pour avoir 200 ml de jus.
+Fais le sirop > bouillir:Fais bouillir > bouillir 3 Sirop > Fais bouillir {sucre} avec 300 ml d’eau, laisse refroidir et ajoute le jus.
+Congèle > fouetter:Fouette / frigo:Au congélateur > repos 240 Sorbet > Congèle en grattant toutes les heures. À mi-prise, ajoute le blanc de {oeuf} monté en neige.
+Remplis > louche:Garnis > repos 60 Citrons givrés > Remplis les écorces en dôme, remets le chapeau et congèle. Sers avec {menthe}.
+@Nice cream banane et chocolat|dessert|2|bananes cacao|5|1|nice cream glace banane ninja creami sans sorbetiere healthy
+bananes 3 piece, cacao 2 cs, beurre-de-cacahuete 1 cs, lait 50 ml, pepites-chocolat 20 g
+Congèle > couper:En rondelles / frigo:Au congélateur > repos 300 Bananes > Coupe {bananes} mûres en rondelles et congèle-les à plat.
+Mixe > fouetter:Mixe > melanger > Mixe avec {lait}, {cacao} et {beurre-de-cacahuete}. Racle les bords : d’abord des miettes, puis une vraie crème glacée.
+Sers > parsemer:Pépites > melanger > Ajoute {pepites-chocolat} et sers tout de suite.
+@Glace vanille cookie dough façon Ninja Creami|dessert|4|lait creme pepites-chocolat|10|1|ninja creami glace cookie dough recette
+lait-entier 300 ml, creme 150 ml, lait-concentre-sucre 100 g, vanille 1 cc, farine 40 g, beurre 25 g, cassonade 30 g, pepites-chocolat 50 g
+Mélange la base > fouetter:Mélange / frigo:Au congélateur > repos 1440 Glace > Mélange {lait-entier}, {creme}, {lait-concentre-sucre} et {vanille}. Verse dans le bol de la machine et congèle 24 heures.
+Fais la pâte à cookie > enfourner:Chauffe / boules:Forme > repos 30 Cookie dough > Chauffe {farine} 5 minutes au four à 180 °C pour pouvoir la manger crue. Mélange avec {beurre}, {cassonade} et la moitié de {pepites-chocolat}, puis fais de petites billes.
+Turbine > fouetter:Turbine > melanger > Lance le programme glace, puis ajoute les billes et le reste des pépites. Sans machine : mixe la base congelée en cubes.
+@Esquimaux chocolat et amandes|dessert|6|creme chocolat-au-lait amandes|15|1|esquimau magnum maison glace batonnet chocolat amandes
+creme 300 ml, lait-concentre-sucre 180 g, vanille 1 cc, chocolat-au-lait 250 g, huile-de-coco 3 cs, amandes 60 g
+Fais la glace > fouetter:Monte / moule:Remplis > repos 420 Glaces > Fouette {creme} bien froide, ajoute {lait-concentre-sucre} et {vanille}. Remplis des moules, plante les bâtonnets et congèle.
+Fais la coque > fondre:Fais fondre > melanger > Fais fondre {chocolat-au-lait} avec {huile-de-coco} et ajoute {amandes} hachées. Laisse tiédir.
+Enrobe > tremper:Trempe / frigo:Au congélateur > repos 15 Coque > Trempe chaque glace bien dure d’un geste rapide, puis remets au congélateur.
+@Glaces façon Raffaello coco et chocolat blanc|dessert|6|coco-rapee chocolat-blanc amandes|15|1|glace raffaello coco chocolat blanc esquimau tiktok
+creme 200 ml, lait-concentre-sucre 120 g, mascarpone 30 g, coco-rapee 50 g, chocolat-blanc 250 g, amandes 30 g, huile-neutre 2 cs
+Fais la glace > fouetter:Monte / moule:Remplis > repos 480 Glaces > Fouette {creme} et {mascarpone} bien froids, ajoute {lait-concentre-sucre} et 2 cuillères de coco. Remplis des moules à bâtonnets et congèle toute la nuit.
+Fais la coque > fondre:Fais fondre > melanger > Fais fondre {chocolat-blanc} tout doucement avec {huile-neutre}. Ajoute {amandes} hachées et le reste de {coco-rapee}.
+Enrobe > tremper:Trempe / frigo:Au congélateur > repos 20 Coque > Trempe les glaces dans la coque tiède et remets au congélateur.
+@Pizza au Nutella et aux fruits|dessert|6|pate-a-tartiner fraises bananes|10|1|pizza nutella pizza sucree dessert
+pate-a-pizza 1 piece, pate-a-tartiner 150 g, fraises 150 g, bananes 1 piece, noisettes 30 g, mascarpone 100 g, sucre-glace 1 cs
+%FOUR 220
+Cuis la pâte > etaler:Étale / enfourner:Enfourne > four 12 Pâte @220 > Étale {pate-a-pizza}, pique-la à la fourchette et enfourne-la nue.
+Garnis > louche:Tartine / couches:Garnis > melanger > Tartine la pâte tiède de {pate-a-tartiner}, puis ajoute {mascarpone} en petites touches, {fraises} et {bananes} en rondelles.
+Finis > parsemer:Noisettes > melanger > Parsème de {noisettes} grillées et de {sucre-glace}.
+@Tarte au Nutella et à la ganache|dessert|8|pate-a-tartiner chocolat-noir|20|1|tarte nutella pate a tartiner noisette sans cuisson
+petits-beurre 220 g, beurre 100 g, pate-a-tartiner 250 g, chocolat-noir 120 g, creme 200 ml, noisettes 60 g, fleur-de-sel 1 pincee
+Fais le fond > ecraser:Écrase / foncer:Tasse > repos 30 Fond > Mixe {petits-beurre} avec {beurre} fondu et tasse dans un moule à tarte, bords compris.
+Garnis > louche:Étale > melanger > Étale {pate-a-tartiner} tiédie et la moitié de {noisettes} grillées.
+Coule la ganache > fondre:Fais fondre / versechoco:Nappe > repos 120 Tarte > Verse {creme} bouillante sur {chocolat-noir}, mélange et coule. Ajoute {fleur-de-sel} et le reste des noisettes, puis laisse prendre.
+@Gâteau au Nutella fondant|gouter|8|pate-a-tartiner|10|1|gateau nutella 3 ingredients fondant
+pate-a-tartiner 350 g, oeuf 4 piece, farine 60 g, noisettes 40 g, sucre-glace 1 cs, beurre 10 g
+%FOUR 170
+Fouette les œufs > fouetter:Fouette > melanger > Fouette {oeuf} 6 minutes au batteur, jusqu’à ce qu’ils triplent de volume.
+Mélange > melanger:Mélange > melanger > Ajoute {pate-a-tartiner} tiédie en trois fois, puis {farine}, délicatement.
+Enfourne > moule:Verse / enfourner:Enfourne > four 25 Gâteau @170 > Verse dans un moule beurré avec {beurre}, parsème de {noisettes} et enfourne. Le centre reste fondant. Poudre de {sucre-glace}.
+@Tarte au Daim façon IKEA|dessert|8|amandes caramel chocolat-au-lait|35|2|tarte daim ikea gateau daim almondy caramel
+poudre-d-amandes 200 g, oeuf 4 piece, sucre 160 g, creme 200 ml, beurre 120 g, caramel 150 g, amandes 60 g, chocolat-au-lait 200 g
+%FOUR 175
+Cuis les fonds > neige:Monte / enfourner:Enfourne > four 22 Fonds @175 > Monte les blancs de {oeuf} avec 60 g de sucre, ajoute {poudre-d-amandes}. Étale deux disques et enfourne.
+Fais la crème > fouetter:Fouette / bouillir:Fais épaissir > bouillir 6 Crème > Cuis les jaunes avec le reste de {sucre} et {creme}, sans bouillir, jusqu’à ce que ça épaississe. Tiède, ajoute {beurre} mou en fouettant.
+Fais le croquant > poele:Fais dorer > repos 15 Croquant > Chauffe {caramel} avec {amandes} hachées jusqu’à ce qu’il brunisse, étale, laisse durcir et concasse.
+Monte > couches:Empile / versechoco:Nappe > repos 120 Tarte > Empile fond, crème et croquant deux fois, puis nappe de {chocolat-au-lait} fondu.
+@Gâteau Oreo à la crème|dessert|8|biscuits-au-chocolat fromage-a-tartiner|25|1|gateau oreo oreo cake sans cuisson
+biscuits-au-chocolat 350 g, beurre 90 g, fromage-a-tartiner 300 g, creme 300 ml, sucre-glace 90 g, vanille 1 cc, chocolat-noir 80 g
+Fais la base > ecraser:Écrase > repos 30 Base > Mixe 200 g de {biscuits-au-chocolat} avec {beurre} fondu et tasse dans un moule.
+Fais la crème > fouetter:Monte > melanger > Fouette {creme} bien froide, puis ajoute {fromage-a-tartiner}, {sucre-glace}, {vanille} et 100 g de biscuits concassés.
+Laisse prendre > couches:Étale / frigo:Au frais > repos 300 Gâteau > Étale et laisse 5 heures au frais.
+Finis > versechoco:Nappe > melanger > Nappe de {chocolat-noir} fondu avec 4 cuillères d’eau chaude et décore avec le reste des biscuits.
+@Savane maison, marbré chocolat façon zèbre|gouter|8|farine cacao|20|1|savane maison brossard marbre zebre chocolat
+farine 280 g, sucre 180 g, oeuf 4 piece, huile-neutre 120 ml, lait 150 ml, levure-chimique 2 cc, cacao 30 g, vanille 1 cc
+%FOUR 170
+Fais la pâte > fouetter:Fouette > melanger > Fouette {oeuf} et {sucre} jusqu’à ce que ça blanchisse. Ajoute {huile-neutre}, {lait}, {farine} et {levure-chimique}.
+Sépare > melanger:Partage > melanger > Partage en deux. Ajoute {vanille} dans une moitié et {cacao} dans l’autre.
+Alterne > louche:Alterne > couper > Verse au centre d’un moule deux cuillères de chaque pâte, l’une sur l’autre, jusqu’au bout.
+Enfourne > enfourner:Enfourne > four 45 Gâteau @170 > Enfourne jusqu’à ce que la lame ressorte sèche.
+@Biscuits fourrés au chocolat façon Prince|gouter|6|chocolat-noir farine|30|1|prince maison biscuit fourre chocolat bn choco
+farine 200 g, farine-complete 50 g, beurre 120 g, sucre 80 g, oeuf 1 piece, chocolat-noir 120 g, creme 60 ml, sucre-glace 30 g, sel 1 pincee
+Fais la pâte > melanger:Sable / frigo:Au frais > repos 45 Pâte > Sable {farine}, {farine-complete}, {beurre}, {sucre} et {sel}. Ajoute {oeuf}, rassemble et mets au frais.
+%FOUR 175
+Cuis > etaler:Étale / enfourner:Enfourne > four 12 Biscuits @175 > Étale finement, découpe 24 ronds et enfourne.
+Fourre > fondre:Fais fondre / couches:Referme > repos 30 Biscuits > Verse {creme} bouillante sur {chocolat-noir}, ajoute {sucre-glace}, laisse épaissir et colle les biscuits deux par deux.
+@Napolitain maison|gouter|8|chocolat-noir farine|40|2|napolitain maison gateau lu chocolat vermicelles
+oeuf 4 piece, sucre 160 g, beurre 160 g, farine 200 g, levure-chimique 1 cc, cacao 20 g, chocolat-noir 150 g, creme 150 ml, sucre-glace 150 g, vermicelles-colores 2 cs
+%FOUR 180
+Cuis les biscuits > fouetter:Fouette / enfourner:Enfourne > four 14 Biscuits @180 > Fouette {oeuf} et {sucre}, ajoute {beurre} fondu, {farine} et {levure-chimique}. Ajoute {cacao} dans un tiers de la pâte. Étale sur deux plaques et enfourne.
+Fais la ganache > fondre:Fais fondre > repos 40 Ganache > Verse {creme} bouillante sur {chocolat-noir}, mélange et laisse épaissir.
+Monte > couper:Découpe / couches:Empile > repos 60 Gâteau > Empile biscuit nature, ganache, biscuit cacao, ganache, biscuit nature.
+Glace > verserplat:Glace / parsemer:Vermicelles > repos 30 Glaçage > Mélange {sucre-glace} avec 2 cuillères d’eau, étale et parsème de {vermicelles-colores}. Coupe en parts.
+@Madeleines à coque de chocolat|gouter|6|chocolat-noir|15|2|madeleine coque chocolat bosse
+farine 150 g, beurre 130 g, sucre 120 g, oeuf 3 piece, miel 1 cs, levure-chimique 1 cc, citrons 1 piece, chocolat-noir 200 g
+Fais la pâte > fouetter:Fouette / frigo:Au frais > repos 120 Pâte > Fouette {oeuf}, {sucre} et {miel}. Ajoute {farine}, {levure-chimique}, le zeste de {citrons} et {beurre} fondu. Mets au frais : le choc thermique fait la bosse.
+%FOUR 210
+Enfourne > moule:Remplis / enfourner:Enfourne > four 10 Madeleines @210 > Remplis des moules beurrés et enfourne. Démoule aussitôt et lave les moules.
+Fais la coque > versechoco:Coule / frigo:Au frais > repos 30 Coques > Mets une cuillère de {chocolat-noir} fondu dans chaque empreinte propre, repose la madeleine dessus et mets au frais. Démoule d’un coup sec.
+@Gâteau mousse au chocolat|dessert|8|chocolat-noir oeuf|25|2|gateau mousse au chocolat fondant leger
+chocolat-noir 300 g, beurre 150 g, oeuf 6 piece, sucre 120 g, farine 40 g, cacao 2 cs
+%FOUR 175
+Fais l’appareil > fondre:Fais fondre / separer:Sépare > melanger > Fais fondre {chocolat-noir} et {beurre}. Ajoute les jaunes, puis monte les blancs de {oeuf} avec {sucre} et incorpore-les doucement.
+Cuis la base > melanger:Mélange / enfourner:Enfourne > four 20 Base @175 > Mélange {farine} à la moitié de l’appareil, verse dans un moule à charnière et enfourne. Garde l’autre moitié au frais.
+Couvre de mousse > couches:Couvre / frigo:Au frais > repos 240 Gâteau > Sur la base refroidie, étale la mousse gardée et laisse prendre. Poudre de {cacao}.
+@Strawberry shortcakes|dessert|6|fraises creme|20|1|strawberry shortcake fraises chantilly biscuit americain
+farine 280 g, sucre 100 g, levure-chimique 1 cs, beurre 100 g, creme 450 ml, fraises 500 g, vanille 1 cc, oeuf 1 piece
+%FOUR 200
+Fais les biscuits > melanger:Sable / enfourner:Enfourne > four 16 Biscuits @200 > Sable {farine}, {levure-chimique}, 50 g de sucre et {beurre} froid. Ajoute 150 ml de crème et {oeuf}. Découpe 6 ronds épais et enfourne.
+Prépare les fraises > couper:Tranche > repos 30 Fraises > Coupe {fraises}, ajoute la moitié du reste de sucre et laisse rendre le jus.
+Monte la crème > fouetter:Monte > melanger > Fouette le reste de {creme} avec {vanille} et le reste de {sucre}.
+Garnis > couches:Garnis > melanger > Ouvre les biscuits et garnis de fraises, de jus et de crème.
+@Forêt blanche|dessert|8|cerises chocolat-blanc creme|40|2|foret blanche gateau chocolat blanc cerises
+oeuf 4 piece, sucre 120 g, farine 120 g, creme 600 ml, mascarpone 150 g, sucre-glace 60 g, cerises 400 g, sirop 4 cs, chocolat-blanc 200 g
+%FOUR 180
+Cuis la génoise > fouetter:Fouette / enfourner:Enfourne > four 22 Génoise @180 > Fouette {oeuf} et {sucre} au bain-marie puis à froid, jusqu’à ce que ça triple. Ajoute {farine} tamisée et enfourne. Coupe en trois disques.
+Fais la crème > fouetter:Monte > melanger > Fouette {creme}, {mascarpone} et {sucre-glace} bien froids.
+Monte > tremper:Imbibe / couches:Empile > repos 120 Gâteau > Imbibe chaque disque de {sirop}, garnis de crème et de {cerises} dénoyautées, puis empile et couvre de crème.
+Décore > couper:Râpe > melanger > Couvre de copeaux de {chocolat-blanc} et de quelques cerises.
+@Puits d’amour|dessert|6|lait oeuf|40|3|puits d amour patisserie creme caramelisee
+pate-feuilletee 1 piece, lait 500 ml, oeuf 6 piece, sucre 140 g, maizena 40 g, vanille 1 cc, beurre 40 g, cassonade 50 g
+%FOUR 190
+Fais les croûtes > couper:Découpe / enfourner:Enfourne > four 20 Croûtes @190 > Fonce 6 petits cercles avec {pate-feuilletee}, pique le fond et enfourne avec des poids.
+Fais la crème > fouetter:Fouette / bouillir:Fais épaissir > bouillir 6 Crème > Fouette les jaunes de {oeuf}, 90 g de sucre et {maizena}. Verse {lait} chaud et {vanille}, fais épaissir, puis ajoute {beurre}.
+Allège > neige:Monte / melanger:Mélange > repos 60 Puits > Monte 3 blancs avec le reste de {sucre} et incorpore-les à la crème encore chaude. Remplis les croûtes en dôme.
+Caramélise > parsemer:Cassonade / enfourner:Dore > four 3 Caramel @240 > Poudre de {cassonade} et caramélise au chalumeau, ou sous le gril à 240 °C.
+@Nougatine aux amandes|gouter|6|amandes-effilees sucre|15|2|nougatine amandes caramel croquant
+amandes-effilees 200 g, sucre 250 g, sirop-de-glucose 60 g, beurre 20 g
+%FOUR 150
+Tiédis les amandes > enfourner:Dore > four 10 Amandes @150 > Dore {amandes-effilees} et garde-les chaudes.
+Fais le caramel > fondre:Fais fondre > poele 8 Caramel > Fais fondre {sucre} et {sirop-de-glucose} à sec, jusqu’à une couleur blonde. Hors du feu, ajoute {beurre} et les amandes.
+Étale > etaler:Étale / couper:Découpe > repos 20 Nougatine > Verse entre deux feuilles de papier cuisson, étale vite au rouleau et découpe tant que c’est chaud. Attention, ça brûle.
+@Dirt cake, dessert de terre aux biscuits et aux vers|dessert|6|biscuits-au-chocolat fromage-a-tartiner|15|1|dirt cake halloween vers terre enfants oreo
+biscuits-au-chocolat 300 g, fromage-a-tartiner 200 g, creme 250 ml, creme-dessert 300 g, sucre-glace 60 g, guimauves 60 g
+Fais la terre > ecraser:Écrase > melanger > Mixe {biscuits-au-chocolat} en poudre, crème comprise.
+Fais la crème > fouetter:Monte > melanger > Fouette {creme}, ajoute {fromage-a-tartiner} et {sucre-glace}, puis {creme-dessert} au chocolat.
+Monte > couches:Alterne > repos 180 Dessert > Dans des verres, alterne biscuits et crème, en finissant par la terre. Coupe {guimauves} en longs vers et plante-les.
+@Puppy chow, céréales au chocolat et cacahuète|gouter|8|cereales chocolat-au-lait beurre-de-cacahuete|10|1|puppy chow muddy buddies cereales sucre glace americain
+cereales 250 g, chocolat-au-lait 180 g, beurre-de-cacahuete 120 g, beurre 50 g, vanille 1 cc, sucre-glace 150 g
+Fais fondre > fondre:Fais fondre > bouillir 4 Chocolat > Fais fondre {chocolat-au-lait}, {beurre-de-cacahuete}, {beurre} et {vanille} au bain-marie.
+Enrobe > melanger:Enrobe > melanger > Verse sur {cereales}, de petits carrés de riz par exemple, et mélange doucement.
+Poudre > parsemer:Secoue > repos 30 Céréales > Mets tout dans un grand sac avec {sucre-glace}, secoue fort et laisse durcir sur une plaque.
+@Gâteau battu picard|gouter|8|oeuf beurre farine|25|2|gateau battu picardie brioche somme
+farine 250 g, oeuf 6 piece, beurre 180 g, sucre 80 g, levure-de-boulanger-seche 7 g, lait 50 ml, sel 1 pincee
+Fais la pâte > separer:Sépare / fouetter:Bats > melanger > Délaye {levure-de-boulanger-seche} dans {lait} tiède. Bats 15 minutes {farine}, {sucre}, {sel}, 4 jaunes et 2 œufs entiers de {oeuf}, jusqu’à une pâte élastique.
+Ajoute le beurre > melanger:Incorpore / repos:Laisse lever > repos 90 Pâte > Incorpore {beurre} mou en plusieurs fois et laisse doubler.
+%FOUR 170
+Moule et enfourne > moule:Remplis / enfourner:Enfourne > four 38 Gâteau battu @170 > Verse dans un moule haut et cannelé, laisse remonter jusqu’au bord pendant une heure, puis enfourne.
+@Sfogliatelle à la ricotta et à l’orange|gouter|6|ricotta semoule oranges|40|3|sfogliatella sfogliatelle napoli naples ricotta
+pate-feuilletee 2 piece, ricotta 250 g, semoule 60 g, lait 200 ml, sucre 100 g, oeuf 1 piece, oranges 1 piece, cannelle 1 cc, beurre 60 g, sucre-glace 2 cs
+Fais la farce > bouillir:Fais épaissir / melanger:Mélange > bouillir 5 Semoule > Cuis {semoule} dans {lait} avec {sucre}. Refroidie, mélange avec {ricotta}, {oeuf}, {cannelle} et le zeste de {oranges}.
+Fais le feuilletage > etaler:Étale / frigo:Au frais > repos 60 Rouleau > Étale {pate-feuilletee} très finement, beurre de {beurre} fondu, roule bien serré et mets au frais. Coupe en tranches de 1,5 cm.
+Forme > ecraser:Pousse / louche:Garnis > couper > Pousse le centre de chaque tranche avec les pouces pour former un cône, remplis de farce et pince le bord.
+%FOUR 200
+Enfourne > enfourner:Enfourne > four 24 Sfogliatelle @200 > Enfourne jusqu’à ce que les feuilles s’ouvrent et dorent. Poudre de {sucre-glace}.
+@Ambassadeur, génoise à la crème et aux fruits confits|dessert|8|lait amandes|45|2|ambassadeur gateau patisserie creme kirsch massepain
+oeuf 6 piece, sucre 200 g, farine 120 g, lait 400 ml, maizena 35 g, cranberries-sechees 60 g, abricots-secs 60 g, rhum 3 cs, creme 150 ml, pate-d-amande 200 g
+%FOUR 180
+Cuis la génoise > fouetter:Fouette / enfourner:Enfourne > four 22 Génoise @180 > Fouette 4 œufs et 120 g de sucre jusqu’à ce que ça triple, ajoute {farine} et enfourne. Coupe en deux.
+Fais la crème > fouetter:Fouette / bouillir:Fais épaissir > bouillir 6 Crème > Fouette les jaunes des œufs restants de {oeuf}, le reste de {sucre} et {maizena}. Verse {lait} chaud et fais épaissir. Froide, ajoute {creme} montée et {cranberries-sechees} et {abricots-secs} en dés, trempés dans {rhum}.
+Monte > couches:Empile > repos 120 Gâteau > Garnis de crème, referme et étale une fine couche tout autour.
+Couvre > etaler:Étale > couper > Étale {pate-d-amande} finement et recouvre le gâteau.
+@Étoile feuilletée au Nutella|gouter|8|pate-a-tartiner|15|1|etoile nutella feuilletee sapin nutella torsade noel tiktok
+pate-feuilletee 2 piece, pate-a-tartiner 200 g, oeuf 1 piece, amandes-effilees 20 g, sucre-glace 1 cs
+Garnis > etaler:Tartine > couper > Tartine un disque de {pate-feuilletee} de {pate-a-tartiner}, sauf le bord, et couvre avec l’autre.
+Découpe > couper:Entaille > couper > Pose un verre au centre, coupe 16 bandes tout autour et tourne-les deux par deux, vers l’extérieur. Pince les pointes ensemble.
+%FOUR 190
+Enfourne > jaune:Dore / enfourner:Enfourne > four 22 Étoile @190 > Dore avec {oeuf} battu, parsème de {amandes-effilees} et enfourne. Poudre de {sucre-glace}.
+@Bonshommes de pain d’épices|gouter|6|miel cannelle gingembre-en-poudre|25|1|gingerbread bonhomme pain d epices noel sables noel
+farine 320 g, beurre 100 g, cassonade 100 g, miel 80 g, oeuf 1 piece, gingembre-en-poudre 2 cc, cannelle 2 cc, clous-de-girofle 2 piece, bicarbonate 1 cc, sucre-glace 120 g, jus-de-citron 1 cs
+Fais la pâte > melanger:Mélange / frigo:Au frais > repos 90 Pâte > Mélange {beurre} mou, {cassonade} et {miel}. Ajoute {oeuf}, {farine}, {bicarbonate}, {gingembre-en-poudre}, {cannelle} et {clous-de-girofle} en poudre, puis mets au frais.
+%FOUR 180
+Enfourne > etaler:Étale / enfourner:Enfourne > four 10 Biscuits @180 > Étale sur 4 mm, découpe des bonshommes et enfourne. Laisse refroidir.
+Décore > fouetter:Mélange / pointe:Dessine > repos 30 Glaçage > Mélange {sucre-glace} et {jus-de-citron}, puis dessine les visages et les boutons.
+@Pommes caramélisées à la cannelle à l’air fryer|dessert|2|pomme cannelle|5|1|pomme air fryer cannelle dessert rapide
+pomme 3 piece, beurre 25 g, cassonade 2 cs, cannelle 1 cc, noix-de-pecan 30 g, glace-a-la-vanille 120 g
+%FOUR 200
+Enrobe > couper:En dés / melanger:Enrobe > couper > Coupe {pomme} en gros dés et enrobe de {beurre} fondu, {cassonade} et {cannelle}.
+Cuis > enfourner:Dore > four 18 Pommes @200 > Enfourne en remuant une fois. À l’air fryer : 12 minutes à 180 °C. Ajoute {noix-de-pecan} pour les 3 dernières minutes.
+Sers > couches:Dresse > melanger > Sers brûlant avec {glace-a-la-vanille}.
+@Cobbler aux pêches|dessert|6|peches|15|1|peach cobbler peches dessert americain
+peches 6 piece, sucre 130 g, maizena 1 cs, cannelle 1 cc, farine 180 g, levure-chimique 2 cc, beurre 90 g, lait 120 ml, glace-a-la-vanille 300 g
+%FOUR 190
+Prépare les fruits > couper:Tranche / melanger:Mélange > couper > Coupe {peches} en quartiers, mélange avec 60 g de sucre, {maizena} et {cannelle} dans un plat.
+Fais la pâte > melanger:Sable > melanger > Sable {farine}, {levure-chimique}, le reste de {sucre} et {beurre} froid. Ajoute {lait}, sans trop mélanger.
+Enfourne > louche:Couvre / enfourner:Enfourne > four 38 Cobbler @190 > Dépose la pâte en tas sur les fruits et enfourne jusqu’à ce que ça bouillonne. Sers tiède avec {glace-a-la-vanille}.
+@Raisins glacés croquants au citron vert|gouter|2|raisin citrons-verts|5|1|raisin croustillant frozen grapes raisins sour candy tiktok
+raisin 300 g, citrons-verts 1 piece, sucre 3 cs
+Prépare > egoutter:Rince > couper > Rince {raisin} et égrène-le.
+Enrobe > tremper:Trempe / melanger:Enrobe > melanger > Roule les grains dans le jus de {citrons-verts}, puis dans {sucre} mélangé au zeste.
+Congèle > frigo:Au congélateur > repos 180 Raisins > Étale à plat et congèle. Pour un jeune enfant, coupe chaque grain en quatre dans la longueur.
+@Tiramisu fraise et pistache en verrines|dessert|4|fraises pistaches mascarpone|25|1|tiramisu fraise pistache verrine
+mascarpone 250 g, oeuf 2 piece, sucre 60 g, biscuits-cuillere 100 g, fraises 350 g, pistaches 60 g, jus-de-citron 1 cs
+Fais le coulis > fouetter:Mixe > melanger > Mixe la moitié de {fraises} avec {jus-de-citron} et une cuillère de sucre.
+Fais la crème > separer:Sépare / neige:Monte > melanger > Fouette les jaunes de {oeuf} avec le reste de {sucre}, ajoute {mascarpone}, puis les blancs montés en neige.
+Monte > tremper:Trempe / couches:Alterne > repos 240 Tiramisu > Trempe {biscuits-cuillere} dans le coulis. Alterne biscuits, crème et le reste des fraises coupées, puis laisse au frais.
+Finis > parsemer:Pistaches > melanger > Parsème de {pistaches} hachées.
+@Cannelés de Bordeaux|gouter|6|lait rhum|15|2|canele caneles cannele bordelais rhum vanille
+lait 500 ml, farine 125 g, sucre 220 g, oeuf 4 piece, beurre 50 g, rhum 4 cs, vanille 1 cc
+Fais la pâte > bouillir:Chauffe / fouetter:Mélange > bouillir 4 Lait > Chauffe {lait}, {vanille} et {beurre}. Verse-le tiède sur {farine} et {sucre} mélangés avec 2 œufs entiers et 2 jaunes de {oeuf}. Ajoute {rhum}.
+Repose > frigo:Au frais > repos 1440 Pâte > Laisse la pâte 24 heures au frais : c’est le secret des cannelés.
+%FOUR 230
+Enfourne > moule:Remplis / enfourner:Enfourne > four 60 Cannelés @230 > Beurre des moules, remplis-les presque à ras. Cuis 10 minutes à 230 °C, puis 50 minutes à 180 °C : la croûte doit être presque noire. Démoule chaud.
+@Brioche feuilletée au beurre|gouter|8|farine beurre|45|3|brioche feuilletee tourbillon cruffin lamination
+farine 400 g, levure-de-boulanger-seche 7 g, lait 180 ml, oeuf 2 piece, sucre 60 g, beurre 230 g, sel 1 cc
+Fais la pâte > melanger:Pétris / repos:Laisse lever > repos 60 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, {sucre}, {sel}, {lait} tiède, un œuf et 30 g de beurre pendant 10 minutes. Laisse lever, puis mets une heure au frais.
+Feuillette > etaler:Étale / frigo:Au frais > repos 90 Tours > Étale, enferme le reste de {beurre} froid et plat au centre. Étale et plie en trois, trois fois, avec 30 minutes au frais entre chaque tour.
+Façonne > etaler:Étale / servir:Roule > repos 100 Brioche > Étale, roule en boudin, coupe-le en tronçons, range-les debout dans un moule à cake et laisse gonfler. Dore avec le deuxième œuf de {oeuf}.
+%FOUR 175
+Enfourne > enfourner:Enfourne > four 35 Brioche @175 > Enfourne et couvre d’alu si elle colore trop vite.
+@Fraises Melba|dessert|4|fraises glace-a-la-vanille framboises|10|1|fraises melba coupe glace chantilly fraise melba
+fraises 400 g, glace-a-la-vanille 400 g, framboises 150 g, sucre-glace 40 g, creme-chantilly 120 g, amandes-effilees 30 g
+Fais le coulis > fouetter:Mixe > melanger > Mixe {framboises} avec {sucre-glace}, puis filtre.
+Grille les amandes > poele:Fais dorer > poele 3 Amandes > Dore {amandes-effilees} à sec.
+Monte > couches:Empile > melanger > Dans des coupes, mets {glace-a-la-vanille}, {fraises} coupées, le coulis, {creme-chantilly} et les amandes. Sers tout de suite.
