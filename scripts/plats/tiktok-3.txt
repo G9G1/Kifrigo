@@ -1,0 +1,386 @@
+# Dernière chasse aux plats viraux absents, d'après les classements TikTok de 2020 à 2026 (1er janv. 2027).
+@Ramen birria au bœuf effiloché|plat|4|boeuf-a-braiser ramen|25|2|birria ramen
+boeuf-a-braiser 700 g, ramen 320 g, oignon 1 piece, ail 4 piece, tomates-concassees 250 g, piment-frais 1 piece, paprika-fume 1 cs, cumin 2 cc, origan 1 cc, vinaigre-de-cidre 2 cs, bouillon-de-boeuf 1400 ml, huile-neutre 2 cs, coriandre-fraiche 3 cs, oignons-rouges 1 piece, citrons-verts 1 piece
+Dore la viande > couper:En gros cubes / cocotte:Fais dorer > poele 10 Bœuf > Coupe {boeuf-a-braiser} en gros cubes, sale-le et dore-le dans {huile-neutre}.
+Fais la sauce > ecraser:Mixe > melanger > Mixe {oignon}, {ail}, {tomates-concassees}, {piment-frais}, {paprika-fume}, {cumin}, {origan} et {vinaigre-de-cidre}.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 150 Birria > Verse la sauce et {bouillon-de-boeuf} sur la viande. Couvre et laisse mijoter à petits frémissements, jusqu’à ce que la viande s’effiloche à la fourchette.
+Cuis les nouilles > bouillir:Cuis / egoutter:Égoutte > bouillir 4 Ramen > Cuis {ramen} dans une autre casserole, selon le temps du paquet, puis égoutte.
+Sers > verser:Verse le bouillon / servir:Sers brûlant > melanger > Effiloche la viande. Répartis les nouilles et la viande dans des bols, verse le bouillon brûlant et finis avec {oignons-rouges} haché, {coriandre-fraiche} et {citrons-verts} en quartiers.
+@Soupe taco au bœuf et aux haricots|plat|4|boeuf-hache haricots-rouges|10|1|taco soup soupe tacos tex mex
+boeuf-hache 400 g, oignon 1 piece, ail 2 piece, haricots-rouges 250 g, mais-en-boite 150 g, tomates-concassees 400 g, epices-mexicaines 2 cs, bouillon-de-boeuf 800 ml, huile-neutre 1 cs, cheddar 80 g, creme-fraiche-epaisse 4 cs, chips-tortilla 60 g
+Cuis la viande > couper:Hache / poele:Cuis la viande > poele 10 Viande > Fais revenir {oignon} et {ail} hachés dans {huile-neutre}. Ajoute {boeuf-hache} et cuis en l’émiettant, jusqu’à ce qu’il n’y ait plus de rose.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 20 Soupe > Ajoute {epices-mexicaines}, {tomates-concassees}, {haricots-rouges} égouttés, {mais-en-boite} et {bouillon-de-boeuf}. Laisse mijoter, puis goûte et ajoute ~.
+Garnis > parsemer:Garnis > melanger > Sers avec {cheddar} râpé, {creme-fraiche-epaisse} et {chips-tortilla} émiettées.
+@Soupe de brocoli au cheddar dans un pain creusé|plat|4|brocoli cheddar|20|2|bread bowl panera broccoli cheddar soup soupe dans un pain boule de pain
+brocoli 500 g, carotte 1 piece, oignon 1 piece, beurre 50 g, farine 40 g, lait 500 ml, bouillon-de-poulet 500 ml, cheddar 200 g, muscade 1 pincee, pain 480 g
+Fais la base > couper:Hache / fouetter:Fouette > poele 7 Base > Fais fondre {oignon} haché dans {beurre}. Ajoute {farine}, remue une minute, puis verse {lait} petit à petit en fouettant.
+Cuis > verser:Verse / mijoter:Laisse mijoter > bouillir 15 Soupe > Ajoute {bouillon-de-poulet}, {brocoli} en tout petits bouquets, {carotte} râpée et {muscade}. Laisse mijoter jusqu’à ce que le brocoli soit tendre.
+Fais fondre le fromage > parsemer:Cheddar / melanger:Mélange > melanger > Hors du feu, ajoute {cheddar} râpé en plusieurs fois, puis ~.
+Sers dans le pain > couper:Creuse / verser:Remplis > couper > Coupe le chapeau de {pain}, en petites boules rondes, et retire la mie. Passe-les 5 minutes au four pour les durcir, remplis de soupe et trempe la mie dedans.
+@Poulet au Boursin, tout au four|plat|4|blanc-poulet fromage-ail-et-fines-herbes|10|1|boursin chicken poulet boursin orzo bake
+blanc-poulet 600 g, fromage-ail-et-fines-herbes 150 g, tomates-cerises 300 g, orge-perle 200 g, bouillon-de-poulet 600 ml, epinards 150 g, huile-olive 2 cs, paprika 1 cc, parmesan 30 g
+%FOUR 190
+Précuis l’orge > bouillir:Cuis / egoutter:Égoutte > bouillir 15 Orge > Cuis {orge-perle} dans l’eau bouillante, puis égoutte. Avec des petites pâtes en forme de grain de riz, saute cette étape.
+Garnis le plat > couches:Assemble / verser:Verse le bouillon > couper > Dans un grand plat, mets l’orge, {tomates-cerises}, {fromage-ail-et-fines-herbes} entier au milieu et {bouillon-de-poulet} chaud. Pose {blanc-poulet} autour, avec {huile-olive}, {paprika} et ~.
+Enfourne > enfourner:Enfourne > four 35 Poulet @190 > Enfourne jusqu’à ce que le poulet soit cuit à cœur et le bouillon presque absorbé.
+Mélange > melanger:Mélange > melanger > Sors le poulet, ajoute {epinards} et {parmesan}, puis mélange : le fromage fond en sauce. Tranche le poulet et pose-le dessus.
+@Saumon au miel et à l’ail|plat|4|saumon miel|5|1|honey garlic salmon saumon miel ail laque
+saumon 600 g, miel 4 cs, ail 4 piece, sauce-soja 3 cs, jus-de-citron 1 cs, beurre 20 g, huile-neutre 1 cs, graines-de-sesame 1 cs, oignons-nouveaux 2 piece
+%RIZ riz-basmati
+Saisis le saumon > poele:Fais dorer > poele 7 Saumon > Sèche {saumon} en pavés et poivre-le. Saisis-le dans {huile-neutre}, 4 minutes côté peau puis 3 minutes de l’autre côté. Réserve.
+Fais le laquage > couper:Hache / poele:Laisse épaissir > poele 3 Sauce > Fais mousser {beurre} avec {ail} haché, puis ajoute {miel}, {sauce-soja} et {jus-de-citron}. Laisse épaissir.
+Nappe > verserplat:Nappe > poele 1 Saumon > Remets le saumon et arrose-le de sauce. Parsème de {graines-de-sesame} et de {oignons-nouveaux} émincés.
+@Poulet bang bang, sauce crémeuse sucrée-piquante|plat|4|hauts-de-cuisse|20|2|bang bang chicken skewers brochettes de poulet airfryer
+hauts-de-cuisse 600 g, paprika-fume 2 cc, ail-en-poudre 1 cc, huile-neutre 2 cs, mayonnaise 5 cs, sriracha 1 cs, miel 2 cs, jus-de-citron 1 cs, persil 2 cs
+Embroche > couper:En morceaux / melanger:Enrobe > couper > Coupe {hauts-de-cuisse} en gros morceaux. Enrobe-les de {huile-neutre}, {paprika-fume}, {ail-en-poudre} et ~, puis enfile-les sur des brochettes.
+%FOUR 210
+Cuis > enfourner:Enfourne > four 22 Brochettes @210 > Enfourne sur une grille, en retournant à mi-cuisson, jusqu’à cuisson à cœur.
+Nappe > melanger:Mélange la sauce / verserplat:Nappe > melanger > Mélange {mayonnaise}, {sriracha}, {miel} et {jus-de-citron}. Nappe les brochettes et parsème de {persil}.
+@Frites de poulet à l’ail et au parmesan|plat|4|blanc-poulet parmesan|25|2|chicken fries garlic parmesan chicken fries baguettes de poulet
+blanc-poulet 600 g, oeuf 2 piece, farine 60 g, chapelure 120 g, parmesan 80 g, paprika 1 cc, huile-neutre 8 cs, beurre 50 g, ail 3 piece, persil 2 cs
+Pane > couper:En bâtonnets / tremper:Pane > couper > Coupe {blanc-poulet} en longs bâtonnets et ajoute ~. Bats {oeuf} dans une assiette. Passe le poulet dans {farine}, puis dans l’œuf, puis dans {chapelure} mélangée à {paprika} et à la moitié de {parmesan}.
+Fais croustiller > poele:Fais dorer / egoutter:Égoutte > poele 12 Poulet > Dore-les dans {huile-neutre} bien chaude, en plusieurs fois, jusqu’à cuisson à cœur. Égoutte sur une grille.
+Enrobe > fondre:Fais fondre / parsemer:Parmesan > poele 2 Beurre > Fais fondre {beurre} avec {ail} haché. Enrobe le poulet et finis avec le reste du parmesan et {persil}.
+@Roulés de poulet, beurre à l’ail et fromage|plat|4|blanc-poulet mozzarella-rapee|20|2|garlic butter chicken rolls cheesy chicken roll ups pate a pizza
+blanc-poulet 350 g, pate-a-pizza 1 piece, mozzarella-rapee 150 g, fromage-a-tartiner 100 g, beurre 50 g, ail 3 piece, persil 3 cs, huile-olive 1 cs
+Cuis le poulet > couper:En petits dés / poele:Fais dorer > poele 9 Poulet > Coupe {blanc-poulet} en petits dés, ajoute ~ et dore-les dans {huile-olive} jusqu’à cuisson à cœur.
+%FOUR 200
+Garnis et roule > etaler:Étale / servir:Roule > couper > Étale {pate-a-pizza}. Tartine de {fromage-a-tartiner}, ajoute le poulet et {mozzarella-rapee}, puis roule et coupe en tronçons épais. Range-les serrés dans un plat.
+Enfourne > enfourner:Enfourne > four 25 Roulés @200 > Enfourne jusqu’à ce que ce soit bien doré.
+Arrose > fondre:Beurre à l’ail > melanger > Fais fondre {beurre} avec {ail} râpé et {persil}, et arrose les roulés à la sortie du four.
+@Tacos au poulet buffalo|plat|4|blanc-poulet tortillas-de-ble|20|1|buffalo chicken tacos tacos croustillants
+blanc-poulet 500 g, tortillas-de-ble 8 piece, sauce-piquante 4 cs, beurre 40 g, fromage-a-tartiner 100 g, mozzarella-rapee 200 g, huile-neutre 2 cs, yaourt-grec 120 g, bleu 50 g, celeri 1 piece
+Cuis le poulet > bouillir:Poche / ecraser:Effiloche > bouillir 15 Poulet > Poche {blanc-poulet} dans l’eau frémissante salée jusqu’à cuisson à cœur, puis effiloche-le.
+Fais la garniture > fondre:Fais fondre / melanger:Mélange > melanger > Fais fondre {beurre} avec {sauce-piquante} et {fromage-a-tartiner}, puis mélange avec le poulet.
+Plie > etaler:Garnis et plie > couper > Garnis {tortillas-de-ble} de {mozzarella-rapee} et de poulet, puis plie-les en deux.
+Fais croustiller > poele:Fais dorer > poele 10 Tacos > Dore-les des deux côtés dans {huile-neutre}, en appuyant dessus.
+Sers > melanger:Mélange la sauce > melanger > Mélange {yaourt-grec}, {bleu} écrasé et ~. Sers avec {celeri} en bâtonnets.
+@Bouchées de steak au beurre à l’ail|plat|4|steak beurre|10|1|garlic butter steak bites coffee rubbed steak bites cafe
+steak 600 g, pommes-de-terre-grenaille 600 g, beurre 50 g, ail 4 piece, thym 1 cc, huile-olive 3 cs, persil 2 cs, paprika-fume 1 cc
+Cuis les pommes de terre > couper:En deux / poele:Fais dorer > poele 22 Pommes de terre > Coupe {pommes-de-terre-grenaille} en deux. Dore-les côté chair dans {huile-olive}, puis couvre à feu doux jusqu’à ce qu’elles soient tendres. Réserve.
+Saisis la viande > couper:En cubes / poele:Saisis > poele 4 Steak > Coupe {steak} en gros cubes, frotte-les de {paprika-fume} et de ~. Saisis-les à feu très vif, sans remuer pendant 2 minutes, puis retourne.
+Finis au beurre > fondre:Beurre à l’ail > poele 1 Beurre > Ajoute {beurre}, {ail} haché et {thym}. Remets les pommes de terre, enrobe le tout et parsème de {persil}.
+@Petites pâtes au bœuf, crème et tomate en une casserole|plat|4|boeuf-hache coquillettes|10|1|creamy beef pasta orzo one pot beef orzo cheesy
+boeuf-hache 400 g, coquillettes 300 g, oignon 1 piece, ail 2 piece, concentre-tomate 3 cs, bouillon-de-boeuf 750 ml, creme 150 ml, cheddar 100 g, paprika 1 cc, huile-olive 1 cs, persil 2 cs
+Cuis la viande > couper:Hache / cocotte:Cuis la viande > poele 10 Viande > Fais revenir {oignon} et {ail} hachés dans {huile-olive}. Ajoute {boeuf-hache} et cuis en l’émiettant, jusqu’à ce qu’il n’y ait plus de rose.
+Cuis les pâtes dedans > verser:Verse / mijoter:Laisse mijoter > bouillir 10 Pâtes > Ajoute {concentre-tomate}, {paprika}, {bouillon-de-boeuf} et {coquillettes}. Remue souvent, jusqu’à ce que les pâtes soient cuites et le bouillon presque bu.
+Finis > verser:Crème / parsemer:Fromage > melanger > Hors du feu, ajoute {creme}, {cheddar} râpé et ~. Parsème de {persil}.
+@Gnocchis croustillants au beurre à l’ail et parmesan|plat|4|gnocchis parmesan|5|1|crispy gnocchi gnocchis croustillants poele airfryer
+gnocchis 800 g, beurre 50 g, ail 3 piece, parmesan 60 g, huile-olive 3 cs, piment-d-espelette 0.5 cc, persil 2 cs, tomates-cerises 250 g
+Fais croustiller > poele:Fais dorer > poele 12 Gnocchis > Ne fais pas bouillir {gnocchis} : dore-les directement dans {huile-olive}, en une seule couche, jusqu’à ce qu’ils soient croustillants.
+Ajoute les tomates > poele:Laisse éclater > poele 4 Tomates > Ajoute {tomates-cerises} et laisse-les éclater.
+Finis > fondre:Beurre à l’ail / parsemer:Parmesan > poele 1 Beurre > Ajoute {beurre}, {ail} haché et {piment-d-espelette}. Enrobe, puis parsème de {parmesan} râpé et de {persil}.
+@Lasagnes de tortillas façon tacos|plat|6|tortillas-de-ble boeuf-hache|20|1|taco lasagna tacos lasagne lasagnes mexicaines
+tortillas-de-ble 6 piece, boeuf-hache 500 g, oignon 1 piece, poivron-rouge 1 piece, epices-mexicaines 2 cs, coulis-de-tomates 400 ml, haricots-rouges 250 g, mais-en-boite 150 g, cheddar 250 g, creme-fraiche-epaisse 150 g, huile-neutre 1 cs, coriandre-fraiche 2 cs
+Cuis la garniture > couper:En dés / poele:Cuis la viande > poele 18 Garniture > Fais revenir {oignon} et {poivron-rouge} en dés dans {huile-neutre}. Ajoute {boeuf-hache} et {epices-mexicaines}, puis cuis jusqu’à ce qu’il n’y ait plus de rose. Ajoute {coulis-de-tomates}, {haricots-rouges} égouttés, {mais-en-boite} et ~.
+%FOUR 190
+Monte > couches:Alterne > couper > Dans un plat, alterne {tortillas-de-ble}, garniture, {creme-fraiche-epaisse} et {cheddar} râpé, en finissant par le fromage.
+Enfourne > enfourner:Enfourne > four 25 Lasagnes @190 > Enfourne jusqu’à ce que ça bouillonne. Laisse reposer 10 minutes, puis parsème de {coriandre-fraiche}.
+@Pizza fritta napolitaine|plat|4|pate-a-pizza mozzarella|20|2|pizza fritta montanara pizza frite
+pate-a-pizza 2 piece, coulis-de-tomates 250 ml, mozzarella 250 g, ail 1 piece, huile-olive 1 cs, huile-neutre 400 ml, parmesan 30 g, basilic 2 cs
+Fais la sauce > bouillir:Laisse épaissir > bouillir 10 Sauce > Chauffe {ail} écrasé dans {huile-olive}, ajoute {coulis-de-tomates} et ~, puis laisse épaissir.
+Façonne > etaler:Étale > couper > Coupe {pate-a-pizza} en petits disques et laisse-les reposer 10 minutes sous un torchon.
+Fris > poele:Fais frire / egoutter:Égoutte > poele 8 Pizzas > Chauffe {huile-neutre} à 180 °C et fais dorer les disques un par un, une minute par face. Égoutte sur du papier.
+Garnis > verserplat:Nappe / parsemer:Garnis > melanger > Nappe de sauce chaude, ajoute {mozzarella} déchirée et égouttée, {parmesan} et {basilic}. Sers tout de suite.
+@Haricots blancs croustillants, feta et tomates|plat|4|haricots-blancs feta|10|1|crispy beans haricots croustillants four salad
+haricots-blancs 500 g, huile-olive 5 cs, paprika-fume 1 cc, ail-en-poudre 1 cc, feta 150 g, tomates-cerises 250 g, concombre 200 g, oignons-rouges 1 piece, jus-de-citron 2 cs, persil 4 cs
+%FOUR 210
+Assaisonne > egoutter:Sèche / melanger:Enrobe > couper > Égoutte {haricots-blancs} et sèche-les très bien. Enrobe-les de la moitié de {huile-olive}, de {paprika-fume} et de {ail-en-poudre}.
+Enfourne > enfourner:Enfourne > four 28 Haricots @210 > Étale-les sur une plaque et enfourne, en remuant à mi-cuisson, jusqu’à ce qu’ils craquent.
+Mélange > couper:En dés / melanger:Mélange > melanger > Mélange {tomates-cerises}, {concombre} et {oignons-rouges} coupés avec le reste de l’huile, {jus-de-citron}, {persil} et ~. Ajoute {feta} et les haricots au dernier moment.
+@Pois chiches crémeux à la tomate épicée|plat|4|pois-chiches creme|5|1|spicy vodka chickpeas pois chiches marry me chickpeas
+pois-chiches 500 g, echalotes 2 piece, ail 3 piece, concentre-tomate 4 cs, creme 200 ml, piment 1 cc, tomates-sechees 60 g, epinards 120 g, parmesan 40 g, huile-olive 2 cs, pain 4 piece
+Fais la base > couper:Hache / poele:Fais revenir > poele 6 Base > Fais fondre {echalotes} et {ail} hachés dans {huile-olive}. Ajoute {concentre-tomate} et {piment}, puis laisse foncer 2 minutes.
+Mijote > verser:Crème / mijoterpoele:Laisse mijoter > poele 8 Pois chiches > Ajoute {pois-chiches} égouttés, {tomates-sechees} en morceaux, {creme} et un petit verre d’eau. Laisse mijoter.
+Finis > parsemer:Parmesan > melanger > Ajoute {epinards}, {parmesan} et ~. Sers avec {pain} grillé pour saucer.
+@Sandwich aux œufs plié à la poêle|plat|2|oeuf pain-de-mie cheddar|5|1|one pan egg sandwich egg sandwich hack sandwich oeuf poele plie
+oeuf 4 piece, pain-de-mie 4 piece, cheddar 60 g, jambon-blanc 2 piece, beurre 20 g, ciboulette 1 cs
+Verse les œufs > fouetter:Bats / verser:Verse > poele 1 Œufs > Bats {oeuf} avec ~ et {ciboulette}. Fais mousser {beurre} et verse les œufs.
+Ajoute le pain > couches:Pose le pain > poele 3 Pain > Trempe {pain-de-mie} côté face dans l’œuf, puis retourne-le tout de suite. Laisse prendre, puis retourne le tout d’un seul bloc.
+Plie > couches:Garnis / servir:Plie > poele 2 Sandwich > Rabats les bords d’œuf, ajoute {cheddar} et {jambon-blanc}, puis referme un pain sur l’autre. Laisse fondre.
+@Naans gratinés au fromage et au beurre à l’ail|plat|4|naan mozzarella-rapee|5|1|cheesy garlic naan pizza naan fromage
+naan 4 piece, beurre 40 g, ail 3 piece, mozzarella-rapee 200 g, feta 80 g, miel 1 cs, persil 2 cs, piment 0.5 cc
+%FOUR 210
+Tartine > melanger:Mélange / etaler:Tartine > couper > Mélange {beurre} mou, {ail} râpé et {persil}, et tartine {naan}.
+Enfourne > parsemer:Fromage / enfourner:Enfourne > four 9 Naans @210 > Couvre de {mozzarella-rapee} et de {feta} émiettée. Enfourne jusqu’à ce que le fromage dore.
+Finis > verserplat:Miel > melanger > Arrose de {miel} et parsème de {piment}. Sers avec une salade.
+@Pâtes à la sauce crémeuse au cottage cheese|plat|4|pates cottage-cheese|10|1|cottage cheese pasta sauce high protein alfredo sauce proteinee
+pates 350 g, cottage-cheese 400 g, tomates-sechees 80 g, parmesan 50 g, ail 2 piece, lait 100 ml, huile-olive 1 cs, epinards 150 g, poivre 1 cc
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Garde un verre d’eau > bouillir 10 Pâtes > Cuis {pates} dans l’eau bouillante salée et garde un verre d’eau de cuisson.
+Mixe la sauce > ecraser:Mixe > melanger > Mixe {cottage-cheese}, {tomates-sechees}, {parmesan}, {lait} et {poivre} jusqu’à ce que ce soit parfaitement lisse.
+Réchauffe > couper:Hache / poele:À feu doux > poele 5 Sauce > Fais fondre {ail} haché et {epinards} dans {huile-olive}. Ajoute la sauce à feu doux, sans faire bouillir, puis les pâtes et un peu d’eau de cuisson.
+@Nouilles aux œufs, chili crisp et sésame|plat|2|nouilles-chinoises oeuf|5|1|chili oil eggs chili crisp eggs feta fried egg noodles oeufs huile pimentee
+nouilles-chinoises 180 g, oeuf 4 piece, huile-neutre 3 cs, piment 1 cc, ail 2 piece, graines-de-sesame 1 cs, sauce-soja 2 cs, vinaigre-de-riz 1 cs, sucre 1 cc, oignons-nouveaux 2 piece
+Cuis les nouilles > bouillir:Cuis / egoutter:Égoutte > bouillir 4 Nouilles > Cuis {nouilles-chinoises} selon le temps du paquet, puis égoutte.
+Fais l’huile pimentée > couper:Hache / poele:Chauffe doucement > poele 3 Huile > Chauffe {huile-neutre} à feu doux avec {ail} haché, {piment} et {graines-de-sesame}, jusqu’à ce que l’ail soit à peine doré. Réserve la moitié.
+Cuis les œufs > casser:Casse les œufs > poele 4 Œufs > Casse {oeuf} dans l’huile restante et cuis jusqu’à ce que les blancs soient bien pris.
+Sers > melanger:Mélange > melanger > Mélange les nouilles avec l’huile réservée, {sauce-soja}, {vinaigre-de-riz} et {sucre}. Pose les œufs dessus, avec {oignons-nouveaux} émincés.
+@Œufs marinés à la coréenne (mayak gyeran)|entree|4|oeuf sauce-soja|10|1|mayak eggs korean marinated eggs oeufs mayak courtney cook oeufs marines
+oeuf 8 piece, sauce-soja 120 ml, miel 4 cs, ail 3 piece, oignons-nouveaux 3 piece, piment-frais 1 piece, graines-de-sesame 2 cs, huile-de-sesame 1 cs
+Cuis les œufs > bouillir:Cuis / refroidir:Eau glacée > bouillir 7 Œufs > Plonge {oeuf} dans l’eau bouillante, puis dans l’eau glacée. Écale-les.
+Fais la marinade > couper:Hache / melanger:Mélange > melanger > Mélange {sauce-soja}, {miel}, {ail}, {oignons-nouveaux} et {piment-frais} hachés, {graines-de-sesame}, {huile-de-sesame} et 120 ml d’eau.
+Laisse mariner > frigo:Au frais > repos 360 Œufs > Couvre les œufs de marinade et laisse au frigo. Sers sur du riz chaud avec deux cuillères de marinade. À manger dans les 2 jours.
+@Boat dip, sauce tomate pimentée et cheddar|entree|8|creme-fraiche-epaisse cheddar|10|1|boat dip rotel dip apero sauce chips
+creme-fraiche-epaisse 500 g, tomates-concassees 250 g, piment-frais 1 piece, cheddar 200 g, epices-mexicaines 1 cs, oignon-en-poudre 1 cc, aneth 1 cs, oignons-nouveaux 2 piece, chips-tortilla 250 g
+Égoutte > egoutter:Égoutte bien > couper > Égoutte très bien {tomates-concassees} et hache {piment-frais} sans les graines.
+Mélange > melanger:Mélange / frigo:Au frais > repos 60 Au frais > Mélange les tomates et le piment avec {creme-fraiche-epaisse}, {cheddar} râpé, {epices-mexicaines}, {oignon-en-poudre}, {aneth} et {oignons-nouveaux}. Laisse au frais.
+Sers > servir:Sers > melanger > Goûte, ajoute ~ et sers bien frais avec {chips-tortilla}.
+@Cornichons croustillants au fromage|entree|4|cornichons cheddar|5|1|cheesy pickles pickle cheese chips cornichons fromage grille pickle wrap
+cornichons 200 g, cheddar 200 g, paprika 0.5 cc, yaourt-grec 120 g, aneth 1 cs, ail-en-poudre 0.5 cc
+%FOUR 200
+Prépare > egoutter:Sèche / couper:En rondelles > couper > Coupe {cornichons} en rondelles et sèche-les très bien. Fais des petits tas de {cheddar} râpé sur du papier cuisson, pose une rondelle sur chacun et saupoudre de {paprika}.
+Enfourne > enfourner:Enfourne > four 11 Cornichons @200 > Enfourne jusqu’à ce que le fromage soit bien doré. Il durcit en refroidissant.
+Sers > melanger:Mélange la sauce > melanger > Mélange {yaourt-grec}, {aneth} et {ail-en-poudre}, puis trempe les chips dedans.
+@Torsades feuilletées au parmesan|entree|8|pate-feuilletee parmesan|10|1|torsades feuilletees parmesan flutes aperitif cheese twists
+pate-feuilletee 1 piece, parmesan 70 g, oeuf 1 piece, paprika 0.5 cc, graines-de-sesame 1 cs
+%FOUR 200
+Garnis > etaler:Dore / parsemer:Parmesan > couper > Badigeonne {pate-feuilletee} avec {oeuf} battu. Parsème de {parmesan} râpé, de {paprika} et de {graines-de-sesame}, puis appuie avec le rouleau.
+Torsade > couper:En bandes / servir:Torsade > couper > Coupe en bandes de 2 cm, torsade chacune et pose-les sur une plaque.
+Enfourne > enfourner:Enfourne > four 14 Torsades @200 > Enfourne jusqu’à ce que ce soit bien gonflé et doré.
+@Feuilletés au chorizo et au fromage frais|entree|8|pate-feuilletee chorizo|15|1|feuilletes chorizo escargots feuilletes apero roules
+pate-feuilletee 1 piece, chorizo 120 g, fromage-a-tartiner 150 g, comte 60 g, oeuf 1 piece
+Garnis et roule > etaler:Tartine / servir:Roule > couper > Tartine {pate-feuilletee} de {fromage-a-tartiner}, couvre de {chorizo} en tranches très fines et de {comte} râpé, puis roule serré.
+Refroidis > frigo:Au frais > repos 30 Rouleau > Laisse le rouleau au frigo : il se coupera net.
+%FOUR 190
+Enfourne > couper:En tranches / enfourner:Enfourne > four 20 Feuilletés @190 > Coupe en tranches de 1 cm, dore avec {oeuf} battu et enfourne jusqu’à ce que ce soit doré.
+@Pommes paillasson|entree|4|pomme-de-terre|15|2|pommes paillasson darphin galette de pommes de terre rapees rosti
+pomme-de-terre 800 g, beurre 50 g, huile-neutre 2 cs
+Râpe > couper:Râpe / egoutter:Presse fort > couper > Râpe {pomme-de-terre} sans les rincer, puis presse-les très fort dans un torchon. Mélange avec ~.
+Dore le dessous > poele:Fais dorer > poele 12 Dessous > Chauffe {huile-neutre} et la moitié de {beurre} dans une poêle. Étale les pommes de terre en galette, tasse et laisse dorer à feu moyen.
+Retourne > servir:Retourne / poele:Fais dorer > poele 12 Dessus > Retourne à l’aide d’une assiette, ajoute le reste du beurre et dore l’autre côté.
+@Ail mariné épicé croquant|entree|8|ail|10|1|viral pickled garlic ail marine epice sriracha pickled garlic
+ail 32 piece, vinaigre-de-riz 200 ml, sucre 1 cs, sriracha 2 cs, piment 1 cc, thym 1 cc, sel 1 cc
+Blanchis > bouillir:Blanchis / egoutter:Égoutte > bouillir 2 Ail > Épluche {ail}, puis fais bouillir 2 minutes et égoutte.
+Marine > bouillir:Chauffe / verser:Verse > bouillir 2 Vinaigre > Chauffe {vinaigre-de-riz}, {sucre} et {sel}, puis verse sur l’ail dans un bocal propre.
+Laisse au frais > frigo:Au frais > repos 1440 Ail > Laisse une nuit au frigo. Égoutte, mélange avec {sriracha}, {piment} et {thym}. Garde toujours au frigo et mange dans la semaine.
+@Carpaccio de carottes, sésame et orange|entree|4|carotte|15|1|carpaccio de carotte carrot carpaccio
+carotte 4 piece, jus-d-orange 4 cs, jus-de-citron 1 cs, huile-olive 3 cs, feta 80 g, pistaches 30 g, graines-de-sesame 1 cs, coriandre-fraiche 2 cs, miel 1 cc
+Tranche > couper:Très fin > couper > Coupe {carotte} en rondelles très fines, à la mandoline ou à l’économe, et étale-les sur un grand plat.
+Assaisonne > fouetter:Mélange / repos:Laisse mariner > repos 15 Carottes > Mélange {jus-d-orange}, {jus-de-citron}, {huile-olive}, {miel} et ~. Nappe les carottes et laisse-les s’attendrir.
+Garnis > parsemer:Garnis > melanger > Parsème de {feta} émiettée, de {pistaches} concassées, de {graines-de-sesame} et de {coriandre-fraiche}.
+@Pancake pizza à partager|plat|4|farine mozzarella-rapee|10|1|pancake pizza pizza a la poele sans levee
+farine 250 g, levure-chimique 10 g, oeuf 2 piece, lait 250 ml, huile-olive 2 cs, sauce-pizza 120 g, mozzarella-rapee 180 g, jambon-blanc 3 piece, origan 1 cc
+Fais la pâte > fouetter:Fouette > melanger > Fouette {farine}, {levure-chimique}, {oeuf}, {lait} et ~ jusqu’à ce que ce soit lisse et épais.
+Cuis le premier côté > louche:Verse / poele:Fais dorer > poele 6 Pancake > Chauffe {huile-olive} dans une grande poêle et étale la pâte. Cuis à feu doux jusqu’à ce que des bulles apparaissent, puis retourne.
+Garnis > etaler:Garnis / mijoterpoele:Couvre > poele 7 Pizza > Étale {sauce-pizza}, ajoute {mozzarella-rapee}, {jambon-blanc} en morceaux et {origan}. Couvre jusqu’à ce que le fromage ait fondu.
+@Mini-bagels au yaourt grec, sans levée|gouter|4|farine yaourt-grec|15|1|bagels proteines yogurt bagels 2 ingredient dough quiche bagel egg bagel
+farine 250 g, yaourt-grec 250 g, levure-chimique 10 g, oeuf 1 piece, graines-de-sesame 2 cs, sel 0.5 cc
+%FOUR 190
+Fais la pâte > melanger:Mélange > melanger > Mélange {farine}, {levure-chimique}, {sel} et {yaourt-grec}, puis pétris 2 minutes. Ajoute un peu de farine si ça colle.
+Façonne > boules:Façonne > couper > Forme des petits anneaux, pose-les sur une plaque, dore avec {oeuf} battu et couvre de {graines-de-sesame}.
+Enfourne > enfourner:Enfourne > four 24 Bagels @190 > Enfourne jusqu’à ce qu’ils soient bien dorés. Laisse tiédir avant de garnir, sucré ou salé.
+@Frog bread, petits pains grenouilles|gouter|8|farine|40|2|frog bread pain grenouille pain rigolo enfants
+farine 500 g, levure-de-boulanger-seche 7 g, lait 250 ml, beurre 50 g, sucre 30 g, oeuf 2 piece, sel 1.5 cc, raisins-secs 16 g
+Pétris > melanger:Pétris / repos:Laisse lever > repos 75 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, {sucre}, {sel}, {lait} tiède, {beurre} mou et un seul des {oeuf} pendant 10 minutes. Laisse doubler.
+Façonne > boules:Façonne > repos 30 Grenouilles > Forme des boules un peu aplaties pour le corps. Ajoute deux petites boules pour les yeux et quatre pattes, collées avec un peu d’eau. Plante {raisins-secs} dans les yeux et marque la bouche au couteau.
+%FOUR 180
+Enfourne > enfourner:Enfourne > four 20 Petits pains @180 > Dore avec le deuxième œuf battu et enfourne jusqu’à ce que les pains sonnent creux.
+@Pain feuilleté façon croissant|gouter|8|farine beurre|40|3|croissant bread viral croissant loaf pain croissant
+farine 450 g, levure-de-boulanger-seche 7 g, sel 1.5 cc, beurre 200 g, miel 1 cs
+Fais la pâte > melanger:Mélange / repos:Laisse lever > repos 90 Pâte > Mélange {farine}, {levure-de-boulanger-seche}, {sel}, {miel} et 320 ml d’eau tiède. Plie la pâte sur elle-même toutes les 30 minutes, puis mets-la 30 minutes au frigo.
+Ajoute le beurre > etaler:Étale / couper:Râpe le beurre > couper > Étale en rectangle. Râpe {beurre} bien froid, répartis-en la moitié et plie en trois. Remets 30 minutes au frais, puis recommence avec le reste.
+Façonne > servir:Roule / repos:Laisse gonfler > repos 75 Pain > Roule en boudin, pose dans un moule à cake et laisse gonfler jusqu’au bord.
+%FOUR 210
+Enfourne > enfourner:Enfourne > four 45 Pain @210 > Enfourne avec une plaque dessous, à cause du beurre. Baisse à 190 °C après 15 minutes. Laisse refroidir avant de trancher.
+@Banana bread au café latte|gouter|8|bananes cafe-soluble|15|1|latte banana bread cafe espresso banana bread
+bananes 3 piece, farine 220 g, beurre 100 g, cassonade 120 g, oeuf 2 piece, cafe-soluble 2 cs, lait 60 ml, levure-chimique 8 g, sel 1 pincee, sucre-glace 100 g, pepites-chocolat 80 g
+%FOUR 175
+Fais la pâte > ecraser:Écrase / melanger:Mélange > melanger > Écrase {bananes}, les plus mûres possible. Ajoute {beurre} fondu, {cassonade}, {oeuf} et la moitié de {cafe-soluble} dissous dans la moitié de {lait}. Mélange avec {farine}, {levure-chimique}, {sel} et {pepites-chocolat}.
+Enfourne > moule:Verse / enfourner:Enfourne > four 55 Cake @175 > Verse dans un moule à cake de 24 cm et enfourne. La lame d’un couteau doit ressortir sèche.
+Glace > fouetter:Mélange / verserplat:Nappe > melanger > Mélange {sucre-glace} avec le reste du café et un peu du reste de lait. Nappe le cake froid.
+@Brioches à la cannelle façon brownie|gouter|9|farine chocolat-noir cacao|40|3|brownie cinnamon rolls chocolate rolls roules au chocolat brownie
+farine 450 g, levure-de-boulanger-seche 7 g, lait 240 ml, sucre 60 g, oeuf 1 piece, beurre 150 g, chocolat-noir 120 g, cacao 30 g, cassonade 120 g, cannelle 2 cc, fromage-a-tartiner 120 g, sucre-glace 60 g, sel 1 pincee
+Pétris > melanger:Pétris / repos:Laisse lever > repos 75 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, {sucre}, {sel}, {lait} tiède, {oeuf} et un tiers de {beurre} mou pendant 10 minutes. Laisse doubler.
+Fais la garniture > bain:Fais fondre / melanger:Mélange > melanger > Fais fondre {chocolat-noir} avec le reste du beurre. Ajoute {cacao}, {cassonade} et {cannelle}, puis laisse épaissir.
+Roule > etaler:Étale / servir:Roule > repos 45 Brioches > Étale la pâte en rectangle, tartine-la, roule-la et coupe-la en tronçons. Range-les dans un plat et laisse gonfler.
+%FOUR 180
+Enfourne > enfourner:Enfourne > four 23 Brioches @180 > Enfourne : le centre doit rester moelleux.
+Glace > fouetter:Fouette / etaler:Nappe > melanger > Fouette {fromage-a-tartiner} et {sucre-glace}, puis étale sur les brioches tièdes.
+@Cookie pie, tarte cookie au cœur coulant|dessert|8|pepites-chocolat pate-a-tartiner|20|1|cookie pie tarte cookie cookie geant fourre nutella
+farine 280 g, beurre 150 g, cassonade 130 g, sucre 50 g, oeuf 2 piece, pepites-chocolat 200 g, levure-chimique 5 g, sel 1 pincee, pate-a-tartiner 250 g
+Fais la pâte > fouetter:Fouette / melanger:Mélange > melanger > Fouette {beurre} mou, {cassonade} et {sucre}. Ajoute {oeuf}, puis {farine}, {levure-chimique}, {sel} et {pepites-chocolat}.
+Garnis > foncer:Tapisse / frigo:Au frais > repos 30 Tarte > Tapisse un moule à fond amovible de 20 cm avec les deux tiers de la pâte, fond et bords. Verse {pate-a-tartiner}, couvre du reste de pâte et laisse au frais.
+%FOUR 180
+Enfourne > enfourner:Enfourne > four 30 Cookie pie @180 > Enfourne jusqu’à ce que le dessus soit doré. Laisse tiédir au moins 30 minutes : le centre reste coulant.
+@Cookie dough protéiné au cottage cheese|dessert|4|cottage-cheese pepites-chocolat|5|1|cottage cheese cookie dough edible protein pate a cookie crue
+cottage-cheese 300 g, poudre-d-amandes 100 g, sirop-d-erable 3 cs, beurre-de-cacahuete 2 cs, vanille 1 cc, sel 1 pincee, pepites-chocolat 60 g
+Mixe > ecraser:Mixe > melanger > Mixe {cottage-cheese}, {sirop-d-erable}, {beurre-de-cacahuete}, {vanille} et {sel} jusqu’à ce que ce soit parfaitement lisse.
+Mélange > melanger:Mélange / frigo:Au frais > repos 30 Au frais > Ajoute {poudre-d-amandes} et {pepites-chocolat}, puis laisse raffermir au frigo. Sans œuf ni farine crue, ça se mange à la cuillère.
+@Pancakes au cottage cheese|gouter|2|cottage-cheese oeuf flocons-d-avoine|5|1|cottage cheese pancakes protein pancakes pancakes proteines
+cottage-cheese 200 g, oeuf 2 piece, flocons-d-avoine 80 g, levure-chimique 4 g, vanille 0.5 cc, beurre 15 g, myrtilles 100 g, sirop-d-erable 2 cs
+Mixe > ecraser:Mixe / repos:Laisse épaissir > repos 5 Pâte > Mixe {cottage-cheese}, {oeuf}, {flocons-d-avoine}, {levure-chimique} et {vanille}, puis laisse épaissir.
+Cuis > louche:Verse / poele:Fais dorer > poele 10 Pancakes > Fais fondre {beurre}, verse des petits tas de pâte et cuis à feu doux, 2 minutes et demie par face.
+Sers > verserplat:Sirop > melanger > Ajoute {myrtilles} et {sirop-d-erable}.
+@Dubai chewy cookie, boule de guimauve à la pistache|gouter|8|guimauves pistaches pate-filo|40|3|dubai chewy cookie dujjonku mochi dubai dubai mochi viral coreen guimauve kadaif
+guimauves 150 g, pistaches 120 g, chocolat-blanc 80 g, huile-neutre 2 cs, pate-filo 100 g, beurre 50 g, cacao 40 g, lait-en-poudre 10 g
+Fais croustiller > couper:En très fines lanières / poele:Fais dorer > poele 8 Filo > Coupe {pate-filo} en lanières très fines, pour remplacer le kadaïf. Dore-les dans un tiers du beurre, en remuant sans arrêt, puis laisse refroidir.
+Fais le cœur > ecraser:Mixe longtemps / boules:Forme des boules > repos 60 Au congélateur > Mixe {pistaches} non salées avec {huile-neutre} jusqu’à obtenir une crème. Mélange avec {chocolat-blanc} fondu et la filo, forme des boules et mets-les au congélateur.
+Fais la pâte > fondre:Fais fondre / melanger:Mélange > poele 4 Guimauve > Fais fondre {guimauves} à feu très doux avec le reste de {beurre}. Hors du feu, ajoute {lait-en-poudre} et la moitié de {cacao}.
+Enrobe > boules:Enrobe / parsemer:Cacao > repos 20 Cookies > Laisse tiédir. Mains huilées, entoure chaque boule de guimauve, ferme bien, puis roule dans le reste du cacao. Laisse raffermir à température ambiante.
+@Chips tuiles au chocolat|gouter|4|chips chocolat-noir|10|1|pringles chocolat pringles au chocolat chocolate covered pringles chips chocolat
+chips 100 g, chocolat-noir 150 g, huile-neutre 1 cc, fleur-de-sel 0.5 cc
+Fais fondre > bain:Fais fondre > poele 4 Chocolat > Fais fondre {chocolat-noir} au bain-marie avec {huile-neutre}.
+Trempe > tremper:Trempe / parsemer:Fleur de sel > couper > Trempe {chips}, en forme de tuiles, à moitié dans le chocolat. Pose-les sur du papier cuisson et parsème de {fleur-de-sel}.
+Laisse durcir > frigo:Au frais > repos 30 Chips > Laisse durcir au frigo, puis mange-les le jour même : elles restent croustillantes.
+@Gyozas au chocolat|dessert|4|feuilles-de-gyoza chocolat-noir|20|1|dumplings chocolat raviolis au chocolat chocolate dumplings gyoza nutella
+feuilles-de-gyoza 20 piece, chocolat-noir 120 g, bananes 1 piece, huile-neutre 4 cs, sucre-glace 1 cs, fraises 150 g
+Garnis > couper:En morceaux / etaler:Garnis et plie > couper > Répartis {chocolat-noir} en carrés et {bananes} en rondelles sur {feuilles-de-gyoza}. Mouille le bord, plie et soude bien.
+Fais croustiller > poele:Fais dorer / egoutter:Égoutte > poele 6 Gyozas > Dore-les dans {huile-neutre} à feu moyen, sur toutes les faces, puis égoutte.
+Sers > parsemer:Sucre glace > melanger > Saupoudre de {sucre-glace} et sers tiède avec {fraises}. Attention, le cœur est brûlant.
+@Bombes de chocolat chaud aux guimauves|gouter|4|chocolat-au-lait guimauves|30|2|hot chocolate bombs chocolate bomb bombe chocolat chaud
+chocolat-au-lait 200 g, cacao 4 cs, sucre 2 cs, guimauves 40 g, lait 800 ml
+Fais les coques > bain:Fais fondre / moule:Tapisse > repos 20 Coques > Fais fondre {chocolat-au-lait} au bain-marie. Étale-le en couche épaisse dans des moules en demi-sphères et laisse durcir au frigo.
+Garnis et ferme > couches:Garnis / boules:Colle > repos 15 Bombes > Démoule. Remplis la moitié des coques de {cacao}, de {sucre} et de {guimauves}. Chauffe le bord des autres sur une assiette tiède et colle-les dessus.
+Fais fondre > bouillir:Chauffe / verser:Verse le lait > bouillir 5 Lait > Chauffe {lait} sans le faire bouillir et verse-le sur la bombe, dans une grande tasse. Remue.
+@Café viennois à la coréenne (einspänner)|gouter|2|cafe creme|5|1|einspanner coffee cream coffee cafe creme coreen viennois
+cafe 300 ml, creme 100 ml, sucre 2 cs, lait-concentre-sucre 1 cs, cacao 1 cc, sel 1 pincee
+Prépare le café > verser:Verse > melanger > Verse {cafe}, bien froid, sur des glaçons dans deux verres. Il se boit aussi chaud.
+Monte la crème > fouetter:Fouette à peine > melanger > Fouette {creme} froide avec {sucre}, {lait-concentre-sucre} et {sel}, juste assez pour qu’elle nappe la cuillère.
+Nappe > verser:Verse doucement / parsemer:Cacao > melanger > Verse la crème tout doucement sur le café et saupoudre de {cacao}. Bois sans mélanger.
+@Glace mousseuse façon bingsu aux fraises|dessert|4|fraises lait|15|1|bingsu patbingsu neige coreenne shaved ice
+lait 600 ml, lait-concentre-sucre 120 g, fraises 400 g, sucre 2 cs, jus-de-citron 1 cs, glace-a-la-vanille 200 g
+Congèle > verser:Verse / frigo:Congélateur > repos 480 Lait glacé > Mélange {lait} avec les deux tiers de {lait-concentre-sucre}. Verse à plat dans un sac de congélation et congèle une nuit.
+Fais le sirop de fraises > ecraser:Écrase / melanger:Mélange > melanger > Écrase la moitié de {fraises} avec {sucre} et {jus-de-citron}. Coupe les autres en morceaux.
+Râpe la neige > ecraser:Écrase fin > melanger > Écrase le lait glacé au rouleau dans son sac, ou mixe-le par à-coups, pour obtenir une neige. Fais-en un dôme dans des bols froids.
+Garnis > verserplat:Nappe > melanger > Ajoute les fraises, le sirop, {glace-a-la-vanille} et le reste du lait concentré. Sers tout de suite.
+@Sorbet mangue coco en 5 minutes|dessert|4|mangue lait-coco|5|1|sorbet mangue coco mango sorbet minute frozen mango
+mangue 500 g, lait-coco 150 ml, citrons-verts 1 piece, miel 2 cs, coco-rapee 2 cs
+Congèle > couper:En dés / frigo:Congélateur > repos 300 Mangue > Coupe {mangue} en dés et congèle-les à plat. Avec de la mangue surgelée, passe à la suite.
+Mixe > ecraser:Mixe > melanger > Mixe la mangue glacée avec {lait-coco}, le jus de {citrons-verts} et {miel}, jusqu’à une texture de glace.
+Sers > parsemer:Coco > melanger > Sers tout de suite avec {coco-rapee}, ou remets 30 minutes au congélateur pour faire des boules.
+@Bouchées glacées aux fruits et au yaourt|gouter|4|yaourt-grec myrtilles chocolat-noir|15|1|yogurt clusters frozen blueberry clusters fruits glaces yaourt chocolat bouchees
+yaourt-grec 200 g, myrtilles 250 g, miel 2 cs, chocolat-noir 150 g, huile-de-coco 1 cs
+Mélange > melanger:Mélange / louche:Forme des tas > repos 120 Au congélateur > Mélange {yaourt-grec}, {miel} et {myrtilles}. Forme des petits tas sur du papier cuisson et congèle-les.
+Enrobe > bain:Fais fondre / tremper:Trempe > couper > Fais fondre {chocolat-noir} avec {huile-de-coco}, laisse tiédir et trempe les bouchées une par une.
+Laisse durcir > frigo:Congélateur > repos 15 Bouchées > Remets au congélateur. Sors-les 5 minutes avant de les manger.
+@Crème brûlée à la glace vanille, 3 ingrédients|dessert|4|glace-a-la-vanille oeuf|10|1|creme brulee 3 ingredients ice cream creme brulee glace fondue
+glace-a-la-vanille 500 g, oeuf 4 piece, sucre 4 cs
+%FOUR 150
+Mélange > fouetter:Mélange > melanger > Laisse fondre {glace-a-la-vanille}, puis mélange-la avec les jaunes de {oeuf} seulement.
+Enfourne > ramequins:Remplis / enfourner:Enfourne > four 40 Crèmes @150 > Verse dans des petits plats, pose-les dans un grand plat rempli d’eau chaude à mi-hauteur et enfourne : le centre doit trembler un peu.
+Caramélise > frigo:Au frais / parsemer:Sucre > repos 180 Crèmes > Laisse au frigo, puis saupoudre de {sucre} et brûle au chalumeau ou sous le gril.
+@Fondant baulois au caramel beurre salé|dessert|8|chocolat-noir caramel|15|1|fondant baulois la baule gateau chocolat fondant
+chocolat-noir 200 g, beurre-demi-sel 200 g, sucre 180 g, oeuf 5 piece, farine 30 g, caramel 60 g
+%FOUR 150
+Fais fondre > bain:Fais fondre > poele 5 Chocolat > Fais fondre {chocolat-noir} avec {beurre-demi-sel}, puis ajoute {caramel}.
+Mélange > fouetter:Fouette doucement > melanger > Mélange {oeuf} et {sucre} sans les faire mousser. Ajoute le chocolat, puis {farine}.
+Enfourne > moule:Verse / enfourner:Enfourne > four 40 Fondant @150 > Verse dans un moule de 20 cm et enfourne. Le centre doit encore trembler.
+Laisse reposer > frigo:Au frais > repos 480 Fondant > Laisse une nuit au frigo. Sors-le une heure avant de le servir.
+@Pâte de coings|gouter|12|coings|30|2|pate de coing pates de fruits coing membrillo
+coings 1000 g, sucre 700 g, jus-de-citron 3 cs
+Cuis les coings > couper:En morceaux / bouillir:Cuis > bouillir 35 Coings > Épluche {coings}, coupe-les en morceaux et cuis-les à l’eau jusqu’à ce qu’ils soient très tendres. Égoutte bien et mixe.
+Dessèche > melanger:Remue sans arrêt / mijoter:À feu doux > bouillir 45 Pâte > Cuis la purée avec {sucre} et {jus-de-citron} à feu doux, en remuant sans arrêt, jusqu’à ce qu’elle se détache du fond. Attention aux éclaboussures brûlantes.
+Sèche > etaler:Étale / repos:Laisse sécher > repos 1440 Pâte > Étale sur 2 cm dans un plat couvert de papier cuisson et laisse sécher un jour ou deux à l’air. Coupe en carrés et roule-les dans un peu de sucre.
+@Pommes de pin au chocolat et aux céréales|gouter|4|cereales chocolat-au-lait|30|1|pommes de pin chocolat pinecone noel cereales nutella
+cereales 100 g, pate-a-tartiner 200 g, biscuits-sables 120 g, chocolat-au-lait 60 g, sucre-glace 1 cs
+Fais la base > ecraser:Écrase / boules:Forme des cônes > repos 30 Cônes > Mixe {biscuits-sables}, puis mélange avec {pate-a-tartiner} et {chocolat-au-lait} fondu. Forme des petits cônes et laisse au frigo.
+Pique les écailles > couches:Pique en écailles > couper > Pique {cereales}, en forme de pétales, tout autour en partant du bas, comme des écailles.
+Fais neiger > parsemer:Sucre glace > melanger > Saupoudre de {sucre-glace} juste avant de servir.
+@Tarte à l’eau façon années 30|dessert|8|beurre|10|1|tarte a l eau water pie depression
+pate-brisee 1 piece, sucre 200 g, farine 35 g, vanille 2 cc, beurre 70 g, sel 1 pincee
+%FOUR 200
+Verse l’eau > foncer:Fonce / verser:Verse > couper > Garnis un moule de 23 cm avec {pate-brisee}. Verse 350 ml d’eau froide dedans, sans mélanger ensuite.
+Garnis > parsemer:Parsème > couper > Mélange {sucre}, {farine} et {sel}, parsème-les sur l’eau, puis ajoute {vanille} et {beurre} en petits morceaux.
+Enfourne > enfourner:Enfourne > four 60 Tarte @200 > Cuis 30 minutes à 200 °C, puis 30 minutes à 180 °C. Le centre tremble encore à la sortie.
+Laisse prendre > frigo:Au frais > repos 240 Tarte > Laisse refroidir, puis mets au frigo : la crème épaissit en refroidissant.
+@Chantilly au beurre de spéculoos|dessert|4|speculoos creme|10|1|whipped cookie butter mousse speculoos biscoff cream
+speculoos 120 g, creme 300 ml, beurre 20 g, lait 40 ml, sucre-glace 2 cs, framboises 120 g
+Fais la pâte de spéculoos > ecraser:Mixe > melanger > Mixe {speculoos} en poudre très fine, puis ajoute {beurre} fondu et {lait} tiède jusqu’à obtenir une pâte lisse.
+Monte > fouetter:Fouette > melanger > Fouette {creme} très froide avec {sucre-glace}. Ajoute-la à la pâte en trois fois, doucement.
+Laisse prendre > ramequins:Remplis / frigo:Au frais > repos 60 Mousse > Répartis en verres et laisse au frigo. Sers avec {framboises}.
+@Latte glacé violet à l’ube|gouter|2|igname lait|10|1|ube latte iced ube ube violet boisson
+igname 120 g, lait 350 ml, lait-concentre-sucre 3 cs, vanille 0.5 cc, sel 1 pincee, cafe 60 ml
+Cuis l’ube > couper:En morceaux / bouillir:Cuis > bouillir 20 Ube > Épluche {igname}, violette si possible (c’est elle, l’ube), coupe-la et cuis-la à l’eau jusqu’à ce qu’elle soit très tendre. Égoutte.
+Mixe > ecraser:Mixe > melanger > Mixe l’ube avec un tiers de {lait}, {lait-concentre-sucre}, {vanille} et {sel} jusqu’à ce que ce soit lisse.
+Sers > verser:Verse > melanger > Verse la crème d’ube dans deux verres pleins de glaçons, ajoute le reste du lait, puis {cafe} tout doucement.
+@Courgettes fondantes longuement cuites, sauce pour pâtes|plat|4|courgette pates|10|1|courgettes bouillies melted zucchini pasta courgette fondue sauce
+courgette 4 piece, pates 350 g, ail 4 piece, huile-olive 5 cs, parmesan 60 g, basilic 4 cs, jus-de-citron 1 cs, piment 0.5 cc
+Fais fondre > couper:En rondelles / poele:Laisse fondre > poele 35 Courgettes > Coupe {courgette} en fines rondelles. Cuis-les à feu moyen avec {huile-olive}, {ail} écrasé et ~, en remuant souvent, jusqu’à ce qu’elles s’écrasent en confiture.
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Garde un verre d’eau > bouillir 10 Pâtes > Cuis {pates} dans l’eau bouillante salée et garde un verre d’eau de cuisson.
+Mélange > melanger:Mélange / parsemer:Parmesan > melanger > Mélange les pâtes, les courgettes et un peu d’eau de cuisson. Ajoute {parmesan}, {basilic}, {piment} et {jus-de-citron}.
+@Sandwich chopped cheese new-yorkais|plat|4|boeuf-hache cheddar|10|1|chopped cheese sandwich bodega new york
+boeuf-hache 500 g, oignon 1 piece, fromage-a-burger 8 piece, pain-burger 4 piece, salade-verte 80 g, tomate 2 piece, mayonnaise 4 cs, ketchup 2 cs, huile-neutre 1 cs
+Cuis la viande > couper:Hache / poele:Cuis et hache > poele 9 Viande > Dore {oignon} haché dans {huile-neutre}. Ajoute {boeuf-hache} et ~, puis cuis en hachant à la spatule jusqu’à ce qu’il n’y ait plus de rose.
+Fais fondre > couches:Pose le fromage > poele 2 Fromage > Pose {fromage-a-burger} dessus, laisse fondre et mélange.
+Garnis > etaler:Tartine / couches:Garnis > couper > Ouvre {pain-burger}, longs si tu en trouves. Tartine de {mayonnaise} et de {ketchup}, ajoute {salade-verte}, {tomate} en tranches et la viande.
+@Bol de riz au thon mayo à la coréenne|plat|2|thon-en-boite riz-a-sushi|15|1|tuna mayo rice bowl kimbap thon tuna mayo coreen chamchi mayo
+riz-a-sushi 180 g, thon-en-boite 140 g, mayonnaise 3 cs, sauce-soja 1 cs, huile-de-sesame 1 cs, oeuf 2 piece, algue-nori 2 piece, graines-de-sesame 1 cs, huile-neutre 1 cc, concombre 150 g
+Cuis le riz > bouillir:Cuis à couvert > bouillir 12 Riz > Rince {riz-a-sushi}, cuis-le à couvert avec 240 ml d’eau, puis laisse reposer 10 minutes hors du feu. Mélange avec {huile-de-sesame}.
+Prépare le thon > egoutter:Égoutte / melanger:Mélange > melanger > Égoutte bien {thon-en-boite} et mélange avec {mayonnaise} et {sauce-soja}.
+Brouille les œufs > poele:Brouille > poele 3 Œufs > Bats {oeuf} et cuis-les dans {huile-neutre} en remuant.
+Dresse > couches:Dresse / parsemer:Nori > melanger > Dans des bols, mets le riz, le thon, les œufs et {concombre} en dés. Parsème de {algue-nori} émiettée et de {graines-de-sesame}.
+@Walking tacos, tacos dans un sachet de chips|plat|4|boeuf-hache chips-tortilla|10|1|walking taco tacos sachet chips doritos
+boeuf-hache 400 g, epices-mexicaines 2 cs, oignon 1 piece, huile-neutre 1 cs, chips-tortilla 200 g, cheddar 100 g, tomate 2 piece, iceberg 100 g, creme-fraiche-epaisse 100 g
+Cuis la viande > couper:Hache / poele:Cuis la viande > poele 11 Viande > Dore {oignon} haché dans {huile-neutre}. Ajoute {boeuf-hache}, {epices-mexicaines} et un demi-verre d’eau, puis cuis jusqu’à ce qu’il n’y ait plus de rose.
+Garnis > ecraser:Écrase un peu / couches:Garnis > melanger > Écrase un peu {chips-tortilla} dans leurs petits sachets, ouverts sur le côté. Ajoute la viande, {cheddar} râpé, {tomate} en dés, {iceberg} émincée et {creme-fraiche-epaisse}. Mange à la fourchette, dans le sachet.
+@Taquitos croustillants au poulet et au fromage|plat|4|blanc-poulet tortillas-de-ble|20|1|taquitos flautas rolled tacos airfryer
+blanc-poulet 450 g, tortillas-de-ble 8 piece, fromage-a-tartiner 120 g, cheddar 120 g, epices-mexicaines 1 cs, citrons-verts 1 piece, huile-neutre 3 cs, avocats 2 piece, coriandre-fraiche 2 cs
+Cuis le poulet > bouillir:Poche / ecraser:Effiloche > bouillir 15 Poulet > Poche {blanc-poulet} dans l’eau frémissante salée jusqu’à cuisson à cœur, puis effiloche-le.
+%FOUR 210
+Garnis et roule > melanger:Mélange / servir:Roule > couper > Mélange le poulet avec {fromage-a-tartiner}, {cheddar} râpé et {epices-mexicaines}. Répartis sur {tortillas-de-ble}, roule serré et pose la fermeture dessous.
+Enfourne > enfourner:Enfourne > four 18 Taquitos @210 > Badigeonne de {huile-neutre} et enfourne jusqu’à ce que ce soit croustillant.
+Sers > ecraser:Écrase > melanger > Écrase {avocats} avec le jus de {citrons-verts}, {coriandre-fraiche} et ~, puis trempe les taquitos dedans.
+@Blooming onion, fleur d’oignon croustillante|entree|4|oignon|25|3|blooming onion oignon fleur bloomin onion
+oignon 2 piece, oeuf 2 piece, lait 200 ml, farine 200 g, paprika 1 cs, ail-en-poudre 2 cc, piment-de-cayenne 0.5 cc, huile-neutre 1000 ml, mayonnaise 5 cs, ketchup 1 cs
+Taille la fleur > couper:En pétales > couper > Prends {oignon} très gros et doux. Coupe le haut, garde la base, puis entaille en 12 à 16 parts sans aller jusqu’au fond. Écarte les pétales.
+Pane deux fois > tremper:Trempe / parsemer:Farine > couper > Bats {oeuf} avec {lait}. Mélange {farine}, {paprika}, {ail-en-poudre}, {piment-de-cayenne} et ~. Passe l’oignon dans la farine, dans l’œuf, puis encore dans la farine.
+Fris > poele:Fais frire / egoutter:Égoutte > poele 10 Oignons > Chauffe {huile-neutre} à 175 °C dans une casserole haute. Plonge l’oignon tête en bas, puis retourne-le à mi-cuisson. Égoutte bien.
+Sers > melanger:Mélange la sauce > melanger > Mélange {mayonnaise} et {ketchup}, et pose la sauce au centre.
+@Baguette farcie au poulet et au fromage|plat|4|pain blanc-poulet|15|1|baguette farcie pain farci poulet stuffed baguette ramadan
+pain 400 g, blanc-poulet 400 g, oignon 1 piece, poivron-rouge 1 piece, creme-fraiche-epaisse 100 g, mozzarella-rapee 200 g, curry 2 cc, huile-olive 2 cs, beurre 30 g, ail 2 piece, persil 2 cs
+Cuis la garniture > couper:En petits dés / poele:Fais dorer > poele 14 Garniture > Dore {blanc-poulet}, {oignon} et {poivron-rouge} en petits dés dans {huile-olive}, avec {curry} et ~, jusqu’à cuisson à cœur. Ajoute {creme-fraiche-epaisse}.
+%FOUR 200
+Farcis > couper:Creuse / couches:Garnis > couper > Ouvre {pain}, en demi-baguettes, sur le dessus et retire un peu de mie. Garnis de poulet et de {mozzarella-rapee}.
+Enfourne > fondre:Beurre à l’ail / enfourner:Enfourne > four 13 Baguettes @200 > Badigeonne de {beurre} fondu avec {ail} râpé et {persil}, puis enfourne jusqu’à ce que le fromage file.
+@Tarte soleil au pesto et au fromage|entree|8|pate-feuilletee pesto|20|2|tarte soleil pesto apero feuilletee
+pate-feuilletee 2 piece, pesto 120 g, parmesan 40 g, mozzarella-rapee 80 g, oeuf 1 piece, graines-de-sesame 1 cs
+Garnis > etaler:Tartine > couper > Tartine une des {pate-feuilletee} de {pesto}, en laissant le bord libre. Parsème de {parmesan} et de {mozzarella-rapee}, puis couvre avec l’autre.
+Forme les rayons > couper:Coupe les rayons / servir:Torsade > repos 15 Au frais > Pose un verre au centre. Coupe en 16 rayons jusqu’au verre et torsade chacun deux fois. Laisse au frais.
+%FOUR 190
+Enfourne > enfourner:Enfourne > four 25 Tarte @190 > Retire le verre, dore avec {oeuf} battu, ajoute {graines-de-sesame} et enfourne jusqu’à ce que ce soit bien doré.
+@Sando aux fraises et à la chantilly|gouter|2|fraises pain-de-mie creme|15|1|fruit sando sando fraise japanese strawberry sandwich
+pain-de-mie 4 piece, fraises 200 g, creme 200 ml, mascarpone 50 g, sucre 2 cs, vanille 0.5 cc
+Monte la crème > fouetter:Monte bien ferme > melanger > Fouette {creme} très froide avec {mascarpone}, {sucre} et {vanille}, jusqu’à ce que ce soit bien ferme.
+Monte > etaler:Tartine / couches:Range les fraises > repos 60 Sandos > Tartine {pain-de-mie}, sans croûte, d’une couche épaisse. Range {fraises} en diagonale, couvre de crème, referme, emballe et laisse au frais.
+Tranche > couper:En diagonale > couper > Coupe en diagonale, en passant par les fraises, avec un couteau chaud et sec.
+@Harcha, galettes marocaines à la semoule|gouter|4|semoule beurre|10|1|harcha galette semoule marocaine
+semoule 300 g, beurre 90 g, sucre 2 cs, levure-chimique 6 g, sel 0.5 cc, lait 160 ml, miel 3 cs
+Sable > melanger:Sable > melanger > Mélange {semoule} fine, {sucre}, {levure-chimique} et {sel}, puis frotte avec {beurre} fondu.
+Mouille > verser:Verse / repos:Laisse gonfler > repos 5 Pâte > Ajoute {lait} sans pétrir, laisse gonfler, puis aplatis en galettes épaisses d’un centimètre. Passe-les dans un peu de semoule.
+Cuis > poele:Fais dorer > poele 14 Harcha > Cuis à sec, à feu doux, environ 7 minutes par face. Sers tiède avec {miel}.
+@Bissara, soupe de fèves marocaine|plat|4|feves|10|1|bissara bessara soupe feves cassees
+feves 600 g, ail 4 piece, cumin 2 cc, paprika 1 cc, huile-olive 5 cs, jus-de-citron 2 cs, pain 4 piece
+Cuis les fèves > couper:Écrase l’ail / mijoter:Laisse mijoter > bouillir 30 Fèves > Mets {feves} épluchées, {ail} et un litre d’eau dans une casserole. Écume et cuis jusqu’à ce que tout s’écrase. Avec des fèves cassées sèches, compte 300 g et une heure.
+Mixe > ecraser:Mixe > melanger > Mixe avec {cumin}, {jus-de-citron} et ~. Ajoute un peu d’eau si c’est trop épais.
+Sers > verserplat:Huile d’olive > melanger > Nappe de {huile-olive}, saupoudre de {paprika} et sers brûlant avec {pain}.
+@Amlou, crème d’amandes grillées au miel|gouter|8|amandes miel|15|1|amlou amande argan
+amandes 250 g, miel 6 cs, huile-d-arachide 100 ml, sel 1 pincee
+%FOUR 170
+Torréfie > enfourner:Enfourne > four 14 Amandes @170 > Étale {amandes} sur une plaque et enfourne jusqu’à ce qu’elles soient bien dorées dedans. Laisse refroidir.
+Mixe > ecraser:Mixe longtemps > melanger > Mixe longtemps, jusqu’à ce que la pâte coule. Ajoute {miel}, {sel}, puis {huile-d-arachide} en filet. L’huile d’argan alimentaire est encore meilleure.
+@Mangues givrées à la crème|dessert|4|mangue creme|20|2|mangue givree mango ice cream mangue glacee fruit givre
+mangue 800 g, lait-concentre-sucre 120 g, creme 200 ml, jus-de-citron 1 cs
+Creuse > couper:Creuse / ecraser:Mixe > couper > Coupe {mangue} près du noyau et creuse la chair sans percer la peau. Mixe la chair avec {jus-de-citron} et {lait-concentre-sucre}.
+Monte > fouetter:Monte > melanger > Fouette {creme} bien froide et mélange-la doucement à la mangue.
+Congèle > moule:Remplis les peaux / frigo:Congélateur > repos 360 Mangues > Remplis les peaux et congèle. Sors-les 10 minutes avant de servir, puis coupe en tranches.
+@Mousse au chocolat à l’eau, un seul ingrédient|dessert|4|chocolat-noir|10|2|mousse chocolat a l eau 1 ingredient chocolate water mousse herve this vegan
+chocolat-noir 240 g, fleur-de-sel 1 pincee
+Fais fondre > bain:Fais fondre > poele 4 Chocolat > Fais fondre {chocolat-noir} haché avec 200 ml d’eau à feu très doux, jusqu’à ce que ce soit lisse.
+Fouette sur la glace > fouetter:Fouette > melanger > Pose le saladier dans un bain d’eau et de glaçons, puis fouette. Arrête-toi dès que la mousse se tient : elle durcit d’un coup. Si elle graine, refais-la fondre et recommence.
+Sers > parsemer:Fleur de sel > melanger > Répartis dans 4 verres, ajoute {fleur-de-sel} et sers tout de suite.
+@Crevettes dynamite, sauce crémeuse pimentée|entree|4|crevettes|20|2|dynamite shrimp bang bang shrimp crevettes bang bang
+crevettes 500 g, maizena 80 g, oeuf 2 piece, paprika 1 cc, huile-neutre 10 cs, mayonnaise 5 cs, sriracha 1 cs, miel 1 cs, iceberg 120 g, oignons-nouveaux 2 piece
+Enrobe > egoutter:Sèche / tremper:Enrobe > couper > Décortique et sèche {crevettes}. Passe-les dans {oeuf} battu, puis dans {maizena} mélangée à {paprika} et à ~.
+Fais croustiller > poele:Fais dorer / egoutter:Égoutte > poele 6 Crevettes > Dore-les dans {huile-neutre} bien chaude, en plusieurs fois, 2 minutes par face, puis égoutte sur une grille.
+Nappe > melanger:Mélange la sauce / servir:Sers aussitôt > melanger > Mélange {mayonnaise}, {sriracha} et {miel}. Enrobe les crevettes au dernier moment et sers sur {iceberg} émincée, avec {oignons-nouveaux}.
+@Croissant burrata, pesto et tomates|plat|2|croissants burrata|10|1|burrata croissant sandwich croissant sale croissant burrata pistache
+croissants 2 piece, burrata 125 g, pesto 2 cs, tomates-cerises 150 g, roquette 30 g, jambon-cru 2 piece, vinaigre-balsamique 1 cs, huile-olive 1 cs, poivre 1 pincee
+%FOUR 170
+Réchauffe > enfourner:Enfourne > four 5 Croissants @170 > Passe {croissants} au four pour les rendre croustillants, puis ouvre-les.
+Prépare les tomates > poele:Laisse éclater > poele 4 Tomates > Fais éclater {tomates-cerises} dans {huile-olive}, puis ajoute {vinaigre-balsamique} et {poivre}.
+Garnis > etaler:Tartine / couches:Garnis > couper > Tartine de {pesto}, ajoute {roquette}, {jambon-cru}, {burrata} déchirée et les tomates.
+@Petits sandwichs soudés beurre de cacahuète et confiture|gouter|4|pain-de-mie beurre-de-cacahuete|10|1|uncrustables homemade uncrustable pbj sandwich
+pain-de-mie 8 piece, beurre-de-cacahuete 6 cs, confiture 4 cs
+Tartine > etaler:Tartine > couper > Tartine {pain-de-mie} d’une fine couche de {beurre-de-cacahuete}, sur les deux faces intérieures : la confiture ne mouillera pas le pain. Mets une cuillère de {confiture} au centre et referme.
+Soude > moule:Découpe / servir:Soude > couper > Découpe un rond avec un grand verre, puis appuie tout autour avec une fourchette pour souder.
+Garde > frigo:Au frais > repos 15 Sandwichs > Mets au frais, ou congèle-les bien emballés : sortis le matin, ils sont prêts à midi.

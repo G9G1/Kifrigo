@@ -517,3 +517,16 @@ es: Fideuà aux fruits de mer | Zarzuela de poissons et fruits de mer
 se: Saumon gravlax à l’aneth | Tarte au Daim façon IKEA
 no: Saumon gravlax à l’aneth
 
+# Dernière série TikTok (1er janv. 2027)
+us: Petits sandwichs soudés beurre de cacahuète et confiture | Crevettes dynamite, sauce crémeuse pimentée | Soupe taco au bœuf et aux haricots | Soupe de brocoli au cheddar dans un pain creusé | Frites de poulet à l’ail et au parmesan | Tacos au poulet buffalo | Bouchées de steak au beurre à l’ail | Lasagnes de tortillas façon tacos | Boat dip, sauce tomate pimentée et cheddar | Frog bread, petits pains grenouilles | Cookie pie, tarte cookie au cœur coulant | Tarte à l’eau façon années 30 | Sandwich chopped cheese new-yorkais | Walking tacos, tacos dans un sachet de chips | Blooming onion, fleur d’oignon croustillante
+mx: Taquitos croustillants au poulet et au fromage
+it: Pizza fritta napolitaine
+kr: Œufs marinés à la coréenne (mayak gyeran) | Dubai chewy cookie, boule de guimauve à la pistache | Café viennois à la coréenne (einspänner) | Glace mousseuse façon bingsu aux fraises | Bol de riz au thon mayo à la coréenne
+jp: Sando aux fraises et à la chantilly
+at: Café viennois à la coréenne (einspänner)
+ph: Latte glacé violet à l’ube
+fr: Mousse au chocolat à l’eau, un seul ingrédient | Torsades feuilletées au parmesan | Pommes paillasson | Fondant baulois au caramel beurre salé | Pâte de coings | Tarte soleil au pesto et au fromage
+es: Pâte de coings
+pt: Pâte de coings
+ma: Harcha, galettes marocaines à la semoule | Bissara, soupe de fèves marocaine | Amlou, crème d’amandes grillées au miel
+eg: Bissara, soupe de fèves marocaine

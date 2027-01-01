@@ -90,7 +90,7 @@ def assaisonner(x, I, L, p, type_):
     cc = min((poids * .0055 - deja) / 5, .4 * p)
     if cc < .13: return 1, 'pincee'
     return max(.25, round(cc * 4) / 4 if cc < 1 else int(cc * 2 + .01) / 2), 'cc'
-ENTIERS = 'Rôti de |Gigot|Oie |Pintade|Poule au pot|Terrine|Pastilla|Spanakopita|Pissaladière|Flamiche|Focaccia|Fougasse|Pain maison|Pain naan|Pâte à pizza|Mont d’or|Socca|Mille-feuille|Strudel|Pudding|Cassoulet|Pizza rolls|Pain hérisson|Pulled beef|Rigatoni gratinés debout'
+ENTIERS = 'Rôti de |Gigot|Oie |Pintade|Poule au pot|Terrine|Pastilla|Spanakopita|Pissaladière|Flamiche|Focaccia|Fougasse|Pain maison|Pain naan|Pâte à pizza|Mont d’or|Socca|Mille-feuille|Strudel|Pudding|Cassoulet|Pizza rolls|Pain hérisson|Pulled beef|Rigatoni gratinés debout|Fondant baulois|Cookie pie'
 def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, pre=None, texteA='', extra=None, equip=None):
     I = [list(i) for i in I]
     L = []
@@ -110,7 +110,8 @@ def fabriquer(id, titre, type_, p, prep, diff, I, lignes, princ, sub, mins, en, 
         tx = tx.replace('[A]', texteA).replace('[PREP]', sub.get('PREP', '')).replace('[CUT]', sub.get('CUT', ''))
         tx = tx.replace('{X}', '{' + sub['X'] + '}').replace('[X]', sub['le']) if 'X' in sub else tx
         tx = accord(tx, sub['n']) if 'n' in sub else tx
-        tx = re.sub(r'\bde le ', 'du ', tx).replace('de les ', 'des ').replace(' à le ', ' au ').replace(' à les ', ' aux ')
+        # « de le servir », « de les manger » : ce n'est pas un article, on n'y touche pas.
+        tx = re.sub(r'\b(de|à) (les?) (?!(?:[a-zéèêç]{2,}er|servir|sortir|cuire|faire|mettre|garnir|rôtir|pétrir|battre|réduire|remettre|tenir|ouvrir|couvrir|farcir)\b)', lambda m: {'dele': 'du ', 'deles': 'des ', 'àle': 'au ', 'àles': 'aux '}[m[1] + m[2]], tx)
         m = re.search(r'un (moule[^.,]*?|plat haut) de (\d+) cm|un moule de (\d+) cm', tx)
         m2 = re.search(r'(moule(?: à (?:cake|soufflé|fond amovible)| carré| haut| qui va sur le feu)?(?: beurré)?(?: et fariné)?) de (\d+) cm', tx)
         if m2:
@@ -280,7 +281,7 @@ for v in lignes('fruits.txt'):
 # --- plats du monde
 CRU = 'Poisson cru : prends-le très frais et congèle-le d’abord 7 jours au congélateur, à cause des parasites. Déconseillé aux femmes enceintes, aux jeunes enfants et aux personnes fragiles.'
 BASES = set('''Pommes de terre sautées à l’ail|Œufs brouillés crémeux|Rôti de bœuf au four|Gigot d’agneau rôti à l’ail|Rôti de dinde au four|Sole meunière|Sardines grillées au citron|Burger maison classique|Pâtes au pesto maison|Sandwich jambon-beurre|Sandwich grillé au cheddar|Purée express au fromage|Frites surgelées au four bien croustillantes|Crêpes au sucre|Gâteau au yaourt nature|Cookies aux pépites de chocolat|Tiramisu au café|Pommes au four au miel|Radis au beurre et à la fleur de sel|Pain à la banane|Pain maison en cocotte|Pâte à pizza maison|Galettes de sarrasin maison|Edamame à la fleur de sel'''.split('|'))
-for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [b for f in ('complement-1.txt','complement-2.txt','complement-3.txt','complement-4.txt','tiktok.txt','tiktok-2.txt','nouveautes.txt','pays-afrique.txt','pays-asie.txt','pays-ameriques.txt','pays-europe.txt','pays-petits.txt','desserts-2.txt','plats-2.txt','entrees-2.txt','desserts-3.txt') for b in R(f).split('\n@')[1:]] + [('B', b) for b in R('basiques.txt').split('\n@')[1:]]:
+for b in R('monde.txt').split('\n@')[1:] + R('entrees.txt').split('\n@')[1:] + [b for f in ('complement-1.txt','complement-2.txt','complement-3.txt','complement-4.txt','tiktok.txt','tiktok-2.txt','nouveautes.txt','pays-afrique.txt','pays-asie.txt','pays-ameriques.txt','pays-europe.txt','pays-petits.txt','desserts-2.txt','plats-2.txt','entrees-2.txt','desserts-3.txt','tiktok-3.txt') for b in R(f).split('\n@')[1:]] + [('B', b) for b in R('basiques.txt').split('\n@')[1:]]:
     basique = isinstance(b, tuple); b = b[1] if basique else b
     L = b.strip().split('\n'); h = L[0].split('|')
     if len(h) != 7: err.append('monde ' + L[0]); continue
