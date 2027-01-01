@@ -1,0 +1,243 @@
+
+@Gyros de poulet, pita et tzatziki|plat|4|blanc-poulet pain-pita|20|1|gyros poulet grec pita chicken gyros tiktok tik tok viral tendance
+blanc-poulet 600 g, yaourt-grec 80 g, citrons 1 piece, ail 2 piece, origan 2 cc, paprika 1 cc, huile-olive 3 cs, pain-pita 4 piece, tzatziki 200 g, tomate 2 piece, oignons-rouges 1 piece, frites-surgelees 400 g
+Marine > melanger:Mélange / frigo:Au frais > repos 30 Poulet > Mélange {blanc-poulet} en fines lanières avec {yaourt-grec}, le jus de {citrons}, {ail} écrasé, {origan}, {paprika} et ~.
+%FOUR 210
+Cuis les frites > enfourner:Enfourne > four 22 Frites @210 > Enfourne {frites-surgelees} bien étalées.
+Dore le poulet > poele:Fais dorer > poele 11 Poulet > Dore le poulet dans {huile-olive} bien chaude, sans trop remuer, jusqu’à ce qu’il grille sur les bords.
+Garnis > couches:Garnis > melanger > Réchauffe {pain-pita}, tartine de {tzatziki}, puis ajoute poulet, {tomate} et {oignons-rouges} émincés et quelques frites. Roule dans du papier.
+@Gyros au bœuf façon kebab maison|plat|4|boeuf-hache pain-pita|15|1|gyros boeuf kebab maison viande roulee four donair tiktok tik tok viral tendance
+boeuf-hache 600 g, oignon 1 piece, ail-en-poudre 1 cc, cumin 1 cc, paprika 2 cc, origan 2 cc, pain-pita 4 piece, yaourt-grec 200 g, citrons 0.5 piece, concombre 0.5 piece, salade-verte 80 g, tomate 2 piece
+%FOUR 220
+Prépare la viande > ecraser:Mixe / etaler:Étale et roule > melanger > Mixe {boeuf-hache}, {oignon}, {ail-en-poudre}, {cumin}, {paprika}, {origan} et ~. Étale très fin entre deux feuilles de papier cuisson, puis roule avec le papier.
+Enfourne > enfourner:Enfourne > four 22 Viande @220 > Enfourne le rouleau, déroule-le, casse la viande en lanières et remets-la 3 minutes pour la griller.
+Fais la sauce > melanger:Mélange > melanger > Mélange {yaourt-grec}, le jus de {citrons}, {concombre} râpé bien essoré et ~.
+Garnis > couches:Garnis > melanger > Remplis {pain-pita} chauds de sauce, {salade-verte}, {tomate} en tranches et viande.
+@Enchiladas au bœuf haché|plat|4|boeuf-hache tortillas-de-ble|20|1|enchilada boeuf mexicain gratin tortillas
+boeuf-hache 500 g, tortillas-de-ble 8 piece, oignon 1 piece, poivron-rouge 1 piece, haricots-rouges 250 g, cumin 2 cc, paprika-fume 2 cc, piment 0.5 cc, coulis-de-tomates 500 ml, huile-olive 1 cs, cheddar 180 g, creme-fraiche-epaisse 100 g, coriandre-fraiche 2 cs
+Fais la sauce > mijoterpoele:Laisse mijoter > poele 8 Sauce > Chauffe {coulis-de-tomates} avec la moitié de {cumin} et de {paprika-fume}, {piment} et ~.
+Cuis la viande > couper:En petits dés / poele:Cuis la viande > poele 13 Viande > Fais revenir {oignon} et {poivron-rouge} en petits dés dans {huile-olive}. Ajoute {boeuf-hache}, le reste des épices et {haricots-rouges} rincés.
+%FOUR 200
+Roule > etaler:Garnis et roule / verserplat:Nappe > melanger > Étale un peu de sauce dans un plat. Garnis {tortillas-de-ble}, roule-les, serre-les dans le plat, nappe du reste de sauce et couvre de {cheddar} râpé.
+Enfourne > enfourner:Enfourne > four 20 Enchiladas @200 > Enfourne jusqu’à ce que le fromage dore. Sers avec {creme-fraiche-epaisse} et {coriandre-fraiche}.
+@Enchiladas aux haricots noirs et à la patate douce|plat|4|haricots-noirs patates-douces|20|1|enchilada vegetarienne haricots noirs patate douce
+haricots-noirs 500 g, patates-douces 400 g, tortillas-de-ble 8 piece, oignon 1 piece, ail 2 piece, cumin 2 cc, coulis-de-tomates 500 ml, piment 0.5 cc, huile-olive 2 cs, mozzarella-rapee 180 g, avocats 1 piece, citrons-verts 1 piece
+Dore les légumes > couper:En petits dés / poele:Fais dorer > poele 14 Garniture > Dore {patates-douces} en petits dés et {oignon} haché dans {huile-olive}, à couvert. Ajoute {ail}, {cumin}, {haricots-noirs} rincés et ~.
+%FOUR 200
+Roule > etaler:Garnis et roule / verserplat:Nappe > melanger > Garnis {tortillas-de-ble}, roule-les et serre-les dans un plat. Nappe de {coulis-de-tomates} mélangé à {piment}, puis couvre de {mozzarella-rapee}.
+Enfourne > enfourner:Enfourne > four 20 Enchiladas @200 > Enfourne jusqu’à ce que le fromage dore. Ajoute {avocats} en dés et le jus de {citrons-verts}.
+@Empanadas au poulet et au fromage|plat|4|blanc-poulet pate-brisee|30|2|empanada poulet chausson argentin
+pate-brisee 2 piece, blanc-poulet 400 g, oignon 1 piece, poivron-rouge 1 piece, paprika-fume 1 cc, cumin 1 cc, concentre-tomate 1 cs, mozzarella-rapee 120 g, huile-olive 2 cs, oeuf 1 piece
+Fais la farce > couper:En tout petits dés / poele:Fais dorer > poele 13 Farce > Dore {oignon}, {poivron-rouge} et {blanc-poulet} en tout petits dés dans {huile-olive}. Ajoute {paprika-fume}, {cumin}, {concentre-tomate} et ~. Laisse tiédir.
+%FOUR 200
+Forme > couper:Découpe / etaler:Plie > melanger > Découpe {pate-brisee} en ronds. Garnis de farce et de {mozzarella-rapee}, plie en deux et soude à la fourchette.
+Enfourne > jaune:Dore / enfourner:Enfourne > four 22 Empanadas @200 > Dore avec {oeuf} battu et enfourne jusqu’à ce qu’ils soient bien dorés.
+@Empanadas au thon et à la tomate|plat|4|thon-en-boite pate-brisee|25|1|empanada thon tomate oeuf chausson
+pate-brisee 2 piece, thon-en-boite 280 g, oignon 1 piece, poivron-vert 1 piece, coulis-de-tomates 150 ml, olives-vertes 50 g, oeuf 2 piece, huile-olive 2 cs, paprika 1 cc
+Cuis un œuf > bouillir:Fais cuire > bouillir 10 Œuf > Cuis un œuf à l’eau bouillante ({oeuf} au total), rafraîchis et hache-le.
+Fais la farce > couper:En petits dés / mijoterpoele:Laisse réduire > poele 12 Farce > Fais revenir {oignon} et {poivron-vert} en petits dés dans {huile-olive}. Ajoute {coulis-de-tomates} et {paprika}, laisse réduire, puis {thon-en-boite} égoutté, {olives-vertes} hachées et l’œuf dur.
+%FOUR 200
+Forme > couper:Découpe / etaler:Plie > melanger > Découpe {pate-brisee} en ronds, garnis, plie en deux et soude à la fourchette.
+Enfourne > jaune:Dore / enfourner:Enfourne > four 22 Empanadas @200 > Dore avec l’œuf cru battu et enfourne.
+@Calzone aux épinards et à la ricotta|plat|4|epinards ricotta|20|1|calzone epinard ricotta vegetarienne pizza pliee
+pate-a-pizza 2 piece, epinards 400 g, ricotta 300 g, mozzarella-rapee 150 g, ail 2 piece, parmesan 40 g, huile-olive 2 cs, muscade 1 pincee, sauce-pizza 150 g
+Cuis les épinards > poele:Fais tomber > poele 6 Épinards > Fais tomber {epinards} avec {ail} haché dans la moitié de {huile-olive}. Presse bien pour retirer l’eau.
+%FOUR 230
+Garnis > melanger:Mélange / etaler:Plie > melanger > Mélange épinards, {ricotta}, {mozzarella-rapee}, {parmesan}, {muscade} et ~. Étale sur la moitié de {pate-a-pizza}, plie en deux et roule les bords.
+Enfourne > enfourner:Enfourne > four 17 Calzone @230 > Huile le dessus, fais une petite entaille et enfourne. Sers avec {sauce-pizza} tiède.
+@Calzone au poulet, au pesto et à la mozzarella|plat|4|blanc-poulet pesto|20|1|calzone poulet pesto pizza pliee
+pate-a-pizza 2 piece, blanc-poulet 350 g, pesto 100 g, mozzarella 250 g, tomates-sechees 60 g, huile-olive 2 cs, origan 1 cc
+Dore le poulet > couper:En petits dés / poele:Fais dorer > poele 9 Poulet > Dore {blanc-poulet} en petits dés dans la moitié de {huile-olive}, avec {origan} et ~.
+%FOUR 230
+Garnis > egoutter:Égoutte / etaler:Plie > melanger > Tartine la moitié de {pate-a-pizza} de {pesto}. Ajoute le poulet, {mozzarella} bien égouttée et {tomates-sechees}, plie en deux et roule les bords.
+Enfourne > enfourner:Enfourne > four 17 Calzone @230 > Huile le dessus, fais une petite entaille et enfourne jusqu’à ce que la pâte soit dorée.
+@Focaccia aux tomates cerises et aux olives|plat|6|tomates-cerises olives-noires|15|1|focaccia tomate olive pain italien moelleuse tiktok tik tok viral tendance
+farine 500 g, levure-de-boulanger-seche 7 g, sel 2 cc, huile-olive 6 cs, tomates-cerises 250 g, olives-noires 80 g, romarin 1 cs, fleur-de-sel 1 cc
+Fais la pâte > melanger:Mélange > melanger > Mélange {farine}, {levure-de-boulanger-seche}, {sel}, 400 ml d’eau tiède et un tiers de {huile-olive} à la cuillère. La pâte est très collante, c’est normal.
+Laisse lever > repos:Laisse lever > repos 90 Pâte > Couvre et laisse doubler. Replie les bords vers le centre deux fois pendant ce temps.
+Étale > etaler:Étale / piquer:Fais des trous > repos 30 Focaccia > Verse la pâte dans un plat bien huilé, laisse lever encore, puis enfonce tes doigts huilés jusqu’au fond.
+%FOUR 220
+Enfourne > parsemer:Garnis / enfourner:Enfourne > four 25 Focaccia @220 > Ajoute {tomates-cerises}, {olives-noires}, {romarin}, {fleur-de-sel} et le reste de l’huile, puis enfourne.
+@Focaccia garnie mortadelle, burrata et pistache|plat|4|mortadelle burrata|10|1|focaccia sandwich mortadelle pistache burrata italien tiktok tik tok viral tendance
+pain 600 g, mortadelle 200 g, burrata 2 piece, pistaches 50 g, basilic 4 cs, parmesan 30 g, huile-olive 4 cs, roquette 60 g, citrons 0.5 piece
+Fais le pesto > ecraser:Mixe > melanger > Mixe {basilic}, {parmesan}, {huile-olive}, le jus de {citrons} et la moitié de {pistaches}.
+Chauffe le pain > poele:Fais griller > poele 4 Pain > Coupe {pain}, de la focaccia si possible, en deux dans l’épaisseur et toaste la mie.
+Garnis > etaler:Tartine / couches:Garnis > melanger > Tartine de pesto, puis ajoute {roquette}, {mortadelle} en vagues et {burrata} déchirée. Parsème du reste des pistaches concassées et referme.
+@Bruschetta à la burrata et au jambon cru|entree|4|burrata jambon-cru|10|1|bruschetta burrata jambon tartine italienne apero
+pain 8 piece, burrata 2 piece, jambon-cru 8 piece, tomates-cerises 200 g, ail 1 piece, huile-olive 3 cs, basilic 2 cs, vinaigre-balsamique 1 cs
+Grille le pain > poele:Fais griller / frotter:Frotte d’ail > poele 5 Pain > Grille {pain} en tranches avec la moitié de {huile-olive}, puis frotte avec {ail}.
+Prépare > couper:En quartiers > couper > Coupe {tomates-cerises} en quatre et mélange avec le reste de l’huile et ~.
+Garnis > couches:Garnis > melanger > Sur le pain, pose les tomates, {jambon-cru} et {burrata} déchirée. Ajoute {basilic} et {vinaigre-balsamique}, et sers tout de suite.
+@Bruschetta aux champignons et au parmesan|entree|4|champignon parmesan|10|1|bruschetta champignon tartine italienne vegetarienne
+pain 8 piece, champignon 400 g, ail 2 piece, beurre 20 g, huile-olive 2 cs, thym 1 cc, ricotta 150 g, parmesan 40 g, persil 2 cs
+Dore les champignons > couper:Émince / poele:Fais dorer > poele 10 Champignons > Dore {champignon} émincés dans {beurre} et la moitié de {huile-olive}. Ajoute {thym}, un peu d’ail haché et ~.
+Grille le pain > poele:Fais griller / frotter:Frotte d’ail > poele 5 Pain > Grille {pain} en tranches avec le reste de l’huile, puis frotte avec le reste de {ail}.
+Garnis > etaler:Tartine / parsemer:Parsème > melanger > Tartine de {ricotta}, ajoute les champignons, {parmesan} en copeaux et {persil}.
+@Arancini à la bolognaise|plat|4|riz-risotto boeuf-hache|35|2|arancini viande ragu boulettes riz siciliennes
+riz-risotto 250 g, bouillon-de-boeuf 750 ml, safran 1 pincee, parmesan 50 g, boeuf-hache 200 g, oignon 1 piece, petits-pois 80 g, coulis-de-tomates 200 ml, mozzarella 125 g, oeuf 2 piece, farine 60 g, chapelure 120 g, huile-neutre 500 ml
+Cuis le riz > mijoter:Laisse absorber > bouillir 18 Riz > Cuis {riz-risotto} dans {bouillon-de-boeuf} avec {safran}, en remuant, jusqu’à ce qu’il soit très épais. Ajoute {parmesan}, étale sur une plaque et laisse refroidir.
+Fais la farce > couper:Hache / mijoterpoele:Laisse réduire > poele 20 Farce > Cuis {oignon} haché et {boeuf-hache}, ajoute {petits-pois}, {coulis-de-tomates} et ~. La sauce doit être bien sèche.
+Forme > boules:Façonne / tremper:Pane > melanger > Enferme un peu de farce et de {mozzarella} dans chaque boule de riz. Passe-les dans {farine}, {oeuf} battus, puis {chapelure}.
+Fris > poele:Fais frire > poele 12 Arancini > Chauffe {huile-neutre} à 170 °C et fris les boules en plusieurs fois, jusqu’à ce qu’elles soient bien dorées.
+@Arancini aux champignons et à la mozzarella, au four|plat|4|riz-risotto champignon|30|2|arancini four sans friture champignon reste de risotto
+riz-risotto 250 g, bouillon-de-legumes 750 ml, champignon 250 g, oignon 1 piece, beurre 30 g, parmesan 50 g, mozzarella 125 g, oeuf 2 piece, chapelure 120 g, huile-olive 4 cs, coulis-de-tomates 300 ml
+Cuis le riz > couper:Hache / mijoter:Laisse absorber > bouillir 24 Riz > Dore {champignon} et {oignon} hachés dans {beurre}. Ajoute {riz-risotto}, puis {bouillon-de-legumes} en remuant jusqu’à ce que ce soit très épais. Ajoute {parmesan}, étale et laisse refroidir.
+%FOUR 210
+Forme > boules:Façonne / tremper:Pane > melanger > Enferme un morceau de {mozzarella} dans chaque boule de riz. Passe-les dans {oeuf} battus, puis {chapelure}.
+Enfourne > verser:Arrose / enfourner:Enfourne > four 25 Arancini @210 > Arrose de {huile-olive} et enfourne en les retournant à mi-cuisson. Sers avec {coulis-de-tomates} chaud.
+@Poulet loc lac|plat|4|blanc-poulet tomate|15|1|loc lac poulet cambodge riz tomate lok lak
+blanc-poulet 600 g, sauce-soja 3 cs, sauce-d-huitre 2 cs, sucre 1 cs, ail 3 piece, poivre 1 cc, citrons-verts 1 piece, huile-neutre 2 cs, oeuf 4 piece, salade-verte 100 g, tomate 2 piece, oignons-rouges 1 piece
+%RIZ riz-thai
+Marine > couper:En cubes / melanger:Mélange > repos 15 Poulet > Mélange {blanc-poulet} en cubes avec {sauce-soja}, {sauce-d-huitre}, {sucre} et {ail} haché.
+Saisis > poele:Saisis > poele 9 Poulet > Saisis le poulet à feu vif dans la moitié de {huile-neutre}, jusqu’à ce que la sauce brille.
+Cuis les œufs > poele:Au plat > poele 4 Œufs > Cuis {oeuf} au plat dans le reste de l’huile, jusqu’à ce que le blanc soit bien pris.
+Dresse > couches:Dresse > melanger > Sur {salade-verte}, {tomate} et {oignons-rouges} en rondelles, pose le riz, le poulet et l’œuf. Sers avec {poivre} et le jus de {citrons-verts} mélangés, pour tremper.
+@Poulet korma crémeux aux amandes|plat|4|blanc-poulet yaourt|15|1|korma poulet curry doux indien cajou amande
+blanc-poulet 600 g, oignon 2 piece, ail 3 piece, gingembre 1 cs, beurre-clarifie 2 cs, garam-masala 2 cc, curcuma 0.5 cc, cardamome 0.5 cc, poudre-d-amandes 50 g, yaourt 150 g, creme 150 ml, coriandre-fraiche 2 cs, amandes-effilees 20 g
+%RIZ riz-basmati
+Fais la base > couper:Hache / poele:Fais dorer > poele 11 Base > Dore {oignon} émincés dans {beurre-clarifie}, puis ajoute {ail}, {gingembre}, {garam-masala}, {curcuma} et {cardamome}. Mixe avec un verre d’eau.
+Cuis le poulet > couper:En cubes / mijoterpoele:Laisse mijoter > poele 16 Poulet > Remets la sauce avec {blanc-poulet} en cubes, {poudre-d-amandes}, {yaourt} et ~. Laisse mijoter à feu doux.
+Finis > verser:Verse / parsemer:Parsème > poele 3 Sauce > Ajoute {creme}, {coriandre-fraiche} et {amandes-effilees} grillées.
+@Biryani aux crevettes|plat|4|crevettes riz-basmati|20|2|biryani crevette riz indien epice prawn biryani
+crevettes 500 g, riz-basmati 300 g, yaourt 120 g, oignon 2 piece, tomate 2 piece, ail 3 piece, gingembre 1 cs, garam-masala 2 cc, curcuma 0.5 cc, piment 0.5 cc, beurre-clarifie 3 cs, safran 1 pincee, menthe 3 cs, coriandre-fraiche 3 cs
+Marine > melanger:Mélange > repos 15 Crevettes > Mélange {crevettes} décortiquées avec {yaourt}, {curcuma}, {piment}, la moitié de {garam-masala} et ~.
+Cuis le riz à moitié > egoutter:Rince / bouillir:Fais cuire > bouillir 6 Riz > Cuis {riz-basmati} rincé à l’eau salée 6 minutes, puis égoutte : il doit rester ferme.
+Fais la base > couper:Émince / mijoterpoele:Laisse mijoter > poele 17 Base > Dore {oignon} émincés dans {beurre-clarifie} et garde-en la moitié. Ajoute {ail}, {gingembre}, {tomate} en dés et le reste des épices, puis les crevettes, deux minutes.
+Cuis à l’étouffée > couches:Superpose / mijoter:Couvre > poele 14 Biryani > Couvre de riz, puis ajoute {safran} dans un peu d’eau tiède, {menthe} et {coriandre-fraiche}. Ferme bien et cuis à feu très doux. Ajoute les oignons gardés.
+@Biryani à l’agneau|plat|6|epaule-d-agneau riz-basmati|25|3|biryani agneau mouton riz indien epice mutton biryani
+epaule-d-agneau 1000 g, riz-basmati 450 g, yaourt 200 g, oignon 3 piece, ail 4 piece, gingembre 2 cs, garam-masala 1 cs, curcuma 1 cc, piment 0.5 cc, cannelle 0.5 cc, beurre-clarifie 4 cs, safran 1 pincee, menthe 4 cs, coriandre-fraiche 4 cs
+Marine > couper:En cubes / frigo:Au frais > repos 120 Agneau > Mélange {epaule-d-agneau} en cubes avec {yaourt}, {ail} écrasé, {gingembre}, {garam-masala}, {curcuma}, {piment}, {cannelle} et ~.
+Mijote > couper:Émince / mijoter:Couvre > bouillir 75 Agneau > Dore {oignon} émincés dans {beurre-clarifie} et garde-en la moitié. Ajoute la viande et sa marinade, un verre d’eau, couvre et laisse mijoter jusqu’à ce que ce soit tendre.
+Cuis le riz à moitié > egoutter:Rince / bouillir:Fais cuire > bouillir 6 Riz > Cuis {riz-basmati} rincé à l’eau salée 6 minutes, puis égoutte.
+Cuis à l’étouffée > couches:Superpose / mijoter:Couvre > poele 20 Biryani > Couvre la viande de riz, puis ajoute {safran} dans un peu d’eau tiède, {menthe}, {coriandre-fraiche} et les oignons gardés. Ferme bien et cuis à feu très doux.
+@Pastilla aux fruits de mer|plat|6|crevettes cabillaud vermicelles-de-riz|35|3|pastilla fruits de mer poisson marocaine bastilla
+feuilles-de-brick 10 piece, crevettes 400 g, calamars 300 g, cabillaud 300 g, vermicelles-de-riz 150 g, ail 4 piece, paprika 2 cc, cumin 1 cc, piment 0.5 cc, citrons 1 piece, persil 4 cs, coriandre-fraiche 4 cs, sauce-soja 2 cs, beurre 80 g, oeuf 1 piece
+Cuis les fruits de mer > couper:En morceaux / poele:Saisis > poele 12 Fruits de mer > Dans un tiers de {beurre}, fais revenir {ail} haché, {paprika}, {cumin} et {piment}. Ajoute {calamars} en morceaux, puis {crevettes} décortiquées et {cabillaud}. Égoutte en gardant le jus.
+Fais la farce > tremper:Fais tremper / melanger:Mélange > melanger > Fais tremper {vermicelles-de-riz} dans l’eau chaude, coupe-les, puis mélange avec les fruits de mer, {sauce-soja}, {persil}, {coriandre-fraiche}, le jus de {citrons} et un peu du jus gardé. La farce ne doit pas être mouillée.
+%FOUR 190
+Monte > etaler:Beurre / couches:Superpose > melanger > Dans un moule rond, superpose la plupart de {feuilles-de-brick}, beurrées, en les laissant dépasser. Ajoute la farce, rabats, couvre du reste des feuilles et colle avec {oeuf} battu.
+Enfourne > enfourner:Enfourne > four 28 Pastilla @190 > Beurre le dessus et enfourne jusqu’à ce que ce soit doré et croustillant.
+@Mini-pastillas au poulet et aux amandes|entree|4|blanc-poulet amandes feuilles-de-brick|30|2|pastilla individuelle mini poulet amande ramadan
+feuilles-de-brick 8 piece, blanc-poulet 400 g, oignon 2 piece, ras-el-hanout 2 cc, cannelle 1 cc, oeuf 2 piece, amandes 80 g, miel 1 cs, coriandre-fraiche 3 cs, beurre 50 g, huile-olive 2 cs, sucre-glace 10 g
+Cuis le poulet > couper:Émince / mijoter:Couvre > bouillir 22 Poulet > Dore {oignon} émincés dans {huile-olive}, ajoute {blanc-poulet}, {ras-el-hanout}, la moitié de {cannelle}, un verre d’eau et ~. Couvre, puis effiloche la viande.
+Lie > casser:Bats / melanger:Remue > poele 5 Farce > Laisse réduire la sauce, ajoute {oeuf} battus et remue jusqu’à ce qu’ils soient pris. Mélange avec le poulet et {coriandre-fraiche}.
+%FOUR 190
+Forme > ecraser:Concasse / etaler:Plie > melanger > Concasse {amandes} grillées avec {miel}. Beurre {feuilles-de-brick} avec {beurre} fondu, garnis de poulet et d’amandes, puis replie en petits ronds.
+Enfourne > enfourner:Enfourne > four 18 Pastillas @190 > Enfourne jusqu’à ce qu’elles soient croustillantes. Saupoudre de {sucre-glace} et du reste de la cannelle.
+@Poisson yassa|plat|4|cabillaud oignon citrons-verts|20|1|yassa poisson senegal dakar citron oignon
+cabillaud 700 g, oignon 5 piece, citrons-verts 3 piece, moutarde 2 cs, ail 3 piece, piment-frais 1 piece, olives-vertes 60 g, huile-d-arachide 4 cs, bouillon-de-legumes 200 ml, laurier 1 piece
+%RIZ riz-thai
+Marine > couper:Émince / melanger:Mélange > repos 30 Poisson > Mélange {oignon} émincés, {ail} haché, le jus de {citrons-verts}, {moutarde}, la moitié de {huile-d-arachide} et ~. Couvres-en {cabillaud}.
+Dore le poisson > egoutter:Sèche / poele:Fais dorer > poele 8 Poisson > Retire le poisson de la marinade, sèche-le et dore-le dans le reste de l’huile. Réserve.
+Mijote > mijoterpoele:Laisse mijoter > poele 25 Oignons > Fais fondre les oignons dans la même poêle. Ajoute la marinade, {bouillon-de-legumes}, {laurier}, {olives-vertes} et {piment-frais} entier.
+Réunis > couches:Réunis > poele 4 Yassa > Remets le poisson dans la sauce pour le réchauffer et sers avec le riz.
+@Onigiris au saumon|entree|4|saumon riz-a-sushi algue-nori|25|2|onigiri saumon boule de riz japonais bento tiktok tik tok viral tendance
+riz-a-sushi 300 g, saumon 200 g, algue-nori 2 piece, vinaigre-de-riz 1 cs, sauce-soja 1 cs, mayonnaise 2 cs, graines-de-sesame 1 cs, sel 0.5 cc
+Cuis le riz > egoutter:Rince / mijoter:Couvre > bouillir 12 Riz > Rince {riz-a-sushi} et cuis-le à couvert dans un peu plus que son volume d’eau. Laisse reposer 10 minutes, puis ajoute {vinaigre-de-riz} et {sel}.
+Cuis le saumon > poele:Fais dorer / ecraser:Émiette > poele 8 Saumon > Dore {saumon} à la poêle jusqu’à cuisson à cœur, émiette-le, puis mélange avec {mayonnaise} et {sauce-soja}.
+Forme > boules:Façonne > melanger > Mouille et sale tes mains. Mets un peu de saumon au cœur d’une poignée de riz tiède et presse en triangle.
+Finis > couper:En bandes / parsemer:Parsème > couper > Entoure d’une bande de {algue-nori} et ajoute {graines-de-sesame}.
+@Onigiris grillés sauce soja (yaki onigiri)|entree|4|riz-a-sushi sauce-soja|20|1|onigiri grille yaki croustillant japonais
+riz-a-sushi 300 g, sauce-soja 3 cs, mirin 1 cs, miso 1 cs, beurre 20 g, huile-de-sesame 1 cs, oignons-nouveaux 2 piece
+Cuis le riz > egoutter:Rince / mijoter:Couvre > bouillir 12 Riz > Rince {riz-a-sushi} et cuis-le à couvert dans un peu plus que son volume d’eau. Laisse reposer 10 minutes.
+Forme > boules:Façonne > melanger > Mouille tes mains et presse le riz tiède en triangles bien serrés.
+Grille > poele:Fais dorer > poele 9 Onigiris > Dore-les à sec dans une poêle antiadhésive avec {huile-de-sesame}, jusqu’à ce qu’une croûte se forme sur chaque face.
+Laque > etaler:Badigeonne > poele 4 Laquage > Mélange {sauce-soja}, {mirin} et {miso}, badigeonne, ajoute {beurre} et laisse caraméliser une minute par face. Ajoute {oignons-nouveaux}.
+@Gimbap au thon mayo|plat|4|thon-en-boite riz-a-sushi algue-nori|30|2|kimbap thon coreen rouleau tuna mayo tiktok tik tok viral tendance
+riz-a-sushi 300 g, algue-nori 4 piece, thon-en-boite 200 g, mayonnaise 3 cs, carotte 2 piece, epinards 150 g, oeuf 3 piece, radis 100 g, huile-de-sesame 2 cs, graines-de-sesame 1 cs, sel 0.5 cc
+Cuis le riz > egoutter:Rince / mijoter:Couvre > bouillir 12 Riz > Rince {riz-a-sushi}, cuis-le à couvert dans un peu plus que son volume d’eau, puis ajoute la moitié de {huile-de-sesame} et {sel}.
+Prépare la garniture > couper:En bâtonnets / poele:Fais revenir > poele 10 Garniture > Fais revenir {carotte} en fins bâtonnets, puis {epinards}. Cuis {oeuf} en omelette fine et coupe-la en bandes. Mélange {thon-en-boite} égoutté et {mayonnaise}.
+Roule > etaler:Étale et roule > melanger > Étale le riz sur {algue-nori} en laissant un bord libre. Aligne thon, légumes, omelette et {radis} en bâtonnets, puis roule bien serré.
+Coupe > etaler:Huile / couper:Tranche > couper > Badigeonne du reste de l’huile, ajoute {graines-de-sesame} et coupe avec un couteau mouillé.
+@Yakitoris bœuf et fromage|plat|4|steak emmental|20|1|yakitori boeuf fromage brochette japonaise
+steak 500 g, emmental 200 g, sauce-soja 6 cs, mirin 4 cs, sucre 2 cs, ail 1 piece, maizena 1 cc, huile-neutre 1 cs, graines-de-sesame 1 cs
+%RIZ riz-a-sushi
+Fais la sauce > couper:Hache / mijoterpoele:Laisse épaissir > poele 6 Sauce > Chauffe {sauce-soja}, {mirin}, {sucre} et {ail} écrasé. Ajoute {maizena} délayée dans un peu d’eau et laisse épaissir.
+Forme > couper:En bâtonnets / etaler:Enroule > couper > Coupe {emmental} en bâtonnets, enroule-les dans {steak} tranché très fin, façon carpaccio, et pique sur des brochettes.
+Grille > poele:Fais dorer > poele 6 Brochettes > Dore-les dans {huile-neutre} à feu vif, puis nappe de sauce en fin de cuisson. Ajoute {graines-de-sesame}.
+@Yakitoris de boulettes de poulet (tsukune)|plat|4|blanc-poulet|20|1|yakitori boulette poulet tsukune brochette japonaise
+blanc-poulet 600 g, oignons-nouveaux 3 piece, gingembre 1 cs, chapelure 40 g, oeuf 1 piece, sauce-soja 5 cs, mirin 4 cs, sucre 1 cs, huile-neutre 2 cs, graines-de-sesame 1 cs
+%RIZ riz-a-sushi
+Fais la farce > ecraser:Mixe / boules:Façonne > melanger > Mixe {blanc-poulet} avec {oignons-nouveaux}, {gingembre}, {chapelure}, {oeuf} et une cuillère de sauce soja. Forme de petites boulettes, les mains mouillées.
+Dore > poele:Fais dorer > poele 12 Boulettes > Dore-les dans {huile-neutre}, à couvert, jusqu’à cuisson à cœur. Pique-les ensuite sur des brochettes.
+Laque > verser:Verse / mijoterpoele:Laisse briller > poele 5 Sauce > Verse le reste de {sauce-soja}, {mirin} et {sucre}, laisse réduire et retourne les brochettes dedans. Ajoute {graines-de-sesame}.
+@Bibimbap au poulet|plat|4|blanc-poulet riz-a-sushi|25|1|bibimbap poulet coreen bol riz gochujang
+blanc-poulet 500 g, sauce-soja 3 cs, miel 1 cs, ail 2 piece, gochujang 3 cs, huile-de-sesame 2 cs, carotte 2 piece, epinards 200 g, germes-de-soja 150 g, concombre 0.5 piece, oeuf 4 piece, huile-neutre 2 cs, graines-de-sesame 1 cs
+%RIZ riz-a-sushi
+Cuis le poulet > couper:En lanières / poele:Fais dorer > poele 9 Poulet > Mélange {blanc-poulet} en lanières avec {sauce-soja}, {miel} et {ail} écrasé, puis dore-le dans la moitié de {huile-neutre}.
+Prépare les légumes > couper:En bâtonnets / poele:Fais sauter > poele 8 Légumes > Fais sauter séparément {carotte} en bâtonnets, {germes-de-soja} et {epinards}, avec un peu de sel. Coupe {concombre} en fines rondelles.
+Cuis les œufs > poele:Au plat > poele 4 Œufs > Cuis {oeuf} au plat dans le reste de l’huile neutre, jusqu’à ce que le blanc soit bien pris.
+Dresse > couches:Dresse > melanger > Range tout sur le riz, l’œuf au centre. Ajoute {gochujang} mélangé à {huile-de-sesame}, puis {graines-de-sesame}.
+@Poke bowl au saumon, avocat et mangue|plat|4|saumon avocats mangue|20|1|poke bowl saumon hawaien bol riz tiktok tik tok viral tendance
+saumon 500 g, sauce-soja 4 cs, huile-de-sesame 1 cs, citrons-verts 1 piece, avocats 2 piece, mangue 1 piece, concombre 1 piece, edamame 150 g, radis 6 piece, riz-a-sushi 300 g, vinaigre-de-riz 2 cs, graines-de-sesame 1 cs
+Cuis le riz > egoutter:Rince / mijoter:Couvre > bouillir 12 Riz > Rince {riz-a-sushi}, cuis-le à couvert dans un peu plus que son volume d’eau, puis ajoute {vinaigre-de-riz} et laisse tiédir.
+Marine > couper:En cubes / melanger:Mélange > repos 10 Saumon > Coupe {saumon} en cubes et mélange avec {sauce-soja}, {huile-de-sesame} et le jus de {citrons-verts}. Mangé cru, il doit avoir été congelé au moins 7 jours.
+Cuis les edamame > bouillir:Fais cuire > bouillir 4 Edamame > Cuis {edamame} à l’eau salée, puis rafraîchis.
+Dresse > couper:En tranches / couches:Dresse > couper > Sur le riz, range le saumon, {avocats}, {mangue}, {concombre} et {radis} coupés. Ajoute {graines-de-sesame}.
+@Poke bowl au poulet croustillant|plat|4|blanc-poulet avocats|20|1|poke bowl poulet pane crispy bol riz tiktok tik tok viral tendance
+blanc-poulet 500 g, farine 40 g, oeuf 1 piece, chapelure 100 g, huile-neutre 5 cs, riz-a-sushi 300 g, avocats 1 piece, carotte 2 piece, mais-en-boite 150 g, chou-rouge 150 g, mayonnaise 4 cs, sriracha 1 cs, sauce-soja 2 cs, oignons-frits 20 g
+Cuis le riz > egoutter:Rince / mijoter:Couvre > bouillir 12 Riz > Rince {riz-a-sushi} et cuis-le à couvert dans un peu plus que son volume d’eau. Laisse tiédir.
+Pane > couper:En lanières / tremper:Pane > melanger > Sale {blanc-poulet} en lanières. Passe-les dans {farine}, {oeuf} battu, puis {chapelure}.
+Dore > poele:Fais dorer > poele 10 Poulet > Dore le poulet dans {huile-neutre} bien chaude, jusqu’à cuisson à cœur.
+Dresse > couper:Râpe / couches:Dresse > couper > Sur le riz, range {carotte} râpées, {chou-rouge} émincé, {mais-en-boite}, {avocats} et le poulet. Ajoute {mayonnaise} mélangée à {sriracha}, {sauce-soja} et {oignons-frits}.
+@Poke bowl aux crevettes et à l’ananas|plat|4|crevettes ananas|20|1|poke bowl crevette ananas bol riz hawaien
+crevettes 400 g, ail 2 piece, miel 1 cs, sauce-soja 4 cs, huile-neutre 1 cs, ananas 300 g, avocats 1 piece, concombre 1 piece, edamame 150 g, riz-a-sushi 300 g, citrons-verts 1 piece, noix-de-cajou 40 g, coriandre-fraiche 2 cs
+Cuis le riz > egoutter:Rince / mijoter:Couvre > bouillir 12 Riz > Rince {riz-a-sushi} et cuis-le à couvert dans un peu plus que son volume d’eau. Laisse tiédir.
+Cuis les edamame > bouillir:Fais cuire > bouillir 4 Edamame > Cuis {edamame} à l’eau salée, puis rafraîchis.
+Saisis > poele:Saisis > poele 5 Crevettes > Saisis {crevettes} décortiquées dans {huile-neutre} avec {ail} haché, puis ajoute {miel} et la moitié de {sauce-soja}.
+Dresse > couper:En dés / couches:Dresse > couper > Sur le riz, range les crevettes, {ananas}, {avocats} et {concombre} en dés. Ajoute le reste de la sauce soja, le jus de {citrons-verts}, {noix-de-cajou} et {coriandre-fraiche}.
+@Nems au poulet|entree|4|blanc-poulet vermicelles-de-riz|35|2|nem poulet vietnamien rouleau frit sans porc
+blanc-poulet 350 g, galettes-de-riz 12 piece, vermicelles-de-riz 50 g, carotte 2 piece, oignon 1 piece, shiitakes 80 g, oeuf 1 piece, nuoc-mam 4 cs, poivre 0.5 cc, sucre 1 cs, citrons-verts 1 piece, huile-neutre 400 ml, salade-verte 100 g, menthe 3 cs
+Fais la farce > tremper:Fais tremper / ecraser:Hache > melanger > Fais tremper {vermicelles-de-riz} dans l’eau chaude et coupe-les. Mélange avec {blanc-poulet}, {carotte}, {oignon} et {shiitakes} hachés très fin, {oeuf}, {poivre} et un quart de {nuoc-mam}.
+Roule > tremper:Mouille / etaler:Roule > melanger > Mouille {galettes-de-riz} une par une, pose un peu de farce, rabats les côtés et roule serré.
+Fris > poele:Fais frire > poele 16 Nems > Chauffe {huile-neutre} à feu moyen et fris les nems sans qu’ils se touchent, jusqu’à ce qu’ils soient dorés et cuits à cœur.
+Sers > melanger:Mélange > melanger > Mélange le reste du nuoc-mâm, {sucre}, le jus de {citrons-verts} et un peu d’eau. Sers avec {salade-verte} et {menthe}.
+@Nems aux légumes|entree|4|carotte chou-blanc vermicelles-de-riz|35|2|nem vegetarien legumes rouleau frit vietnamien
+galettes-de-riz 12 piece, vermicelles-de-riz 60 g, carotte 2 piece, chou-blanc 200 g, germes-de-soja 100 g, shiitakes 120 g, tofu 150 g, ail 2 piece, sauce-soja 4 cs, sucre 1 cc, citrons-verts 1 piece, huile-neutre 400 ml, salade-verte 100 g, menthe 3 cs
+Fais la farce > couper:Hache / poele:Fais sauter > poele 7 Farce > Fais sauter {carotte}, {chou-blanc}, {shiitakes}, {tofu} et {ail} hachés avec la moitié de {sauce-soja}. Ajoute {germes-de-soja} et {vermicelles-de-riz} trempés et coupés, puis laisse refroidir.
+Roule > tremper:Mouille / etaler:Roule > melanger > Mouille {galettes-de-riz} une par une, pose un peu de farce bien égouttée, rabats les côtés et roule serré.
+Fris > poele:Fais frire > poele 14 Nems > Chauffe {huile-neutre} à feu moyen et fris les nems sans qu’ils se touchent.
+Sers > melanger:Mélange > melanger > Mélange le reste de la sauce soja, {sucre}, le jus de {citrons-verts} et un peu d’eau. Sers avec {salade-verte} et {menthe}.
+@Rouleaux de printemps au poulet, sauce cacahuète|entree|4|blanc-poulet galettes-de-riz|25|1|rouleau de printemps poulet sauce cacahuete vietnamien frais summer rolls
+galettes-de-riz 8 piece, blanc-poulet 250 g, vermicelles-de-riz 80 g, carotte 1 piece, concombre 0.5 piece, salade-verte 80 g, menthe 3 cs, beurre-de-cacahuete 3 cs, sauce-hoisin 2 cs, citrons-verts 1 piece
+Cuis > bouillir:Fais pocher > bouillir 14 Poulet > Poche {blanc-poulet} à l’eau salée frémissante et laisse tiédir. Cuis {vermicelles-de-riz} selon le paquet, rince à l’eau froide.
+Prépare > couper:En bâtonnets > couper > Effiloche le poulet. Coupe {carotte} et {concombre} en fins bâtonnets.
+Roule > tremper:Mouille / etaler:Roule > melanger > Mouille {galettes-de-riz} une par une. Pose {salade-verte}, {menthe}, vermicelles, légumes et poulet, rabats les côtés et roule serré.
+Fais la sauce > fouetter:Fouette > melanger > Fouette {beurre-de-cacahuete}, {sauce-hoisin}, le jus de {citrons-verts} et un peu d’eau chaude.
+@Rouleaux de printemps avocat et mangue|entree|4|avocats mangue galettes-de-riz|25|1|rouleau de printemps vegetarien avocat mangue frais summer rolls
+galettes-de-riz 8 piece, avocats 2 piece, mangue 1 piece, chou-rouge 120 g, carotte 1 piece, vermicelles-de-riz 80 g, menthe 3 cs, coriandre-fraiche 3 cs, sauce-soja 3 cs, miel 1 cs, gingembre 1 cc, citrons-verts 1 piece
+Cuis les vermicelles > bouillir:Fais cuire / egoutter:Rince > bouillir 3 Vermicelles > Cuis {vermicelles-de-riz}, puis rince-les à l’eau froide.
+Prépare > couper:En lanières > couper > Coupe {avocats}, {mangue}, {chou-rouge} et {carotte} en fines lanières.
+Roule > tremper:Mouille / etaler:Roule > melanger > Mouille {galettes-de-riz} une par une. Garnis avec les vermicelles, les légumes, {menthe} et {coriandre-fraiche}, rabats les côtés et roule serré.
+Fais la sauce > fouetter:Fouette > melanger > Mélange {sauce-soja}, {miel}, {gingembre} et le jus de {citrons-verts}.
+@Banh mi au poulet grillé|plat|4|blanc-poulet carotte|20|1|banh mi poulet sandwich vietnamien
+pain 4 piece, blanc-poulet 500 g, sauce-soja 3 cs, miel 1 cs, ail 2 piece, citronnelle 1 cs, huile-neutre 2 cs, carotte 2 piece, daikon 150 g, vinaigre-de-riz 4 cs, sucre 1 cs, mayonnaise 4 cs, sriracha 1 cs, concombre 0.5 piece, coriandre-fraiche 4 cs
+Fais les légumes vinaigrés > couper:En bâtonnets / melanger:Mélange > repos 20 Légumes > Mélange {carotte} et {daikon} en fins bâtonnets avec {vinaigre-de-riz}, {sucre} et un peu de sel. Égoutte ensuite.
+Cuis le poulet > couper:En lanières / poele:Fais dorer > poele 10 Poulet > Mélange {blanc-poulet} en lanières avec {sauce-soja}, {miel}, {ail} et {citronnelle} hachés, puis dore-le dans {huile-neutre}.
+Garnis > etaler:Tartine / couches:Garnis > melanger > Ouvre {pain} croustillants, tartine de {mayonnaise} et {sriracha}, puis ajoute poulet, légumes, {concombre} en lanières et {coriandre-fraiche}.
+@Banh mi au tofu croustillant|plat|4|tofu carotte|20|1|banh mi vegetarien vegan tofu sandwich vietnamien
+pain 4 piece, tofu 400 g, maizena 3 cs, sauce-soja 3 cs, miel 1 cs, huile-neutre 3 cs, carotte 2 piece, radis 100 g, vinaigre-de-riz 4 cs, sucre 1 cs, mayonnaise 4 cs, piment-frais 1 piece, concombre 0.5 piece, coriandre-fraiche 4 cs
+Fais les légumes vinaigrés > couper:Émince / melanger:Mélange > repos 20 Légumes > Mélange {carotte} et {radis} émincés avec {vinaigre-de-riz}, {sucre} et un peu de sel. Égoutte ensuite.
+Dore le tofu > egoutter:Presse / poele:Fais dorer > poele 12 Tofu > Presse {tofu}, coupe-le en bâtons, roule-les dans {maizena} et dore-les dans {huile-neutre}. Verse {sauce-soja} et {miel} à la fin pour laquer.
+Garnis > etaler:Tartine / couches:Garnis > melanger > Ouvre {pain} croustillants, tartine de {mayonnaise}, puis ajoute tofu, légumes, {concombre}, {piment-frais} en rondelles et {coriandre-fraiche}.
+@Samoussas au bœuf haché|entree|4|boeuf-hache feuilles-de-brick|25|1|samoussa boeuf viande ramadan samosa brick
+boeuf-hache 350 g, feuilles-de-brick 8 piece, oignon 1 piece, ail 2 piece, petits-pois 80 g, curry 2 cc, cumin 1 cc, coriandre-fraiche 3 cs, huile-neutre 4 cs, citrons-verts 1 piece
+Fais la farce > couper:Hache / poele:Cuis la viande > poele 12 Farce > Cuis {oignon} et {ail} hachés avec {boeuf-hache} jusqu’à ce qu’il n’y ait plus de rose. Ajoute {petits-pois}, {curry}, {cumin}, {coriandre-fraiche} et ~. Laisse tiédir.
+Plie > couper:En bandes / etaler:Plie > melanger > Coupe {feuilles-de-brick} en deux. Plie chaque moitié en bande, pose de la farce au bout et plie en triangles jusqu’à la fin.
+Dore > poele:Fais dorer > poele 9 Samoussas > Dore-les dans {huile-neutre}, sur chaque face, ou badigeonne-les et passe-les 15 minutes au four à 200 °C. Sers avec {citrons-verts} en quartiers.
+@Samoussas au poulet, au curry et au fromage|entree|4|blanc-poulet curry feuilles-de-brick|25|1|samoussa poulet fromage curry ramadan samosa brick tiktok tik tok viral tendance
+blanc-poulet 350 g, feuilles-de-brick 8 piece, oignon 1 piece, carotte 1 piece, curry 2 cc, fromage-fondu 4 piece, persil 3 cs, huile-neutre 5 cs, sauce-blanche 150 g
+Fais la farce > couper:En tout petits dés / poele:Fais dorer > poele 12 Farce > Dore {oignon}, {carotte} râpée et {blanc-poulet} en tout petits dés dans un peu de {huile-neutre}. Ajoute {curry}, {fromage-fondu}, {persil} et ~. Laisse tiédir.
+Plie > couper:En bandes / etaler:Plie > melanger > Coupe {feuilles-de-brick} en deux. Plie chaque moitié en bande, pose de la farce au bout et plie en triangles jusqu’à la fin.
+Dore > poele:Fais dorer > poele 9 Samoussas > Dore-les dans le reste de l’huile, sur chaque face. Sers avec {sauce-blanche}.
+@Salade César aux crevettes|plat|4|crevettes salade-verte|15|1|cesar crevette caesar salad shrimp
+crevettes 500 g, salade-verte 300 g, croutons 80 g, parmesan 60 g, yaourt-grec 100 g, mayonnaise 3 cs, moutarde 1 cc, anchois 3 piece, jus-de-citron 2 cs, ail 2 piece, paprika-fume 1 cc, huile-olive 2 cs
+Fais la sauce > ecraser:Mixe > melanger > Mixe {yaourt-grec}, {mayonnaise}, {moutarde}, {anchois}, {jus-de-citron}, un peu d’ail et la moitié de {parmesan}.
+Saisis > poele:Saisis > poele 5 Crevettes > Saisis {crevettes} décortiquées dans {huile-olive} avec le reste de {ail} haché et {paprika-fume}.
+Dresse > couches:Dresse > melanger > Mélange {salade-verte} et la sauce, puis ajoute crevettes, {croutons} et le reste du parmesan en copeaux.
+@Salade César au poulet croustillant|plat|4|blanc-poulet salade-verte|20|1|cesar poulet pane crispy caesar salad tiktok tik tok viral tendance
+blanc-poulet 500 g, farine 40 g, oeuf 1 piece, chapelure 80 g, parmesan 80 g, huile-neutre 5 cs, salade-verte 300 g, croutons 60 g, mayonnaise 5 cs, moutarde 1 cc, jus-de-citron 2 cs, ail 1 piece, anchois 3 piece
+Fais la sauce > ecraser:Écrase / fouetter:Fouette > melanger > Écrase {anchois} et {ail}, puis fouette avec {mayonnaise}, {moutarde}, {jus-de-citron} et une cuillère de parmesan.
+Pane > couper:En lanières / tremper:Pane > melanger > Sale {blanc-poulet} en lanières. Passe-les dans {farine}, {oeuf} battu, puis {chapelure} mélangée à la moitié de {parmesan}.
+Dore > poele:Fais dorer > poele 10 Poulet > Dore-les dans {huile-neutre} bien chaude, jusqu’à cuisson à cœur.
+Dresse > couches:Dresse > melanger > Mélange {salade-verte} et la sauce, puis ajoute {croutons}, le poulet et le reste du parmesan en copeaux.

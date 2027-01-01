@@ -1,0 +1,227 @@
+
+@Tartiflette au saumon fumé|plat|4|pomme-de-terre saumon-fume reblochon|20|1|tartiflette saumon
+pomme-de-terre 1200 g, saumon-fume 250 g, reblochon 450 g, poireaux 2 piece, beurre 30 g, vin-blanc 100 ml, creme-fraiche-epaisse 150 g, aneth 2 cs
+Cuis les pommes de terre > eplucher:Épluche / bouillir:Fais cuire > bouillir 18 Pommes de terre > Cuis {pomme-de-terre} épluchées à l’eau salée, puis coupe-les en rondelles.
+%FOUR 200
+Fais fondre les poireaux > couper:En rondelles / mijoterpoele:Fais fondre > poele 12 Poireaux > Cuis {poireaux} émincés dans {beurre}. Verse {vin-blanc}, laisse réduire, puis ajoute {creme-fraiche-epaisse} et du poivre.
+Monte > couches:Superpose > melanger > Dans un plat, alterne pommes de terre, poireaux et {saumon-fume} en lanières. Pose {reblochon} coupé en deux dans l’épaisseur, croûte vers le haut.
+Enfourne > enfourner:Enfourne > four 22 Tartiflette @200 > Enfourne jusqu’à ce que le fromage coule et dore. Ajoute {aneth}.
+@Tartiflette au poulet|plat|4|pomme-de-terre blanc-poulet reblochon|20|1|tartiflette poulet sans porc
+pomme-de-terre 1200 g, blanc-poulet 400 g, reblochon 450 g, oignon 2 piece, ail 1 piece, huile-olive 2 cs, creme-fraiche-epaisse 150 g, paprika-fume 1 cc, thym 1 cc
+Cuis les pommes de terre > eplucher:Épluche / bouillir:Fais cuire > bouillir 18 Pommes de terre > Cuis {pomme-de-terre} épluchées à l’eau salée, puis coupe-les en rondelles.
+%FOUR 200
+Dore > couper:En lanières / poele:Fais dorer > poele 14 Poulet > Dore {oignon} émincés dans {huile-olive}, puis {blanc-poulet} en lanières avec {paprika-fume}, {thym} et ~.
+Monte > frotter:Frotte d’ail / couches:Superpose > melanger > Frotte un plat avec {ail}. Alterne pommes de terre, poulet et {creme-fraiche-epaisse}. Couvre de {reblochon} coupé en deux dans l’épaisseur.
+Enfourne > enfourner:Enfourne > four 22 Tartiflette @200 > Enfourne jusqu’à ce que le dessus soit bien doré.
+@Cassoulet express aux saucisses|plat|4|haricots-blancs saucisses-de-toulouse|15|1|cassoulet rapide facile saucisse haricots blancs
+haricots-blancs 800 g, saucisses-de-toulouse 4 piece, lardons 150 g, confit-de-canard 2 piece, oignon 1 piece, carotte 2 piece, ail 3 piece, concentre-tomate 2 cs, bouillon-de-poulet 400 ml, bouquet-garni 1 piece, chapelure 50 g
+Dore les viandes > cocotte:Fais dorer > poele 14 Viandes > Dore {lardons}, {saucisses-de-toulouse} et {confit-de-canard} dans une cocotte, puis réserve et garde un peu de gras.
+Mijote > couper:En dés / mijoter:Laisse mijoter > bouillir 25 Haricots > Fais revenir {oignon}, {carotte} et {ail} en petits dés. Ajoute {haricots-blancs} rincés, {concentre-tomate}, {bouillon-de-poulet}, {bouquet-garni} et du poivre.
+%FOUR 180
+Gratine > couches:Assemble / enfourner:Enfourne > four 30 Cassoulet @180 > Glisse les viandes dans les haricots, parsème de {chapelure} et enfourne jusqu’à ce qu’une croûte dorée se forme.
+@Poulet stroganoff|plat|4|blanc-poulet champignon|10|1|stroganoff poulet champignons creme paprika
+blanc-poulet 600 g, champignon 300 g, oignon 1 piece, ail 2 piece, beurre 30 g, paprika 1 cs, moutarde 1 cs, concentre-tomate 1 cs, bouillon-de-poulet 200 ml, creme-fraiche-epaisse 200 g, persil 2 cs
+%PATES tagliatelles
+Dore le poulet > couper:En lanières / poele:Fais dorer > poele 8 Poulet > Dore {blanc-poulet} en lanières dans {beurre}, puis réserve.
+Cuis les champignons > couper:Émince / poele:Fais revenir > poele 9 Champignons > Fais revenir {oignon} et {champignon} émincés, puis {ail} haché et {paprika}.
+Fais la sauce > verser:Verse / mijoterpoele:Laisse mijoter > poele 8 Sauce > Ajoute {concentre-tomate}, {moutarde} et {bouillon-de-poulet}. Laisse réduire, baisse le feu, puis ajoute {creme-fraiche-epaisse}, le poulet et ~. Sers sur les pâtes avec {persil}.
+@Chili blanc au poulet et aux haricots blancs|plat|4|blanc-poulet haricots-blancs|15|1|white chicken chili cremeux chili poulet tiktok tik tok viral tendance
+blanc-poulet 500 g, haricots-blancs 500 g, mais-en-boite 200 g, oignon 1 piece, poivron-vert 1 piece, ail 3 piece, huile-olive 2 cs, cumin 2 cc, origan 1 cc, piment 0.5 cc, bouillon-de-poulet 600 ml, fromage-a-tartiner 150 g, citrons-verts 1 piece, coriandre-fraiche 3 cs, avocats 1 piece
+Fais revenir > couper:En dés / cocotte:Fais revenir > poele 7 Base > Fais revenir {oignon}, {poivron-vert} et {ail} en petits dés dans {huile-olive}. Ajoute {cumin}, {origan} et {piment}.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 20 Poulet > Ajoute {blanc-poulet} entiers, {bouillon-de-poulet} et ~. Laisse mijoter jusqu’à ce que le poulet soit cuit à cœur, puis effiloche-le.
+Rends-le crémeux > ecraser:Écrase / melanger:Mélange > poele 8 Chili > Ajoute {haricots-blancs} et {mais-en-boite} rincés, écrase quelques haricots, puis fais fondre {fromage-a-tartiner} dedans.
+Sers > parsemerbol:Ajoute > melanger > Sers avec le jus de {citrons-verts}, {coriandre-fraiche} et {avocats} en dés.
+@Moussaka végétarienne aux lentilles|plat|4|aubergine lentilles-vertes|25|2|moussaka vegetarienne lentille sans viande
+aubergine 3 piece, lentilles-vertes 200 g, oignon 1 piece, ail 2 piece, tomates-concassees 400 g, huile-olive 4 cs, cannelle 0.5 cc, origan 1 cc, beurre 40 g, farine 40 g, lait 500 ml, muscade 1 pincee, feta 100 g
+%FOUR 200
+Rôtis les aubergines > couper:En tranches / enfourner:Enfourne > four 25 Aubergines @200 > Coupe {aubergine} en tranches, huile-les avec la moitié de {huile-olive}, sale et enfourne.
+Cuis les lentilles > bouillir:Fais cuire > bouillir 22 Lentilles > Cuis {lentilles-vertes} à l’eau sans sel, puis égoutte.
+Fais la sauce > couper:Hache / mijoterpoele:Laisse mijoter > poele 15 Sauce > Fais revenir {oignon} et {ail} hachés dans le reste de l’huile. Ajoute {tomates-concassees}, {cannelle}, {origan}, les lentilles et ~. Laisse épaissir.
+%BECHAMEL
+Enfourne > couches:Superpose / enfourner:Enfourne > four 30 Moussaka @200 > Alterne aubergines et lentilles, couvre de béchamel, émiette {feta} et enfourne. Laisse reposer 10 minutes avant de servir.
+@Moussaka express à la poêle|plat|4|aubergine boeuf-hache|15|1|moussaka rapide facile une poele
+aubergine 2 piece, boeuf-hache 500 g, oignon 1 piece, ail 2 piece, huile-olive 4 cs, coulis-de-tomates 400 ml, cannelle 0.5 cc, origan 1 cc, yaourt-grec 200 g, feta 150 g, menthe 2 cs
+Dore les aubergines > couper:En dés / poele:Fais dorer > poele 12 Aubergines > Dore {aubergine} en petits dés dans {huile-olive}, avec une pincée de sel, jusqu’à ce qu’elles soient fondantes. Réserve.
+Cuis la viande > couper:Hache / poele:Cuis la viande > poele 10 Viande > Dans la même poêle, cuis {oignon} et {ail} hachés avec {boeuf-hache}, jusqu’à ce qu’il n’y ait plus de rose.
+Mijote > verser:Verse / mijoterpoele:Laisse mijoter > poele 12 Sauce > Ajoute {coulis-de-tomates}, {cannelle}, {origan}, les aubergines et ~.
+Finis > ecraser:Écrase / etaler:Nappe > melanger > Écrase {feta} dans {yaourt-grec}, dépose par cuillerées sur la poêle chaude et ajoute {menthe}.
+@Paupiettes de veau à la tomate et aux olives|plat|4|escalope-de-veau tomates-concassees|15|1|paupiette veau tomate olives provencale
+escalope-de-veau 4 piece, porc-hache 250 g, chapelure 2 cs, persil 3 cs, oignon 1 piece, ail 2 piece, huile-olive 2 cs, vin-blanc 150 ml, tomates-concassees 400 g, olives-vertes 100 g, thym 1 cc
+%RIZ riz
+Farcis > melanger:Mélange / etaler:Roule > melanger > Mélange {porc-hache}, {chapelure}, {persil} et ~. Pose la farce sur {escalope-de-veau} bien fines, roule et ficelle. Des paupiettes toutes prêtes vont aussi.
+Dore > cocotte:Fais dorer > poele 10 Paupiettes > Dore-les de tous les côtés dans {huile-olive}, puis ajoute {oignon} et {ail} émincés.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 40 Paupiettes > Ajoute {vin-blanc}, {tomates-concassees} et {thym}. Couvre et laisse mijoter. Ajoute {olives-vertes} les 10 dernières minutes.
+@Paupiettes de dinde à la moutarde|plat|4|escalope-de-dinde moutarde|15|1|paupiette dinde moutarde creme
+escalope-de-dinde 4 piece, porc-hache 200 g, champignon 250 g, echalotes 2 piece, moutarde-a-l-ancienne 2 cs, beurre 30 g, vin-blanc 150 ml, creme-fraiche-epaisse 200 g, estragon 1 cs
+%PATES tagliatelles
+Farcis > melanger:Mélange / etaler:Roule > melanger > Mélange {porc-hache}, la moitié de {estragon} et ~. Garnis {escalope-de-dinde} bien aplaties, roule et ficelle. Des paupiettes toutes prêtes vont aussi.
+Dore > cocotte:Fais dorer > poele 12 Paupiettes > Dore-les dans {beurre}, puis ajoute {echalotes} et {champignon} émincés.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 30 Paupiettes > Verse {vin-blanc} et un verre d’eau, couvre et laisse mijoter.
+Finis > melanger:Mélange > poele 5 Sauce > Ajoute {moutarde-a-l-ancienne}, {creme-fraiche-epaisse} et le reste de l’estragon. Laisse épaissir.
+@Cordons bleus maison à la raclette|plat|4|blanc-poulet raclette|20|2|cordon bleu raclette poulet pane fondant tiktok tik tok viral tendance
+blanc-poulet 560 g, raclette 150 g, jambon-cru 4 piece, farine 50 g, oeuf 2 piece, chapelure 120 g, huile-neutre 6 cs, salade-verte 150 g, citrons 1 piece
+Garnis > couper:Ouvre / couches:Garnis > couper > Ouvre {blanc-poulet} en portefeuille et aplatis-les. Garnis de {jambon-cru} et de {raclette}, referme et pique avec des cure-dents.
+Pane > casser:Bats / tremper:Pane > melanger > Passe-les dans {farine}, {oeuf} battus, puis {chapelure}. Repasse-les dans l’œuf et la chapelure pour que le fromage ne coule pas.
+Dore > poele:Fais dorer > poele 10 Cordons bleus > Dore-les dans {huile-neutre} bien chaude, à feu moyen, sur chaque face.
+%FOUR 180
+Finis au four > enfourner:Enfourne > four 12 Cordons bleus @180 > Termine la cuisson au four jusqu’à 74 °C à cœur. Retire les cure-dents et sers avec {salade-verte} et {citrons}.
+@Pain de viande aux œufs durs|plat|6|boeuf-hache oeuf|20|1|pain de viande oeuf dur polpettone meatloaf roti hache
+boeuf-hache 600 g, porc-hache 400 g, oeuf 5 piece, oignon 1 piece, chapelure 80 g, lait 100 ml, persil 4 cs, moutarde 1 cs, ketchup 4 cs, paprika 1 cc
+Cuis les œufs > bouillir:Fais cuire > bouillir 9 Œufs > Sur {oeuf}, garde le dernier cru pour la farce. Cuis les autres à l’eau bouillante, rafraîchis-les et retire les coquilles.
+%FOUR 180
+Fais la farce > couper:Hache / melanger:Mélange > melanger > Laisse gonfler {chapelure} dans {lait}. Mélange avec {boeuf-hache}, {porc-hache}, {oignon} haché, {persil}, {moutarde}, {paprika}, l’œuf cru et ~.
+Façonne > moule:Dans un moule > melanger > Étale la moitié de la viande dans un moule à cake, aligne les œufs durs et couvre du reste en tassant bien.
+Enfourne > etaler:Nappe / enfourner:Enfourne > four 60 Pain de viande @180 > Nappe de {ketchup} et enfourne. Vérifie qu’il fait 70 °C au centre et laisse reposer 10 minutes avant de couper.
+@Souris d’agneau aux épices et aux abricots|plat|4|souris-d-agneau abricots-secs|15|1|souris agneau tajine abricots miel confite
+souris-d-agneau 4 piece, abricots-secs 150 g, oignon 2 piece, ail 3 piece, huile-olive 3 cs, ras-el-hanout 1 cs, cannelle 1 cc, miel 2 cs, bouillon-de-legumes 500 ml, amandes-effilees 30 g, coriandre-fraiche 3 cs
+%FOUR 150
+Dore > cocotte:Fais dorer > poele 14 Agneau > Sale {souris-d-agneau} et dore-les dans {huile-olive}. Ajoute {oignon} et {ail} émincés, {ras-el-hanout} et {cannelle}.
+Confis > verser:Verse / enfourner:Couvre > four 150 Agneau @150 > Verse {bouillon-de-legumes} et {miel}, couvre et enfourne en retournant la viande à mi-cuisson.
+Ajoute les abricots > enfourner:Enfourne > four 30 Abricots @150 > Ajoute {abricots-secs} et poursuis sans couvercle : la viande doit se détacher toute seule.
+%SEMOULE
+Finis > parsemer:Parsème > melanger > Parsème l’agneau avec {amandes-effilees}, dorées à sec dans une poêle.
+@Moules à la normande|plat|4|moules cidre|15|1|moules creme cidre pommes normandie
+moules 2500 g, pomme 1 piece, lardons 100 g, echalotes 2 piece, beurre 30 g, cidre 250 ml, creme-fraiche-epaisse 200 g, persil 3 cs
+Nettoie > egoutter:Rince > couper > Gratte et rince {moules}. Jette celles qui sont cassées ou qui restent ouvertes quand tu les tapes.
+Fais le fond > couper:En petits dés / cocotte:Fais dorer > poele 9 Fond > Dans une grande marmite, dore {lardons}, {echalotes} hachées et {pomme} en petits dés dans {beurre}.
+Ouvre les moules > verser:Verse / mijoter:Couvre > bouillir 7 Moules > Verse {cidre}, fais bouillir, ajoute les moules et couvre. Secoue de temps en temps. Jette celles qui restent fermées.
+Finis > melanger:Mélange > poele 2 Sauce > Ajoute {creme-fraiche-epaisse}, {persil} et du poivre, mélange et sers tout de suite.
+@Canard aux olives|plat|4|confit-de-canard olives-vertes|15|1|canard olives cuisse de canard mijote provence
+confit-de-canard 4 piece, olives-vertes 200 g, oignon 2 piece, carotte 3 piece, ail 3 piece, farine 1 cs, vin-blanc 200 ml, bouillon-de-poulet 300 ml, tomates-concassees 200 g, thym 1 cc, laurier 1 piece
+%RIZ riz
+Dore > cocotte:Fais dorer > poele 12 Canard > Dore {confit-de-canard} dans une cocotte, côté peau d’abord. Réserve et garde deux cuillères de gras.
+Fais la sauce > couper:En rondelles / poele:Fais revenir > poele 8 Légumes > Fais revenir {oignon}, {carotte} et {ail} émincés, ajoute {farine} et mélange.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 35 Canard > Verse {vin-blanc}, {bouillon-de-poulet} et {tomates-concassees}. Ajoute {thym}, {laurier}, {olives-vertes} rincées et le canard. Laisse mijoter et goûte avant de saler.
+@Œufs cocotte au saumon fumé|entree|4|oeuf saumon-fume|10|1|oeuf cocotte saumon brunch
+oeuf 4 piece, saumon-fume 120 g, creme-fraiche-epaisse 120 g, beurre 15 g, aneth 1 cs, pain 4 piece
+%FOUR 180
+Garnis > ramequins:Garnis / casser:Casse > melanger > Beurre des ramequins avec {beurre}. Répartis {saumon-fume} en lanières et {creme-fraiche-epaisse}, puis casse {oeuf}, un par ramequin. Poivre.
+Cuis > bain:Au bain-marie / enfourner:Enfourne > four 12 Œufs @180 > Pose les ramequins dans un plat d’eau chaude et enfourne : le blanc doit être bien pris.
+Sers > couper:En mouillettes > couper > Ajoute {aneth} et sers avec {pain} grillé en mouillettes.
+@Œufs cocotte au foie gras|entree|4|oeuf foie-gras|10|1|oeuf cocotte foie gras noel fete
+oeuf 4 piece, foie-gras 80 g, creme 120 ml, beurre 15 g, fleur-de-sel 1 pincee, ciboulette 1 cs, brioche 4 piece
+%FOUR 180
+Garnis > ramequins:Garnis / casser:Casse > melanger > Beurre des ramequins avec {beurre}. Répartis {foie-gras} en dés, verse {creme}, puis casse {oeuf}, un par ramequin.
+Cuis > bain:Au bain-marie / enfourner:Enfourne > four 12 Œufs @180 > Pose les ramequins dans un plat d’eau chaude et enfourne : le blanc doit être bien pris.
+Sers > parsemer:Assaisonne > melanger > Ajoute {fleur-de-sel}, du poivre et {ciboulette}. Sers avec {brioche} grillée.
+@Œufs cocotte aux champignons et au comté|entree|4|oeuf champignon comte|10|1|oeuf cocotte champignon fromage vegetarien
+oeuf 4 piece, champignon 200 g, comte 60 g, creme 120 ml, ail 1 piece, beurre 20 g, persil 1 cs, pain 4 piece
+Dore les champignons > couper:En petits dés / poele:Fais dorer > poele 8 Champignons > Dore {champignon} en petits dés et {ail} haché dans {beurre}, puis ajoute {persil} et ~.
+%FOUR 180
+Garnis > ramequins:Garnis / casser:Casse > melanger > Répartis les champignons et {creme} dans des ramequins, casse {oeuf}, un par ramequin et parsème de {comte} râpé.
+Cuis > bain:Au bain-marie / enfourner:Enfourne > four 12 Œufs @180 > Pose-les dans un plat d’eau chaude et enfourne : le blanc doit être bien pris. Sers avec {pain} grillé.
+@Œufs bénédicte au saumon fumé|plat|4|oeuf saumon-fume|20|2|eggs royale oeuf benedicte saumon brunch hollandaise
+oeuf 8 piece, saumon-fume 200 g, brioche 4 piece, beurre 150 g, jus-de-citron 2 cs, vinaigre-blanc 2 cs, epinards 100 g, aneth 1 cs
+Fais la hollandaise > separer:Sépare / fouetter:Fouette > poele 7 Hollandaise > Sépare la moitié des œufs et fouette les jaunes avec {jus-de-citron} et une cuillère d’eau, au-dessus d’une casserole d’eau frémissante, jusqu’à ce que ce soit mousseux. Verse {beurre} fondu en filet en fouettant, puis ajoute ~.
+Poche les œufs > casser:Casse / pocher:Fais pocher > bouillir 3 Œufs > Sur {oeuf} en tout, casse l’autre moitié, un par un, dans une petite tasse et glisse-les dans l’eau frémissante avec {vinaigre-blanc}. Égoutte sur du papier.
+Dresse > couches:Assemble / verserplat:Nappe > melanger > Sur {brioche} en tranches grillées, pose {epinards}, {saumon-fume} et les œufs. Nappe de sauce et ajoute {aneth}.
+@Œufs bénédicte au bacon et à l’avocat|plat|4|oeuf bacon avocats|20|2|oeuf benedicte avocat bacon brunch
+oeuf 4 piece, bacon 8 piece, avocats 2 piece, pain 4 piece, sauce-hollandaise 200 g, vinaigre-blanc 2 cs, citrons 0.5 piece, ciboulette 1 cs, piment-d-espelette 1 pincee
+Dore le bacon > poele:Fais dorer > poele 6 Bacon > Dore {bacon} à sec jusqu’à ce qu’il soit croustillant.
+Poche les œufs > casser:Casse / pocher:Fais pocher > bouillir 3 Œufs > Casse {oeuf} un par un dans une petite tasse et glisse-les dans l’eau frémissante avec {vinaigre-blanc}. Égoutte sur du papier.
+Chauffe la sauce > fouetter:Remue > poele 3 Hollandaise > Chauffe {sauce-hollandaise} toute prête à feu très doux, sans faire bouillir.
+Dresse > ecraser:Écrase / couches:Assemble > melanger > Étale {avocats} écrasés avec le jus de {citrons} et ~ sur {pain} grillé. Pose bacon et œufs, nappe de sauce, puis ajoute {ciboulette} et {piment-d-espelette}.
+@Œufs mimosa au thon|entree|4|oeuf thon-en-boite|15|1|oeuf mimosa thon mayonnaise apero
+oeuf 6 piece, thon-en-boite 120 g, mayonnaise 3 cs, moutarde 1 cc, capres 1 cs, ciboulette 1 cs, salade-verte 80 g
+Cuis les œufs > bouillir:Fais cuire > bouillir 10 Œufs > Cuis {oeuf} à l’eau bouillante, rafraîchis-les, retire les coquilles et coupe-les en deux.
+Fais la farce > jaune:Retire les jaunes / ecraser:Écrase > melanger > Garde un peu de jaune pour finir. Écrase le reste avec {thon-en-boite} égoutté, {mayonnaise}, {moutarde}, {capres} hachées et du poivre.
+Garnis > louche:Garnis / parsemer:Parsème > melanger > Remplis les blancs, pose-les sur {salade-verte}, puis râpe le jaune gardé et ajoute {ciboulette}.
+@Œufs mimosa à l’avocat et au saumon|entree|4|oeuf avocats saumon-fume|15|1|oeuf mimosa avocat saumon fume apero
+oeuf 6 piece, avocats 1 piece, saumon-fume 80 g, fromage-a-tartiner 50 g, jus-de-citron 1 cs, aneth 1 cs, baies-roses 1 pincee
+Cuis les œufs > bouillir:Fais cuire > bouillir 10 Œufs > Cuis {oeuf} à l’eau bouillante, rafraîchis-les, retire les coquilles et coupe-les en deux.
+Fais la farce > ecraser:Écrase > melanger > Écrase les jaunes avec {avocats}, {fromage-a-tartiner}, {jus-de-citron} et ~ jusqu’à une crème lisse.
+Garnis > pointe:Garnis / parsemer:Parsème > melanger > Remplis les blancs. Pose un petit morceau de {saumon-fume}, {aneth} et {baies-roses} écrasées.
+@Camembert rôti aux lardons et à l’ail|plat|2|camembert lardons|10|1|camembert roti four ail lardons pommes de terre tiktok tik tok viral tendance
+camembert 1 piece, lardons 80 g, ail 1 piece, thym 1 cc, vin-blanc 1 cs, pommes-de-terre-grenaille 500 g, pain 2 piece
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pommes-de-terre-grenaille} à l’eau salée.
+%FOUR 180
+Prépare > poele:Fais dorer / piquer:Pique > poele 6 Lardons > Dore {lardons}. Quadrille le dessus de {camembert}, sans percer le fond, et glisse {ail} en lamelles et {thym} dans les fentes.
+Enfourne > verser:Arrose / enfourner:Enfourne > four 18 Camembert @180 > Dans sa boîte en bois sans papier ou un petit plat, arrose de {vin-blanc} et enfourne. Ajoute les lardons et trempe pommes de terre et {pain} dedans.
+@Camembert rôti aux noix et aux figues|plat|2|camembert figues|10|1|camembert roti four noix figue apero
+camembert 1 piece, figues 3 piece, noix 30 g, miel 1 cs, romarin 1 cc, pain 3 piece, huile-olive 1 cs
+%FOUR 180
+Prépare > piquer:Quadrille / couper:En quartiers > couper > Quadrille le dessus de {camembert}, pose-le dans un petit plat et glisse {romarin} dans les fentes. Entoure-le de {figues} en quartiers.
+Enfourne > verser:Arrose / enfourner:Enfourne > four 18 Camembert @180 > Arrose avec {miel}, ajoute {noix} et enfourne jusqu’à ce que le cœur coule.
+Grille le pain > poele:Fais griller > poele 4 Pain > Dore {pain} en tranches dans {huile-olive} et trempe-le dans le fromage.
+@Flammekueche au saumon fumé|plat|4|saumon-fume creme-fraiche-epaisse|15|1|tarte flambee saumon alsace
+pate-a-pizza 1 piece, creme-fraiche-epaisse 150 g, fromage-blanc 100 g, oignons-rouges 2 piece, saumon-fume 200 g, aneth 2 cs, citrons 0.5 piece, muscade 1 pincee
+%FOUR 240
+Garnis > etaler:Étale / couper:Émince > melanger > Étale {pate-a-pizza} très fine. Mélange {creme-fraiche-epaisse}, {fromage-blanc}, {muscade} et ~, étale, puis couvre de {oignons-rouges} émincés très fin.
+Enfourne > enfourner:Enfourne > four 12 Flammekueche @240 > Enfourne tout en bas du four jusqu’à ce que les bords soient bruns et croustillants.
+Finis > couches:Garnis > melanger > À la sortie du four, pose {saumon-fume}, {aneth} et un filet de jus de {citrons}.
+@Flammekueche au chèvre et au miel|plat|4|buche-de-chevre miel|15|1|tarte flambee chevre miel alsace vegetarienne
+pate-a-pizza 1 piece, creme-fraiche-epaisse 200 g, oignon 1 piece, buche-de-chevre 180 g, miel 2 cs, noix 40 g, thym 1 cc, roquette 50 g
+%FOUR 240
+Garnis > etaler:Étale / couper:En rondelles > melanger > Étale {pate-a-pizza} très fine, nappe de {creme-fraiche-epaisse} salée et poivrée, puis ajoute {oignon} émincé très fin, {buche-de-chevre} en rondelles et {thym}.
+Enfourne > enfourner:Enfourne > four 12 Flammekueche @240 > Enfourne tout en bas du four jusqu’à ce que les bords soient bruns.
+Finis > verser:Arrose > melanger > Ajoute {miel}, {noix} concassées et {roquette}.
+@Coquilles Saint-Jacques gratinées à la bretonne|entree|4|coquilles-saint-jacques|20|2|coquille saint jacques gratinee bretonne noel
+coquilles-saint-jacques 16 piece, echalotes 3 piece, ail 1 piece, beurre-demi-sel 50 g, vin-blanc 120 ml, creme-fraiche-epaisse 150 g, chapelure 40 g, persil 3 cs
+%FOUR 210
+Fais la sauce > couper:Hache / mijoterpoele:Laisse réduire > poele 12 Sauce > Fais fondre {echalotes} et {ail} hachés dans la moitié de {beurre-demi-sel}. Verse {vin-blanc}, laisse presque tout réduire, puis ajoute {creme-fraiche-epaisse}, {persil} et du poivre.
+Garnis > couper:En deux / ramequins:Garnis > melanger > Coupe {coquilles-saint-jacques} en deux dans l’épaisseur, range-les dans des coquilles ou des petits plats et nappe de sauce.
+Gratine > parsemer:Parsème / enfourner:Enfourne > four 9 Saint-Jacques @210 > Parsème de {chapelure} et du reste du beurre en petits morceaux, puis enfourne jusqu’à ce que ce soit doré.
+@Courgettes farcies au chèvre et à la menthe|plat|4|courgette chevre-frais|15|1|courgette farcie chevre vegetarien
+courgette 4 piece, chevre-frais 250 g, oeuf 1 piece, chapelure 40 g, ail 1 piece, menthe 2 cs, pignons-de-pin 30 g, huile-olive 2 cs, parmesan 40 g
+%FOUR 190
+Creuse > couper:En deux / louche:Creuse > poele 7 Courgettes > Coupe {courgette} en deux dans la longueur et creuse-les. Dore la chair en petits dés avec {ail} haché dans {huile-olive}.
+Farcis > ecraser:Écrase / melanger:Mélange > melanger > Écrase {chevre-frais} avec {oeuf}, {menthe}, la chair des courgettes, {pignons-de-pin} et ~. Remplis les courgettes.
+Enfourne > parsemer:Parsème / enfourner:Enfourne > four 30 Courgettes @190 > Parsème de {chapelure} et de {parmesan}, puis enfourne jusqu’à ce que ce soit fondant et doré.
+@Courgettes farcies au thon et à la tomate|plat|4|courgette thon-en-boite|15|1|courgette farcie thon economique leger
+courgette 4 piece, thon-en-boite 280 g, tomate 2 piece, oignon 1 piece, riz 100 g, concentre-tomate 1 cs, huile-olive 2 cs, fromage-rape 80 g, basilic 2 cs
+Cuis le riz > bouillir:Fais cuire > bouillir 11 Riz > Cuis {riz} à l’eau salée, puis égoutte.
+%FOUR 190
+Fais la farce > couper:En petits dés / poele:Fais revenir > poele 10 Farce > Coupe {courgette} en deux et creuse-les. Fais revenir la chair, {oignon} et {tomate} en petits dés dans {huile-olive}, puis ajoute {concentre-tomate}.
+Farcis > melanger:Mélange / louche:Garnis > melanger > Mélange avec le riz, {thon-en-boite} égoutté, {basilic} et ~, puis remplis les courgettes.
+Enfourne > parsemer:Parsème / enfourner:Enfourne > four 30 Courgettes @190 > Parsème de {fromage-rape} et enfourne avec un fond d’eau dans le plat.
+@Aubergines farcies végétariennes au boulgour|plat|4|aubergine boulgour feta|15|1|aubergine farcie vegetarienne boulgour feta
+aubergine 2 piece, boulgour 120 g, tomates-cerises 250 g, oignon 1 piece, ail 2 piece, huile-olive 4 cs, cumin 1 cc, feta 150 g, menthe 2 cs, grenade 0.5 piece
+%FOUR 200
+Rôtis > couper:En deux / enfourner:Enfourne > four 35 Aubergines @200 > Coupe {aubergine} en deux, quadrille la chair, arrose avec la moitié de {huile-olive}, sale et enfourne.
+Cuis le boulgour > bouillir:Fais cuire > bouillir 10 Boulgour > Cuis {boulgour} à l’eau salée, puis égoutte.
+Fais la farce > couper:En dés / poele:Fais revenir > poele 9 Farce > Fais revenir {oignon} et {ail} hachés dans le reste de l’huile. Ajoute {tomates-cerises}, {cumin}, la chair des aubergines et le boulgour.
+Garnis > ecraser:Émiette / parsemer:Parsème > melanger > Remplis les aubergines, émiette {feta}, puis ajoute {menthe} et {grenade} égrenée.
+@Poivrons farcis au riz et au thon|plat|4|poivron-rouge riz thon-en-boite|15|1|poivron farci thon riz sans viande
+poivron-rouge 4 piece, riz 150 g, thon-en-boite 280 g, tomates-concassees 400 g, oignon 1 piece, ail 1 piece, olives-noires 60 g, mozzarella-rapee 100 g, huile-olive 2 cs, origan 1 cc
+Cuis le riz > bouillir:Fais cuire > bouillir 11 Riz > Cuis {riz} à l’eau salée, puis égoutte.
+%FOUR 190
+Fais la sauce > couper:Hache / mijoterpoele:Laisse mijoter > poele 12 Sauce > Fais revenir {oignon} et {ail} hachés dans {huile-olive}, ajoute {tomates-concassees}, {origan} et ~. Laisse épaissir.
+Farcis > melanger:Mélange / louche:Garnis > melanger > Mélange le riz, {thon-en-boite} égoutté, {olives-noires} et la moitié de la sauce. Remplis {poivron-rouge} coupés en deux et vidés.
+Enfourne > parsemer:Parsème / enfourner:Enfourne > four 35 Poivrons @190 > Verse le reste de la sauce dans le plat, parsème de {mozzarella-rapee} et enfourne.
+@Poivrons farcis au quinoa et à la feta|plat|4|poivron-jaune quinoa feta|15|1|poivron farci vegetarien quinoa
+poivron-jaune 4 piece, quinoa 150 g, courgette 1 piece, tomates-sechees 60 g, feta 200 g, oignon 1 piece, huile-olive 2 cs, basilic 2 cs, paprika-fume 1 cc
+Cuis le quinoa > egoutter:Rince / bouillir:Fais cuire > bouillir 12 Quinoa > Rince {quinoa} et cuis-le à l’eau salée, puis égoutte.
+%FOUR 190
+Dore les légumes > couper:En petits dés / poele:Fais dorer > poele 9 Légumes > Dore {oignon} et {courgette} en petits dés dans {huile-olive}, avec {paprika-fume}.
+Farcis > melanger:Mélange / louche:Garnis > melanger > Mélange quinoa, légumes, {tomates-sechees} en morceaux, {basilic}, la moitié de {feta} et ~. Remplis {poivron-jaune} coupés en deux et vidés.
+Enfourne > ecraser:Émiette / enfourner:Enfourne > four 35 Poivrons @190 > Émiette le reste de la feta dessus et enfourne avec un fond d’eau dans le plat.
+@Aligot aux saucisses grillées|plat|4|pomme-de-terre tomme saucisses-de-toulouse|15|2|aligot saucisse aveyron auvergne puree fromage
+pomme-de-terre 1000 g, tomme 400 g, creme-fraiche-epaisse 200 g, beurre 60 g, ail 1 piece, saucisses-de-toulouse 4 piece
+Cuis les pommes de terre > eplucher:Épluche / bouillir:Fais cuire > bouillir 22 Pommes de terre > Cuis {pomme-de-terre} épluchées, en morceaux, à l’eau salée.
+Grille les saucisses > piquer:Pique / poele:Fais dorer > poele 15 Saucisses > Dore {saucisses-de-toulouse} à feu moyen, jusqu’à ce qu’elles soient cuites à cœur.
+Écrase > ecraser:Écrase > melanger > Écrase finement les pommes de terre avec {beurre}, {creme-fraiche-epaisse}, {ail} écrasé et ~.
+File le fromage > melanger:Tourne > poele 8 Aligot > À feu doux, ajoute {tomme} fraîche en lamelles et tourne toujours dans le même sens en soulevant, jusqu’à ce que ça file. Sers aussitôt avec les saucisses.
+@Lapin à la moutarde et au cidre|plat|4|lapin moutarde cidre|15|1|lapin moutarde cidre pommes normandie
+lapin 1200 g, moutarde-a-l-ancienne 3 cs, oignon 2 piece, pomme 2 piece, lardons 120 g, cidre 400 ml, creme-fraiche-epaisse 150 g, huile-neutre 2 cs, thym 1 cc
+Dore > etaler:Badigeonne / cocotte:Fais dorer > poele 12 Lapin > Badigeonne {lapin} en morceaux avec {moutarde-a-l-ancienne}, puis dore-les dans {huile-neutre}. Réserve.
+Mijote > couper:Émince / mijoter:Couvre > bouillir 50 Lapin > Dore {lardons} et {oignon} émincés, remets le lapin, puis ajoute {cidre}, {thym} et du poivre. Couvre et laisse mijoter.
+Finis > couper:En quartiers / mijoter:Laisse mijoter > bouillir 12 Pommes > Ajoute {pomme} en quartiers et {creme-fraiche-epaisse}, goûte avant de saler et finis sans couvercle.
+@Gratin de fruits de mer et de poireaux|plat|4|crevettes moules poireaux|20|1|gratin fruits de mer poireaux noel facile
+crevettes 300 g, moules 800 g, cabillaud 300 g, poireaux 3 piece, beurre 50 g, farine 40 g, vin-blanc 150 ml, creme 250 ml, emmental 80 g, chapelure 30 g
+Ouvre les moules > egoutter:Rince / cocotte:Couvre > bouillir 6 Moules > Chauffe {moules} nettoyées dans {vin-blanc}, à couvert. Jette celles qui restent fermées, décoquille les autres et filtre le jus.
+Cuis les poireaux > couper:En rondelles / mijoterpoele:Fais fondre > poele 15 Poireaux > Cuis {poireaux} en fines rondelles dans {beurre}, à couvert.
+%FOUR 200
+Fais la sauce > fouetter:Fouette > poele 6 Sauce > Ajoute {farine}, mélange, puis verse le jus des moules et {creme} en remuant jusqu’à épaississement. Poivre.
+Gratine > couches:Assemble / enfourner:Enfourne > four 20 Gratin @200 > Dans un plat, mélange la sauce, {cabillaud} en cubes, {crevettes} décortiquées et les moules. Couvre de {emmental} râpé et de {chapelure}, puis enfourne.
+@Sole meunière aux amandes et au citron|plat|2|sole amandes-effilees|10|1|sole meuniere amandes beurre noisette
+sole 2 piece, farine 40 g, beurre 60 g, huile-neutre 1 cs, amandes-effilees 30 g, citrons 1 piece, persil 2 cs, pommes-de-terre-grenaille 400 g
+Cuis les pommes de terre > bouillir:Fais cuire > bouillir 20 Pommes de terre > Cuis {pommes-de-terre-grenaille} à l’eau salée.
+Dore la sole > tremper:Farine / poele:Fais dorer > poele 9 Sole > Sèche {sole} sans peau, sale et passe-les dans {farine}. Dore-les dans {huile-neutre} et un tiers de {beurre}, 4 minutes par face.
+Fais le beurre > fondre:Fais mousser / verserplat:Nappe > poele 4 Beurre > Essuie la poêle, fais mousser le reste du beurre avec {amandes-effilees} jusqu’à ce qu’il sente la noisette. Ajoute le jus de {citrons} et {persil}, puis nappe le poisson.
+@Parmentier de canard à la patate douce|plat|4|confit-de-canard patates-douces|20|1|parmentier canard confit patate douce
+confit-de-canard 4 piece, patates-douces 800 g, pomme-de-terre 400 g, oignon 2 piece, champignon 200 g, beurre 50 g, lait 100 ml, persil 3 cs, chapelure 40 g, noisettes 30 g
+Cuis les légumes > eplucher:Épluche / bouillir:Fais cuire > bouillir 20 Purée > Cuis {patates-douces} et {pomme-de-terre} épluchées, en morceaux, à l’eau salée. Écrase-les avec {beurre}, {lait} et ~.
+Effiloche > poele:Réchauffe / ecraser:Effiloche > poele 10 Canard > Réchauffe {confit-de-canard} dans une poêle, retire peau et os, puis effiloche la viande. Garde une cuillère de gras.
+Fais la garniture > couper:Émince / poele:Fais revenir > poele 10 Garniture > Fais revenir {oignon} et {champignon} émincés dans ce gras, puis ajoute le canard et {persil}.
+%FOUR 200
+Gratine > couches:Superpose / enfourner:Enfourne > four 20 Parmentier @200 > Couvre le canard de purée, parsème de {chapelure} et de {noisettes} concassées, puis enfourne.

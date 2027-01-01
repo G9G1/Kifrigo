@@ -1,0 +1,243 @@
+
+@Éclairs à la vanille|dessert|10|vanille|40|3|eclair vanille patisserie choux
+farine 130 g, beurre 90 g, oeuf 8 piece, lait 500 ml, vanille 2 cc, sucre 100 g, maizena 40 g, chocolat-blanc 150 g, creme 50 ml, sel 1 pincee
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute la moitié des œufs ({oeuf} au total), un par un.
+%FOUR 180
+Enfourne > boules:Forme des bâtons / enfourner:Enfourne > four 32 Éclairs @180 > Forme 10 bâtons et enfourne sans ouvrir le four.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette le reste des œufs, {sucre} et {maizena}. Verse {lait} chaud et {vanille}, fais bouillir en remuant, puis laisse refroidir.
+Garnis > pointe:Garnis / tremper:Glace > melanger > Garnis les éclairs par le dessous. Fais fondre {chocolat-blanc} avec {creme} et trempe le dessus.
+@Éclairs à la pistache|dessert|10|creme-de-pistache|40|3|eclair pistache patisserie choux tiktok tik tok viral tendance
+farine 130 g, beurre 90 g, oeuf 8 piece, lait 500 ml, sucre 70 g, maizena 40 g, creme-de-pistache 180 g, chocolat-blanc 120 g, pistaches 30 g, sel 1 pincee
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute la moitié des œufs ({oeuf} au total), un par un.
+%FOUR 180
+Enfourne > boules:Forme des bâtons / enfourner:Enfourne > four 32 Éclairs @180 > Forme 10 bâtons et enfourne sans ouvrir le four.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette le reste des œufs, {sucre} et {maizena}. Verse {lait} chaud, fais bouillir en remuant, puis ajoute les deux tiers de {creme-de-pistache}. Laisse refroidir.
+Garnis > pointe:Garnis / tremper:Glace > melanger > Garnis les éclairs. Fais fondre {chocolat-blanc} avec le reste de la crème de pistache, trempe le dessus et ajoute {pistaches} concassées.
+@Éclairs aux fraises et à la chantilly|dessert|10|fraises creme|35|3|eclair fraise chantilly patisserie choux facon fraisier
+farine 130 g, beurre 90 g, oeuf 4 piece, sel 1 pincee, creme 400 ml, mascarpone 150 g, sucre-glace 60 g, vanille 1 cc, fraises 400 g
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute {oeuf}, un par un.
+%FOUR 180
+Enfourne > boules:Forme des bâtons / enfourner:Enfourne > four 32 Éclairs @180 > Forme 10 bâtons et enfourne sans ouvrir le four.
+Monte la chantilly > neige:Monte > melanger > Fouette {creme} et {mascarpone} très froids avec {sucre-glace} et {vanille}, jusqu’à ce que ce soit ferme.
+Garnis > couper:En tranches / pointe:Garnis > melanger > Coupe les éclairs froids en deux, garnis de chantilly et range {fraises} en tranches dessus. Mange-les le jour même.
+@Religieuses au café|dessert|8|cafe-soluble|45|3|religieuse cafe choux patisserie
+farine 130 g, beurre 130 g, oeuf 8 piece, lait 500 ml, sucre 110 g, maizena 45 g, cafe-soluble 2 cs, sucre-glace 200 g, sel 1 pincee
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et les deux tiers de {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute la moitié des œufs ({oeuf} au total), un par un.
+%FOUR 180
+Enfourne > boules:Forme des choux / enfourner:Enfourne > four 30 Choux @180 > Forme 8 gros choux et 8 petits. Enfourne sans ouvrir le four et sors les petits 8 minutes plus tôt.
+Fais la crème > fouetter:Fouette / cafe:Ajoute le café > poele 9 Crème > Fouette le reste des œufs, {sucre} et {maizena}. Verse {lait} chaud avec les trois quarts de {cafe-soluble}, fais bouillir en remuant et laisse refroidir.
+Monte > pointe:Garnis / tremper:Glace > melanger > Garnis les choux. Mélange {sucre-glace}, le reste du café et 2 cuillères d’eau, trempe les dessus et pose un petit chou sur chaque gros. Décore avec le reste du beurre, mou, fouetté.
+@Choux craquelin à la vanille|dessert|8|vanille creme|40|3|choux a la creme craquelin chou vanille patisserie tiktok tik tok viral tendance
+farine 210 g, beurre 150 g, cassonade 80 g, oeuf 4 piece, sel 1 pincee, creme 400 ml, mascarpone 200 g, sucre-glace 70 g, vanille 2 cc
+Fais le craquelin > etaler:Étale / frigo:Au frais > repos 20 Craquelin > Mélange la moitié de {beurre} mou, {cassonade} et 80 g de farine. Étale entre deux feuilles de papier cuisson et mets au congélateur.
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et le reste du beurre. Verse le reste de la farine ({farine} au total) et remue sur le feu. Hors du feu, ajoute {oeuf}, un par un.
+%FOUR 180
+Enfourne > boules:Forme des choux / enfourner:Enfourne > four 32 Choux @180 > Forme 16 choux, pose un disque de craquelin sur chacun et enfourne sans ouvrir le four.
+Garnis > neige:Monte / pointe:Garnis > melanger > Fouette {creme} et {mascarpone} très froids avec {sucre-glace} et {vanille}. Garnis les choux froids.
+@Choux à la crème au chocolat|dessert|8|chocolat-noir creme|40|3|choux a la creme chou chocolat ganache patisserie
+farine 130 g, beurre 90 g, oeuf 4 piece, sel 1 pincee, chocolat-noir 200 g, creme 450 ml, sucre-glace 20 g
+Fais la ganache > fondre:Fais fondre / frigo:Au frais > repos 120 Ganache > Verse un tiers de {creme}, bouillante, sur {chocolat-noir} en morceaux. Mélange, ajoute le reste froid et laisse au frigo.
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute {oeuf}, un par un.
+%FOUR 180
+Enfourne > boules:Forme des choux / enfourner:Enfourne > four 30 Choux @180 > Forme 16 choux et enfourne sans ouvrir le four.
+Garnis > neige:Monte / pointe:Garnis > melanger > Fouette la ganache froide comme une chantilly. Coupe le chapeau des choux, garnis et saupoudre de {sucre-glace}.
+@Paris-brest à la pistache|dessert|8|creme-de-pistache|40|3|paris brest pistache choux patisserie
+farine 130 g, beurre 240 g, oeuf 8 piece, lait 500 ml, sucre 80 g, maizena 45 g, creme-de-pistache 180 g, pistaches 40 g, sel 1 pincee, sucre-glace 10 g
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et un tiers de {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute la moitié des œufs ({oeuf} au total), un par un.
+%FOUR 180
+Enfourne > boules:Forme une couronne / enfourner:Enfourne > four 40 Couronne @180 > Forme une couronne, parsème de {pistaches} concassées et enfourne sans ouvrir le four.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette le reste des œufs, {sucre} et {maizena}. Verse {lait} chaud et fais bouillir en remuant. Laisse refroidir, puis fouette avec le reste du beurre mou et {creme-de-pistache}.
+Garnis > couper:En deux / frigo:Au frais > repos 60 Au frais > Coupe la couronne, garnis de crème, referme, saupoudre de {sucre-glace} et laisse au frigo.
+@Profiteroles au caramel beurre salé|dessert|8|caramel glace-a-la-vanille|25|2|profiterole caramel choux glace
+farine 130 g, beurre 90 g, oeuf 4 piece, sel 1 pincee, glace-a-la-vanille 600 ml, caramel 200 g, creme 80 ml, fleur-de-sel 1 pincee, amandes-effilees 30 g
+Fais la pâte à choux > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir 250 ml d’eau, {sel} et {beurre}. Verse {farine} d’un coup et remue sur le feu. Hors du feu, ajoute {oeuf}, un par un.
+%FOUR 180
+Enfourne > boules:Forme des choux / enfourner:Enfourne > four 28 Choux @180 > Forme 24 petits choux et enfourne sans ouvrir le four. Laisse refroidir.
+Fais la sauce > fondre:Chauffe > poele 4 Sauce > Chauffe {caramel}, {creme} et {fleur-de-sel} en remuant.
+Dresse > louche:Garnis / verserplat:Nappe > melanger > Garnis les choux de {glace-a-la-vanille}, nappe de sauce chaude et ajoute {amandes-effilees} grillées.
+@Saint-honoré express aux choux du commerce|dessert|8|pate-feuilletee creme|25|2|saint honore facile rapide choux caramel chantilly
+pate-feuilletee 1 piece, sucre 180 g, creme 500 ml, mascarpone 200 g, sucre-glace 60 g, vanille 2 cc, biscuits-sables 50 g
+%FOUR 190
+Cuis la pâte > etaler:Étale / enfourner:Enfourne > four 22 Pâte @190 > Pique {pate-feuilletee}, couvre de papier cuisson et d’une plaque pour qu’elle reste plate, puis enfourne.
+Fais le caramel > fondre:Caramélise / tremper:Trempe > poele 9 Caramel > Cuis {sucre} à sec jusqu’à une couleur ambrée. Trempe le dessus d’une quinzaine de choux garnis achetés en pâtisserie ou surgelés, puis colle-les au bord de la pâte. Attention, le caramel brûle.
+Monte > neige:Monte / pointe:Garnis > melanger > Fouette {creme} et {mascarpone} très froids avec {sucre-glace} et {vanille}. Parsème le fond de {biscuits-sables} émiettés, garnis de crème et sers le jour même.
+@Financiers à la pistache|gouter|12|creme-de-pistache poudre-d-amandes|15|1|financier pistache petit gateau
+poudre-d-amandes 80 g, pistaches 50 g, beurre 90 g, sucre-glace 120 g, farine 50 g, oeuf 4 piece, creme-de-pistache 60 g, sel 1 pincee
+%FOUR 190
+Fais la pâte > fondre:Beurre noisette / separer:Garde les blancs > melanger > Fais fondre {beurre} jusqu’à ce qu’il sente la noisette. Mélange {poudre-d-amandes}, {sucre-glace}, {farine} et {sel}. Ajoute seulement les blancs de {oeuf}, {creme-de-pistache}, puis le beurre.
+Enfourne > moule:Remplis / enfourner:Enfourne > four 13 Financiers @190 > Remplis des petits moules beurrés, ajoute {pistaches} concassées et enfourne jusqu’à ce que les bords soient dorés.
+@Financiers aux framboises|gouter|12|framboises poudre-d-amandes|15|1|financier framboise petit gateau
+poudre-d-amandes 100 g, beurre 100 g, sucre-glace 130 g, farine 50 g, oeuf 4 piece, framboises 125 g, sel 1 pincee
+%FOUR 190
+Fais la pâte > fondre:Beurre noisette / separer:Garde les blancs > melanger > Fais fondre {beurre} jusqu’à ce qu’il sente la noisette. Mélange {poudre-d-amandes}, {sucre-glace}, {farine} et {sel}. Ajoute seulement les blancs de {oeuf}, puis le beurre.
+Enfourne > moule:Remplis / enfourner:Enfourne > four 14 Financiers @190 > Remplis des petits moules beurrés, enfonce {framboises} dans la pâte et enfourne.
+@Madeleines au citron glacées|gouter|12|citrons|15|1|madeleine citron glacage bosse
+farine 150 g, sucre 120 g, oeuf 3 piece, beurre 125 g, citrons 2 piece, levure-chimique 6 g, sucre-glace 100 g, miel 1 cs
+Fais la pâte > fouetter:Fouette / fondre:Ajoute le beurre > melanger > Fouette {oeuf}, {sucre} et {miel}. Ajoute {farine}, {levure-chimique}, le zeste de {citrons} et {beurre} fondu tiède.
+Laisse au frais > frigo:Au frais > repos 90 Pâte > Couvre et laisse au frigo : c’est ce qui donne la bosse.
+%FOUR 220
+Enfourne > moule:Remplis / enfourner:Enfourne > four 9 Madeleines @220 > Remplis les moules beurrés aux trois quarts, enfourne et baisse à 180 °C après 4 minutes.
+Glace > tremper:Glace > repos 15 Glaçage > Mélange {sucre-glace} avec un peu de jus de citron, trempe les madeleines et laisse sécher.
+@Madeleines à la pistache et à la framboise|gouter|12|creme-de-pistache framboises|15|1|madeleine pistache framboise coeur coulant
+farine 140 g, sucre 100 g, oeuf 3 piece, beurre 110 g, creme-de-pistache 80 g, framboises 100 g, levure-chimique 6 g, pistaches 20 g
+Fais la pâte > fouetter:Fouette / fondre:Ajoute le beurre > melanger > Fouette {oeuf} et {sucre}. Ajoute {farine}, {levure-chimique}, {beurre} fondu tiède et {creme-de-pistache}.
+Laisse au frais > frigo:Au frais > repos 90 Pâte > Couvre et laisse au frigo : c’est ce qui donne la bosse.
+%FOUR 220
+Enfourne > moule:Remplis / enfourner:Enfourne > four 10 Madeleines @220 > Remplis les moules beurrés, enfonce {framboises} au centre, ajoute {pistaches} concassées et enfourne. Baisse à 180 °C après 4 minutes.
+@Galette des rois au chocolat|dessert|8|pate-feuilletee chocolat-noir|20|2|galette des rois chocolat epiphanie feve
+pate-feuilletee 2 piece, chocolat-noir 120 g, creme 80 ml, poudre-d-amandes 120 g, beurre 60 g, sucre 70 g, oeuf 3 piece
+Fais la crème > fondre:Fais fondre / melanger:Mélange > repos 20 Crème > Fais fondre {chocolat-noir} avec {creme}. Ajoute {beurre} mou, {sucre}, {poudre-d-amandes} et deux œufs ({oeuf} au total), puis laisse refroidir.
+%FOUR 190
+Monte > etaler:Étale / couches:Referme > melanger > Étale la crème sur une pâte ({pate-feuilletee} au total) sans aller au bord, ajoute la fève, couvre et soude avec un peu d’eau.
+Enfourne > jaune:Dore / enfourner:Enfourne > four 35 Galette @190 > Dore avec le dernier œuf battu, dessine au couteau, perce un petit trou au centre et enfourne.
+@Galette des rois aux pommes|dessert|8|pate-feuilletee pomme|25|1|galette des rois pommes compote epiphanie feve
+pate-feuilletee 2 piece, pomme 5 piece, beurre 40 g, cassonade 60 g, cannelle 1 cc, poudre-d-amandes 60 g, oeuf 1 piece, vanille 1 cc
+Cuis les pommes > couper:En petits dés / mijoterpoele:Fais compoter > poele 15 Pommes > Cuis {pomme} en petits dés avec {beurre}, {cassonade}, {cannelle} et {vanille}, jusqu’à ce qu’il n’y ait plus de jus. Laisse refroidir.
+%FOUR 190
+Monte > parsemer:Parsème / couches:Referme > melanger > Sur une pâte ({pate-feuilletee} au total), étale {poudre-d-amandes}, puis les pommes, sans aller au bord. Ajoute la fève, couvre et soude avec un peu d’eau.
+Enfourne > jaune:Dore / enfourner:Enfourne > four 35 Galette @190 > Dore avec {oeuf} battu, dessine au couteau, perce un petit trou au centre et enfourne.
+@Galette des rois pistache et framboise|dessert|8|pate-feuilletee creme-de-pistache framboises|20|2|galette des rois pistache framboise epiphanie feve tiktok tik tok viral tendance
+pate-feuilletee 2 piece, poudre-d-amandes 120 g, beurre 80 g, sucre 60 g, oeuf 3 piece, creme-de-pistache 100 g, framboises 150 g, pistaches 20 g
+%FOUR 190
+Fais la crème > melanger:Mélange > melanger > Mélange {beurre} mou, {sucre}, {poudre-d-amandes}, {creme-de-pistache} et deux œufs ({oeuf} au total).
+Monte > etaler:Étale / couches:Referme > melanger > Étale la crème sur une pâte ({pate-feuilletee} au total) sans aller au bord. Ajoute {framboises} et la fève, couvre et soude avec un peu d’eau.
+Enfourne > jaune:Dore / enfourner:Enfourne > four 35 Galette @190 > Dore avec le dernier œuf battu, dessine au couteau, perce un petit trou au centre et enfourne. Ajoute {pistaches} concassées.
+@Brioche des rois aux fruits confits|gouter|8|farine beurre|30|2|brioche des rois couronne epiphanie provence fruits confits feve
+farine 500 g, levure-de-boulanger-seche 8 g, lait 150 ml, oeuf 4 piece, sucre 90 g, beurre 120 g, eau-de-fleur-d-oranger 2 cs, oranges 1 piece, sel 1 cc, abricots-secs 80 g, cranberries-sechees 50 g, sucre-en-morceaux 40 g
+Pétris > melanger:Pétris > melanger > Mélange {levure-de-boulanger-seche} et {lait} tiède. Pétris 10 minutes avec {farine}, {sucre}, {sel}, trois œufs ({oeuf} au total), {eau-de-fleur-d-oranger} et le zeste de {oranges}. Ajoute {beurre} mou petit à petit.
+Laisse lever > repos:Laisse lever > repos 90 Pâte > Couvre et laisse doubler dans un endroit tiède.
+Forme la couronne > boules:En boule / repos:Laisse lever > repos 60 Couronne > Forme une boule, troue le centre, agrandis en couronne, cache la fève et laisse lever encore.
+%FOUR 170
+Enfourne > jaune:Dore / enfourner:Enfourne > four 25 Brioche @170 > Dore avec le dernier œuf battu, ajoute {sucre-en-morceaux} concassé et enfourne. Décore de {abricots-secs} et de {cranberries-sechees}, ou de fruits confits.
+@Pavlova à la mangue et aux fruits de la passion|dessert|8|mangue fruits-de-la-passion|25|2|pavlova mangue passion exotique meringue noel
+oeuf 4 piece, sucre 220 g, maizena 10 g, vinaigre-blanc 1 cc, creme 350 ml, mascarpone 100 g, sucre-glace 30 g, mangue 1 piece, fruits-de-la-passion 4 piece, citrons-verts 1 piece
+%FOUR 120
+Monte la meringue > separer:Sépare / neige:Monte en neige > melanger > Monte les blancs de {oeuf} en neige et ajoute {sucre} petit à petit, jusqu’à ce qu’ils brillent. Ajoute {maizena} et {vinaigre-blanc}.
+Enfourne > etaler:Forme un nid / enfourner:Enfourne > four 90 Meringue @120 > Forme un grand nid sur du papier cuisson, enfourne, puis laisse refroidir dans le four éteint.
+Monte la crème > neige:Monte > melanger > Fouette {creme} et {mascarpone} très froids avec {sucre-glace}.
+Dresse > couper:En dés / couches:Garnis > melanger > Garnis au dernier moment de crème, de {mangue} en dés, de la pulpe de {fruits-de-la-passion} et du zeste de {citrons-verts}.
+@Mille-feuille aux framboises|dessert|8|framboises pate-feuilletee|30|2|millefeuille framboise patisserie creme
+pate-feuilletee 2 piece, framboises 300 g, lait 400 ml, oeuf 4 piece, sucre 90 g, maizena 40 g, vanille 1 cc, creme 200 ml, sucre-glace 30 g
+%FOUR 190
+Cuis la pâte > piquer:Pique / enfourner:Enfourne > four 25 Pâte @190 > Pique {pate-feuilletee}, saupoudre de {sucre-glace}, couvre de papier cuisson et d’une plaque, puis enfourne. Coupe en rectangles égaux.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette les jaunes de {oeuf}, {sucre} et {maizena}. Verse {lait} chaud et {vanille}, fais bouillir en remuant et laisse bien refroidir.
+Monte > neige:Monte / couches:Superpose > melanger > Fouette {creme} bien ferme et mélange-la à la crème froide. Alterne pâte, crème et {framboises}, et sers dans les deux heures.
+@Mille-feuille au praliné|dessert|8|praline pate-feuilletee|30|2|millefeuille praline noisette patisserie
+pate-feuilletee 2 piece, praline 150 g, lait 500 ml, oeuf 4 piece, sucre 60 g, maizena 45 g, beurre 80 g, noisettes 50 g, sucre-glace 30 g
+%FOUR 190
+Cuis la pâte > piquer:Pique / enfourner:Enfourne > four 25 Pâte @190 > Pique {pate-feuilletee}, couvre de papier cuisson et d’une plaque, puis enfourne. Coupe en rectangles égaux.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 9 Crème > Fouette les jaunes de {oeuf}, {sucre} et {maizena}. Verse {lait} chaud, fais bouillir en remuant, ajoute {praline} et laisse refroidir. Fouette avec {beurre} mou.
+Monte > couches:Superpose / parsemer:Parsème > melanger > Alterne pâte et crème, puis parsème de {noisettes} grillées et de {sucre-glace}.
+@Flan pâtissier au chocolat|dessert|8|chocolat-noir lait|20|2|flan chocolat tarte au flan boulangerie parisien
+pate-brisee 1 piece, lait 700 ml, creme 300 ml, oeuf 4 piece, sucre 120 g, maizena 80 g, chocolat-noir 200 g
+Prépare le fond > foncer:Fonce / frigo:Au frais > repos 20 Pâte > Étale {pate-brisee} dans un moule haut et mets au frigo.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 10 Crème > Fouette {oeuf}, {sucre} et {maizena}. Verse {lait} et {creme} chauds, puis remue sur le feu jusqu’à ébullition. Ajoute {chocolat-noir} en morceaux.
+%FOUR 180
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 40 Flan @180 > Verse dans la pâte et enfourne jusqu’à ce que le dessus soit foncé.
+Laisse refroidir > frigo:Au frais > repos 180 Flan > Laisse refroidir, puis mets au frigo avant de couper.
+@Flan pâtissier à la noix de coco|dessert|8|lait-coco coco-rapee|20|2|flan coco tarte au flan boulangerie antilles
+pate-brisee 1 piece, lait-coco 400 ml, lait 500 ml, oeuf 4 piece, sucre 130 g, maizena 90 g, coco-rapee 70 g, vanille 1 cc
+Prépare le fond > foncer:Fonce / frigo:Au frais > repos 20 Pâte > Étale {pate-brisee} dans un moule haut et mets au frigo.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 10 Crème > Fouette {oeuf}, {sucre} et {maizena}. Verse {lait}, {lait-coco} et {vanille}, chauds, puis remue sur le feu jusqu’à ébullition. Ajoute {coco-rapee}.
+%FOUR 180
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 42 Flan @180 > Verse dans la pâte et enfourne jusqu’à ce que le dessus soit bien doré.
+Laisse refroidir > frigo:Au frais > repos 180 Flan > Laisse refroidir, puis mets au frigo avant de couper.
+@Trifle aux fruits rouges et à la vanille|dessert|6|fruits-rouges-surgeles creme|20|1|trifle fruits rouges anglais verrine noel
+fruits-rouges-surgeles 500 g, sucre 40 g, biscuits-cuillere 18 piece, creme-dessert 500 g, creme 300 ml, mascarpone 100 g, sucre-glace 30 g, framboises 125 g, amandes-effilees 20 g
+Cuis les fruits > mijoterpoele:Laisse compoter > poele 8 Fruits > Chauffe {fruits-rouges-surgeles} et {sucre} jusqu’à un coulis épais. Laisse refroidir.
+Monte la crème > neige:Monte > melanger > Fouette {creme} et {mascarpone} très froids avec {sucre-glace}.
+Superpose > tremper:Imbibe / couches:Superpose > repos 120 Trifle > Dans un grand saladier en verre, alterne {biscuits-cuillere} imbibés de coulis, les fruits, {creme-dessert} à la vanille et la chantilly. Laisse au frigo.
+Finis > parsemerbol:Ajoute > melanger > Ajoute {framboises} et {amandes-effilees} grillées juste avant de servir.
+@Trifle au chocolat et aux cerises|dessert|6|chocolat-noir griottes|20|1|trifle chocolat cerise foret noire verrine
+griottes 400 g, sucre 40 g, brioche 250 g, creme-dessert 500 g, creme 300 ml, mascarpone 100 g, sucre-glace 30 g, chocolat-noir 60 g
+Cuis les cerises > mijoterpoele:Laisse compoter > poele 8 Cerises > Chauffe {griottes} dénoyautées et {sucre} jusqu’à ce que le jus soit sirupeux. Laisse refroidir.
+Monte la crème > neige:Monte > melanger > Fouette {creme} et {mascarpone} très froids avec {sucre-glace}.
+Superpose > tremper:Imbibe / couches:Superpose > repos 120 Trifle > Dans un grand saladier en verre, alterne {brioche} en cubes imbibés de jus, les cerises, {creme-dessert} au chocolat et la chantilly. Laisse au frigo.
+Finis > parsemerbol:Ajoute > melanger > Râpe {chocolat-noir} dessus au moment de servir.
+@Babas au limoncello|dessert|8|citrons farine|30|2|baba limoncello citron napolitain italien
+farine 250 g, levure-de-boulanger-seche 7 g, oeuf 4 piece, lait 60 ml, beurre 80 g, sel 1 pincee, sucre 300 g, citrons 3 piece, creme 300 ml, sucre-glace 30 g
+Fais la pâte > melanger:Pétris > melanger > Mélange {levure-de-boulanger-seche} et {lait} tiède. Ajoute {farine}, {sel}, une cuillère de sucre et {oeuf}, bats longtemps, puis ajoute {beurre} mou.
+Laisse lever > moule:Dans les moules / repos:Laisse lever > repos 60 Babas > Remplis des petits moules beurrés à moitié et laisse lever jusqu’au bord.
+%FOUR 180
+Enfourne > enfourner:Enfourne > four 20 Babas @180 > Enfourne jusqu’à ce qu’ils soient bien dorés, puis démoule.
+Fais le sirop > bouillir:Fais bouillir / tremper:Imbibe > bouillir 5 Sirop > Fais bouillir 600 ml d’eau, le reste de {sucre} et le zeste de {citrons}. Hors du feu, ajoute leur jus et 150 ml de limoncello. Trempe les babas dedans jusqu’à ce qu’ils soient gorgés.
+Dresse > neige:Monte / pointe:Garnis > melanger > Fouette {creme} très froide avec {sucre-glace} et garnis les babas.
+@Tarte au flan vanille et caramel|dessert|8|vanille caramel lait|20|2|tarte au flan patissier caramel beurre sale boulangerie
+pate-sablee 1 piece, caramel 180 g, fleur-de-sel 1 pincee, lait 600 ml, creme 300 ml, oeuf 4 piece, sucre 110 g, maizena 80 g, vanille 2 cc
+Prépare le fond > foncer:Fonce / etaler:Nappe > repos 20 Pâte > Étale {pate-sablee} dans un moule haut, nappe le fond de {caramel} et de {fleur-de-sel}, puis mets au frigo.
+Fais la crème > fouetter:Fouette / bouillir:Épaissis > poele 10 Crème > Fouette {oeuf}, {sucre} et {maizena}. Verse {lait}, {creme} et {vanille}, chauds, puis remue sur le feu jusqu’à ébullition.
+%FOUR 180
+Enfourne > verserplat:Verse / enfourner:Enfourne > four 42 Flan @180 > Verse sur le caramel et enfourne jusqu’à ce que le dessus soit bien doré.
+Laisse refroidir > frigo:Au frais > repos 180 Flan > Laisse refroidir, puis mets au frigo avant de couper.
+@Tarte bourdaloue au chocolat|dessert|8|poires chocolat-noir|20|1|tarte poire chocolat amande bourdaloue
+pate-sablee 1 piece, poires 4 piece, chocolat-noir 120 g, poudre-d-amandes 120 g, beurre 90 g, sucre 90 g, oeuf 2 piece, amandes-effilees 20 g
+%FOUR 180
+Fais la crème > melanger:Mélange > melanger > Mélange {beurre} mou, {sucre}, {poudre-d-amandes} et {oeuf}.
+Monte > fondre:Nappe / rosace:Range > melanger > Étale {pate-sablee} dans un moule, nappe de {chocolat-noir} fondu, puis de crème. Range {poires} épluchées, en demi-poires tranchées, dessus.
+Enfourne > parsemer:Parsème / enfourner:Enfourne > four 40 Tarte @180 > Parsème de {amandes-effilees} et enfourne jusqu’à ce que la crème soit dorée.
+@Île flottante au caramel beurre salé|dessert|4|oeuf caramel|20|2|ile flottante iles flottantes caramel oeuf a la neige
+oeuf 4 piece, lait 500 ml, sucre 90 g, vanille 1 cc, caramel 80 g, fleur-de-sel 1 pincee, amandes-effilees 20 g
+Fais la crème anglaise > separer:Sépare / fouetter:Remue > poele 12 Crème > Sépare {oeuf}. Fouette les jaunes avec la moitié de {sucre}, verse {lait} chaud et {vanille}, puis remue à feu doux sans bouillir, jusqu’à ce que la crème nappe la cuillère. Mets au frais.
+Monte les blancs > neige:Monte en neige > melanger > Monte les blancs en neige et ajoute le reste du sucre à la fin.
+Cuis > pocher:Fais pocher > bouillir 4 Blancs > Dépose de grosses cuillerées de blancs sur de l’eau frémissante et cuis-les en les retournant à mi-cuisson.
+Dresse > verserplat:Nappe > melanger > Pose les blancs sur la crème, nappe de {caramel} avec {fleur-de-sel} et ajoute {amandes-effilees} grillées.
+@Forêt-noire en verrines|dessert|6|griottes chocolat-noir creme|20|1|foret noire verrine cerise chocolat chantilly rapide
+brioche 200 g, cacao 2 cs, griottes 400 g, sucre 50 g, creme 500 ml, mascarpone 150 g, sucre-glace 40 g, chocolat-noir 80 g
+Cuis les cerises > mijoterpoele:Laisse compoter > poele 8 Cerises > Chauffe {griottes} dénoyautées et {sucre} jusqu’à ce que le jus soit sirupeux. Laisse refroidir.
+Monte la crème > neige:Monte > melanger > Fouette {creme} et {mascarpone} très froids avec {sucre-glace}.
+Monte > tremper:Imbibe / couches:Superpose > repos 60 Verrines > Coupe {brioche} ou un reste de gâteau au chocolat en cubes, roule-les dans {cacao} et imbibe-les de jus. Alterne avec les cerises et la crème, puis laisse au frigo.
+Finis > parsemerbol:Ajoute > melanger > Râpe {chocolat-noir} dessus au moment de servir.
+@Fraisier en verrines|dessert|6|fraises mascarpone|20|1|fraisier verrine rapide facile fraise
+fraises 500 g, biscuits-cuillere 12 piece, mascarpone 250 g, creme 250 ml, sucre-glace 60 g, vanille 1 cc, sirop 50 ml, pate-d-amande 40 g
+Monte la crème > neige:Monte > melanger > Fouette {mascarpone} et {creme} très froids avec {sucre-glace} et {vanille}.
+Prépare > couper:En deux / tremper:Imbibe > couper > Coupe {fraises} en deux et colle-les contre les verres. Mélange {sirop} et un peu d’eau, puis imbibe {biscuits-cuillere}.
+Monte > couches:Superpose / frigo:Au frais > repos 120 Verrines > Alterne biscuits, crème et le reste des fraises. Ajoute des petits morceaux de {pate-d-amande} et laisse au frigo.
+@Opéra express en carré|dessert|8|cafe-soluble chocolat-noir|30|2|opera rapide facile cafe chocolat gateau
+oeuf 4 piece, sucre 120 g, poudre-d-amandes 120 g, farine 40 g, cafe-soluble 2 cs, beurre 150 g, sucre-glace 100 g, chocolat-noir 180 g, creme 150 ml
+%FOUR 190
+Cuis le biscuit > neige:Monte / enfourner:Enfourne > four 12 Biscuit @190 > Fouette les jaunes de {oeuf}, {sucre}, {poudre-d-amandes} et {farine}, puis ajoute les blancs en neige. Étale sur une plaque, enfourne et coupe en trois bandes.
+Fais la crème au café > cafe:Ajoute le café / fouetter:Fouette > melanger > Dilue {cafe-soluble} dans 120 ml d’eau chaude et garde l’essentiel pour imbiber. Fouette {beurre} mou avec {sucre-glace} et 2 cuillères de café.
+Fais la ganache > fondre:Fais fondre > poele 4 Ganache > Chauffe {creme}, verse sur {chocolat-noir} en morceaux et mélange.
+Monte > tremper:Imbibe / couches:Superpose > repos 120 Opéra > Alterne biscuit imbibé de café, crème et ganache. Finis par la ganache et laisse au frigo. Coupe avec un couteau trempé dans l’eau chaude.
+@Tiramisu aux poires et au caramel|dessert|6|poires mascarpone|20|1|tiramisu poire caramel speculoos
+poires 4 piece, caramel 120 g, mascarpone 250 g, oeuf 3 piece, sucre 50 g, speculoos 20 piece, cafe 100 ml, beurre 15 g
+Dore les poires > couper:En dés / poele:Fais dorer > poele 9 Poires > Dore {poires} épluchées, en dés, dans {beurre}, puis ajoute la moitié de {caramel}. Laisse refroidir.
+Fais la crème > separer:Sépare / neige:Monte en neige > melanger > Fouette les jaunes de {oeuf} et {sucre}, ajoute {mascarpone}, puis les blancs montés en neige.
+Monte > tremper:Trempe / couches:Superpose > repos 240 Tiramisu > Trempe {speculoos} vite dans {cafe}. Alterne biscuits, poires et crème, nappe du reste du caramel et laisse au frigo.
+@Fondant au caramel beurre salé|dessert|8|caramel oeuf|15|1|fondant caramel beurre sale gateau coulant
+caramel 250 g, beurre-demi-sel 120 g, oeuf 4 piece, farine 80 g, sucre 50 g, fleur-de-sel 1 pincee
+%FOUR 180
+Fais la pâte > fondre:Fais fondre / fouetter:Fouette > poele 4 Caramel > Fais fondre {beurre-demi-sel} et {caramel} à feu doux. Hors du feu, ajoute {oeuf} un par un, {sucre}, puis {farine}.
+Enfourne > moule:Dans un moule / enfourner:Enfourne > four 22 Fondant @180 > Verse dans un moule beurré et enfourne : le centre doit encore trembler.
+Laisse reposer > repos:Laisse reposer > repos 60 Fondant > Laisse refroidir avant de démouler et ajoute {fleur-de-sel}.
+@Moelleux au chocolat blanc, cœur framboise|dessert|4|chocolat-blanc framboises|15|1|moelleux chocolat blanc coulant framboise fondant
+chocolat-blanc 200 g, beurre 80 g, oeuf 4 piece, sucre 30 g, farine 70 g, framboises 100 g, sucre-glace 10 g
+%FOUR 190
+Fais la pâte > bain:Fais fondre / fouetter:Fouette > melanger > Fais fondre {chocolat-blanc} et {beurre} au bain-marie, tout doucement. Ajoute {oeuf} et {sucre} battus, puis {farine}.
+Garnis > ramequins:Remplis > melanger > Verse dans des petits moules bien beurrés et enfonce {framboises} au centre.
+Enfourne > enfourner:Enfourne > four 12 Moelleux @190 > Enfourne : les bords doivent être pris et le centre fondant. Attends 2 minutes, démoule et saupoudre de {sucre-glace}.
+@Baklava aux noix et au miel|dessert|12|pate-filo noix|30|2|baklava noix miel cannelle grec turc
+pate-filo 1 piece, noix 300 g, beurre 150 g, sucre 150 g, miel 120 g, cannelle 2 cc, jus-de-citron 1 cs
+%FOUR 170
+Prépare les noix > ecraser:Hache > melanger > Hache {noix} avec {cannelle} et un tiers de {sucre}.
+Monte > etaler:Beurre / couches:Superpose > couper > Dans un plat, superpose la moitié de {pate-filo} en badigeonnant chaque feuille de {beurre} fondu. Étale les noix, couvre du reste des feuilles beurrées, puis coupe en losanges.
+Enfourne > enfourner:Enfourne > four 40 Baklava @170 > Enfourne jusqu’à ce que ce soit bien doré.
+Arrose > bouillir:Fais le sirop / verser:Arrose > bouillir 7 Sirop > Fais bouillir {miel}, le reste du sucre, {jus-de-citron} et 150 ml d’eau. Verse sur le baklava chaud et laisse refroidir plusieurs heures.
+@Cannelés au chocolat|gouter|12|chocolat-noir lait|15|2|cannele chocolat bordeaux
+lait 500 ml, beurre 40 g, chocolat-noir 100 g, oeuf 3 piece, sucre 200 g, farine 110 g, cacao 20 g, rhum 2 cs
+Fais la pâte > fondre:Fais fondre / fouetter:Fouette > poele 6 Lait > Chauffe {lait}, {beurre} et {chocolat-noir}. Fouette {oeuf} et {sucre}, ajoute {farine} et {cacao}, puis verse le lait tiède et {rhum}.
+Laisse reposer > frigo:Au frais > repos 720 Pâte > Couvre et laisse au frigo une nuit.
+%FOUR 220
+Enfourne > moule:Remplis / enfourner:Enfourne > four 55 Cannelés @220 > Remplis les moules bien beurrés aux trois quarts. Enfourne, baisse à 180 °C après 10 minutes et poursuis : ils doivent être croustillants dehors.
+@Cannelés vanille sans repos|gouter|12|vanille lait|15|1|cannele rapide facile express vanille
+lait 500 ml, beurre 50 g, oeuf 3 piece, sucre 220 g, farine 120 g, vanille 2 cc, rhum 2 cs
+Fais la pâte > bouillir:Chauffe / fouetter:Fouette > bouillir 5 Lait > Chauffe {lait}, {beurre} et {vanille}. Fouette {oeuf} et {sucre}, ajoute {farine}, puis le lait chaud petit à petit et {rhum}.
+%FOUR 220
+Enfourne > moule:Remplis / enfourner:Enfourne > four 55 Cannelés @220 > Remplis les moules bien beurrés aux trois quarts. Enfourne, baisse à 180 °C après 10 minutes et poursuis. Démoule chaud.
+@Churros au four à la cannelle|gouter|6|farine cannelle|15|1|churros four sans friture airfryer cannelle
+farine 160 g, beurre 80 g, oeuf 2 piece, sucre 80 g, cannelle 2 cc, sel 1 pincee, chocolat-noir 120 g, creme 120 ml
+Fais la pâte > bouillir:Fais bouillir / melanger:Dessèche > bouillir 6 Pâte > Fais bouillir autant d’eau que de farine avec {sel} et la moitié de {beurre}. Verse {farine} d’un coup, remue sur le feu, puis ajoute {oeuf} hors du feu, un par un.
+%FOUR 200
+Enfourne > pointe:Forme / enfourner:Enfourne > four 22 Churros @200 > Forme des bâtons à la poche cannelée sur du papier cuisson et enfourne jusqu’à ce qu’ils soient dorés.
+Enrobe > fondre:Beurre / tremper:Roule > melanger > Badigeonne-les du reste du beurre, fondu, puis roule-les dans {sucre} et {cannelle} mélangés.
+Fais la sauce > fondre:Fais fondre > poele 4 Sauce > Chauffe {creme}, ajoute {chocolat-noir} et mélange. Trempe les churros dedans.
