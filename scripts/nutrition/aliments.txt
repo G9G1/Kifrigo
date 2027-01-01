@@ -1,0 +1,716 @@
+abricots | 13000  # Abricot, dénoyauté, cru
+abricots-secs | 13001  # Abricot, dénoyauté, sec
+acai | =70/1/4/5  # valeurs usuelles
+agar-agar | =0/0/0/0  # valeurs usuelles
+agneau-hache | =240/17.5/0/19  # valeurs usuelles
+ail | 11000 | p=5  # Ail, cru
+ail-en-poudre | 11023 | d=0.6  # Ail séché, poudre
+ailes-de-poulet | 36023 | m=0.6  # Poulet, aile, viande et peau crues
+airelles | =46/0.4/12/0.1  # valeurs usuelles
+algue-nori | 20987 | p=3  # Nori (Porphyra sp., Pyropia), séchée ou déshydratée
+algues | 20999  # Wakamé atlantique (Alaria esculenta), séché ou déshydraté
+amandes | 15000 | p=1.2  # Amande, avec peau, sans sel ajouté
+amandes-effilees | 15041 | d=0.4  # Amande, émondée, sans sel ajouté
+amarante | 9345  # Amarante, crue
+amaretto | 1003  # Liqueur
+ananas | 13002  # Ananas, chair sans peau, cru
+ananas-en-boite | 13718 | p=35  # Ananas au sirop léger, appertisé, égoutté
+anchois | 26079 | p=4  # Anchois, cru
+andouillette | 8550 | p=150  # Andouillette, à cuire
+aneth | 11093 | d=0.2  # Aneth, frais
+anguille | 27016  # Anguille, crue
+anis-etoile | 11081 | p=1  # Epice (aliment moyen)
+artichauts | 20052 | p=120  # Artichaut, cru
+asperges | 20279  # Asperge, verte, crue
+aubergine | 20053 | p=250  # Aubergine, crue
+autruche | 36800  # Autruche, viande crue
+avocats | 13004 | p=140  # Avocat, chair sans peau, sans noyau, cru
+bacon | 28727 | p=15  # Filet de bacon
+baies-de-goji | 13183  # Baie de goji, séchée
+baies-roses | =300/8/60/8  # valeurs usuelles
+banane-plantain | 53100 | p=170  # Banane plantain, crue
+bananes | 53100 | p=110  # Banane plantain, crue
+bananes-sechees | =346/3.9/80/1.8  # valeurs usuelles
+bar | 26072  # Bar commun ou loup, cru
+basilic | 11033 | d=0.2  # Basilic, frais
+basilic-thai | 11033 | d=0.2  # Basilic, frais
+beaufort | 12105  # Beaufort
+bechamel | 11101  # Sauce béchamel, préemballée
+berbere | 11081 | d=0.45  # Epice (aliment moyen)
+betterave | 20091  # Betterave rouge, crue
+beurre | 16400  # Beurre à 80% MG minimum, doux
+beurre-clarifie | 16401  # Huile de beurre ou beurre concentré
+beurre-de-cacahuete | 15202 | d=1.05  # Beurre de cacahuète ou pâte d'arachide
+beurre-demi-sel | 16402  # Beurre à 80% MG, demi-sel
+bicarbonate | =0/0/0/0  # valeurs usuelles
+biere | 5000  # Bière brune
+bigorneaux | 10000 | m=0.3  # Bigorneau, cuit
+biscottes | 7300 | p=8  # Biscotte classique
+biscuits-au-chocolat | 24036 | p=12  # Biscuit sec au chocolat, non enrichi
+biscuits-cuillere | 24430 | p=8  # Biscuit sec aux oeufs à la cuillère (cuiller) ou boudoir
+biscuits-sables | 24049  # Biscuit sec, sablé, galette ou palet, au beurre
+bison | =110/21.5/0/2  # valeurs usuelles
+blanc-de-dinde-en-tranches | 28964 | p=40  # Jambon de dinde ou blanc de dinde en tranche
+blanc-poulet | 36017 | p=140  # Poulet, filet sans peau cru
+blanquette-de-veau | 6560  # Veau, épaule crue
+ble-precuit | 9080  # Blé dur complet, précuit, à cuire
+blettes | 20004  # Bette ou blette, côte (sans feuille), crue
+bleu | 12526  # Bleu de Gex ou fromage bleu du Haut-Jura ou bleu de Septmoncel
+boeuf-a-braiser | 6270  # Boeuf, paleron cru
+boeuf-hache | 6254  # Boeuf, steak haché 15% MG cru
+boisson-a-l-amande | 18111  # Boisson à l'amande, préemballée (aliment moyen)
+boisson-a-l-avoine | 18899  # Boisson à l'avoine, nature, sans sucres ajoutés, non enrichie, préemballée
+boisson-au-riz | 18904  # Boisson au riz, nature, préemballée
+boisson-au-soja | 18113  # Boisson au soja, préemballée (aliment moyen)
+boudin-blanc | 8801 | p=125  # Boudin blanc, à cuire
+boudin-noir | 8703 | p=125  # Boudin noir, à cuire
+boudoirs | 24430 | p=6  # Biscuit sec aux oeufs à la cuillère (cuiller) ou boudoir
+bouillon | 25909  # Bouillon de viande et légumes type pot-au-feu, prêt à consommer
+bouillon-de-boeuf | 25909 | p=10  # Bouillon de viande et légumes type pot-au-feu, prêt à consommer
+bouillon-de-legumes | 25909  # Bouillon de viande et légumes type pot-au-feu, prêt à consommer
+bouillon-de-poulet | 25909  # Bouillon de viande et légumes type pot-au-feu, prêt à consommer
+boulgour | 9690  # Boulgour de blé, cru
+bouquet-garni | =0/0/0/0  # valeurs usuelles
+brie | 12021  # Brie de Meaux
+brioche | 7746 | p=45  # Brioche, sans précision (aliment moyen)
+brochet | 27011  # Brochet, cru
+brocoli | 20057  # Brocoli, cru
+buche-de-chevre | 12812  # Fromage de chèvre bûche
+bulots | 10019 | m=0.4  # Bulot ou buccin, cru
+burrata | 12072  # Burrata
+butternut | 20138  # Courge butternut (doubeurre), chair sans peau, crue
+cabillaud | 26043  # Cabillaud, cru
+cacahuetes | 15001  # Cacahuète, sans sel ajouté
+cacao | 18100 | d=0.45  # Cacao, sans sucres ajoutés, poudre soluble
+cactus-figue | 13063 | p=70  # Figue de Barbarie, chair et peau, avec pépins, crue
+cafe | 18004 | p=40  # Café, non instantané, sans sucres ajoutés, prêt à boire
+cafe-soluble | 18005 | d=0.3  # Café, poudre soluble
+caille | 36101 | p=110  # Caille, viande crue
+calamars | 10001  # Calmar ou calamar ou encornet, cru
+camembert | 12006 | p=250  # Camembert au lait cru ou thermisé
+cancoillotte | 12325  # Cancoillotte (spécialité fromagère fondue)
+cannelle | 11025 | d=0.5  # Cannelle, poudre
+cannellonis | 9810 | p=10  # Pâtes sèches, standard, crues
+cantal | 12724  # Cantal
+capres | =23/2.4/1.7/0.9  # valeurs usuelles
+carambole | 13054 | p=90  # Carambole, chair et peau, crue
+caramel | 31046  # Caramel liquide ou nappage caramel
+cardamome | 11075  # Cardamome, poudre
+cardons | 20054  # Cardon, cru
+carotte | 20009 | p=100  # Carotte, crue
+carpaccio-de-boeuf | =120/22/0/3.5  # valeurs usuelles
+carpe | 27003  # Carpe,  élevage, crue
+cassis | 13007  # Cassis, cru
+cassonade | 31017 | d=0.85  # Sucre roux
+caviar | 26005  # Caviar, semi-conserve
+cedrat | 13009 | p=80  # Citron, chair sans peau, sans pépins, cru
+celeri | 20023 | p=40  # Céleri branche, cru
+celeri-rave | 20055  # Céleri-rave, cru
+cepes | 20160  # Champignon, cèpe, cru
+cereales | 32003  # Céréales pour petit déjeuner (aliment moyen)
+cerfeuil | =50/3.5/5/0.6 | d=0.2  # valeurs usuelles
+cerises | 13008  # Ceriser, chair et peau, sans noyau, crue
+champagne | 5207  # Champagne
+champignon | 20056 | p=20  # Champignon de Paris ou champignon de couche, cru
+chapelure | 7500 | d=0.45  # Chapelure
+chataignes | 15039  # Châtaigne ou marron, appertisé
+chayote | 13128 | p=250  # Chayote ou christophine ou chouchou, crue
+cheddar | 12726  # Cheddar
+cheval | 6900  # Cheval, viande crue
+chevre-frais | 12805 | p=60  # Fromage de chèvre frais, type palet, crottin ou bûchette
+chevreuil | 14005  # Chevreuil, viande crue
+chimichurri | =300/1/5/31  # valeurs usuelles
+chipolatas | 30115 | p=55  # Chipolata crue
+chips | =530/6/52/33  # valeurs usuelles
+chips-tortilla | 38105  # Chips de maïs ou tortilla chips, aromatisé
+chocolat-au-lait | 31004 | p=5  # Chocolat au lait, tablette
+chocolat-blanc | 31010  # Chocolat blanc, tablette
+chocolat-en-poudre | =390/6/80/5 | d=0.6  # valeurs usuelles
+chocolat-noir | 31085  # Chocolat noir 40% de cacao et plus, à pâtisser, tablette
+chorizo | 30315 | p=5  # Chorizo
+chou-blanc | 20116  # Chou blanc, cru
+chou-chinois | 20167 | p=700  # Chou chinois pé-tsaï, cru
+chou-fleur | 20016 | p=700  # Chou-fleur, cru
+chou-kale | 20346  # Chou kale, cru
+chou-rave | 20065  # Chou-rave, cru
+chou-romanesco | 20280  # Chou romanesco ou brocoli à pomme, cru
+chou-rouge | 20014  # Chou rouge, cru
+chou-vert | 20069  # Chou vert, cru
+choucroute | =20/1.1/3/0.2  # valeurs usuelles
+choux-de-bruxelles | 20058  # Chou de Bruxelles, cru
+chutney-de-mangue | =240/0.5/58/0.3  # valeurs usuelles
+ciboulette | 11003 | d=0.2  # Ciboule ou ciboulette, fraîche
+cidre | 5003  # Cidre (aliment moyen)
+cinq-epices | 11081 | d=0.45  # Epice (aliment moyen)
+citronnelle | =99/1.8/25/0.5 | p=10  # valeurs usuelles
+citrons | 13009 | p=45  # Citron, chair sans peau, sans pépins, cru
+citrons-noirs-seches | =0/0/0/0  # valeurs usuelles
+citrons-verts | 13067 | p=30  # Citron vert ou lime, chair sans peau, sans pépins, cru
+clementines | 13024 | p=65  # Clémentine ou mandarine, chair sans peau, sans pépins, crue
+clous-de-girofle | 11052 | p=0.1  # Clou de girofle
+coco-rapee | 15007 | d=0.35  # Noix de coco, chair, sèche
+coeurs-de-palmier | 20018  # Coeur de palmier, appertisé, égoutté
+cognac | 1023  # Eau de vie de vin type armagnac ou cognac
+coings | 13010 | p=200  # Coing, cru
+cola | 18018  # Cola, sucré
+colin | 26006  # Lieu ou colin d'Alaska, cru
+colombo | 11081 | d=0.45  # Epice (aliment moyen)
+colorant-alimentaire | =0/0/0/0  # valeurs usuelles
+compote | 13038  # Compote de pomme, préemballée
+comte | 12110  # Comté
+concentre-tomate | 20268  # Tomate, double concentré, appertisé
+concombre | 20019 | p=300  # Concombre, chair et peau, cru
+confit-de-canard | 8110 | p=150  # Confit de canard, appertisé
+confiture | 30999 | d=1.3  # Confiture ou marmelade, tout type de fruits, sans précision sur la teneur en sucres (aliment moyen)
+confiture-de-lait | 31040  # Confiture de lait
+coppa | 28850  # Coppa
+coques | =74/13/3/1 | m=0.2  # valeurs usuelles
+coquilles-saint-jacques | 10045  # Coquille Saint-Jacques, noix, crue
+coquillettes | 9810  # Pâtes sèches, standard, crues
+coriandre-en-poudre | 11026 | d=0.4  # Coriandre, graine
+coriandre-fraiche | 11094 | d=0.2  # Coriandre, fraiche
+corned-beef | 28505  # Corned-beef, appertisé
+cornichons | 11004 | p=8  # Cornichon, au vinaigre
+corossol | =66/1/16.8/0.3  # valeurs usuelles
+cotes-d-agneau | 21521 | p=60 | m=0.7  # Agneau, côte ou côtelette, crue (aliment moyen)
+cotes-de-porc | 28100 | m=0.8  # Porc, côte crue
+cottage-cheese | =98/11/3.4/4.3  # valeurs usuelles
+coulis-de-tomates | 20170  # Tomate, purée, appertisée
+coulommiers | 12010  # Coulommiers
+courge-spaghetti | 20145  # Courge spaghetti, chair sans peau, crue
+courgette | 20020 | p=220  # Courgette, chair et peau, crue
+crabe | 10039  # Crabe, cru
+cranberries-sechees | 13178  # Canneberge ou cranberry, séchée, sucrée
+creme | 19417  # Crème 30% MG, fluide, UHT
+creme-chantilly | 19420  # Crème chantilly, sous pression, UHT
+creme-de-coco | =330/3.6/6.6/34  # valeurs usuelles
+creme-de-marrons | 15013  # Crème de marron ou confiture de châtaigne, préemballée
+creme-de-soja | 39505  # Crème dessert, appertisée (aliment moyen)
+creme-dessert | 39505  # Crème dessert, appertisée (aliment moyen)
+creme-fraiche-epaisse | 19410  # Crème 30% MG, épaisse, rayon frais
+creme-legere | 19430  # Crème 12 à 25% MG, légère, semi-épaisse, UHT
+cresson | 20022  # Cresson de fontaine, cru
+crevettes | 10021 | p=12  # Crevette, crue
+croissants | 7603 | p=50  # Croissant, sans précision (aliment moyen)
+croutons | =430/11/63/15  # valeurs usuelles
+cuisse-poulet | 36002 | p=160 | m=0.7  # Poulet, cuisse, viande et peau crue
+cuisses-de-grenouille | 34500 | m=0.7  # Grenouille, cuisse, crue
+cumin | 11042 | d=0.45  # Cumin, graine
+curcuma | 11089 | d=0.5  # Curcuma, poudre
+curcuma-frais | =70/1/15/1  # valeurs usuelles
+curry | 11005 | d=0.45  # Curry, poudre
+daikon | 20089  # Radis noir, cru
+dashi | =3/0.5/0/0  # valeurs usuelles
+dattes | 13011 | p=8  # Datte, chair et peau, sans noyau, sèche
+dorade | 26099 | p=200  # Dorade grise ou daurade grise, ou griset, crue
+durian | =147/1.5/27/5.3  # valeurs usuelles
+eau-de-coco | 18011  # Eau de coco
+eau-de-fleur-d-oranger | 18044  # Eau minérale (aliment moyen)
+eau-de-rose | =0/0/0/0  # valeurs usuelles
+eau-gazeuse | 18046  # Eau minérale, embouteilée, gazeuse (aliment moyen)
+echalotes | 20097 | p=30  # Échalote, crue
+echine-de-porc | 28302  # Porc, échine crue
+ecrevisses | 10030 | m=0.35  # Écrevisse, crue
+edam | 12729  # Edam
+edamame | =121/11.9/8.9/5.2  # valeurs usuelles
+eglefin | 26122  # Églefin, cru
+emmental | 12115  # Emmental ou emmenthal
+endives | 20026 | p=120  # Endive, crue
+epaule-d-agneau | 21504  # Agneau, épaule crue
+epeautre | 9001  # Épeautre, cru
+epices-a-couscous | 11081  # Epice (aliment moyen)
+epices-mexicaines | 11081 | d=0.45  # Epice (aliment moyen)
+epinards | 20059  # Épinard, cru
+epoisses | 12038  # Époisses
+escalope-de-dinde | 36304  # Dinde, escalope crue
+escalope-de-veau | 6521  # Veau, escalope crue
+escargots | 10008 | p=6  # Escargot, cru
+espadon | 26082  # Espadon, cru
+estragon | =55/3.8/5/0.7 | d=0.2  # valeurs usuelles
+farfalle | 9810  # Pâtes sèches, standard, crues
+farine | 9436 | d=0.55  # Farine de blé tendre ou froment T55 (pour pains)
+farine-complete | 9415 | d=0.55  # Farine de blé tendre ou froment T150
+farine-de-chataigne | 9570  # Farine de châtaigne
+farine-de-coco | =400/19/20/13  # valeurs usuelles
+farine-de-mais | 9545  # Farine de maïs
+farine-de-pois-chiche | 9580 | d=0.5  # Farine de pois chiche
+farine-de-riz | 9520 | d=0.6  # Farine de riz
+farine-de-sarrasin | 9540  # Farine de sarrasin
+farine-sans-gluten | 9520  # Farine de riz
+fecule-de-pomme-de-terre | 4090 | d=0.6  # Fécule de pomme de terre
+fenouil | 20028  # Fenouil, cru
+fenugrec | 11077  # Fenugrec, graine
+feta | 12066  # Feta, au lait de brebis 70% minimum et lait de chèvre 30% maximum
+feuilles-de-brick | 51550 | p=20  # Feuille de brick ou khatfa, préemballée
+feuilles-de-combava | =0/0/0/0  # valeurs usuelles
+feuilles-de-curry | =0/0/0/0  # valeurs usuelles
+feuilles-de-gyoza | =290/8/60/1.5 | p=7  # valeurs usuelles
+feuilles-de-manioc | =37/3.7/7/0.2  # valeurs usuelles
+feuilles-de-vigne | =93/5.6/17/2 | p=4  # valeurs usuelles
+feves | 20517  # Fève à écosser, fraîche, crue
+figues | 13012 | p=45  # Figue, crue
+figues-sechees | 13013  # Figue, sèche
+filet-mignon-de-porc | 28204 | p=500  # Porc, filet mignon cru
+fletan | 26009  # Flétan de l'Atlantique ou flétan, cru
+fleur-de-sel | 11082  # Fleur de sel, non iodée, non fluorée
+flocons-d-avoine | 32140 | d=0.4  # Flocons d'avoine
+foie-de-veau | 40106  # Foie, veau, cru
+foie-gras | 8328  # Foie gras, canard, cru
+foies-de-volaille | 40108  # Foie, volaille, cru
+fond-de-veau | 11304  # Fond de veau, préemballé
+fonio | =360/8/78/2  # valeurs usuelles
+fraises | 13014 | p=12  # Fraise, crue
+framboises | 13015  # Framboise, crue
+frites-surgelees | 4044  # Frites de pommes de terre, surgelées, préfrites, pour cuisson au four
+fromage-a-burger | 12300 | p=20  # Fromage fondu en tranchettes
+fromage-a-tartiner | 12068  # Fromage frais ou spécialité fromagère non affinée, nature, à tartiner, en barquette, non allégée en matière grasse
+fromage-ail-et-fines-herbes | 12070  # Fromage frais ou spécialité fromagère non affinée, ail et fines herbes, à tartiner, non allégée en matière grasse
+fromage-blanc | 19646  # Fromage blanc, nature, 2-3% MG
+fromage-fondu | 12300 | p=20  # Fromage fondu en tranchettes
+fromage-rape | 12115  # Emmental ou emmenthal
+fromage-vegetal | 1029  # Spécialité végétale type fromage en tranche ou râpé, sans soja, préemballée
+fruit-a-pain | =103/1.1/27/0.2  # valeurs usuelles
+fruits-de-la-passion | 13016 | p=20  # Fruit de la passion ou maracudja, chair sans peau, avec pépins, cru
+fruits-rouges-surgeles | 13015  # Framboise, crue
+fumet-de-poisson | 11303  # Fumet de poisson, prêt à consommer, préemballé
+fusilli | 9810  # Pâtes sèches, standard, crues
+galanga | =70/1/15/1  # valeurs usuelles
+galettes-de-riz | 7352 | p=10  # Galette de riz complet soufflé
+galettes-de-sarrasin | 23801 | p=80  # Galette de sarrasin, nature, souple (à garnir) préemballée
+gambas | 10021 | p=20 | m=0.6  # Crevette, crue
+garam-masala | 11081 | d=0.45  # Epice (aliment moyen)
+gelatine | 11007 | p=2  # Gélatine, sèche
+germes-de-soja | =30/3/4/0.2  # valeurs usuelles
+gesiers | 40700  # Gésier, poulet, cru
+gigot-d-agneau | 21502 | m=0.75  # Agneau, gigot cru
+gingembre | 11074  # Gingembre, racine fraîche
+gingembre-en-poudre | 11006 | d=0.4  # Gingembre, poudre
+girolles | 20103  # Champignon, chanterelle ou girolle, crue
+glace-a-la-vanille | 39515 | p=55 | d=0.55  # Glace ou crème glacée, en bac
+gnocchis | 26264  # Gnocchi à la pomme de terre, à cuire
+gochujang | =200/5/45/1  # valeurs usuelles
+gombos | 58100  # Gombo, fruit, cru
+gorgonzola | 12524  # Gorgonzola
+gouda | 12736  # Gouda
+goyave | 13083 | p=90  # Goyave, chair sans peau, crue
+graines-de-chanvre | =553/31.6/8.7/48.8 | d=0.6  # valeurs usuelles
+graines-de-chia | 15047 | d=0.65  # Chia, graine, séchée
+graines-de-courge | 15064 | d=0.6  # Courge, graine, séchée
+graines-de-lin | 15034 | d=0.65  # Lin, graine
+graines-de-moutarde | =508/26/28/36 | d=0.7  # valeurs usuelles
+graines-de-pavot | 11061 | d=0.6  # Pavot, graine
+graines-de-sesame | 15010 | d=0.6  # Sésame, graine
+graines-de-tournesol | 15011 | d=0.6  # Tournesol, graine
+graines-germees | 15029  # Graine germée de luzerne, crue
+granola | =450/10/62/17  # valeurs usuelles
+grenade | 13018 | p=150  # Grenade, chair sans peau, avec pépins, crue
+griottes | =50/1/12/0.3  # valeurs usuelles
+groseilles | 13019  # Groseille, crue
+gruyere | 12113  # Gruyère IGP France
+guacamole | 25620  # Guacamole, préemballé
+guanciale | =655/10/0/67  # valeurs usuelles
+guimauves | 31050  # Guimauve ou marshmallow
+gyozas | =180/7/24/6 | p=20  # valeurs usuelles
+halloumi | =320/22/2/25  # valeurs usuelles
+hareng | 26011  # Hareng, cru
+haricots-a-la-tomate | =90/5/13/0.6  # valeurs usuelles
+haricots-blancs | 20511  # Haricot blanc, appertisé, égoutté
+haricots-borlotti | 20524  # Haricot rouge, appertisé, égoutté
+haricots-cornilles | 20524  # Haricot rouge, appertisé, égoutté
+haricots-de-lima | 20529  # Haricot de Lima ou pois savon ou pois du Cap ou pois souche, cru
+haricots-mungo | 20530  # Haricot mungo, sec
+haricots-noirs | 20524  # Haricot rouge, appertisé, égoutté
+haricots-rouges | 20524  # Haricot rouge, appertisé, égoutté
+haricots-verts | 20061  # Haricot vert, cru
+harissa | 11112  # Harissa (sauce au piment), préemballée
+hauts-de-cuisse | 36002 | p=100 | m=0.8  # Poulet, cuisse, viande et peau crue
+herbes-de-provence | 11060 | d=0.2  # Herbes de Provence, séchées
+homard | 10010 | p=200  # Homard, cru
+houmous | 25621  # Houmous, préemballé
+huile-d-arachide | 17001 | d=0.92  # Huile végétale (aliment moyen)
+huile-de-coco | 16050 | d=0.92  # Huile ou graisse de coco, vierge
+huile-de-colza | 17130 | d=0.92  # Huile de colza
+huile-de-noix | 17220 | d=0.92  # Huile de noix
+huile-de-sesame | 17400 | d=0.92  # Huile de sésame
+huile-neutre | 17440 | d=0.92  # Huile de tournesol
+huile-olive | 17001 | d=0.92  # Huile végétale (aliment moyen)
+huitres | 10035 | p=12  # Huître creuse, crue
+iceberg | 20200 | p=350  # Laitue iceberg, crue
+igname | 53672  # Igname, crue
+jacquier | =95/1.7/23/0.6  # valeurs usuelles
+jambon-blanc | 28900 | p=45  # Jambon cuit, supérieur
+jambon-cru | 28800 | p=15  # Jambon cru
+joue-de-boeuf | 6140  # Boeuf, joue crue
+jus-d-ananas | 2000  # Jus d'ananas, à base de concentré
+jus-d-orange | 2012  # Jus d'orange, à base de concentré
+jus-de-citron | 2028  # Jus de citron, pur jus
+jus-de-pomme | 2014  # Jus de pomme, à base de concentré
+jus-de-raisin | 2016  # Jus de raisin, pur jus
+jus-de-tomate | 2053  # Jus de tomate, pur jus (aliment moyen)
+jus-de-viande | =20/2/1/1  # valeurs usuelles
+kakis | 13066 | p=150  # Kaki, chair et peau, cru
+kebab | =230/18/5/15  # valeurs usuelles
+kefir | 19865  # Kéfir de lait
+ketchup | 11008  # Ketchup, préemballé
+kimchi | =15/1.1/2.4/0.5  # valeurs usuelles
+kiwis | 13021 | p=80  # Kiwi, chair sans peau, avec pépins, cru
+kumquats | =71/1.9/15.9/0.9  # valeurs usuelles
+lait | 19041 | d=1.03  # Lait demi-écrémé, UHT
+lait-coco | 18041  # Lait de coco
+lait-concentre | 19026  # Lait concentré sans sucres ajoutés, entier
+lait-concentre-sucre | 19027  # Lait concentré sucré, entier
+lait-en-poudre | 19021  # Lait en poudre, entier
+lait-entier | 19023  # Lait entier, UHT
+lait-fermente | 19600  # Yaourt ou lait fermenté, nature, sans précision sur teneur en matière grasse et sucre (aliment moyen)
+langouste | 10015 | p=250  # Langouste, crue
+langoustines | 10024 | m=0.4  # Langoustine, crue
+lapin | 34001 | m=0.7  # Lapin, viande crue
+lardons | 28720  # Lardon fumé, cru
+lardons-nature | 28501  # Lardon nature, cru
+lasagnes | 9810  # Pâtes sèches, standard, crues
+laurier | =0/0/0/0  # valeurs usuelles
+lavande | =0/0/0/0  # valeurs usuelles
+lentilles-corail | 20535  # Lentille corail, sèche
+lentilles-noires | 20359  # Lentille, sèche (aliment moyen)
+lentilles-vertes | 20585  # Lentille verte, sèche
+levure-chimique | 11046 | d=0.8  # Levure chimique ou poudre à lever
+levure-de-boulanger-seche | 11045 | d=0.6  # Levure de boulanger déshydratée
+levure-fraiche | 11010  # Levure de boulanger fraîche
+limande | 26057  # Limande, crue
+limonade | 18010  # Limonade, sucrée
+linguine | 9810  # Pâtes sèches, standard, crues
+litchis | 13023  # Litchi, chair sans peau, sans noyau, cru
+liveche | =0/0/0/0  # valeurs usuelles
+lotte | 26018  # Lotte ou baudroie, crue
+lupins | 20534  # Lupin, graine, sec
+macaronis | 9810  # Pâtes sèches, standard, crues
+mache | 20099  # Mâche, crue
+magret-de-canard | 36206 | p=350  # Canard, magret cru
+mais | 20108 | p=130  # Maïs doux, en épis, surgelé, cru
+mais-a-pop-corn | =370/11/70/4.5  # valeurs usuelles
+mais-en-boite | 20066  # Maïs doux, appertisé, égoutté
+maizena | 9510 | d=0.55  # Amidon de maïs ou fécule de maïs
+manchego | =400/26/1/33  # valeurs usuelles
+mangoustan | =73/0.4/18/0.6 | p=25  # valeurs usuelles
+mangue | 13025 | p=220  # Mangue, chair sans peau, sans noyau, crue
+manioc | 54031  # Manioc, racine crue
+maquereau | 26051  # Maquereau, cru
+maquereaux-en-boite | 26123  # Maquereau, filet (grillé ou non), au naturel, appertisé, égoutté
+margarine | 16080  # Matière grasse ou graisse végétale solide (type margarine) pour friture ou graisse à frire
+margose | =17/1/3.7/0.2  # valeurs usuelles
+marjolaine | 11034 | d=0.15  # Marjolaine, séchée
+marmelade-d-orange | 31039  # Marmelade d'orange ou confiture d'orange (extra ou classique)
+maroilles | 12029  # Maroilles, laitier
+marsala | 1015  # Marsala
+mascarpone | 19584  # Mascarpone
+mayonnaise | 11054  # Mayonnaise (70% MG min.), préemballée
+melasse | 31067 | d=1.4  # Mélasse de canne
+melon | 13026  # Melon cantaloup (par ex.: Charentais), chair sans peau, sans pépins, cru
+menthe | 11027 | d=0.2  # Menthe, fraîche
+merguez | 30150 | p=55  # Merguez crue
+merlan | 26095  # Merlan, cru
+merlu | 26044  # Merlu, cru
+miel | 31008 | d=1.4  # Miel
+millet | =378/11/73/4.2  # valeurs usuelles
+mimolette | 12740  # Mimolette, sans précision
+mirabelles | 13027  # Prune mirabelle, sans noyau, crue
+mirin | =240/0.2/45/0  # valeurs usuelles
+miso | 20916  # Miso
+mont-d-or | 12051 | p=450  # Mont d'or ou vacherin du Haut-Doubs (produit en France) ou vacherin-Mont d'Or (produit en Suisse)
+morbier | 12743  # Morbier
+morilles | 20105  # Champignon, morille, crue
+mortadelle | 30789  # Mortadelle
+morue-salee | =136/29/0/1 | m=1  # valeurs usuelles
+moules | 10014 | m=0.27  # Moule commune, crue
+moutarde | 11013  # Moutarde
+moutarde-a-l-ancienne | 11013  # Moutarde
+mozzarella | 19590  # Mozzarella au lait de vache
+mozzarella-rapee | 19590  # Mozzarella au lait de vache
+muesli | 32004  # Muesli (aliment moyen)
+munster | 12039  # Munster
+mures | 13029  # Mûre (de ronce), crue
+muscade | 11048  # Noix de muscade
+myrtilles | 13028  # Myrtille, crue
+naan | =290/9/50/6 | p=90  # valeurs usuelles
+navets | 20064  # Navet, pelé, cru
+nectarines | 13399  # Nectarine ou brugnon, chair et peau, sans noyau, crue (aliment moyen)
+nefles | 13564  # Nèfle du Japon, chair et peau, sans noyau, crue
+nigelle | 11081 | d=0.6  # Epice (aliment moyen)
+noisettes | 15004  # Noisette, sans sel ajouté
+noix | 15005  # Noix, cerneau, séchée
+noix-de-cajou | =590/18/27/46  # valeurs usuelles
+noix-de-coco | 15006 | p=350  # Noix de coco, chair, fraîche
+noix-de-macadamia | 15027  # Noix de macadamia, sans sel ajouté
+noix-de-pecan | 15026  # Noix de pécan, sans sel ajouté
+noix-du-bresil | 15008  # Noix du Brésil ou noix d'Amazonie, sans sel ajouté
+nopal | =16/1.3/3.3/0.1  # valeurs usuelles
+nouilles-chinoises | 9863  # Pâtes ou nouilles asiatiques sèches, au blé et aux oeufs, nature, crues
+nouilles-de-riz | 9900  # Vermicelles de riz sèches, crues
+nouilles-instantanees | =450/10/63/17 | p=80  # valeurs usuelles
+nuggets-de-poulet | 36027 | p=20  # Nuggets ou croquette panée de poulet, préemballé
+nuoc-mam | 11194  # Sauce nuoc mâm ou sauce au poisson, préemballée
+oeuf | 22000 | p=52  # Oeuf cru
+oeufs-de-lump | 26004  # Oeufs de lompe ou oeufs de lump, semi-conserve
+oeufs-de-saumon | 26275  # Oeufs de saumon du Pacifique, semi-conserve
+oie | =370/16/0/34 | m=0.5  # valeurs usuelles
+oignon | 20034 | p=100  # Oignon, cru
+oignon-en-poudre | 20180 | d=0.5  # Oignon, séché
+oignons-frits | =590/6/40/44 | d=0.3  # valeurs usuelles
+oignons-nouveaux | 20034 | p=20  # Oignon, cru
+oignons-rouges | 20238 | p=100  # Oignon rouge, cru
+olives-noires | 13186 | p=4  # Olive noire (aliment moyen)
+olives-vertes | 13033  # Olive verte, en saumure, égouttée
+onglet | 6204  # Boeuf, onglet cru
+oranges | 13034 | p=150  # Orange, chair sans peau, sans pépins, crue
+oranges-sanguines | 13034 | p=140  # Orange, chair sans peau, sans pépins, crue
+orge-perle | =345/9.9/70/1.2  # valeurs usuelles
+origan | 11035 | d=0.2  # Origan, séché
+oseille | 20111  # Oseille, crue
+ossau-iraty | 12119  # Ossau-Iraty (fromage de brebis)
+osso-buco | 6583 | m=0.65  # Veau, jarret cru
+pain | 7000 | p=40  # Pain (aliment moyen)
+pain-burger | 7259 | p=70  # Pain pour burger ou hot dog (bun), préemballé
+pain-complet | 7110 | p=40  # Pain complet ou intégral (à la farine T150)
+pain-de-mie | 7117 | p=28  # Pain de mie blanc, sans sucres ajoutés, préemballé
+pain-pita | 7180 | p=60  # Pain pita
+pain-sans-gluten | 7130 | p=35  # Pain sans gluten, préemballé
+pak-choi | 20340  # Chou chinois pak choï ou pak choy (feuilles vertes ressemblant à des blettes), cru
+palourdes | 10017 | m=0.2  # Clam, praire ou palourde, cru
+pamplemousse | 13040 | p=220  # Pomelo (dit Pamplemousse), chair sans peau, sans pépins, cru
+panais | 20181 | p=130  # Panais, cru
+pancetta | 28858  # Pancetta ou poitrine roulée sèche
+paneer | =300/18/4/24  # valeurs usuelles
+panga | 27017  # Pangas, poisson-chat, machoiron, cru
+papaye | 13035  # Papaye, chair sans peau, crue
+paprika | 11049 | d=0.45  # Paprika, poudre
+paprika-fume | 11049 | d=0.45  # Paprika, poudre
+parmesan | 12120 | d=0.4  # Parmesan
+pasteque | 13036  # Pastèque, chair sans peau, sans pépins, crue
+patates-douces | 4101 | p=250  # Patate douce, crue
+pate-a-pizza | 37001 | p=260  # Pâte à pizza, préemballée, crue
+pate-a-tartiner | 31032  # Pâte à tartiner chocolat et noisette
+pate-brisee | 23414 | p=230  # Pâte brisée, pur beurre, préemballée, crue
+pate-d-amande | 15201  # Pâte d'amande, préemballée
+pate-de-campagne | 8211  # Pâté ou terrine de campagne
+pate-de-curry-rouge | =110/2.5/12/5  # valeurs usuelles
+pate-de-curry-vert | =110/2.5/12/5  # valeurs usuelles
+pate-de-tikka-masala | =180/3/12/13  # valeurs usuelles
+pate-feuilletee | 23420 | p=230  # Pâte feuilletée, matière grasse végétale, crue
+pate-filo | 23445 | p=15  # Pâte phyllo ou pâte filo, crue
+pate-sablee | 23440 | p=230  # Pâte sablée, préemballée, crue
+pates | 9810  # Pâtes sèches, standard, crues
+pates-sans-gluten | 9874  # Pâtes sèches, sans gluten, crues
+patisson | 20138  # Courge butternut (doubeurre), chair sans peau, crue
+peches | 13398 | p=130  # Pêche, chair sans peau, sans noyau, crue (aliment moyen)
+peches-au-sirop | 13730 | p=50  # Pêche, sans noyau, au sirop léger, appertisée, égouttée
+pecorino | 12122  # Pecorino (fromage de brebis)
+penne | 9810  # Pâtes sèches, standard, crues
+pepites-chocolat | 31005  # Chocolat noir 50 % de cacao environ, tablette
+perles-de-tapioca | 4000  # Tapioca ou perles du Japon, cru
+persil | 11014 | d=0.2  # Persil, frais
+pesto | 11179  # Sauce pesto, préemballée
+petits-beurre | 24015  # Biscuit sec petit beurre
+petits-pois | 20072  # Petits pois, crus
+petits-suisses | =141/9.5/3.5/10 | p=60  # valeurs usuelles
+physalis | =53/1.9/11/0.7  # valeurs usuelles
+pickles | =30/0.5/6/0.2  # valeurs usuelles
+pigeon | 36600 | p=200  # Pigeon, viande crue
+pignons-de-pin | 15025  # Pignon de pin
+pilons-de-poulet | 36022 | p=65 | m=0.65  # Poulet, pilon cru
+piment | 20151 | d=0.4  # Piment, cru
+piment-d-espelette | 11088  # Poivre de Cayenne ou piment de Cayenne, poudre
+piment-de-cayenne | 11088  # Poivre de Cayenne ou piment de Cayenne, poudre
+piment-frais | 20151 | p=10  # Piment, cru
+pintade | 36700 | m=0.6  # Pintade, viande crue
+pistaches | =600/21/18/48  # valeurs usuelles
+pitaya | =57/1.2/13/0.4 | p=200  # valeurs usuelles
+pleurotes | 20114  # Champignon, pleurote, crue
+poireaux | 20039  # Poireau, cru
+poires | 13397 | p=140  # Poire, chair, crue (aliment moyen)
+pois-casses | 20515  # Pois cassé, sec
+pois-chiches | 20532  # Pois chiche, appertisé, égoutté
+pois-gourmands | 20173  # Pois mange-tout ou pois gourmand, cru
+poisson-pane | 26029 | p=90  # Poisson pané, surgelé, cru
+poitrine-de-porc | 28002 | p=120  # Porc, poitrine crue
+poivre | 11015 | d=0.45  # Poivre noir, poudre
+poivron | 20085 | p=150  # Poivron vert, cru
+poivron-jaune | 20168 | p=150  # Poivron jaune, cru
+poivron-rouge | 20087 | p=150  # Poivron rouge, cru
+poivron-vert | 20085 | p=150  # Poivron vert, cru
+polenta | 9614  # Polenta ou semoule de maïs, précuite, à cuire
+pomme | 13396 | p=140  # Pomme, chair sans peau, crue (aliment moyen)
+pomme-de-terre | 4008 | p=130  # Pomme de terre, sans peau, crue
+pommes-de-terre-grenaille | 4008  # Pomme de terre, sans peau, crue
+porc-hache | =230/17.5/0/17.5  # valeurs usuelles
+potimarron | 20132 | p=900  # Potimarron, chair sans peau, cru
+potiron | 20044  # Potiron, cru
+poudre-d-amandes | 15041  # Amande, émondée, sans sel ajouté
+poulet-entier | 36016 | p=800 | m=0.6  # Poulet, viande et peau crues
+poulpe | 10018  # Poulpe, cru
+pousses-de-bambou | 20198  # Bambou, pousse, crue
+praline | 31052  # Praline
+proteines-de-soja-texturees | =340/50/25/2  # valeurs usuelles
+provolone | 12716  # Provolone
+pruneaux | 13042 | p=8  # Pruneau, sans noyau, sec
+prunes | 13100  # Prune, sans noyau, crue
+puree-d-amande | 15041  # Amande, émondée, sans sel ajouté
+puree-en-flocons | =360/8/75/1  # valeurs usuelles
+quatre-epices | 11056 | d=0.45  # Quatre épices, poudre
+quetsches | 13100  # Prune, sans noyau, crue
+queue-de-boeuf | 6311 | m=0.55  # Boeuf, queue crue
+quinoa | 9340  # Quinoa, cru
+raclette | 12749  # Raclette (fromage)
+radis | 20045 | p=12  # Radis rouge, cru
+radis-noir | 20089  # Radis noir, cru
+raie | 26052  # Raie, crue
+raifort | 11016  # Raifort, frais
+raisin | 13395  # Raisin cru (aliment moyen)
+raisins-secs | 13046  # Raisin sec
+ramboutans | =75/0.9/18/0.2 | p=12  # valeurs usuelles
+ramen | 9863  # Pâtes ou nouilles asiatiques sèches, au blé et aux oeufs, nature, crues
+ras-el-hanout | 11081 | d=0.45  # Epice (aliment moyen)
+ratatouille-en-boite | 25018  # Ratatouille cuisinée, préemballée
+raviolis | 25155  # Pâtes fraîches farcies (ex : raviolis, tortellinis), au fromage et aux légumes, préemballées, cuites
+reblochon | 12045 | p=450  # Reblochon
+reines-claudes | 13041  # Prune Reine-Claude, sans noyau, crue
+rhubarbe | 13047  # Rhubarbe, tige, crue
+rhum | 1004  # Rhum
+ricotta | =150/9.5/3.5/11  # valeurs usuelles
+rigatoni | 9810  # Pâtes sèches, standard, crues
+rillettes | 8026  # Rillettes de canard
+riz | 9100  # Riz blanc, cru
+riz-a-sushi | 9100  # Riz blanc, cru
+riz-basmati | 9119  # Riz thaï ou basmati, cru
+riz-gluant | 9100  # Riz blanc, cru
+riz-risotto | 9100  # Riz blanc, cru
+riz-rond | 9100  # Riz blanc, cru
+riz-sauvage | 9108  # Riz sauvage, cru
+riz-thai | 9119  # Riz thaï ou basmati, cru
+rognons | 40402  # Rognon, boeuf, cru
+romarin | 11036 | d=0.2  # Romarin, séché
+roquefort | 12500  # Roquefort (fromage de brebis)
+roquette | 20217  # Roquette, crue
+roti-de-boeuf | 6106  # Boeuf, rond de gîte cru
+roti-de-dinde | 36304  # Dinde, escalope crue
+roti-de-porc | 28300  # Porc, rôti cru
+roti-de-veau | 6522  # Veau, noix,crue
+rouget | 26085  # Rouget-barbet de roche, cru
+rutabaga | 20201  # Rutabaga, cru
+safran | 11039  # Safran
+saint-nectaire | 12748  # Saint-Nectaire, laitier
+sake | 1026  # Saké ou alcool de riz
+salade-verte | 25604 | p=250  # Salade verte, crue, sans assaisonnement
+salami | 30350  # Salami
+salsifis | 20197  # Salsifis noir, ou scorsonère d'Espagne, cru
+sambal-oelek | =60/1/10/1  # valeurs usuelles
+sanglier | 14002  # Sanglier, viande crue
+sardines | 26065  # Sardine, crue
+sarrasin-en-grains | 9380  # Sarrasin complet, cru
+sauce-barbecue | 11100  # Sauce barbecue, préemballée
+sauce-blanche | =180/3/5/16  # valeurs usuelles
+sauce-d-huitre | 11223  # Sauce d'huître, préemballée
+sauce-graine | =190/2/5/18  # valeurs usuelles
+sauce-hoisin | =220/3.3/44/3.4  # valeurs usuelles
+sauce-hollandaise | 11105  # Sauce hollandaise, préemballée
+sauce-piquante | =25/1/2/0.5  # valeurs usuelles
+sauce-pizza | 25525  # Sauce tomate cuisinée pour pizza
+sauce-soja | 11104  # Sauce soja, préemballée
+sauce-teriyaki | 11301  # Sauce teriyaki, préemballée
+sauce-worcestershire | 11184  # Sauce (aliment moyen)
+saucisses-de-francfort | 30134 | p=50  # Saucisse de Francfort
+saucisses-de-morteau | 30104 | p=300  # Saucisse de Morteau
+saucisses-de-strasbourg | 30742 | p=50  # Saucisse de Strasbourg ou knack, à cuire
+saucisses-de-toulouse | 30110  # Saucisse de Toulouse crue
+saucisson | 30300  # Saucisson sec
+sauge | 11037 | d=0.15  # Sauge, séchée
+saumon | 26036  # Saumon, élevage, cru
+saumon-fume | 26037 | p=35  # Saumon fumé
+scamorza | =334/25/1/26  # valeurs usuelles
+seiche | 10016  # Seiche, crue
+seitan | 25598  # Seitan, préemballé
+sel | =0/0/0/0  # valeurs usuelles
+semoule | 9610  # Semoule de blé dur, crue
+shiitakes | =34/2.2/6.8/0.5 | p=15  # valeurs usuelles
+sirop | 18017 | d=1.3  # Sirop à diluer, sucré
+sirop-d-agave | =310/0/76/0 | d=1.35  # valeurs usuelles
+sirop-d-erable | 31034 | d=1.32  # Sirop d'érable
+sirop-de-glucose | =320/0/80/0  # valeurs usuelles
+skyr | =63/11/4/0.2  # valeurs usuelles
+soba | 9863  # Pâtes ou nouilles asiatiques sèches, au blé et aux oeufs, nature, crues
+sole | 26058  # Sole, crue
+son-d-avoine | 9640  # Son d'avoine
+sorbet | 39524  # Sorbet, en bac
+soupe-en-brique | 25969  # Soupe (aliment moyen)
+souris-d-agneau | =160/19/0/9 | p=230  # valeurs usuelles
+spaghetti | 9810  # Pâtes sèches, standard, crues
+speck | =300/30/1/20  # valeurs usuelles
+speculoos | 24009 | p=8  # Spéculoos
+sriracha | =93/2/19/1  # valeurs usuelles
+steak | 6111 | p=150  # Boeuf, faux-filet cru
+steak-vegetal | =180/16/8/9 | p=90  # valeurs usuelles
+sucre | 31016 | d=0.85  # Sucre blanc
+sucre-complet | 31017 | d=0.8  # Sucre roux
+sucre-en-morceaux | 31016  # Sucre blanc
+sucre-glace | 31016 | d=0.5  # Sucre blanc
+sucre-roux | 31017 | d=0.85  # Sucre roux
+sucre-vanille | 31044 | p=8  # Sucre vanillé
+sumac | 11081 | d=0.5  # Epice (aliment moyen)
+surimi | =105/8/13/2  # valeurs usuelles
+tacos | =468/7/62/21 | p=13  # valeurs usuelles
+tagliatelles | 9821  # Pâtes sèches, aux oeufs, crues
+tahini | 15203  # Tahin ou purée de sésame
+tamarin | =239/2.8/62/0.6  # valeurs usuelles
+tapenade | 11043  # Tapenade, préemballée
+tarama | 8290  # Tarama, au saumon fumé, préemballé
+taro | 53200  # Taro, tubercule, cru
+teff | =367/13/73/2.4  # valeurs usuelles
+tempeh | 20917  # Tempeh
+the | =0/0/0/0  # valeurs usuelles
+the-matcha | 18076 | d=0.4  # Thé, feuille
+thon-en-boite | 26039 | p=110  # Thon, au naturel, appertisé, égoutté
+thon-frais | 26053  # Thon, cru
+thym | 11038 | d=0.25  # Thym, séché
+tilapia | 27019  # Tilapia, cru
+tisane | =0/0/0/0  # valeurs usuelles
+tofu | 20904  # Tofu nature, préemballé
+tofu-fume | 20912  # Tofu fumé, préemballé
+tofu-soyeux | 20906  # Tofu soyeux, préemballé
+tomate | 20385 | p=120  # Tomate sans précision, crue (aliment moyen)
+tomates-cerises | 20172  # Tomate cerise, crue
+tomates-concassees | 20137  # Tomate, pelée, appertisée, au jus, non égouttée
+tomates-pelees | 20137  # Tomate, pelée, appertisée, au jus, non égouttée
+tomates-sechees | =258/14/44/3  # valeurs usuelles
+tomme | 12758  # Tomme ou tome de vache
+topinambours | 20196  # Topinambour, cru
+tortellinis | 25203  # Pâtes fraîches farcies (ex : raviolis, tortellinis), aux légumes, préemballées, crues
+tortillas-de-ble | 7815 | p=60  # Tortilla souple (à garnir), à base de blé
+tortillas-de-mais | 7813 | p=30  # Tortilla souple (à garnir), à base de maïs
+travers-de-porc | 28400 | m=0.65  # Porc, travers cru
+truffe | =92/6/13/2  # valeurs usuelles
+truite | 26092  # Truite de mer, crue
+truite-fumee | 27029  # Truite, élevage, fumée
+turbot | 26174  # Turbot, cru
+tzatziki | 19863  # Tzatziki à base de yaourt, préemballé
+udon | =200/6/40/1  # valeurs usuelles
+vanille | =0/0/0/0  # valeurs usuelles
+vergeoise | 31017 | d=0.85  # Sucre roux
+vermicelles | 9810  # Pâtes sèches, standard, crues
+vermicelles-colores | 11510 | d=0.8  # Vermicelles multicolores
+vermicelles-de-riz | 9900  # Vermicelles de riz sèches, crues
+viande-des-grisons | 28860  # Viande des Grisons
+vin-blanc | 5215  # Vin blanc sec
+vin-rouge | 5214  # Vin rouge
+vinaigre-balsamique | 11091  # Vinaigre balsamique
+vinaigre-blanc | 11018  # Vinaigre
+vinaigre-de-cidre | 11018  # Vinaigre
+vinaigre-de-riz | 11018  # Vinaigre
+vinaigre-de-vin | 11220  # Vinaigre de vin rouge
+vinaigrette | 11110  # Sauce vinaigrette (50 à 75% d'huile), préemballée
+wakame | 20999 | d=0.2  # Wakamé atlantique (Alaria esculenta), séché ou déshydraté
+wasabi | 11016  # Raifort, frais
+yaourt | 19593  # Yaourt ou lait fermenté, nature
+yaourt-au-soja | 19693  # Dessert au soja, nature, sans sucres ajoutés, non enrichi, fermenté, rayon frais
+yaourt-aux-fruits | 19628  # Yaourt ou lait fermenté, aux fruits (aliment moyen)
+yaourt-grec | =115/4/4/9.5  # valeurs usuelles
+yuzu | 13009 | p=40  # Citron, chair sans peau, sans pépins, cru
+zaatar | 11081 | d=0.4  # Epice (aliment moyen)

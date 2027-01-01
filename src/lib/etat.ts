@@ -76,7 +76,7 @@ export const ouvert = (id: string) => { if (etat.vus[0] !== id) modifier(s => ({
 /** Un plat cuisiné sort des repas à faire. */
 export const cuisine = (id: string) => modifier(s => ({ afaire: s.afaire.filter(c => c.id !== id), carnet: { ...s.carnet, [id]: { ...s.carnet[id], fois: (s.carnet[id]?.fois ?? 0) + 1, dernier: jourDe() } } }))
 /** Une copie de tout, pour changer de téléphone. Rend faux si le fichier ne vient pas de Kifrigo. */
-export const sauvegarde = () => JSON.stringify({ kifrigo: 1, etat })
+export const sauvegarde = (photos?: unknown[]) => JSON.stringify({ kifrigo: 1, etat, ...(photos?.length ? { photos } : {}) })
 export function restaurer(texte: string) {
   try { const x = JSON.parse(texte); if (x.kifrigo !== 1 || typeof x.etat !== 'object' || !Array.isArray(x.etat.aimes) || !Array.isArray(x.etat.allergies)) return false; modifier(() => assainir(x.etat)); return true } catch { return false }
 }

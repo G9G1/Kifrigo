@@ -5,6 +5,7 @@ import { PAYS, menuDuPays, typiques } from '../src/lib/pays'
 import { calculer } from '../src/lib/quantites'
 import { rubriqueDe } from '../src/lib/rubriques'
 import { assainir } from '../src/lib/etat'
+import { apportsDe, leger, proteine } from '../src/lib/nutrition'
 import plats from '../src/data/plats.json'
 
 it('varier garde tous les plats et casse les suites de plats jumeaux', () => {
@@ -32,4 +33,13 @@ it('le menu d’un pays ne prend que ses plats, chacun à sa place', () => {
 it('les nouveautés existent toutes, et une vieille sauvegarde reste lisible', () => {
   expect(PLATS.filter(p => nouveau(p) && !accompagnement(p)).length).toBeGreaterThan(10)
   expect(assainir({ vus: undefined } as never).vus).toEqual([]); expect(assainir({ vus: ['a', 3] } as never).vus).toEqual(['a'])
+})
+it('calories et protéines : des valeurs plausibles pour tous les plats écrits', () => {
+  const l = PLATS.filter(p => p.recette && !p.recette.perso)
+  for (const p of l) { const a = apportsDe(p)!; expect(a, p.nom).toBeTruthy(); expect(a.kcal, p.nom).toBeGreaterThan(20); expect(a.kcal, p.nom).toBeLessThan(1500); expect(a.proteines, p.nom).toBeLessThan(95)
+    // Les calories se recalculent à partir du reste (4, 4 et 9 kcal par gramme), à l'alcool et aux fibres près.
+    if (!p.ingredients.some(i => /^(vin-rouge|vin-blanc|sake|rhum|cognac|biere)$/.test(i.id))) expect(Math.abs(a.kcal - 4 * (a.proteines + a.glucides) - 9 * a.lipides), p.nom).toBeLessThan(Math.max(60, a.kcal * .25)) }
+  const v = (nom: string) => apportsDe(PLATS.find(p => p.nom === nom)!)!
+  expect(v('Gratin dauphinois').kcal).toBeGreaterThan(400); expect(v('Gratin dauphinois').kcal).toBeLessThan(700); expect(v('Frites maison à la casserole').kcal).toBeLessThan(450)
+  expect(PLATS.filter(proteine).every(p => apportsDe(p)!.proteines >= 12)).toBe(true); expect(PLATS.filter(p => p.type === 'plat' && leger(p)).length).toBeGreaterThan(500)
 })
