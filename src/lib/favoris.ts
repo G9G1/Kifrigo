@@ -1,9 +1,9 @@
-import { normaliser } from './liste-libre'
+import { memeNom } from './noms'
 import { lireEtat, modifier, type Categorie, type Etat } from './etat'
 
 /** Proposées tant qu'elles n'existent pas : un toucher les crée. */
 export const IDEES = ['Entrées', 'Plats', 'Desserts', 'Goûters']
-export const memeNom = (a: string, b: string) => normaliser(a) === normaliser(b)
+export { memeNom }
 export const ideesPour = (e: Pick<Etat, 'categories'>) => IDEES.filter(n => !e.categories.some(c => memeNom(c.nom, n)))
 /** Met un plat en favori, dans une catégorie ou sans. */
 export const ranger = (id: string, categorie?: string) => modifier(s => {

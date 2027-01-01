@@ -1,0 +1,23 @@
+{
+  "rules": {
+    "foyers": {
+      "$foyer": {
+        ".read": "$foyer.length == 43",
+        ".write": "$foyer.length == 43",
+        "e": {
+          ".indexOn": "t",
+          "$cle": {
+            ".validate": "$cle.length == 22 && newData.hasChildren(['t', 'd'])",
+            "t": { ".validate": "newData.val() == now" },
+            "d": { ".validate": "newData.isString() && newData.val().length < 1000000" },
+            "$autre": { ".validate": false }
+          }
+        },
+        "p": {
+          "$cle": { ".validate": "$cle.length == 22 && newData.isString() && newData.val().length < 3000000" }
+        },
+        "$autre": { ".validate": false }
+      }
+    }
+  }
+}

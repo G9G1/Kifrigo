@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { platParId } from '../lib/donnees'
 import { TECHNIQUES, type Technique } from '../lib/techniques'
 import { modifier } from '../lib/etat'
+import { SYNCHRO_PRETE } from '../lib/synchro'
 import { Bouton, Feuille, Rond, Visuel, useAvis } from '../ui/Commun'
 import { Emo } from '../ui/Emo'
 import { Icone } from '../ui/Icones'
@@ -19,6 +20,7 @@ const SUJETS: { i: string; t: string; l: string[]; b: string; r: string }[] = [
   { i: 'semaine', t: 'Prévoir la semaine', l: ['Kifrigo peut remplir les sept dîners, tu changes ceux qui ne te plaisent pas.', '« Aussi pour le midi » double les quantités : les restes font le repas du lendemain.'], b: 'Ouvrir la semaine', r: '/semaine' },
   { i: 'menu', t: 'Recevoir du monde', l: ['Choisis une entrée, un plat, un dessert et l’heure du repas.', 'Kifrigo mélange les étapes et te dit quand commencer.', 'Pour une soirée à thème, ouvre un pays et touche « Composer le menu de la soirée ».'], b: 'Composer un menu', r: '/menu' },
   { i: 'coeur', t: 'Garder ses recettes', l: ['Le cœur met un plat dans les favoris et te demande dans quelle catégorie le ranger.', 'Crée tes catégories : Entrées, Plats, Apéro… Dans Favoris, touche-en une pour ne voir qu’elle.', '« Déjà cuisinés » retrouve ce que tu as fait, les mieux notés d’abord.', 'En bas d’une recette, prends ton plat en photo : elle reste dans ton carnet, sur ton téléphone.', 'Dans Favoris, ajoute tes propres recettes ou le lien d’une vidéo.'], b: 'Ouvrir les favoris', r: '/aimes' },
+  ...(SYNCHRO_PRETE ? [{ i: 'echange', t: 'Téléphone et tablette ensemble', l: ['Sur le premier appareil, ouvre les réglages et touche « Activer la synchronisation » : un code s’affiche.', 'Sur l’autre, ouvre les réglages, tape ce code et touche « Relier cet appareil ».', 'Ce que chaque appareil avait déjà est réuni. Ensuite tout suit tout seul. Sans réseau, tes changements attendent le retour d’internet.'], b: 'Ouvrir les réglages', r: '/reglages' }] : []),
 ]
 /** « Comment ça marche » : un sujet par question, ouvert au toucher. */
 export function Aide() {
