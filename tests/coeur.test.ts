@@ -125,7 +125,7 @@ describe('recherche cohérente', () => {
   const noms = (t: string) => chercher(PLATS, t).map(p => p.nom)
   it('« pate car » ne donne que des pâtes', () => { const l = chercher(PLATS, 'pate car'); expect(l[0].nom).toMatch(/carbonara/i); for (const p of l) expect(p.nom + ' ' + p.principal).toMatch(/pâtes|carbonara|spaghetti|pates/i); expect(noms('pate car').join()).not.toMatch(/quiche|tarte|minestrone/i) })
   it('carbonara, faute comprise', () => { for (const t of ['pates carbonara', 'spaghetti carbonara', 'carbonnara', 'pate carbo']) { expect(noms(t).length, t).toBeGreaterThan(1); for (const n of noms(t)) expect(n, t).toMatch(/carbonara/i) } })
-  it('la pâte à tarte n’est pas un plat de pâtes', () => { expect(noms('pates').join()).not.toMatch(/quiche|tarte|fruits|tartiner/i) })
+  it('la pâte à tarte n’est pas un plat de pâtes', () => { expect(noms('pates').join()).not.toMatch(/quiche|tarte|fruits(?! de mer)|tartiner/i) })
   it('les pâtes fourrées sortent avec les pâtes, du magasin ou maison', () => {
     for (const t of ['pâtes', 'pate', 'mate', 'mates']) { const n = noms(t).slice(0, 12).join(); expect(n, t).toMatch(/ravioli|tortellini/i); expect(n, t).toMatch(/pâtes/i) }
     for (const t of ['pâtes fourrées', 'pate fourre', 'mates fourre']) { const n = noms(t); expect(n.length, t).toBeGreaterThan(25); for (const x of n) expect(x, t).toMatch(/raviol|tortellini|cannelloni/i) }

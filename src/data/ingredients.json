@@ -4052,6 +4052,19 @@
 "synonymes": [],
 "vaut": "pates"
 },
+"conchiglioni": {
+"nom": "conchiglioni",
+"pluriel": "conchiglioni",
+"emoji": "🍝",
+"rayon": "Féculents",
+"allergenes": [
+"gluten"
+],
+"synonymes": [
+"grosses coquilles"
+],
+"vaut": "pates"
+},
 "pates-completes": {
 "nom": "pâtes complètes",
 "pluriel": "pâtes complètes",
@@ -5614,6 +5627,19 @@
 "rayon": "Pâtisserie",
 "allergenes": [],
 "synonymes": []
+},
+"creme-de-pistache": {
+"nom": "crème de pistache",
+"pluriel": "crème de pistache",
+"emoji": "🥜",
+"rayon": "Pâtisserie",
+"allergenes": [
+"lait",
+"fruits-a-coque"
+],
+"synonymes": [
+"pâte de pistache"
+]
 },
 "pate-a-tartiner": {
 "nom": "pâte à tartiner",

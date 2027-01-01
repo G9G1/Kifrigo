@@ -530,3 +530,41 @@ es: Pâte de coings
 pt: Pâte de coings
 ma: Harcha, galettes marocaines à la semoule | Bissara, soupe de fèves marocaine | Amlou, crème d’amandes grillées au miel
 eg: Bissara, soupe de fèves marocaine
+
+# Plats ajoutés le 1er janvier 2027 (scripts/plats/encore-*.txt)
+fr: Blanquette de poisson aux petits légumes | Baeckeoffe aux trois viandes | Axoa de veau au piment d’Espelette | Gardiane camarguaise de bœuf au vin rouge | Tielle sétoise au poulpe et à la tomate | Moules au roquefort | Charlotte poire et chocolat | Tuiles croustillantes aux amandes | Sacristains, torsades feuilletées aux amandes | Tarte amandine aux framboises | Bouchons réunionnais vapeur au porc | Poulet Gaston Gérard au comté | Poulet vallée d’Auge aux pommes et au cidre | Lapin aux pruneaux et au vin rouge | Brioche tressée au sucre perlé | Bostock, brioche aux amandes gratinée | Gâteau de Savoie | Tarte au fromage blanc | Tatin d’endives au chèvre et au miel | Feuilletés jambon et fromage | Pain au chocolat maison en pâte feuilletée | Saucisses de Savoie au vin blanc (diots) | Matoutou, crabes épicés au riz des Antilles | Carottes glacées au miel et au beurre | Gratin de poisson à la crème | Petits farcis niçois | Sablés nantais dorés à l’œuf
+it: Pâtes alla gricia, guanciale et pecorino | Pâtes al limone, crème de citron et parmesan | Supplì romains, croquettes de riz au cœur filant | Panzanella, salade toscane au pain | Risotto aux fruits de mer | Zeppole, petits beignets italiens au sucre | Cantucci, croquants toscans aux amandes | Linguine aux fruits de mer | Conchiglioni farcis ricotta et épinards | Gratin de gnocchis à la tomate et à la mozzarella | Pizza au thon, oignons rouges et olives | Poivrons marinés à l’ail et à l’huile d’olive | Brochettes tomate, mozzarella et basilic | Granité au café et chantilly | Frites de polenta au parmesan et au romarin
+us: Piccata de poulet au citron et aux câpres | Rocky road au chocolat et aux guimauves | Shrimp and grits, crevettes et polenta crémeuse | Chicken and waffles, poulet croustillant et gaufres | Biscuits and gravy, petits pains et sauce à la saucisse | Sandwich BLT, bacon, laitue et tomate | Cornbread, pain de maïs moelleux | Salade Cobb au poulet, œuf et bacon | Brisket de bœuf fondant au four | Patty melt, burger grillé au pain de mie | Tater tots, bouchées de pommes de terre | Hash browns façon fast-food | Sundae vanille, caramel et cacahuètes | Texas sheet cake, gâteau plat tout chocolat | Popcorn chicken, petites bouchées de poulet frit | Pumpkin spice latte maison | Frappuccino maison au caramel | Cupcakes à la vanille et glaçage au beurre | Funnel cake, beignets serpentins de fête foraine
+au: Rocky road au chocolat et aux guimauves | Pavlova roulée aux framboises
+nz: Pavlova roulée aux framboises
+gb: Shepherd’s pie, parmentier d’agneau anglais | Sausage rolls, feuilletés anglais à la saucisse | Bakewell tart, tarte amandes et confiture de cerises | Victoria sponge cake, fraise et chantilly | Cullen skink, soupe écossaise au haddock | Fish cakes au saumon et pommes de terre | Shortbread, sablés écossais au beurre | Saucisses, purée et sauce aux oignons (bangers and mash)
+ie: Shepherd’s pie, parmentier d’agneau anglais | Saucisses, purée et sauce aux oignons (bangers and mash)
+lb: Moutabal, caviar d’aubergine au yaourt
+sy: Moutabal, caviar d’aubergine au yaourt
+jo: Moutabal, caviar d’aubergine au yaourt
+in: Paneer butter masala | Aloo paratha, galettes indiennes aux pommes de terre | Chapatis, galettes indiennes à la farine complète | Idlis, petits gâteaux de riz vapeur du sud de l’Inde | Golden latte au curcuma et au miel
+pk: Chapatis, galettes indiennes à la farine complète | Aloo paratha, galettes indiennes aux pommes de terre
+id: Mie goreng, nouilles sautées indonésiennes
+cn: Chow mein au poulet, nouilles croustillantes | Fondue chinoise au bouillon | Egg drop soup, soupe chinoise aux œufs filés | Soupe wonton aux raviolis de porc
+jp: Katsudon, porc pané et œuf sur riz | Curry japonais au poulet et aux légumes
+kr: Samgyeopsal, poitrine de porc grillée à la coréenne | Ramyeon coréen au fromage et à l’œuf
+ph: Sisig, porc croustillant philippin
+mx: Huevos rancheros | Carnitas, porc confit croustillant à l’orange | Tacos al pastor au porc et à l’ananas | Pico de gallo et chips | Barbacoa de bœuf effiloché | Esquites, maïs crémeux mexicain en pot | Horchata mexicaine au riz et à la cannelle
+pe: Anticuchos, brochettes de bœuf péruviennes | Papa a la huancaína, pommes de terre sauce au fromage
+br: Churrasco, bœuf grillé au gros sel à la brésilienne
+pt: Bifana, sandwich portugais au porc mariné
+es: Salmorejo, soupe froide de Cordoue | Pimientos de Padrón à la fleur de sel | Poulpe grillé, pommes de terre et paprika
+at: Knödel, boules de pain autrichiennes | Spätzle au fromage et oignons dorés
+de: Spätzle au fromage et oignons dorés | Knödel, boules de pain autrichiennes | Tarte au fromage blanc
+ch: Spätzle au fromage et oignons dorés
+ru: Boulettes Pojarski au poulet | Golubtsi, feuilles de chou farcies à la russe
+ua: Golubtsi, feuilles de chou farcies à la russe
+pl: Żurek, soupe polonaise au seigle et à la saucisse | Placki, galettes de pommes de terre polonaises
+tr: Loukoums à la rose
+cy: Loukoums à la rose
+dz: Mhadjeb, crêpes algériennes farcies | Zlabia, spirales frites au miel
+tn: Zlabia, spirales frites au miel
+nl: Stroopwafels, gaufres fines au caramel
+be: Gaufres de Bruxelles légères et croustillantes
+ir: Tahdig, riz persan à la croûte dorée
+se: Kanelbullar, brioches suédoises à la cannelle

@@ -1,0 +1,83 @@
+# Derniers noms sans résultat (1er janv. 2027).
+@Petits farcis niçois|plat|4|tomate courgette boeuf-hache|35|2|farcis nicois petits farcis legumes farcis
+tomate 4 piece, courgette 2 piece, oignon 2 piece, boeuf-hache 300 g, lardons 100 g, riz 60 g, ail 2 piece, parmesan 40 g, oeuf 1 piece, basilic 3 cs, thym 1 cc, chapelure 30 g, huile-olive 4 cs
+Précuis > couper:Creuse / bouillir:Blanchis > bouillir 10 Oignons et riz > Coupe {courgette} en gros tronçons et {tomate} en deux, puis creuse-les en gardant la chair. Blanchis {oignon} avec {riz}, puis égoutte et sépare les couches d’oignon.
+Fais la farce > poele:Cuis la viande / melanger:Mélange > poele 10 Farce > Dore {boeuf-hache} et {lardons} dans la moitié de {huile-olive} avec {ail} et la chair des légumes, jusqu’à ce qu’il n’y ait plus de rose. Hors du feu, ajoute le riz, {parmesan}, {oeuf}, {basilic}, {thym} et ~.
+%FOUR 180
+Enfourne > couches:Garnis / enfourner:Enfourne > four 45 Farcis @180 > Garnis les légumes, parsème de {chapelure}, arrose du reste d’huile et enfourne jusqu’à ce qu’ils soient fondants.
+@Cannelés salés au chorizo et au fromage|entree|6|chorizo oeuf|15|1|canneles sales apero chorizo
+lait 500 ml, beurre 50 g, oeuf 3 piece, farine 130 g, chorizo 80 g, comte 100 g, paprika 1 cc, sel 0.5 cc
+Chauffe le lait > bouillir:Chauffe > bouillir 4 Lait > Chauffe {lait} et {beurre}, puis laisse tiédir.
+Fais la pâte > fouetter:Fouette / frigo:Au frais > repos 120 Pâte > Fouette {oeuf}, {farine}, {paprika} et {sel}. Verse le lait, ajoute {chorizo} en tout petits dés et {comte} râpé, et laisse au frais.
+%FOUR 210
+Enfourne > moule:Remplis / enfourner:Enfourne > four 45 Cannelés @210 > Remplis des moules à mini-cannelés aux trois quarts et enfourne jusqu’à ce qu’ils soient bien bruns. Démoule à chaud.
+@Cabillaud pané croustillant au citron|plat|4|cabillaud chapelure|15|1|cabillaud pane poisson pane maison fish
+cabillaud 600 g, farine 40 g, oeuf 2 piece, chapelure 120 g, parmesan 30 g, paprika 1 cc, citrons 1 piece, huile-neutre 5 cs, yaourt-grec 150 g, aneth 1 cs
+Pane > egoutter:Sèche / tremper:Pane > couper > Sèche bien {cabillaud} et ajoute ~. Passe-le dans {farine}, dans {oeuf} en omelette, puis dans {chapelure} mélangée à {parmesan} et {paprika}.
+Dore > poele:Fais dorer > poele 9 Cabillaud > Dore-le dans {huile-neutre}, 4 minutes par face, jusqu’à ce que la chair s’effeuille.
+Sers > melanger:Mélange la sauce > melanger > Mélange {yaourt-grec}, {aneth} et un peu de jus de {citrons}. Sers avec le reste du citron en quartiers.
+@Croquettes de poisson et pommes de terre|plat|4|colin pomme-de-terre|25|2|croquettes de poisson enfants batonnets
+colin 400 g, pomme-de-terre 500 g, oeuf 2 piece, farine 40 g, chapelure 120 g, persil 2 cs, ail-en-poudre 0.5 cc, huile-neutre 6 cs, citrons 1 piece
+Cuis > bouillir:Cuis / ecraser:Écrase > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} à l’eau salée et ajoute {colin} pour les 8 dernières minutes. Égoutte très bien et écrase.
+Façonne > melanger:Mélange / tremper:Pane > couper > Mélange avec {persil}, {ail-en-poudre} et ~. Forme des bâtonnets, puis passe-les dans {farine}, dans {oeuf} en omelette et dans {chapelure}.
+Dore > poele:Fais dorer > poele 10 Croquettes > Dore-les dans {huile-neutre} de tous les côtés et sers avec {citrons} en quartiers.
+@Croissants fourrés au Nutella|gouter|4|croissants pate-a-tartiner|5|1|croissant nutella fourre
+croissants 4 piece, pate-a-tartiner 160 g, noisettes 30 g, sucre-glace 1 cs
+%FOUR 170
+Garnis > couper:Ouvre / etaler:Garnis > couper > Ouvre {croissants} en deux et garnis-les avec les trois quarts de {pate-a-tartiner}.
+Réchauffe > enfourner:Enfourne > four 6 Croissants @170 > Referme et réchauffe juste assez pour qu’ils croustillent.
+Décore > verserplat:Nappe > melanger > Nappe du reste de pâte à tartiner, puis ajoute {noisettes} concassées et {sucre-glace}.
+@Milkshake au Nutella|gouter|2|pate-a-tartiner glace-a-la-vanille|5|1|milkshake nutella glace chocolat noisette
+glace-a-la-vanille 250 g, lait 250 ml, pate-a-tartiner 100 g, creme-chantilly 40 g, noisettes 10 g
+Mixe > ecraser:Mixe > melanger > Mixe {glace-a-la-vanille}, {lait} froid et les trois quarts de {pate-a-tartiner} juste assez pour que ce soit épais.
+Sers > verserplat:Nappe / verser:Verse > melanger > Nappe l’intérieur de deux grands verres du reste de pâte à tartiner et verse. Ajoute {creme-chantilly} et {noisettes} concassées.
+@Sablés nantais dorés à l’œuf|gouter|8|beurre farine|15|1|sables nantais petits gateaux beurre
+farine 250 g, beurre 125 g, sucre 120 g, oeuf 2 piece, poudre-d-amandes 40 g, sel 1 pincee, vanille 0.5 cc
+Fais la pâte > melanger:Sable / frigo:Au frais > repos 60 Pâte > Sable {farine}, {poudre-d-amandes}, {sucre}, {sel} et {beurre} froid. Ajoute un des {oeuf} et {vanille}, puis laisse au frais.
+%FOUR 175
+Découpe > etaler:Étale / couper:Découpe > couper > Étale sur un demi-centimètre, découpe des ronds cannelés, dore avec l’autre œuf battu et trace des lignes à la fourchette.
+Enfourne > enfourner:Enfourne > four 14 Sablés @175 > Enfourne jusqu’à ce que le dessus soit bien doré.
+@Tagliatelles aux noix de Saint-Jacques et à la crème|plat|4|tagliatelles coquilles-saint-jacques|10|2|pates st jacques saint jacques creme
+tagliatelles 360 g, coquilles-saint-jacques 16 piece, echalotes 2 piece, vin-blanc 100 ml, creme 250 ml, beurre 40 g, citrons 1 piece, ciboulette 2 cs, parmesan 30 g
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Garde un verre d’eau > bouillir 8 Pâtes > Cuis {tagliatelles} dans l’eau salée et garde un verre d’eau de cuisson.
+Saisis > egoutter:Sèche / poele:Saisis > poele 4 Saint-Jacques > Sèche très bien {coquilles-saint-jacques}. Saisis-les dans {beurre} très chaud, une à deux minutes par face, puis réserve.
+Fais la sauce > couper:Hache / mijoterpoele:Laisse réduire > poele 7 Sauce > Fais fondre {echalotes} hachées dans la même poêle, verse {vin-blanc}, laisse réduire, puis ajoute {creme} et le zeste de {citrons}.
+Mélange > melanger:Mélange > poele 1 Pâtes > Ajoute les pâtes, {parmesan}, un peu de jus de citron et ~. Pose les noix dessus avec {ciboulette}.
+@Pâtes carbonara au poulet|plat|4|spaghetti blanc-poulet|10|1|pates carbonara poulet chicken carbonara
+spaghetti 360 g, blanc-poulet 400 g, lardons 120 g, oeuf 4 piece, parmesan 80 g, poivre 1 cc, ail 1 piece
+Cuis les pâtes > bouillir:Cuis les pâtes / egoutter:Garde un verre d’eau > bouillir 9 Pâtes > Cuis {spaghetti} dans l’eau salée et garde un verre d’eau de cuisson.
+Dore > couper:En lanières / poele:Fais dorer > poele 11 Poulet > Dore {lardons}, puis {blanc-poulet} en lanières avec {ail} écrasé, jusqu’à cuisson à cœur.
+Fais la sauce > separer:Sépare / fouetter:Fouette > melanger > Fouette les jaunes de {oeuf}, {parmesan} râpé, {poivre} et un peu d’eau de cuisson tiède.
+Lie hors du feu > melanger:Remue vite > melanger > Hors du feu, mélange les pâtes, le poulet et la sauce en remuant vite, sans faire cuire les œufs. Ajoute de l’eau de cuisson jusqu’à ce que ce soit crémeux.
+@Taco bowl au bœuf et au riz|plat|4|boeuf-hache riz|15|1|bowl taco burrito bowl boeuf mexicain
+boeuf-hache 500 g, paprika-fume 2 cc, cumin 1 cc, ail-en-poudre 1 cc, piment 0.5 cc, concentre-tomate 2 cs, haricots-rouges 250 g, mais-en-boite 200 g, avocats 2 piece, tomates-cerises 250 g, cheddar 80 g, creme-fraiche-epaisse 100 g, citrons-verts 1 piece, coriandre-fraiche 3 cs, chips-tortilla 60 g
+%RIZ riz-basmati
+Cuis la viande > poele:Cuis la viande > poele 10 Bœuf > Cuis {boeuf-hache} en l’émiettant, jusqu’à ce qu’il n’y ait plus de rose. Ajoute {paprika-fume}, {cumin}, {ail-en-poudre}, {piment}, {concentre-tomate}, un demi-verre d’eau et ~.
+Dresse > couper:En dés / couches:Dresse > couper > Sur le riz, range la viande, {haricots-rouges} et {mais-en-boite} rincés, {avocats}, {tomates-cerises} et {cheddar} râpé.
+Finis > verserplat:Nappe > melanger > Mélange {creme-fraiche-epaisse} et le jus de {citrons-verts}, nappe, puis ajoute {coriandre-fraiche} et {chips-tortilla} cassées.
+@Citronnade crémeuse façon Dubaï à la menthe|gouter|4|citrons-verts menthe|10|1|citronnade dubai limonade menthe lemon mint brazilian lemonade
+citrons-verts 3 piece, menthe 6 cs, lait-concentre-sucre 120 g, sucre 2 cs
+Mixe > couper:En morceaux / ecraser:Mixe vite > melanger > Lave {citrons-verts}, coupe-les en morceaux et mixe-les 15 secondes avec 800 ml d’eau froide : plus longtemps, ce serait amer.
+Filtre > egoutter:Filtre > melanger > Filtre en pressant, puis rince le mixeur.
+Mixe encore > ecraser:Mixe > melanger > Remets le jus avec {lait-concentre-sucre}, {sucre}, {menthe} et beaucoup de glaçons. Mixe jusqu’à ce que ce soit mousseux et sers tout de suite.
+@Chocolat chaud façon Dubaï à la pistache|gouter|2|chocolat-au-lait creme-de-pistache|10|1|chocolat chaud dubai pistache kadaif
+lait 400 ml, chocolat-au-lait 120 g, creme-de-pistache 4 cs, vermicelles 40 g, beurre 15 g, creme-chantilly 40 g, pistaches 10 g
+Dore le croustillant > ecraser:Casse / poele:Fais dorer > poele 6 Vermicelles > Casse {vermicelles} très fins, ou des cheveux d’ange kadaïf, et dore-les dans {beurre}. Mélange-les avec la moitié de {creme-de-pistache}.
+Fais le chocolat > fondre:Fais fondre / fouetter:Fouette > poele 5 Chocolat > Chauffe {lait} et {chocolat-au-lait} en fouettant, sans faire bouillir.
+Monte > etaler:Nappe / couches:Assemble > melanger > Nappe les tasses du reste de crème de pistache et verse le chocolat. Ajoute {creme-chantilly}, le croustillant et {pistaches} concassées.
+@Galettes de pommes de terre au jambon et au fromage|plat|4|pomme-de-terre jambon-blanc|20|1|galettes jambon fromage pommes de terre fourrees
+pomme-de-terre 800 g, jambon-blanc 3 piece, mozzarella-rapee 150 g, oeuf 1 piece, fecule-de-pomme-de-terre 50 g, ciboulette 2 cs, huile-neutre 4 cs, salade-verte 100 g
+Fais la purée > bouillir:Cuis / ecraser:Écrase > bouillir 20 Pommes de terre > Cuis {pomme-de-terre} à l’eau salée, égoutte bien et écrase-les sans lait.
+Façonne > melanger:Mélange / boules:Façonne > melanger > Mélange avec {oeuf}, {fecule-de-pomme-de-terre}, {ciboulette} et ~. Enferme {jambon-blanc} en petits morceaux et {mozzarella-rapee} au centre de chaque galette.
+Dore > poele:Fais dorer > poele 12 Galettes > Dore-les dans {huile-neutre}, 5 à 6 minutes par face, à feu moyen. Sers avec {salade-verte}.
+@Riz madras au curry et aux raisins|plat|4|riz-basmati curry|10|1|riz madras curry raisins secs accompagnement
+riz-basmati 300 g, oignon 1 piece, curry 1 cs, curcuma 0.5 cc, raisins-secs 60 g, noix-de-cajou 50 g, pomme 1 piece, beurre 30 g, bouillon-de-legumes 480 ml, coriandre-fraiche 2 cs
+Fais revenir > couper:Hache / poele:Fais revenir > poele 6 Base > Dore {oignon} haché dans {beurre}, puis ajoute {curry}, {curcuma}, {pomme} en petits dés et {noix-de-cajou}.
+Cuis le riz > verser:Verse / mijoter:Couvre > bouillir 12 Riz > Ajoute {riz-basmati} rincé, {raisins-secs}, {bouillon-de-legumes} et ~. Couvre et cuis jusqu’à absorption.
+Laisse reposer > repos:Laisse reposer > repos 8 Riz > Laisse reposer à couvert, égraine à la fourchette et ajoute {coriandre-fraiche}.
+@Petits pots de crème à la vanille|dessert|4|lait oeuf|10|1|petit pot creme vanille maison four
+lait 300 ml, creme 200 ml, oeuf 4 piece, sucre 70 g, vanille 2 cc
+Chauffe > bouillir:Chauffe > bouillir 5 Lait > Chauffe {lait}, {creme} et {vanille}, puis laisse tiédir 5 minutes.
+%FOUR 150
+Mélange > separer:Sépare / fouetter:Fouette > melanger > Fouette les jaunes de {oeuf} et {sucre} sans faire mousser. Verse le lait petit à petit, puis retire la mousse.
+Enfourne > bain:Au bain-marie / enfourner:Enfourne > four 35 Crèmes @150 > Remplis des petits pots et cuis-les dans un plat d’eau chaude : le centre doit trembler un peu. Laisse au moins 2 heures au frais.

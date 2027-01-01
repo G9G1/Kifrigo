@@ -21,7 +21,7 @@ aneth | 11093 | d=0.2  # Aneth, frais
 anguille | 27016  # Anguille, crue
 anis-etoile | 11081 | p=1  # Epice (aliment moyen)
 artichauts | 20052 | p=120  # Artichaut, cru
-asperges | 20279  # Asperge, verte, crue
+asperges | 20279 | p=25  # Asperge, verte, crue
 aubergine | 20053 | p=250  # Aubergine, crue
 autruche | 36800  # Autruche, viande crue
 avocats | 13004 | p=140  # Avocat, chair sans peau, sans noyau, cru
@@ -165,7 +165,7 @@ confiture | 30999 | d=1.3  # Confiture ou marmelade, tout type de fruits, sans p
 confiture-de-lait | 31040  # Confiture de lait
 coppa | 28850  # Coppa
 coques | =74/13/3/1 | m=0.2  # valeurs usuelles
-coquilles-saint-jacques | 10045  # Coquille Saint-Jacques, noix, crue
+coquilles-saint-jacques | 10045 | p=30  # Coquille Saint-Jacques, noix, crue
 coquillettes | 9810  # Pâtes sèches, standard, crues
 coriandre-en-poudre | 11026 | d=0.4  # Coriandre, graine
 coriandre-fraiche | 11094 | d=0.2  # Coriandre, fraiche
@@ -173,7 +173,7 @@ corned-beef | 28505  # Corned-beef, appertisé
 cornichons | 11004 | p=8  # Cornichon, au vinaigre
 corossol | =66/1/16.8/0.3  # valeurs usuelles
 cotes-d-agneau | 21521 | p=60 | m=0.7  # Agneau, côte ou côtelette, crue (aliment moyen)
-cotes-de-porc | 28100 | m=0.8  # Porc, côte crue
+cotes-de-porc | 28100 | m=0.8 | p=180  # Porc, côte crue
 cottage-cheese | =98/11/3.4/4.3  # valeurs usuelles
 coulis-de-tomates | 20170  # Tomate, purée, appertisée
 coulommiers | 12010  # Coulommiers
@@ -238,7 +238,7 @@ farine-de-riz | 9520 | d=0.6  # Farine de riz
 farine-de-sarrasin | 9540  # Farine de sarrasin
 farine-sans-gluten | 9520  # Farine de riz
 fecule-de-pomme-de-terre | 4090 | d=0.6  # Fécule de pomme de terre
-fenouil | 20028  # Fenouil, cru
+fenouil | 20028 | p=250  # Fenouil, cru
 fenugrec | 11077  # Fenugrec, graine
 feta | 12066  # Feta, au lait de brebis 70% minimum et lait de chèvre 30% maximum
 feuilles-de-brick | 51550 | p=20  # Feuille de brick ou khatfa, préemballée
@@ -405,7 +405,7 @@ marsala | 1015  # Marsala
 mascarpone | 19584  # Mascarpone
 mayonnaise | 11054  # Mayonnaise (70% MG min.), préemballée
 melasse | 31067 | d=1.4  # Mélasse de canne
-melon | 13026  # Melon cantaloup (par ex.: Charentais), chair sans peau, sans pépins, cru
+melon | 13026 | p=500  # Melon cantaloup (par ex.: Charentais), chair sans peau, sans pépins, cru
 menthe | 11027 | d=0.2  # Menthe, fraîche
 merguez | 30150 | p=55  # Merguez crue
 merlan | 26095  # Merlan, cru
@@ -525,7 +525,7 @@ pintade | 36700 | m=0.6  # Pintade, viande crue
 pistaches | =600/21/18/48  # valeurs usuelles
 pitaya | =57/1.2/13/0.4 | p=200  # valeurs usuelles
 pleurotes | 20114  # Champignon, pleurote, crue
-poireaux | 20039  # Poireau, cru
+poireaux | 20039 | p=150  # Poireau, cru
 poires | 13397 | p=140  # Poire, chair, crue (aliment moyen)
 pois-casses | 20515  # Pois cassé, sec
 pois-chiches | 20532  # Pois chiche, appertisé, égoutté
@@ -620,7 +620,7 @@ sauce-worcestershire | 11184  # Sauce (aliment moyen)
 saucisses-de-francfort | 30134 | p=50  # Saucisse de Francfort
 saucisses-de-morteau | 30104 | p=300  # Saucisse de Morteau
 saucisses-de-strasbourg | 30742 | p=50  # Saucisse de Strasbourg ou knack, à cuire
-saucisses-de-toulouse | 30110  # Saucisse de Toulouse crue
+saucisses-de-toulouse | 30110 | p=130  # Saucisse de Toulouse crue
 saucisson | 30300  # Saucisson sec
 sauge | 11037 | d=0.15  # Sauge, séchée
 saumon | 26036  # Saumon, élevage, cru
@@ -676,7 +676,7 @@ tofu | 20904  # Tofu nature, préemballé
 tofu-fume | 20912  # Tofu fumé, préemballé
 tofu-soyeux | 20906  # Tofu soyeux, préemballé
 tomate | 20385 | p=120  # Tomate sans précision, crue (aliment moyen)
-tomates-cerises | 20172  # Tomate cerise, crue
+tomates-cerises | 20172 | p=12  # Tomate cerise, crue
 tomates-concassees | 20137  # Tomate, pelée, appertisée, au jus, non égouttée
 tomates-pelees | 20137  # Tomate, pelée, appertisée, au jus, non égouttée
 tomates-sechees | =258/14/44/3  # valeurs usuelles
@@ -714,3 +714,5 @@ yaourt-aux-fruits | 19628  # Yaourt ou lait fermenté, aux fruits (aliment moyen
 yaourt-grec | =115/4/4/9.5  # valeurs usuelles
 yuzu | 13009 | p=40  # Citron, chair sans peau, sans pépins, cru
 zaatar | 11081 | d=0.4  # Epice (aliment moyen)
+conchiglioni | 9810  # Pâtes sèches, standard, crues
+creme-de-pistache | =570/9/46/39  # valeurs usuelles

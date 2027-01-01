@@ -56,7 +56,7 @@ export function nombre(q: number): string {
   const s = FRAC[String(r)]
   return s ? (e ? `${e} ${s}` : s) : entier(+q.toFixed(1))
 }
-const de = (mot: string) => /^[aeiouyhéèêœ]/i.test(mot) && !/^(haricot|hareng|homard|houmous|yaourt)/i.test(mot) ? `d’${mot}` : `de ${mot}`
+const de = (mot: string) => /^[aeiouyhéèêœ]/i.test(mot) && !/^(haricot|haut|hareng|homard|houmous|yaourt)/i.test(mot) ? `d’${mot}` : `de ${mot}`
 /** 0 = quantité libre (« sel »), rien à afficher. */
 export function quantite(q: number, u: Unite): string {
   if (!q) return ''

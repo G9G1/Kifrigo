@@ -47,7 +47,7 @@ def main(a):
         try: A = J('ajouts.json')
         except FileNotFoundError: A = {}
         auj = datetime.date.today().isoformat(); deja = {i for d, l in A.items() if d != auj for i in l}; n = [i for i in ids if i not in vieux and i not in deja]
-        if n: A[auj] = n
+        if n: A[auj] = n + [i for i in A.get(auj, []) if i not in n]  # deux mises en ligne le même jour s'ajoutent
         A = {d: [i for i in l if i in set(ids)] for d, l in sorted(A.items(), reverse=True)[:12]}
         json.dump(A, open(DATA + 'ajouts.json', 'w', encoding='utf-8'), ensure_ascii=False, indent=0); print(len(n), 'nouveautés du', auj)
     else: sys.exit(__doc__)

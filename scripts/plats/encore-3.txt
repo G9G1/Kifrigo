@@ -1,0 +1,86 @@
+# Plats du monde encore absents (1er janv. 2027).
+@Żurek, soupe polonaise au seigle et à la saucisse|plat|4|saucisses-de-toulouse pomme-de-terre oeuf|20|2|zurek soupe polonaise aigre
+saucisses-de-toulouse 4 piece, lardons 120 g, pomme-de-terre 400 g, carotte 1 piece, oignon 1 piece, ail 3 piece, farine-de-sarrasin 40 g, lait-fermente 200 ml, creme-fraiche-epaisse 100 g, bouillon-de-legumes 1000 ml, marjolaine 2 cc, oeuf 4 piece, laurier 1 piece
+Dore > couper:En dés / cocotte:Fais revenir > poele 12 Base > Dore {lardons}, {oignon} et {carotte} en dés, avec {saucisses-de-toulouse} entières. Ajoute {ail} haché.
+Mijote > verser:Verse / mijoter:Laisse mijoter > bouillir 25 Soupe > Ajoute {pomme-de-terre} en dés, {laurier} et {bouillon-de-legumes}. Laisse mijoter, puis coupe les saucisses en rondelles : elles doivent être cuites à cœur.
+Lie > fouetter:Fouette / verser:Verse > bouillir 6 Liaison > Fouette {farine-de-sarrasin}, ou de la farine de seigle, avec {lait-fermente} et {creme-fraiche-epaisse}. Verse dans la soupe à feu doux avec {marjolaine} et ~, sans faire bouillir fort.
+Sers > bouillir:Cuis les œufs > bouillir 10 Œufs > Cuis {oeuf} durs, écale-les et sers-les coupés en deux dans la soupe.
+@Placki, galettes de pommes de terre polonaises|plat|4|pomme-de-terre creme-fraiche-epaisse|20|1|placki ziemniaczane galettes polonaises
+pomme-de-terre 1000 g, oignon 1 piece, oeuf 2 piece, farine 50 g, huile-neutre 8 cs, creme-fraiche-epaisse 200 g, ciboulette 3 cs, saumon-fume 4 piece
+Râpe > couper:Râpe / egoutter:Presse > couper > Râpe finement {pomme-de-terre} et {oignon}, puis presse-les dans un torchon.
+Mélange > melanger:Mélange > melanger > Mélange avec {oeuf}, {farine} et ~.
+Dore > louche:Par cuillères / poele:Fais dorer > poele 16 Placki > Dore des petites galettes fines dans {huile-neutre}, 4 minutes par face. Sers avec {creme-fraiche-epaisse}, {ciboulette} et {saumon-fume}.
+@Golubtsi, feuilles de chou farcies à la russe|plat|6|chou-blanc boeuf-hache|40|2|golubtsi choux farcis russe ukraine holubtsi
+chou-blanc 1200 g, boeuf-hache 500 g, riz 120 g, oignon 2 piece, carotte 2 piece, coulis-de-tomates 500 ml, creme-fraiche-epaisse 150 g, bouillon-de-boeuf 300 ml, aneth 3 cs, huile-neutre 2 cs
+Prépare les feuilles > bouillir:Blanchis / egoutter:Égoutte > bouillir 8 Chou > Plonge {chou-blanc} entier dans l’eau bouillante et détache les feuilles au fur et à mesure. Retire la grosse côte.
+Fais la farce > bouillir:Précuis / melanger:Mélange > bouillir 8 Riz > Précuis {riz}, égoutte et mélange avec {boeuf-hache}, la moitié de {oignon} en petits dés, {aneth} et ~.
+Roule > etaler:Garnis / servir:Roule > couper > Mets un peu de farce sur chaque feuille, rabats les côtés et roule bien serré.
+Mijote > poele:Fais revenir / mijoter:Couvre > bouillir 60 Golubtsi > Fais revenir {carotte} râpées et le reste d’oignon dans {huile-neutre}. Range les rouleaux dessus, verse {coulis-de-tomates} et {bouillon-de-boeuf}, couvre et laisse mijoter. Ajoute {creme-fraiche-epaisse} à la fin.
+@Churrasco, bœuf grillé au gros sel à la brésilienne|plat|4|steak|10|1|churrasco picanha barbecue bresil asado grillade
+steak 1000 g, sel 1.25 cc, tomate 3 piece, oignon 1 piece, poivron-vert 0.5 piece, vinaigre-de-vin 3 cs, huile-olive 4 cs, coriandre-fraiche 3 cs, citrons-verts 1 piece
+%RIZ riz
+Fais la vinagrete > couper:En tout petits dés / repos:Laisse reposer > repos 30 Vinagrete > Coupe {tomate}, {oignon} et {poivron-vert} en tout petits dés. Mélange avec {vinaigre-de-vin}, {huile-olive} et {coriandre-fraiche}.
+Grille > frotter:Sale / poele:Saisis à feu vif > poele 10 Bœuf > Frotte {steak} bien épais de {sel} et grille-la à feu très vif, au barbecue ou à la poêle, en la retournant.
+Repose et tranche > repos:Laisse reposer / couper:En tranches > repos 8 Bœuf > Laisse reposer la viande, tranche contre le sens des fibres et sers avec la vinagrete et {citrons-verts}.
+@Barbacoa de bœuf effiloché|plat|6|boeuf-a-braiser citrons-verts|15|1|barbacoa boeuf effiloche mexicain chipotle
+boeuf-a-braiser 1300 g, oignon 2 piece, ail 5 piece, paprika-fume 1 cs, piment 1 cc, cumin 2 cc, origan 2 cc, vinaigre-de-cidre 4 cs, concentre-tomate 2 cs, bouillon-de-boeuf 400 ml, citrons-verts 2 piece, laurier 2 piece, huile-neutre 2 cs, tortillas-de-mais 18 piece, coriandre-fraiche 4 cs
+Dore > couper:En gros morceaux / cocotte:Fais dorer > poele 12 Bœuf > Dore {boeuf-a-braiser} en gros morceaux dans {huile-neutre} avec ~.
+Fais la sauce > ecraser:Mixe > melanger > Mixe {oignon}, {ail}, {paprika-fume}, {piment}, {cumin}, {origan}, {vinaigre-de-cidre} et {concentre-tomate}.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 180 Barbacoa > Verse la sauce et {bouillon-de-boeuf}, ajoute {laurier}, couvre et laisse mijoter à tout petit feu.
+Effiloche > ecraser:Effiloche / couches:Garnis > poele 8 Viande > Effiloche la viande et laisse réduire le jus. Ajoute le jus de {citrons-verts}, puis garnis {tortillas-de-mais} chaudes avec {coriandre-fraiche}.
+@Ramyeon coréen au fromage et à l’œuf|plat|2|nouilles-instantanees oeuf|5|1|ramyeon ramen coreen buldak fromage
+nouilles-instantanees 240 g, oeuf 2 piece, fromage-a-burger 2 piece, lait 150 ml, gochujang 1 cs, sauce-soja 1 cs, kimchi 100 g, oignons-nouveaux 2 piece, graines-de-sesame 1 cc, ail 1 piece
+Fais le bouillon > bouillir:Chauffe > bouillir 4 Bouillon > Chauffe 700 ml d’eau avec {gochujang}, {sauce-soja}, {ail} râpé et {kimchi}.
+Cuis les nouilles > bouillir:Cuis > bouillir 3 Nouilles > Ajoute {nouilles-instantanees} et cuis-les en les soulevant à l’air.
+Finis > casser:Casse les œufs / verser:Lait > bouillir 4 Œufs > Verse {lait}, casse {oeuf} dans la casserole et couvre jusqu’à ce que les blancs soient bien pris.
+Sers > couches:Fromage > melanger > Pose {fromage-a-burger} dessus, puis {oignons-nouveaux} émincés et {graines-de-sesame}.
+@Stroopwafels, gaufres fines au caramel|gouter|10|farine caramel|35|3|stroopwafel gaufre hollandaise caramel pays bas
+farine 300 g, beurre 130 g, sucre-roux 80 g, oeuf 1 piece, lait 50 ml, levure-de-boulanger-seche 5 g, cannelle 1 cc, sel 1 pincee, caramel 200 g, miel 2 cs
+Fais la pâte > melanger:Pétris / repos:Laisse lever > repos 45 Pâte > Pétris {farine}, {beurre} mou, {sucre-roux}, {oeuf}, {lait} tiède, {levure-de-boulanger-seche}, {cannelle} et {sel}. Couvre et laisse gonfler.
+Cuis > boules:Forme des boules / louche:Presse > poele 15 Gaufres > Forme des boules et presse-les dans un fer à gaufres fines bien chaud, une minute et demie chacune.
+Fourre > couper:En deux / etaler:Garnis > couper > Coupe chaque gaufre en deux dans l’épaisseur tant qu’elle est brûlante. Étale {caramel} chauffé avec {miel} et referme. Pose-la sur une tasse de thé pour faire fondre le cœur.
+@Gaufres de Bruxelles légères et croustillantes|gouter|4|farine oeuf|15|1|gaufre bruxelles belge croustillante chantilly fraises
+farine 250 g, levure-de-boulanger-seche 5 g, lait 350 ml, oeuf 2 piece, beurre 100 g, sucre 20 g, sel 1 pincee, creme 200 ml, sucre-glace 2 cs, fraises 250 g
+Fais la pâte > fouetter:Fouette > melanger > Mélange {farine}, {levure-de-boulanger-seche}, {sucre} et {sel}. Ajoute {lait} tiède, les jaunes de {oeuf} et {beurre} fondu.
+Laisse lever > neige:Monte / repos:Laisse lever > repos 45 Pâte > Couvre jusqu’à ce que la pâte bulle, puis ajoute les blancs montés en neige.
+Cuis > louche:Verse > poele 15 Gaufres > Cuis dans un gaufrier très chaud, 4 à 5 minutes, sans ouvrir trop tôt.
+Sers > fouetter:Monte / parsemer:Fraises > melanger > Sers avec {creme} fouettée, {fraises} et {sucre-glace}.
+@Saucisses de Savoie au vin blanc (diots)|plat|4|saucisses-de-toulouse vin-blanc|10|1|diots au vin blanc savoie saucisse
+saucisses-de-toulouse 6 piece, oignon 4 piece, vin-blanc 400 ml, beurre 20 g, farine 15 g, thym 1 cc, laurier 1 piece, polenta 200 g, beaufort 80 g
+Dore > couper:Émince / cocotte:Fais dorer > poele 15 Saucisses > Dore {saucisses-de-toulouse}, ou des diots, dans {beurre}. Ajoute {oignon} émincés, puis saupoudre de {farine}.
+Mijote > verser:Verse / mijoter:Couvre > bouillir 30 Diots > Verse {vin-blanc}, ajoute {thym}, {laurier} et ~. Couvre et laisse mijoter jusqu’à cuisson à cœur.
+Cuis la polenta > fouetter:Fouette > bouillir 8 Polenta > Verse {polenta} en pluie dans cinq fois son poids d’eau salée bouillante en fouettant. Ajoute {beaufort} râpé et sers avec les saucisses.
+@Matoutou, crabes épicés au riz des Antilles|plat|4|crabe riz|20|2|matoutou crabe antilles paques martinique
+crabe 800 g, riz 300 g, oignon 1 piece, oignons-nouveaux 4 piece, ail 4 piece, tomate 2 piece, curry 2 cs, piment-frais 1 piece, citrons-verts 2 piece, thym 1 cc, laurier 1 piece, lardons 100 g, persil 3 cs
+Fais revenir > couper:Hache / cocotte:Fais revenir > poele 10 Base > Dore {lardons}, {oignon}, {oignons-nouveaux} et {ail} hachés. Ajoute {curry}, {thym}, {laurier} et {tomate} en dés.
+Ajoute le crabe > verser:Verse / mijoter:Couvre > bouillir 15 Crabe > Ajoute {crabe} en morceaux, le jus de {citrons-verts}, 700 ml d’eau et {piment-frais} entier, sans le percer.
+Cuis le riz > mijoter:Couvre > bouillir 18 Riz > Ajoute {riz} rincé et ~. Couvre et cuis jusqu’à ce que le liquide soit absorbé. Retire le piment et parsème de {persil}.
+@Esquites, maïs crémeux mexicain en pot|entree|4|mais-en-boite feta|5|1|esquites street corn mexican corn salad mais
+mais-en-boite 500 g, beurre 20 g, mayonnaise 3 cs, creme-fraiche-epaisse 2 cs, feta 80 g, citrons-verts 1 piece, paprika-fume 1 cc, piment 0.5 cc, coriandre-fraiche 3 cs, ail 1 piece
+Grille le maïs > egoutter:Sèche / poele:Fais dorer > poele 9 Maïs > Égoutte et sèche {mais-en-boite}. Dore-le dans {beurre} à feu vif, sans trop remuer, jusqu’à ce qu’il soit taché de brun.
+Mélange > melanger:Mélange > melanger > Hors du feu, ajoute {mayonnaise}, {creme-fraiche-epaisse}, {ail} râpé et le jus de {citrons-verts}.
+Sers > parsemer:Feta et piment > melanger > Mets dans des petits pots, avec {feta} émiettée, {paprika-fume}, {piment} et {coriandre-fraiche}.
+@Funnel cake, beignets serpentins de fête foraine|gouter|6|farine oeuf|10|2|funnel cake beignet fete foraine americain sucre glace
+farine 250 g, oeuf 2 piece, lait 300 ml, sucre 40 g, levure-chimique 8 g, vanille 1 cc, sel 1 pincee, huile-neutre 600 ml, sucre-glace 4 cs, fraises 150 g
+Fais la pâte > fouetter:Fouette > melanger > Fouette {farine}, {sucre}, {levure-chimique} et {sel} avec {oeuf}, {lait} et {vanille}. Mets la pâte dans une bouteille souple.
+Fris > louche:En spirale / poele:Fais frire > poele 14 Beignets > Chauffe {huile-neutre} à 180 °C. Trace des serpentins qui se croisent et dore 2 minutes par face, un par un.
+Sers > egoutter:Égoutte / parsemer:Sucre glace > melanger > Égoutte, couvre de {sucre-glace} et ajoute {fraises}.
+@Tahdig, riz persan à la croûte dorée|plat|4|riz-basmati safran|15|3|tahdig riz persan croustillant iran
+riz-basmati 360 g, yaourt 120 g, oeuf 1 piece, safran 1 pincee, huile-neutre 4 cs, beurre 40 g, sel 1.25 cc, aneth 2 cs
+Précuis le riz > repos:Laisse tremper / bouillir:Précuis > bouillir 6 Riz > Rince {riz-basmati} plusieurs fois. Cuis-le 6 minutes dans beaucoup d’eau bouillante avec {sel} : le cœur doit rester ferme. Égoutte.
+Fais la croûte > melanger:Mélange / etaler:Tasse > melanger > Mélange un quart du riz avec {yaourt}, {oeuf} et {safran} infusé dans un peu d’eau chaude. Chauffe {huile-neutre} dans une casserole antiadhésive et tasse ce riz au fond.
+Cuis doucement > couches:En dôme / mijoter:Couvre > poele 45 Riz > Ajoute le reste du riz en dôme, pique-le, pose {beurre} en morceaux. Entoure le couvercle d’un torchon bien relevé et cuis à feu doux.
+Retourne > servir:Retourne > melanger > Passe le fond de la casserole une minute dans l’eau froide, retourne sur un plat et parsème de {aneth}.
+@Idlis, petits gâteaux de riz vapeur du sud de l’Inde|plat|4|semoule yaourt|10|1|idli rava idli inde vapeur sambar
+semoule 250 g, yaourt 300 g, bicarbonate 1 cc, graines-de-moutarde 1 cc, noix-de-cajou 30 g, piment-frais 1 piece, coriandre-fraiche 3 cs, beurre-clarifie 2 cs, sel 1 cc, coco-rapee 60 g, jus-de-citron 2 cs
+Grille la semoule > poele:Fais dorer > poele 6 Semoule > Chauffe {beurre-clarifie} avec {graines-de-moutarde} et {noix-de-cajou}. Ajoute {semoule} fine et remue sans la colorer.
+Fais la pâte > melanger:Mélange / repos:Laisse reposer > repos 20 Pâte > Mélange avec {yaourt}, {sel}, la moitié de {coriandre-fraiche} et 150 ml d’eau. Laisse gonfler, puis ajoute {bicarbonate}.
+Cuis à la vapeur > moule:Répartis / mijoter:À la vapeur > bouillir 12 Idlis > Répartis dans des petits moules huilés et cuis à la vapeur, jusqu’à ce qu’une lame ressorte sèche.
+Fais le chutney > ecraser:Mixe > melanger > Mixe {coco-rapee}, {piment-frais}, le reste de coriandre, {jus-de-citron} et un petit verre d’eau, puis trempe les idlis dedans.
+@Kanelbullar, brioches suédoises à la cannelle|gouter|12|farine cannelle beurre|30|2|kanelbulle kanelbullar brioche suedoise cannelle cardamome
+farine 500 g, levure-de-boulanger-seche 8 g, lait 260 ml, beurre 160 g, sucre 150 g, cardamome 2 cc, sel 0.5 cc, cannelle 2 cs, oeuf 1 piece, sucre-en-morceaux 30 g
+Pétris > melanger:Pétris > melanger 10 Pâte > Pétris {farine}, {levure-de-boulanger-seche}, {cardamome}, {sel}, la moitié de {sucre}, {lait} tiède et la moitié de {beurre} mou.
+Laisse lever > repos:Laisse lever > repos 60 Pâte > Couvre et laisse doubler.
+Garnis > etaler:Étale / servir:Noue > repos 40 Brioches > Étale en rectangle, tartine du reste de beurre mélangé à {cannelle} et au reste de sucre. Plie en trois, coupe en bandes, torsade et noue-les. Laisse gonfler.
+%FOUR 210
+Enfourne > etaler:Dore / enfourner:Enfourne > four 11 Brioches @210 > Dore avec {oeuf} battu, parsème de {sucre-en-morceaux} concassé, ou de sucre perlé, et enfourne.
