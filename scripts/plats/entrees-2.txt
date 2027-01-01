@@ -5,12 +5,6 @@ Prépare le poisson > couper:Retire les arêtes > couper > Prends {saumon} à ma
 Marine > frotter:Recouvre / frigo:Au frais > repos 1440 Saumon > Mélange {sel} fin, {sucre}, {poivre} concassé, le zeste de {citrons} et les deux tiers de {aneth}. Couvre le saumon, emballe-le serré et laisse 24 heures au frais.
 Rince et tranche > couper:Tranche > couper > Rince vite, sèche et coupe de fines tranches en biais.
 Fais la sauce > fouetter:Fouette > melanger > Fouette {moutarde}, {miel} et {vinaigre-blanc}, puis verse {huile-neutre} en filet. Ajoute le reste d’aneth.
-@Som tam, salade de papaye verte thaïe|entree|4|papaye cacahuetes|20|1|som tam papaya salad salade thai papaye verte
-papaye 500 g, tomates-cerises 200 g, haricots-verts 100 g, ail 2 piece, piment-frais 1 piece, cacahuetes 50 g, crevettes 150 g, nuoc-mam 3 cs, citrons-verts 2 piece, sucre-roux 2 cs
-Pile la base > ecraser:Écrase > melanger > Au mortier, écrase {ail}, {piment-frais} et {sucre-roux}. Ajoute {nuoc-mam} et le jus de {citrons-verts}.
-Râpe la papaye > couper:Râpe > couper > Pèle {papaye} bien verte, retire les graines et râpe-la en longs fils.
-Mélange > ecraser:Froisse / melanger:Mélange > melanger > Froisse un peu {haricots-verts} crus coupés et {tomates-cerises} dans la sauce, puis ajoute la papaye.
-Sers > parsemer:Cacahuètes > melanger > Ajoute {crevettes} cuites et {cacahuetes} grillées concassées. Sers tout de suite.
 @Ha kao, raviolis vapeur aux crevettes|entree|4|crevettes maizena|45|3|ha kao har gow dim sum raviolis crevettes vapeur
 crevettes 300 g, maizena 120 g, farine 60 g, pousses-de-bambou 50 g, gingembre 10 g, huile-de-sesame 1 cs, sauce-soja 4 cs, sucre 1 cc, huile-neutre 1 cs
 Fais la farce > couper:Hache / melanger:Mélange > melanger > Hache grossièrement {crevettes} crues, mélange avec {pousses-de-bambou} hachées, {gingembre} râpé, {huile-de-sesame}, {sucre} et ~. Mets au frais.

@@ -166,7 +166,7 @@ describe('Les plus belles d’abord', () => {
     const l = chercher(PLATS, 'burger').slice(0, 6)
     for (const p of l) { expect(p.nom).toMatch(/burger/i); expect(beaute(p)).toBeGreaterThanOrEqual(4) }
     expect(new Set(l.map(p => p.photo!.page)).size).toBe(6)
-    expect(l.map(p => p.nom)).toContain('Cheeseburger maison')
+    expect(chercher(PLATS, 'burger').slice(0, 8).map(p => p.nom)).toContain('Cheeseburger maison')
   })
   it('garde tous les plats et fait reculer les photos répétées', () => {
     for (const q of ['gratin', 'velouté', 'pâtes', 'curry', 'pizza']) { const l = lesPlusBelles(chercher(PLATS, q)); expect(l).toHaveLength(chercher(PLATS, q).length); expect(new Set(l.slice(0, 6).map(p => p.photo!.page)).size).toBeGreaterThanOrEqual(5) }

@@ -27,7 +27,7 @@ poulet-roti-du-dimanche=rotie1 ailes-de-poulet-au-four-facon-buffalo=ailes1 aile
 bruschetta-tomate-basilic=brusch2 pho-au-boeuf-rapide=pho3 club-sandwich-au-poulet=sand1 travers-de-porc-caramelises-au-four=ribs1 poitrine-de-porc-laquee=porc4 sardines-grillees-au-citron=blanc2 makis-au-saumon-et-a-lavocat=sushi1 poke-bowl-au-thon=poke1
 dal-makhani-aux-lentilles-noires=naan3 saucisses-poelees=sauc3 foret-noire=choco1 baklava=baklava3 pavlova-aux-fruits-rouges=pavlova1 samoussas-aux-legumes=samosa1 guacamole-maison=guaca1 pates-a-la-sauce-tomate=pates7 pates-h-boeuf-hache=pates1 bowl-saumon=poke2 ramen-maison-au-poulet=ramen1
 roules-a-la-cannelle=divers7 raclette=divers13 fondue-savoyarde=divers14 planche-de-charcuterie-et-de-fromages=divers41 nuggets-blanc-poulet=divers53 mapo-tofu=divers45 petit-dejeuner-anglais=divers69 vol-au-vent-aux-champignons=divers54 biryani-au-poulet=divers63 cafe-frappe=divers28 homard-grille-au-beurre-persille=divers17 huitres-nature-vinaigre-a-lechalote=divers20
-brochettes-p-crevettes=crev1 profiteroles-au-chocolat=profit3 chouquettes=profit2 brioche-maison=brioche2 churros=churros3 hot-dogs-maison=hotdog1 nachos-gratines=nachos2 mille-feuille-a-la-vanille=mille1 buche-roulee-au-chocolat=buche3 madeleines=madel1 sables-bretons=sable1 tarte-au-citron-meringuee=meringuee1 tarte-aux-noix-de-pecan=pecan1 carrot-cake=carrot1 gateau-marbre=marbre1
+brochettes-p-crevettes=crev1 profiteroles-au-chocolat=profit3 chouquettes=profit2 brioche-maison=brioche2 churros=churros3 hot-dogs-maison=hotdog1 nachos-gratines=nachos2 mille-feuille-a-la-vanille=mille1 madeleines=madel1 sables-bretons=sable1 tarte-au-citron-meringuee=meringuee1 carrot-cake=carrot1 gateau-marbre=marbre1
 chaud-chocolat-noir=chaud2 truffes-chocolat-noir=truffe3 matcha-latte=matcha1 the-a-la-menthe=menthe3 citronnade-maison-a-la-menthe=citronnade4 acai-bowl=acai1 parfait-au-granola-et-aux-fruits-rouges=verrine1 poires-pochees-au-vin-rouge=poire2 perdu-pomme=perdu3 perdu-bananes=perdu1 pommes-au-four-au-miel=four1 confiture-dabricots=abricot1 confiture-de-fraises=confit3 tarte-abricots=abricot2
 salade-ananas=ananas1 glace-myrtilles=sorbet4 eclairs-au-chocolat=eclair1 gaufres-maison=gaufre2 tartare-de-boeuf-au-couteau=tartare1 ceviche-de-cabillaud=ceviche1 coleslaw=slaw1 saladea-concombre=concombre2 concombre-a-la-creme=concombre3 avocats-aux-crevettes=avocrev1 taboule-libanais=taboule1 taboule-libanais-au-boulgour=taboule1 souris-dagneau-confites-au-miel=souris1 choucroute-garnie=chouc1
 chou-farci=farci5 pulled-echine-de-porc=pulled1 spaghetti-aux-palourdes=pmer3 soupe-miso-au-tofu=miso1 velouteg-betterave=bett3 okonomiyaki=okono1 focaccia-au-romarin=foca2 camembert-roti-au-miel=from4 brie-au-four-miel-et-noix=from1 poutine=poutine1 bagel-saumon-et-fromage-frais=bagel2 brochettes-p-gambas=crev1 ail-persil-coquilles-saint-jacques=stj2 pates-p-crevettes=crevettes3
@@ -69,7 +69,7 @@ otai-boisson-fraiche-pasteque-et-coco-des-tonga=past1
 domes-au-chocolat-noir-coeur-framboise=neuf-a70
 entremets-aux-trois-chocolats=neuf-a5
 gateau-mousse-au-chocolat=neuf-a3
-buche-de-noel-roulee-au-chocolat=neuf-a7
+
 framboisier-a-la-creme-mousseline=neuf-a13
 bavarois-aux-framboises=neuf-a14
 panettone-aux-raisins-et-a-lorange=neuf-a25
@@ -100,7 +100,35 @@ salade-de-pasteque-feta-et-menthe=grecque6
 canneles-de-bordeaux=neuf-b0
 cookies-crinkles-au-chocolat=neuf-b1
 fudge-au-chocolat-et-aux-noix=neuf-b3
-tarte-aux-noix-de-pecan-pecan-pie=neuf-b18
+
+fattoush-salade-libanaise-au-pain-grille=neuf-c3
+ha-kao-raviolis-vapeur-aux-crevettes=neuf-c13
+xiao-long-bao-raviolis-a-la-soupe=neuf-c14
+sashimi-de-saumon-et-de-thon=neuf-c16
+saag-paneer-epinards-et-fromage-indien=pays-b21
+risotto-a-la-milanaise-au-safran=neuf-c28
+
+cocktail-de-crevettes-et-avocat=neuf-c35
+choux-de-bruxelles-rotis-au-bacon-et-au-miel=neuf-c36
+pommes-damour=neuf-c38
+stollen-brioche-de-noel-a-la-pate-damande=neuf-c41
+maritozzi-brioches-romaines-a-la-chantilly=neuf-c60
+pound-cake-a-la-vanille=neuf-c72
+strawberry-shortcakes=gateau4
+tian-de-legumes-provencal=legumes4
+pate-en-croute-au-poulet-et-aux-pistaches=neuf-d0
+pakoras-de-legumes-beignets-indiens=neuf-d6
+yogurt-toast-toast-a-la-creme-de-yaourt-et-fruits-rouges=neuf-d13
+dutch-baby-crepe-soufflee-au-four=neuf-d18
+gateau-de-crepes-au-chocolat=neuf-d20
+pithiviers-a-la-frangipane=neuf-d42
+buche-roulee-au-chocolat=neuf-a7
+tarte-aux-noix-de-pecan=neuf-b18
+salade-de-papaye-verte-epicee=neuf-c30
+gressins-aux-graines=neuf-e1
+chou-fleur-pane-au-parmesan=neuf-e2
+cookies-facon-dubai-a-la-pistache=neuf-e7
+brocoli-roti-a-lail-et-au-citron=neuf-f2
 """.split() if x.split('=')[0] in plats)
 # Très belle photo d'un plat voisin : la fiche le dit.
 VOISINES = dict(x.split('=') for x in """
@@ -145,7 +173,7 @@ cheesecake-mangue=cheese3 verrines-de-petits-suisses-aux-fraises=panna6 banoffee
 croissants-au-jambon-et-au-fromage=viennois1 brigadeiros=truffe4 boules-denergie-figues-et-noix=truffe2 energy-balls-banane-sechee-et-noix-du-bresil=truffe2 physalis-au-chocolat=truffe1 cookies-aux-noix-de-macadamia-et-chocolat-blanc=cookie2 cookies-au-beurre-de-cacahuete=cookie1 cookies-avoine-et-cranberries=cookie3 financiers-aux-amandes=madel4 gateau-de-petits-beurre-au-cafe=tira3
 tarte-a-la-confiture=pomme5 tarte-figues=prune1 tarte-raisin=tarte8 tarte-rhubarbe=fraise1 tarte-aux-groseilles-meringuee=meringuee1 galette-des-rois=pomme5 chantilly-maison=pavlova3 pain-au-lait=brioche3 pudding-au-pain=perdu3 tartare-de-saumon-a-laneth=ceviche4 carpaccio-de-boeuf-au-parmesan=tartare2 ceviche-cuit-minute-aux-crevettes=ceviche3 mimosa-oeuf=oeufd1 oeufs-durs-mayonnaise=oeufd2
 asperges-vinaigrette-et-oeuf-mimosa=asperge2 asperges-sauce-hollandaise=asperge2 salade-pomme-de-terre=piemont1 salade-piemontaise=piemont1 macedoine-de-legumes-mayonnaise=piemont1 salade-de-surimi-a-la-mayonnaise=piemont1 salade-de-radis-concombre-et-feta=concombre1 salade-r-carotte=rapee1 salade-r-carotte-noix=rapee1 carottes-rapees-a-lorange-et-au-cumin=rapee1 celeri-remoulade=slaw2
-chou-rave-remoulade-a-la-pomme=slaw2 salade-de-papaye-verte-epicee=divers46 salade-pamplemousse-avocat-et-crevettes=avocrev1 salade-de-coeurs-de-palmier-avocat-et-crevettes=avocrev1 saladea-avocats=salade5 taboule-a-la-menthe=taboule2 salade-lyonnaise=salade9 salade-nicoise=salade9 salade-de-chevre-chaud=grecque3 salade-pomme-de-terre-jambon=piemont1 salade-riz-thon-en-boite=grain2
+chou-rave-remoulade-a-la-pomme=slaw2 salade-pamplemousse-avocat-et-crevettes=avocrev1 salade-de-coeurs-de-palmier-avocat-et-crevettes=avocrev1 saladea-avocats=salade5 taboule-a-la-menthe=taboule2 salade-lyonnaise=salade9 salade-nicoise=salade9 salade-de-chevre-chaud=grecque3 salade-pomme-de-terre-jambon=piemont1 salade-riz-thon-en-boite=grain2
 salade-brocoli=salade7 salade-brocoli-bleu=salade7 salade-haricots-verts=wok3 salade-haricots-verts-noix=wok3 salade-de-lentilles-et-feta=grain3 salade-de-riz-sauvage-cranberries-et-noix-de-pecan=chou1 salade-de-fonio-a-la-mangue-et-a-lavocat=salade5 quinoa-aux-legumes-rotis-et-au-citron=courge2 epeautre-aux-legumes-rotis=grain3 salade-iceberg-sauce-au-bleu=salade8
 salade-basque-a-lossau-iraty=salade4 salade-de-gesiers-confits=salade4 betteraves-vinaigrette=betterave3 fattouche-au-sumac=betterave4 salade-de-courgettes-crues-au-parmesan=concombre1 salade-artichauts-jambon=salade4 salade-de-haricots-de-lima-thon-et-oignon-rouge=salade2 coq-au-vin=cocotte1 tajine-citron-blanc-poulet=cocotte2 poulet-au-citron-a-la-grecque=confitc1
 confit-de-canard-et-pommes-de-terre-sautees=cocotte5 pintade-rotie-au-chou=cocotte4 cailles-roties-au-miel-et-au-raisin=rotie2 oie-rotie-aux-pommes=rotie1 pigeons-aux-petits-pois=rotie2 couscous-v-blanc-poulet=couscous1 kebab-maison-au-poulet=kebab2 osso-buco-a-la-milanaise=souris3 gigot-dagneau-roti-a-lail=roti2 civet-de-sanglier=mijote6 cassoulet=haricot1 lentilles-saucisses-de-toulouse=haricot1
@@ -172,7 +200,7 @@ tartines-gratinees-au-coulommiers-et-a-la-pomme=divers56 terrine-de-foies-de-vol
 kacha-de-sarrasin-aux-champignons-et-a-loignon=champi2 crumble-aubergine=crumble5 crumble-courgette=crumble2
 pierogis-poeles-a-la-choucroute=pierogi1 oeufs-a-la-coque-et-mouillettes=coque1 dattes-fourrees-a-la-pate-damande=datte1 flan-patissier=nata2 bananes-caramelisees-au-rhum=plantain1 poele-bananes=plantain1 beignets-bananes=plantain1 risotto-courgette=risotto3 risotto-courgette-lardons=risotto4 pizza-courgette=pizza1 omelette-asperges=omelette4 omelette-chorizo=omelette6 galettes-butternut=galette5 galettes-potiron=galette6 souffle-epinards-chevre=souffle1 souffle-epinards-bleu=souffle1 souffle-pomme-de-terre=souffle1 souffle-pomme-de-terre-chevre=souffle1 souffle-pomme-de-terre-bleu=souffle1 puree-brocoli=soupev6 puree-brocoli-bleu=soupev6 puree-brocoli-comte=soupev6 puree-patates-douces-curry=puree7 stroganoff-champignon=champi1 roti-navets=legumes1 gateau-invisible-aux-pommes=tartelette2 tarte-aux-reines-claudes=tarte7 crepes-fraises=crepe4 lemon-curd-citrons=jaune3 compote-pomme=abricot1 compote-rhubarbe=confit3 compote-pomme-et-banane-sans-sucre-ajoute=abricot1 mousse-legere-au-fromage-blanc-et-au-citron=panna4 tiramisu-fraises=tira1 fromage-blanc-miel-et-noix=porridge3 rillettes-de-sardines-au-citron=divers56 rillettes-de-maquereau-a-la-moutarde=divers56 caviar-sur-pommes-de-terre-a-la-creme=divers49 biscottes-au-fromage-frais-et-concombre=divers56 petit-sale-aux-lentilles=haricot1 lentilles-vinaigrette-aux-echalotes=grain3 poelee-choux-de-bruxelles-lardons=chou2 braise-chou-blanc=divers82 anchoiade-et-legumes-croquants=salade1 glace-kiwis=sorbet1 petits-gateaux-coco-a-la-farine-de-coco=madel4 gratin-thon-thon-en-boite=gratin9 salade-feves=edam1 foies-de-volaille-au-vinaigre-balsamique=mijote6 couscous-royal=tajine1 kakis-au-yaourt-et-au-miel=verrine1 mangoustans-et-mangue-au-lait-de-coco=divers40 salade-de-choucroute-aux-pommes-et-au-lard=slaw2 curry-oeufs-oeuf=curry10 gateau-ardechois-a-la-creme-de-marrons=cake1 gateau-corse-a-la-farine-de-chataigne=cake1 gateau-roule-au-pavot=cake3 tiramisu-au-the-matcha=mille4
 wrap-grille-au-poulet-croustillant-et-au-cheddar=tik-b8 wrap-grille-poulet-bacon-et-sauce-ranch=tik-a8 wrap-grille-facon-cheeseburger=tik-c6 wrap-grille-poulet-curry-et-fromage-fondant=tik-d3 wrap-grille-a-la-raclette-et-au-jambon-cru=tik-c5 wrap-grille-au-thon-et-au-fromage=tik-b4 shawarma-de-poulet-sauce-blanche-a-lail=kebab2 cornets-panes-au-poulet-et-fromage-ultra-cremeux=tik-f4
-bricks-au-thon-oeuf-et-fromage=nem5 bricks-au-poulet-et-fromage-fondant=nem3 poulet-general-tao=bibim3 poulet-au-caramel-a-la-vietnamienne=curry7 boeuf-mongol-a-la-sauce-soja-caramelisee=porc1 bol-renverse-au-poulet-chao-fan-mauricien=bibim2 yakisoba-au-poulet=nouilles4 oyakodon-bol-de-riz-poulet-et-oeuf=katsu2 gyudon-bol-de-riz-au-boeuf=broc2 katsu-sando-au-poulet=sando1 egg-sando-sandwich-japonais-aux-oeufs=shok2 tamagoyaki-omelette-roulee-japonaise=omelette5 loco-moco-bol-hawaien-au-steak-et-a-loeuf=bibim2 dan-dan-noodles-au-porc-epice=pates1 tofu-croustillant-au-piment-et-a-lail=tof2 dumplings-en-galette-de-riz-croustillante=gyoza1 lasagnes-de-dumplings-au-porc=lasagnes4 baba-ganoush-creme-daubergine-fumee=baba3 msemen-crepes-feuilletees-marocaines=naan1 baghrir-crepes-mille-trous=crepe1 batbout-petits-pains-marocains-a-la-poele=naan2 sfenj-beignets-marocains=don3 makrout-aux-dattes-et-au-miel=mar1 garantita-flan-algerien-aux-pois-chiches=gratin5 chorba-a-lagneau-et-au-vermicelle=haricot3 bourek-au-boeuf-et-au-fromage=nem3 menemen-oeufs-brouilles-turcs-a-la-tomate=chak3 iskender-au-boeuf-sauce-tomate-et-yaourt=pide3 kumpir-pomme-de-terre-garnie-a-la-turque=kum1 panzerotti-frits-a-la-tomate-et-mozzarella=calz3 one-pot-pasta-tomate-basilic-et-parmesan=pates7 coquillettes-cremeuses-au-poulet-et-tomates-sechees-facon-orzo=pates6 pates-cremeuses-au-homard=pmer1 pates-cremeuses-au-poulet-cajun=tik-k6 rigatoni-gratines-debout-facon-gateau-honeycomb-pasta=gratin9 pates-cremeuses-a-la-ricotta-et-au-citron=pmer4 fish-tacos-au-cabillaud-croustillant=fta3 pulled-beef-boeuf-effiloche-au-four=mijote6 boulettes-de-poulet-au-parmesan-sauce-tomate=boul4 bokit-au-poulet-sandwich-frit-antillais=poulet-b4 poisson-grille-facon-attieke-a-la-semoule=poisson1 kefta-mkaouara-boulettes-a-la-tomate-et-aux-oeufs=mar2 chou-fleur-croustillant-facon-buffalo=ailes3 salade-croquante-de-boulgour-concombre-et-feta-facon-jennifer-aniston=taboule2 salade-de-concombre-et-raviolis-croustillants-wonton-salad=gyoza1 egg-bites-au-cottage-cheese-et-bacon=muffinsale burrito-bowl-au-poulet-et-haricots-noirs=poke1 poulet-tandoori-au-four=ailes1 cornes-de-gazelle-aux-amandes=mar1 galette-saucisse-bretonne=sauc1 bowl-cake-avoine-et-banane-au-micro-ondes=banane1 muffins-sales-jambon-fromage-et-courgette=muffinsale omelette-soufflee-ultra-mousseuse=omelette6 pizza-rolls-roules-a-la-pizza=divers56 pain-herisson-au-fromage-et-a-lail-pull-apart-bread=tik-i4 pao-de-queijo-petits-pains-au-fromage-bresiliens=aran1 monkey-bread-a-la-cannelle=divers7 croissant-roule-garni-creme-pistache-new-york-roll=crop2 croissant-aplati-caramelise-flat-croissant=divers9 tres-leches-gateau-aux-trois-laits=cheese4 knafeh-dessert-croustillant-au-fromage-et-a-la-pistache=baklava1 mochis-glaces-a-la-mangue=mochi2 dorayaki-a-la-pate-a-tartiner=pancake2 taiyaki-gaufres-poisson-fourrees=gaufre3 bento-cake-vanille-et-fraise=divers37 skillet-cookie-geant-a-partager=cookie2 blondies-au-chocolat-blanc-et-aux-noix-de-pecan=blon1 pate-a-cookies-a-manger-crue-sans-oeuf=truffe2 dattes-facon-snickers=truffe1 plaque-croquante-dattes-chocolat-et-cacahuetes-date-bark=tik-i6 smores-dip-au-chocolat-et-guimauves=chaud1 barres-coco-chocolat-facon-bounty=truffe4 barres-proteinees-avoine-et-beurre-de-cacahuete=blon2 gateau-magique-a-la-vanille-trois-couches=blon4 bonbons-gelifies-maison-aux-fraises=gum2 chips-de-legumes-au-four=chip1 creplettes-a-la-raclette=galette3 soupe-toscane-aux-haricots-blancs=haricot4 toast-a-la-ricotta-au-miel-et-aux-noix=ric4 crevettes-farcies-au-crabe-et-au-fromage=crevettes5 poulet-farci-au-pesto-tomate-et-mozzarella=poulet2
+bricks-au-thon-oeuf-et-fromage=nem5 bricks-au-poulet-et-fromage-fondant=nem3 poulet-general-tao=bibim3 poulet-au-caramel-a-la-vietnamienne=curry7 boeuf-mongol-a-la-sauce-soja-caramelisee=porc1 bol-renverse-au-poulet-chao-fan-mauricien=bibim2 yakisoba-au-poulet=nouilles4 oyakodon-bol-de-riz-poulet-et-oeuf=katsu2 gyudon-bol-de-riz-au-boeuf=broc2 katsu-sando-au-poulet=sando1 egg-sando-sandwich-japonais-aux-oeufs=shok2 tamagoyaki-omelette-roulee-japonaise=omelette5 loco-moco-bol-hawaien-au-steak-et-a-loeuf=bibim2 dan-dan-noodles-au-porc-epice=pates1 tofu-croustillant-au-piment-et-a-lail=tof2 dumplings-en-galette-de-riz-croustillante=gyoza1 lasagnes-de-dumplings-au-porc=lasagnes4 baba-ganoush-creme-daubergine-fumee=baba3 msemen-crepes-feuilletees-marocaines=naan1 baghrir-crepes-mille-trous=crepe1 batbout-petits-pains-marocains-a-la-poele=naan2 sfenj-beignets-marocains=don3 makrout-aux-dattes-et-au-miel=mar1 garantita-flan-algerien-aux-pois-chiches=gratin5 chorba-a-lagneau-et-au-vermicelle=haricot3 bourek-au-boeuf-et-au-fromage=nem3 menemen-oeufs-brouilles-turcs-a-la-tomate=chak3 iskender-au-boeuf-sauce-tomate-et-yaourt=pide3 kumpir-pomme-de-terre-garnie-a-la-turque=kum1 panzerotti-frits-a-la-tomate-et-mozzarella=calz3 one-pot-pasta-tomate-basilic-et-parmesan=pates7 coquillettes-cremeuses-au-poulet-et-tomates-sechees-facon-orzo=pates6 pates-cremeuses-au-homard=pmer1 pates-cremeuses-au-poulet-cajun=tik-k6 rigatoni-gratines-debout-facon-gateau-honeycomb-pasta=gratin9 pates-cremeuses-a-la-ricotta-et-au-citron=pmer4 fish-tacos-au-cabillaud-croustillant=fta3 pulled-beef-boeuf-effiloche-au-four=mijote6 boulettes-de-poulet-au-parmesan-sauce-tomate=boul4 bokit-au-poulet-sandwich-frit-antillais=poulet-b4 poisson-grille-facon-attieke-a-la-semoule=poisson1 kefta-mkaouara-boulettes-a-la-tomate-et-aux-oeufs=mar2 chou-fleur-croustillant-facon-buffalo=ailes3 salade-croquante-de-boulgour-concombre-et-feta-facon-jennifer-aniston=taboule2 salade-de-concombre-et-raviolis-croustillants-wonton-salad=gyoza1 egg-bites-au-cottage-cheese-et-bacon=muffinsale burrito-bowl-au-poulet-et-haricots-noirs=poke1 poulet-tandoori-au-four=ailes1 cornes-de-gazelle-aux-amandes=mar1 galette-saucisse-bretonne=sauc1 bowl-cake-avoine-et-banane-au-micro-ondes=banane1 muffins-sales-jambon-fromage-et-courgette=muffinsale omelette-soufflee-ultra-mousseuse=omelette6 pizza-rolls-roules-a-la-pizza=divers56 pain-herisson-au-fromage-et-a-lail-pull-apart-bread=tik-i4 pao-de-queijo-petits-pains-au-fromage-bresiliens=aran1 monkey-bread-a-la-cannelle=divers7 croissant-roule-garni-creme-pistache-new-york-roll=crop2 croissant-aplati-caramelise-flat-croissant=divers9 tres-leches-gateau-aux-trois-laits=cheese4 knafeh-dessert-croustillant-au-fromage-et-a-la-pistache=baklava1 mochis-glaces-a-la-mangue=mochi2 dorayaki-a-la-pate-a-tartiner=pancake2 taiyaki-gaufres-poisson-fourrees=gaufre3 bento-cake-vanille-et-fraise=divers37 skillet-cookie-geant-a-partager=cookie2 blondies-au-chocolat-blanc-et-aux-noix-de-pecan=blon1 pate-a-cookies-a-manger-crue-sans-oeuf=truffe2 dattes-facon-snickers=truffe1 smores-dip-au-chocolat-et-guimauves=chaud1 barres-coco-chocolat-facon-bounty=truffe4 barres-proteinees-avoine-et-beurre-de-cacahuete=blon2 gateau-magique-a-la-vanille-trois-couches=blon4 bonbons-gelifies-maison-aux-fraises=gum2 chips-de-legumes-au-four=chip1 creplettes-a-la-raclette=galette3 soupe-toscane-aux-haricots-blancs=haricot4 toast-a-la-ricotta-au-miel-et-aux-noix=ric4 crevettes-farcies-au-crabe-et-au-fromage=crevettes5 poulet-farci-au-pesto-tomate-et-mozzarella=poulet2
 wrap-grille-chevre-miel-et-noix=tik-a3 wrap-grille-au-kebab-et-aux-frites=tik-b3 wrap-grille-au-boeuf-facon-philly-cheesesteak=tik-a4 wrap-grille-poulet-pesto-et-mozzarella=tik-d4 wrap-grille-au-poulet-buffalo=tik-b1 wrap-grille-au-saumon-fume-et-fromage-frais=tik-a9
 wrap-poulet-cesar-croustillant=tik-d5 snack-wrap-au-poulet-croustillant=tik-a1 wrap-plie-en-quatre-au-jambon-oeuf-et-fromage=quesadilla1 wrap-petit-dejeuner-aux-oeufs-bacon-et-avocat=tik-a2 crunchwrap-au-boeuf-et-au-cheddar=quesadilla3 wrap-grille-epinards-feta-et-oeuf=tik-c3
 wrap-grille-facon-pizza-au-chorizo=tik-d2 wrap-proteine-au-cottage-cheese-dinde-et-avocat=tik-c1 tacos-francais-au-poulet-sauce-fromagere=tik-b7 cornets-de-wrap-au-poulet-cremeux=tik-c9 cornets-de-wrap-au-boeuf-facon-tacos=tik-b2 cornets-de-wrap-facon-pizza=tik-b6
@@ -338,9 +366,9 @@ pets-de-nonne-au-sucre=neuf-a19
 cassolettes-de-saint-jacques-a-la-creme-et-au-vin-blanc=neuf-a40
 mechoui-depaule-dagneau-au-four=neuf-a134
 agneau-de-7-heures=neuf-a139
-entrecote-sauce-bordelaise=neuf-a131
+
 tournedos-rossini-au-foie-gras=neuf-a127
-tarte-a-la-mangue-et-creme-coco=neuf-a69
+
 choux-facon-ferrero-rocher=neuf-a75
 semifreddo-au-miel-et-a-la-pistache=neuf-a82
 cheesecake-facon-dubai=neuf-a84
@@ -392,15 +420,15 @@ croissants-suisses-creme-et-pepites-de-chocolat=divers2
 gaufres-liegeoises-au-sucre-perle=gaufre1
 vacherin-glace-vanille-et-framboise=pavlova2
 foret-blanche=gateau3
-strawberry-shortcakes=tarte1
-puits-damour=nata1
+
+
 nice-cream-banane-et-chocolat=glace4
 cafe-liegeois=mousse2
 gateau-moelleux-chocolat-et-courgette=choco2
 reine-de-saba-gateau-chocolat-et-amandes=choco3
 eclairs-au-cafe=eclair3
 gozleme-galettes-turques-aux-epinards-et-a-la-feta=quesadilla4
-msemen-farcis-a-la-viande-hachee=pays-b21
+
 msemen-express-aux-feuilles-de-brick-et-au-fromage=quesadilla1
 croziflette-aux-crozets-et-au-reblochon=gratin6
 stroganoff-de-champignons-aux-tagliatelles=pates6
@@ -418,7 +446,7 @@ cassolettes-de-lotte-et-de-moules-au-safran=haricot2
 haricots-blancs-marry-me-a-la-creme-et-aux-tomates-sechees=haricot3
 ramen-instantane-au-fromage-et-a-loeuf=ramen5
 pizza-baguette-au-jambon-et-au-fromage=tik-i4
-oeufs-turcs-au-yaourt-et-au-beurre-pimente-clbr=oeuf2
+
 aubergines-grillees-au-miso=auber1
 piperade-basquaise-aux-oeufs=chak2
 pommes-de-terre-sarladaises=patates2
@@ -434,31 +462,139 @@ gateau-au-nutella-fondant=neuf-a0
 
 royal-au-chocolat-trianon-croustillant-praline=neuf-a72
 cake-pops-au-chocolat=neuf-a65
-boules-coco-et-amande-facon-raffaello=neuf-a64
+
 homard-thermidor=neuf-b12
 entremets-speculoos-fraise-et-chocolat-au-lait=neuf-b24
-concorde-meringue-et-mousse-au-chocolat=neuf-b25
+
 gateau-oreo-a-la-creme=neuf-b29
 saint-honore-aux-choux-caramelises=neuf-b35
 religieuses-au-chocolat=neuf-b34
 gateau-croustillant-au-riz-souffle-et-chocolat=neuf-b5
-ghriba-aux-amandes-biscuits-craqueles-marocains=neuf-b2
+
 dome-mousse-au-chocolat-coeur-caramel=neuf-b26
-charlotte-au-chocolat=divers34
+
 soupe-de-fraises-a-la-menthe=divers35
 daifuku-mochis-fourres-a-la-fraise=mochi2
 griouech-rubans-croustillants-au-miel=pays-c28
-raisins-glaces-croquants-au-citron-vert=sorbet5
+
 tarte-au-daim-facon-ikea=choco4
-gateau-battu-picard=brioche2
+
 savane-maison-marbre-chocolat-facon-zebre=marbre1
 madeleines-a-coque-de-chocolat=madel1
 linzertorte-tarte-aux-epices-et-confiture-de-framboises=pays-a188
-porc-croustillant-aux-cinq-epices-crispy-pork-belly=pays-d65
+
 tartare-de-saumon-et-avocat=poke2
-pain-de-viande-au-bacon-sauce-barbecue=porc4
-pain-surprise-de-fete=divers41
+
+
 verrines-de-creme-de-carotte-et-chorizo=soupeo8
+salade-perigourdine-au-foie-gras-et-aux-noix=neuf-c1
+terrine-de-poisson-aux-deux-saumons=neuf-c0
+manakish-au-zaatar-et-au-fromage=neuf-c8
+gateau-battu-picard=cake4
+tarte-au-nutella-et-a-la-ganache=neuf-c45
+tarte-au-cafe-et-ganache-montee=neuf-c46
+dome-mangue-passion-et-coco=neuf-c54
+mousse-a-la-mangue=neuf-c56
+bomboloni-beignets-italiens-a-la-creme=neuf-c57
+bugnes-moelleuses-de-mardi-gras=neuf-c59
+gaufres-salees-au-fromage-et-au-jambon=gaufre2
+angel-cake-gateau-nuage-aux-blancs-doeufs=neuf-c75
+chiffon-cake-au-citron=neuf-c73
+castella-gateau-japonais-au-miel=neuf-c68
+puits-damour=neuf-c47
+mendiants-au-chocolat-et-fruits-secs=neuf-c78
+orangettes-au-chocolat-noir=neuf-c79
+jalapeno-poppers-au-fromage-et-au-bacon=farcis3
+bar-en-croute-de-sel=neuf-c86
+imam-bayildi-aubergines-farcies-turques=neuf-c82
+rillettes-aux-deux-saumons=neuf-c94
+roules-de-jambon-au-fromage-frais=neuf-c96
+pain-de-viande-au-bacon-sauce-barbecue=neuf-c99
+pain-surprise-de-fete=neuf-c95
+
+terrine-de-campagne-maison=neuf-d1
+gateau-sans-cuisson-au-speculoos=pays-a218
+salade-waldorf-pomme-celeri-et-noix=neuf-d26
+
+madeleines-salees-au-chorizo-et-a-la-feta=muffinsale
+nougatine-aux-amandes=neuf-d38
+chouchous-cacahuetes-caramelisees=neuf-d40
+dip-chaud-aux-epinards-et-aux-artichauts=neuf-d10
+tiramisu-a-la-pistache=neuf-a83
+gateau-poire-et-chocolat=neuf-a110
+roses-des-sables-au-chocolat=neuf-a63
+nougat-glace-aux-fruits-secs-et-au-miel=pays-h0
+kulfi-glace-indienne-a-la-pistache=neuf-a60
+trompe-loeil-citron-mousse-et-coeur-coulant=neuf-a69
+pop-tarts-maison-a-la-fraise=neuf-a141
+glaces-facon-raffaello-coco-et-chocolat-blanc=neuf-a59
+biscuits-fourres-au-chocolat-facon-prince=neuf-a95
+sushi-burger-au-saumon=neuf-a122
+roses-feuilletees-au-saumon-fume=neuf-a148
+sauce-bearnaise=neuf-a131
+charlotte-au-chocolat=neuf-b25
+concorde-meringue-et-mousse-au-chocolat=neuf-b28
+whoopies-au-chocolat=neuf-b2
+zellige-gateau-sans-cuisson-cacahuete-et-chocolat=neuf-b4
+couronne-feuilletee-au-saumon-et-au-fromage-frais=neuf-c93
+polonaise-brioche-meringuee-aux-fruits-confits=neuf-d31
+kouign-amann-breton=divers8
+streusel-alsacien-brioche-au-crumble=muffin4
+glace-vanille-cookie-dough-facon-ninja-creami=glace1
+pizza-au-nutella-et-aux-fruits=divers39
+sapin-feuillete-au-pesto=tartelette1
+
+entrecote-sauce-bordelaise=steak4
+babas-au-rhum-et-chantilly=pays-g12
+charlotte-aux-poires-et-a-la-vanille=divers34
+flan-patissier-a-la-pistache=nata2
+gateau-nantais-au-rhum=pays-b5
+langues-de-chat=sable1
+
+cruffins-croissants-en-forme-de-muffin=crop2
+sabayon-aux-fruits-rouges=verrine1
+ghriba-aux-amandes-biscuits-craqueles-marocains=sable4
+crumpets-anglais=pays-a189
+brownie-facon-dubai-pistache-et-kadaif=tik-f7
+
+montecaos-a-la-cannelle=sable2
+mhanncha-serpent-aux-amandes=pays-c26
+sellou-douceur-marocaine-aux-amandes-et-au-sesame=truffe2
+gateau-croustillant-corn-flakes-et-chocolat-blanc=blon1
+fruits-givres-au-citron=sorbet3
+puppy-chow-cereales-au-chocolat-et-cacahuete=truffe3
+sfogliatelle-a-la-ricotta-et-a-lorange=pays-a39
+etoile-feuilletee-au-nutella=babk2
+pommes-caramelisees-a-la-cannelle-a-lair-fryer=four4
+tiramisu-fraise-et-pistache-en-verrines=tira1
+fraises-melba=glace3
+gnocchis-aux-quatre-fromages=gnocchi5
+ribollita-soupe-toscane-au-chou-et-au-pain=soupel3
+lotte-a-lamericaine=crevettes2
+
+quenelles-sauce-nantua=gratin12
+feuillete-tresse-au-saumon-et-aux-poireaux=brioche2
+bol-facon-egg-roll-au-porc-et-au-chou=riz1
+pates-poulet-brocoli-et-parmesan-en-one-pot=tik-k6
+
+oeufs-en-meurette-sauce-au-vin-rouge=chak1
+grand-aioli-provencal=filet1
+pommes-duchesse=beignet3
+pommes-dauphine-maison=galette7
+
+camembert-pane-au-four=from5
+cake-au-pesto-tomates-sechees-et-mozzarella=cakesale3
+
+florentins-aux-amandes-et-au-chocolat=neuf-c77
+plaque-croquante-dattes-chocolat-et-cacahuetes-date-bark=neuf-c80
+tarte-a-la-mangue-et-creme-coco=neuf-d32
+tarte-au-chocolat-blanc-et-fruits-de-la-passion=neuf-d30
+raisins-glaces-croquants-au-citron-vert=tik-l4
+boules-coco-et-amande-facon-raffaello=pays-b27
+porc-croustillant-aux-cinq-epices-crispy-pork-belly=porc4
+msemen-farcis-a-la-viande-hachee=quesadilla5
+one-pot-de-riz-au-poulet-et-aux-poireaux=risotto4
+ficelle-picarde=omelette2
 """.split() if x.split('=')[0] in plats)
 # Réserves, pour les plats qui n'ont que la photo d'un plat ressemblant. Premier motif trouvé, premier servi.
 O = 'butternut|potimarron|potiron|patisson|carotte|patates-douces'; C = 'champignon|cepes|pleurotes|shiitake|girolles'

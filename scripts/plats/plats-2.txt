@@ -213,12 +213,6 @@ Saisis > cocotte:Saisis > poele 8 Poissons > Saisis {lotte} en morceaux et {cala
 Fais la sauce > couper:Hache / mijoter:Laisse épaissir > bouillir 18 Sauce > Dans la même cocotte, fais fondre {oignon} et la moitié de {ail} hachés. Ajoute {tomates-concassees}, {paprika}, {vin-blanc} et {fumet-de-poisson}.
 Ajoute la picada > ecraser:Écrase > melanger > Écrase {amandes} grillées avec le reste d’ail, {safran} et la moitié de {persil}. Verse dans la sauce.
 Finis > couches:Ajoute / mijoter:Couvre > bouillir 7 Fruits de mer > Remets le poisson, ajoute {crevettes} et {moules}, couvre jusqu’à ce que les moules s’ouvrent. Parsème du reste de persil.
-@Oyakodon, bol de riz au poulet et à l’œuf|plat|4|hauts-de-cuisse oeuf riz-rond|10|1|donburi oyakodon bol japonais poulet oeuf
-hauts-de-cuisse 500 g, oeuf 6 piece, oignon 2 piece, dashi 300 ml, sauce-soja 4 cs, mirin 4 cs, sucre 1 cs, oignons-nouveaux 2 piece, riz-rond 300 g
-%RIZ riz-rond
-Mijote > couper:Émince / mijoterpoele:Laisse mijoter > poele 10 Poulet > Chauffe {dashi}, {sauce-soja}, {mirin} et {sucre}. Ajoute {oignon} émincés et {hauts-de-cuisse} en petits morceaux.
-Ajoute les œufs > verser:Verse > poele 3 Œufs > Verse {oeuf} à peine battus en deux fois, couvre et arrête quand ils sont juste pris.
-Sers > couches:Sur le riz > melanger > Fais glisser sur le riz chaud et parsème de {oignons-nouveaux}.
 @Vindaloo de porc|plat|4|echine-de-porc vinaigre-de-vin|20|2|vindaloo curry fort goa porc
 echine-de-porc 800 g, vinaigre-de-vin 80 ml, ail 6 piece, gingembre 25 g, piment-de-cayenne 1 cc, paprika 1 cs, cumin 2 cc, coriandre-en-poudre 1 cs, curcuma 1 cc, cannelle 1 cc, oignon 2 piece, tomates-concassees 200 g, huile-neutre 3 cs, riz-basmati 280 g
 Marine > ecraser:Écrase / frigo:Au frais > repos 120 Porc > Mixe {vinaigre-de-vin}, {ail}, {gingembre}, {piment-de-cayenne}, {paprika}, {cumin}, {coriandre-en-poudre}, {curcuma} et {cannelle}. Enrobe {echine-de-porc} en cubes et sale.
@@ -436,12 +430,6 @@ Prépare le saumon > couper:En dés > couper > Prends {saumon} très frais, à m
 Assaisonne > couper:Hache / melanger:Mélange > melanger > Mélange avec {echalotes} hachées, {ciboulette}, {huile-olive}, {sauce-soja}, la moitié du jus de {citrons-verts} et ~.
 Prépare l’avocat > couper:En dés > couper > Coupe {avocats} en dés et arrose avec le reste du jus.
 Dresse > couches:Dresse / parsemer:Sésame > melanger > Dans un cercle, tasse l’avocat puis le saumon. Parsème de {graines-de-sesame} et sers avec {pain} grillé.
-@Œufs turcs au yaourt et au beurre pimenté (çılbır)|plat|2|oeuf yaourt-grec|10|1|cilbir oeufs turcs turkish eggs brunch yaourt
-oeuf 4 piece, yaourt-grec 250 g, ail 1 piece, beurre 40 g, piment-d-espelette 2 cc, vinaigre-blanc 2 cs, aneth 2 cs, pain 2 piece
-Prépare le yaourt > melanger:Mélange > melanger > Mélange {yaourt-grec} à température ambiante avec {ail} râpé et du sel. Étale-le dans deux assiettes.
-Poche les œufs > pocher:Poche > bouillir 3 Œufs > Verse {vinaigre-blanc} dans l’eau frémissante. Casse {oeuf} un par un et poche-les 3 minutes, puis égoutte.
-Fais le beurre > fondre:Fais fondre > poele 2 Beurre > Fais mousser {beurre} et ajoute {piment-d-espelette} hors du feu.
-Sers > verserplat:Nappe / parsemer:Aneth > melanger > Pose les œufs sur le yaourt, nappe de beurre rouge et parsème de {aneth}. Sers avec {pain} grillé.
 @Gözleme, galettes turques aux épinards et à la feta|plat|4|farine epinards feta|30|1|gozleme galette turque epinards feta
 farine 350 g, epinards 250 g, feta 200 g, yaourt 100 g, oignon 1 piece, huile-olive 4 cs, piment 1 pincee, menthe 2 cs
 Fais la pâte > melanger:Pétris / repos:Laisse reposer > repos 30 Pâte > Pétris {farine}, {yaourt}, 130 ml d’eau tiède, une cuillère d’huile et du sel. Divise en 4 et couvre.

@@ -26,13 +26,6 @@ Fais la dacquoise > neige:Monte les blancs / enfourner:Enfourne > four 14 Biscui
 Fais le croustillant > fondre:Fais fondre / etaler:Étale > repos 20 Croustillant > Fais fondre {chocolat-au-lait}, mélange avec {praline} et {cereales} écrasées. Étale sur le biscuit et garde au frais.
 Fais la mousse > fondre:Fais fondre / fouetter:Monte la crème > melanger > Fais fondre {chocolat-noir} dans 120 ml de crème chaude. Incorpore le reste de {creme} monté souple.
 Monte > moule:Dans le cercle / frigo:Au frais > repos 480 Royal > Verse la mousse sur le croustillant dans un cercle et laisse prendre au frais. Démoule et poudre de {cacao}.
-@Bûche de Noël roulée au chocolat|dessert|8|chocolat-noir oeuf|40|2|buche de noel chocolat roulee ganache
-oeuf 4 piece, sucre 120 g, farine 100 g, cacao 20 g, chocolat-noir 250 g, creme 400 ml, mascarpone 150 g, sucre-glace 2 cs
-%FOUR 190
-Fais le biscuit > fouetter:Fouette / enfourner:Enfourne > four 10 Biscuit @190 > Fouette {oeuf} et {sucre} 8 minutes jusqu’à ce que ça triple. Incorpore {farine} et {cacao}, étale sur une plaque et cuis.
-Roule > etaler:Roule / repos:Laisse refroidir > repos 30 Biscuit > Roule le biscuit chaud dans un torchon humide et laisse refroidir ainsi.
-Fais la ganache > fondre:Fais fondre / frigo:Au frais > repos 120 Ganache > Fais fondre {chocolat-noir} dans {creme} chaude. Garde au frais, puis fouette avec {mascarpone}.
-Garnis > spatule:Tartine / parsemer:Sucre glace > repos 60 Bûche > Déroule, tartine un tiers de ganache et roule serré. Couvre du reste, fais des stries à la fourchette, laisse prendre et poudre de {sucre-glace}.
 @Bûche framboise et vanille façon entremets|dessert|8|framboises mascarpone|45|2|buche framboise vanille noel insert
 framboises 350 g, sucre 130 g, gelatine 5 piece, creme 400 ml, mascarpone 250 g, vanille 1 piece, boudoirs 16 piece, sirop 100 ml, chocolat-blanc 80 g
 Fais l’insert > mijoter:Fais chauffer / frigo:Au congélateur > repos 180 Insert > Chauffe {framboises} avec 60 g du sucre, mixe, ajoute 2 feuilles de gélatine ramollie et congèle dans un petit moule long.
@@ -125,12 +118,6 @@ Fais la pâte de pistache > ecraser:Mixe > melanger > Mixe {pistaches} longuemen
 Fais l’appareil > fouetter:Fouette / mijoter:Fais épaissir > bouillir 5 Crème > Chauffe {lait} et {creme} avec la pâte de pistache. Verse sur {oeuf}, {sucre} et {maizena} fouettés, puis fais épaissir en remuant.
 Cuis > moule:Dans le moule / enfourner:Enfourne > four 45 Flan @180 > Fonce un moule haut de {pate-brisee}, verse la crème et cuis jusqu’à ce que le dessus soit bien coloré.
 Laisse prendre > frigo:Au frais > repos 300 Flan > Laisse refroidir, puis garde au frais avant de couper.
-@Tarte aux noix de pécan, pecan pie|dessert|8|noix-de-pecan|15|1|pecan pie tarte americaine
-pate-brisee 1 piece, noix-de-pecan 250 g, sirop-d-erable 180 ml, sucre-roux 100 g, oeuf 3 piece, beurre 60 g, vanille 1 cc, sel 1 pincee
-%FOUR 175
-Fonce le moule > moule:Dans le moule > melanger > Pose {pate-brisee} dans un moule et pique-la.
-Fais l’appareil > fouetter:Fouette > melanger > Fouette {oeuf}, {sirop-d-erable}, {sucre-roux}, {beurre} fondu, {vanille} et {sel}. Ajoute {noix-de-pecan}.
-Cuis > verserplat:Verse / enfourner:Enfourne > four 45 Tarte @175 > Verse et cuis : le centre doit encore trembler un peu. Laisse refroidir complètement.
 @Tarte à la mangue et crème coco|dessert|8|mangue lait-coco|30|2|tarte mangue coco passion
 pate-sablee 1 piece, mangue 800 g, lait-coco 400 ml, oeuf 3 piece, sucre 80 g, maizena 40 g, citrons-verts 1 piece, coco-rapee 30 g
 %FOUR 180
@@ -387,11 +374,6 @@ pomme 6 piece, sucre 400 g, sirop-de-glucose 60 g, colorant-alimentaire 0.5 cc
 Prépare > tremper:Pique > melanger > Lave {pomme}, sèche-les parfaitement et plante un bâton solide dans chacune.
 Fais le caramel > bouillir:Fais bouillir > bouillir 12 Caramel > Cuis {sucre}, 120 ml d’eau, {sirop-de-glucose} et {colorant-alimentaire} rouge jusqu’à 150 °C, sans remuer.
 Enrobe > tremper:Trempe > repos 15 Pommes > Hors du feu, penche la casserole, tourne chaque pomme dans le caramel et pose sur du papier. Attention, brûlures : garde les enfants à distance.
-@Yaourt glacé à casser aux fruits, yogurt bark|dessert|6|yaourt-grec fraises|10|1|yogurt bark plaque yaourt glace healthy viral tiktok
-yaourt-grec 500 g, miel 3 cs, fraises 150 g, myrtilles 80 g, granola 50 g, chocolat-noir 30 g
-Étale > etaler:Étale > melanger > Mélange {yaourt-grec} et {miel}, puis étale sur une plaque couverte de papier, sur un petit centimètre.
-Garnis > couper:En tranches / parsemer:Garnis > melanger > Parsème de {fraises} en tranches, {myrtilles}, {granola} et {chocolat-noir} haché.
-Congèle > frigo:Au congélateur > repos 240 Yaourt > Congèle, casse en morceaux et mange aussitôt : ça fond vite.
 @Dacquoise aux noisettes et crème pralinée|dessert|8|noisettes praline|40|3|dacquoise succes noisette praline
 oeuf 5 piece, sucre 60 g, noisettes 150 g, sucre-glace 130 g, beurre 150 g, praline 130 g, lait 200 ml, maizena 20 g
 %FOUR 175
