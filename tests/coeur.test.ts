@@ -5,7 +5,7 @@ import { assainir, modifier } from '../src/lib/etat'
 import { lireIngredients } from '../src/lib/perso'
 import { lignes as lignesCourses } from '../src/lib/courses'
 await chargerEtapes()
-import { RECETTES, recetteParId } from '../src/lib/donnees'
+import { BASIQUES_DEFAUT, RECETTES, recetteParId } from '../src/lib/donnees'
 import { calculer, composer, phrase } from '../src/lib/quantites'
 import { autorisee, contient, parIngredients, plusProches, recettesPour } from '../src/lib/filtres'
 import { lireListe } from '../src/lib/liste-libre'
@@ -68,7 +68,7 @@ describe('plats, vidéos et techniques', () => {
     expect(TECHNIQUES.filter(t => !textes.some(x => t.motif.test(x))).map(t => t.id)).toEqual([])
   })
 })
-import { lignes, terminer, texteListe } from '../src/lib/courses'
+import { changerCourses, lignes, terminer, texteListe } from '../src/lib/courses'
 describe('liste de courses', () => {
   const e = { ...lireEtat(), stock: { 'lait': {} }, basiques: ['sel', 'poivre', 'sucre'], courses: [{ id: 'crepes', personnes: 4 }, { id: 'gateau-yaourt', personnes: 8 }] }
   it('réunit plusieurs recettes sans doublon et additionne', () => {
@@ -81,6 +81,19 @@ describe('liste de courses', () => {
     const l = lignes(e); expect(l.find(x => x.id === 'lait')!.deja).toBe(true); expect(l.find(x => x.id === 'farine')!.deja).toBe(false)
     expect(lignes({ ...e, deja: { lait: false } }).find(x => x.id === 'lait')!.deja).toBe(false)
   })
+  it('ne coche que ce que l’utilisateur a indiqué', () => {
+    const coches = (x: Partial<Etat>) => lignes({ ...e, stock: {}, basiques: BASIQUES_DEFAUT, ...x }).filter(l => l.deja).map(l => l.id)
+    expect(lignes(e).some(l => l.id === 'sel')).toBe(true)
+    expect(coches({})).toEqual([]); expect(coches({ stock: { sel: {} } })).toEqual(['sel']); expect(coches({ basiques: [...BASIQUES_DEFAUT, 'farine'] })).toEqual(['farine'])
+    expect(coches({ stock: { 'lait-entier': {} } })).toEqual(['lait'])
+    expect(terminer({ ...e, basiques: BASIQUES_DEFAUT, pris: ['sel'] }).stock).toHaveProperty('sel')
+  })
+  it('oublie les coches d’un plat enlevé, garde celles des plats restants', () => {
+    const x = { ...e, stock: {}, deja: { farine: true, yaourt: true }, pris: ['yaourt', 'oeuf'] }, sans = { ...x, ...changerCourses(x, [e.courses[0]]) }
+    expect(sans.deja).toEqual({ farine: true }); expect(sans.pris).toEqual(['oeuf'])
+    const vide = { ...x, courses: [] }, remis = { ...vide, ...changerCourses(vide, e.courses) }
+    expect(remis.deja).toEqual({}); expect(remis.pris).toEqual([])
+  })
   it('range les achats dans la cuisine à la fin', () => { const f = terminer({ ...e, pris: ['farine', '+Lessive'] }); expect(Object.keys(f.stock!)).toEqual(['lait', 'farine']); expect(f.courses).toEqual([]) })
   it('à la fin, les plats passent dans les repas à faire, sans doublon', () => {
     const f = terminer({ ...e, afaire: [{ id: 'crepes', personnes: 2 }, { id: 'gratin-dauphinois', personnes: 2 }] })
@@ -91,7 +104,7 @@ describe('liste de courses', () => {
 
 import { chercher, chercherDedans, compter } from '../src/lib/chercher'
 
-import { ecartes } from '../src/lib/etat'
+import { ecartes, type Etat } from '../src/lib/etat'
 import { pour } from '../src/lib/portions'
 describe('recettes composées', () => {
   it('beaucoup de plats pour un même aliment', () => { for (const [id, n] of [['butternut', 50], ['courgette', 60], ['poulet', 80], ['saumon', 40], ['pomme', 15], ['chocolat', 15]] as const) expect(PLATS.filter(x => autourDe(x, id)).length, id).toBeGreaterThan(n) })

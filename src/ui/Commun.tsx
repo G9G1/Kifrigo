@@ -4,7 +4,7 @@ import { INGREDIENTS, court, lienPlat, platParId, tempsTotal, tresGrande } from 
 import { modifier, useEtat } from '../lib/etat'
 import { ranger } from '../lib/favoris'
 import { demander } from './demande'
-import { copier, texteIngredients } from '../lib/courses'
+import { changerCourses, copier, texteIngredients } from '../lib/courses'
 import { environ } from '../lib/quantites'
 import { pourCombien } from '../lib/restes'
 import { nettoyer, prevoir, sept } from '../lib/semaine'
@@ -37,7 +37,7 @@ export function CoeurBouton({ id, nom, className = '' }: { id: string; nom: stri
   return <motion.button whileTap={{ scale: .8 }} aria-pressed={aime} aria-haspopup="dialog" aria-label={aime ? `${nom} est en favori : changer de catégorie ou retirer` : `Mettre ${nom} en favori`} onClick={e => { e.stopPropagation(); if (!aime) ranger(id); demander(id) }} className={`grid size-11 place-items-center rounded-full ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/45 text-white'} ${className}`}>
     <motion.span key={String(aime)} initial={aime ? { scale: .3, rotate: -25 } : false} animate={{ scale: 1, rotate: 0 }} transition={{ type: 'spring', stiffness: 520, damping: 14 }}><Icone nom="coeur" t={22} plein={aime} /></motion.span></motion.button>
 }
-export const basculerCourse = (id: string) => modifier(s => ({ courses: s.courses.some(c => c.id === id) ? s.courses.filter(c => c.id !== id) : [...s.courses, { id, personnes: pourCombien(s, id) }] }))
+export const basculerCourse = (id: string) => modifier(s => changerCourses(s, s.courses.some(c => c.id === id) ? s.courses.filter(c => c.id !== id) : [...s.courses, { id, personnes: pourCombien(s, id) }]))
 function PanierBouton({ p }: { p: Plat }) {
   const a = useEtat().courses.some(c => c.id === p.id)
   return <motion.button whileTap={{ scale: .8 }} aria-pressed={a} aria-label={a ? `Enlever ${p.nom} des courses` : `Mettre ${p.nom} dans les courses`} onClick={() => basculerCourse(p.id)} className={`absolute left-2 top-2 grid size-11 place-items-center rounded-full ${a ? 'bg-menthe text-[#12211b]' : 'bg-black/45 text-white'}`}><Icone nom={a ? 'coche' : 'panier'} t={22} /></motion.button>
@@ -48,7 +48,7 @@ export function Actions({ p }: { p: Plat }) {
   const b = 'flex min-h-[74px] flex-col items-center justify-center gap-1.5 rounded-[20px] px-1 text-center text-[13.5px] font-semibold leading-tight transition active:scale-95'
   const mettre = (cle: string, nom: string) => { const avant = e.semaine, enlever = s[cle] === p.id; const d = e.doubles; modifier(x => prevoir(x, cle, enlever ? undefined : p.id)); setJour(false); avis(enlever ? 'Enlevé de la semaine' : `Prévu : ${nom.toLowerCase()}`, () => modifier(() => ({ semaine: avant, doubles: d }))) }
   return <div className="grid grid-cols-3 gap-2 min-[500px]:max-w-lg">
-    <button aria-pressed={dans} onClick={() => { basculerCourse(p.id); if (!dans) avis('Ajouté aux courses', () => modifier(s => ({ courses: s.courses.filter(c => c.id !== p.id) }))) }} className={`${b} ${dans ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><Icone nom={dans ? 'coche' : 'panier'} t={25} />{dans ? 'Dans la liste' : 'Courses'}</button>
+    <button aria-pressed={dans} onClick={() => { basculerCourse(p.id); if (!dans) avis('Ajouté aux courses', () => modifier(s => changerCourses(s, s.courses.filter(c => c.id !== p.id)))) }} className={`${b} ${dans ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><Icone nom={dans ? 'coche' : 'panier'} t={25} />{dans ? 'Dans la liste' : 'Courses'}</button>
     <button aria-pressed={!!prevu} onClick={() => setJour(true)} className={`${b} ${prevu ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><Icone nom="semaine" t={25} />{prevu ? prevu.nom : 'Prévoir'}</button>
     <button aria-haspopup="dialog" onClick={() => setPlus(true)} className={`${b} bg-surface`}><Icone nom="points" t={25} />Plus</button>
     <Feuille titre="Avec cette recette" ouvert={plus} fermer={() => setPlus(false)}><div className="space-y-2">
