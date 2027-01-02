@@ -52,7 +52,7 @@ describe('grand catalogue', () => {
 })
 import { COMPOSEES, PLATS, VIDEOS, platParId } from '../src/lib/donnees'
 import { autourDe, proposables } from '../src/lib/filtres'
-import { TECHNIQUES, annoter } from '../src/lib/techniques'
+import { TECHNIQUES, annoter, techniqueDuDessin } from '../src/lib/techniques'
 describe('plats, vidéos et techniques', () => {
   const p = { ...lireEtat(), equipement: ['plaques', 'four'] as never[], allergies: [] as string[], jamais: [] as string[] }
   it('réunit recettes écrites et vidéos sans doublon', () => { expect(PLATS.length).toBe(RECETTES.length + VIDEOS.length + COMPOSEES.length); expect(new Set(PLATS.map(x => x.id)).size).toBe(PLATS.length) })
@@ -66,6 +66,13 @@ describe('plats, vidéos et techniques', () => {
     const textes = RECETTES.flatMap(r => r.etapes.flatMap(s => [s.texte, s.autrement?.texte ?? ''])).map(t => t.replace(/\{[^}]+\}/g, 'X'))
     for (const t of textes) expect(annoter(t).map(b => b.texte).join('')).toBe(t)
     expect(TECHNIQUES.filter(t => !textes.some(x => t.motif.test(x))).map(t => t.id)).toEqual([])
+  })
+  it('relie un dessin au bon geste, ou à aucun', () => {
+    const t = (scene: string, mot: string, texte: string) => techniqueDuDessin({ scene, mot }, texte)?.id
+    expect(t('couper', 'Coupe en dés', '')).toBe('des')
+    expect(t('couper', 'Coupe tout', 'Coupe {carotte} en dés de 1 cm.')).toBe('des')
+    expect(t('couper', 'En rondelles', 'Coupe {carotte} en rondelles et {navet} en dés.')).toBeUndefined()
+    expect(t('servir', 'Sers', 'Émince {oignon}.')).toBeUndefined()
   })
 })
 import { lignes, terminer, texteListe } from '../src/lib/courses'
