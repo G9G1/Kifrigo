@@ -8,7 +8,7 @@ import { environ } from '../lib/quantites'
 import { envieDuMoment, saisonFroide } from '../lib/saison'
 import { lignes } from '../lib/courses'
 import type { Plat, TypeRecette } from '../lib/types'
-import { ranger as mettreFavori } from '../lib/favoris'
+import { ranger as mettreFavori, retirerAnnulable } from '../lib/favoris'
 import { demander } from '../ui/demande'
 import { Bouton, Carte, PastilleVideo, Puce, Visuel, noms, useAvis } from '../ui/Commun'
 import { parFamille, ranger, rubriqueDe } from '../lib/rubriques'
@@ -147,7 +147,7 @@ function Vedette({ ok, onglet, changer }: { ok: Plat[]; onglet: Onglet; changer:
   // La photo suivante est prête avant d'apparaître.
   useEffect(() => { const s = file[(i + 1) % Math.max(1, file.length)]; if (s) { const im = new Image(); im.crossOrigin = 'anonymous'; im.src = innerWidth > 1300 ? tresGrande(s.photo) : s.photo![innerWidth > 700 ? 'immense' : 'grande'] } }, [i, file])
   const non = () => { const q = p; setSens('non'); setTimeout(() => ecarter(q.id), 0); avis('D’accord, il reviendra demain', () => reprendrePlat(q.id)) }
-  const oui = () => { const id = p.id; if (aime) return demander(id); mettreFavori(id); setCoeur(c => c + 1); setTimeout(() => { demander(id); setCoeur(0); va((i + 1) % file.length, 'oui') }, auto ? 750 : 300) }
+  const oui = () => { const id = p.id; if (aime) return avis('Retiré des favoris', retirerAnnulable(id)); mettreFavori(id); setCoeur(c => c + 1); setTimeout(() => { demander(id); setCoeur(0); va((i + 1) % file.length, 'oui') }, auto ? 750 : 300) }
   const x = useMotionValue(0), opNon = useTransform(x, [-110, -30], [1, 0]), opOui = useTransform(x, [30, 110], [0, 1])
   const lache = (_: unknown, d: PanInfo) => { setTire(false); if (d.offset.x < -90 || d.velocity.x < -600) non(); else if ((d.offset.x > 90 || d.velocity.x > 600) && !aime) oui() }
   const ouvrir = () => aller(lienPlat(p), img.current)
@@ -171,7 +171,7 @@ function Vedette({ ok, onglet, changer }: { ok: Plat[]; onglet: Onglet; changer:
         <div className="mb-2.5 flex max-w-xl items-center gap-2"><div className="h-[3px] flex-1 overflow-hidden rounded-full bg-white/25">{auto && <div key={p.id} className={`jauge h-full bg-white ${marche ? '' : 'fige'}`} style={{ animationDuration: PAUSE_ENTRE + 'ms', animationPlayState: marche ? 'running' : 'paused' }} />}</div>{auto && file.length > 1 && <button aria-label={arret ? 'Relancer le défilement' : 'Arrêter le défilement'} onClick={() => setArret(!arret)} className="grid size-11 shrink-0 place-items-center rounded-full bg-black/40"><Icone nom={arret ? 'lecture' : 'pause'} t={18} /></button>}</div>
         <div className="flex max-w-xl gap-2.5">
           <button onClick={non} className="inline-flex min-h-14 items-center justify-center gap-1.5 whitespace-nowrap rounded-full bg-black/40 px-4 font-semibold transition-transform active:scale-90"><Icone nom="croix" t={20} />Non<span className="-ml-1.5 max-[359px]:hidden couche:hidden!">, pas ça</span></button>
-          <button onClick={oui} aria-pressed={aime} aria-label={aime ? 'En favori : changer de catégorie ou retirer' : 'J’aime, mettre en favori'} className={`relative grid size-14 shrink-0 place-items-center rounded-full transition-transform active:scale-90 ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/40'}`}><Icone nom="coeur" t={26} plein={aime} />
+          <button onClick={oui} aria-pressed={aime} aria-label={aime ? 'Retirer des favoris' : 'J’aime, mettre en favori'} className={`relative grid size-14 shrink-0 place-items-center rounded-full transition-transform active:scale-90 ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/40'}`}><Icone nom="coeur" t={26} plein={aime} />
             {auto && coeur > 0 && [...Array(9)].map((_, k) => <motion.span key={k} aria-hidden="true" className="absolute text-[#ff5a43]" initial={{ x: 0, y: 0, scale: .4, opacity: 1 }} animate={{ x: Math.cos(k * 2.4) * (50 + k * 9), y: -60 - k * 22, scale: [0.4, 1.4, .9], rotate: (k % 2 ? 1 : -1) * 30, opacity: [1, 1, 0] }} transition={{ duration: .75, ease: 'easeOut', delay: k * .015 }}><Icone nom="coeur" t={26} plein /></motion.span>)}</button>
           <button onClick={ouvrir} className="min-h-14 min-w-0 flex-1 whitespace-nowrap rounded-full bg-white px-3 font-bold max-[350px]:px-1 max-[350px]:text-[14px] text-[#12211b] transition-transform active:scale-95">{p.recette ? 'Voir la recette' : 'Voir la vidéo'}</button>
         </div></div></div>

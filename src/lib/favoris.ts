@@ -12,6 +12,12 @@ export const ranger = (id: string, categorie?: string) => modifier(s => {
   return { aimes: s.aimes.includes(id) ? s.aimes : [...s.aimes, id], rangement }
 })
 export const retirer = (id: string) => modifier(s => { const rangement = { ...s.rangement }; delete rangement[id]; return { aimes: s.aimes.filter(x => x !== id), rangement } })
+/** Retire un plat et rend de quoi l'annuler : il reprend sa place et sa catégorie. */
+export function retirerAnnulable(id: string) {
+  const { aimes, rangement } = lireEtat(), place = aimes.indexOf(id), categorie = rangement[id]
+  retirer(id)
+  return () => modifier(s => s.aimes.includes(id) ? {} : { aimes: place < 0 ? s.aimes : [...s.aimes.slice(0, place), id, ...s.aimes.slice(place)], rangement: categorie && s.categories.some(c => c.id === categorie) ? { ...s.rangement, [id]: categorie } : s.rangement })
+}
 /** Rend la catégorie de ce nom, en la créant si besoin. */
 export function creer(nom: string): Categorie | undefined {
   const n = nom.trim().replace(/\s+/g, ' ').slice(0, 40)

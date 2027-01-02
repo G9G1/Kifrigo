@@ -114,7 +114,7 @@ export function Recettes() {
 const Groupe = ({ nom, children }: { nom: string; children: ReactNode }) => <section><h3 className="mb-3 text-xl">{nom}</h3><div className="flex flex-wrap gap-2">{children}</div></section>
 const TYPE_MOT: Record<string, string> = { entree: 'entrée', dessert: 'dessert', gouter: 'goûter' }
 const Mot = ({ children, dessin }: { children: string; dessin?: string }) => <span className="mot"><span key={children}>{dessin && <><Emo c={dessin} /> </>}{children}</span></span>
-export const Grille = ({ l, detail }: { l: Plat[]; detail: (p: Plat) => { detail?: string; bon?: boolean; panier?: boolean } }) => <div className={grille}><AnimatePresence mode="popLayout" initial={false}>{l.map(p => <motion.div key={p.id} layout="position" initial={{ opacity: 0, scale: .85 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .85, transition: { duration: .15 } }} transition={{ type: 'spring', stiffness: 380, damping: 34 }}><Carte p={p} {...detail(p)} /></motion.div>)}</AnimatePresence></div>
+export const Grille = ({ l, detail }: { l: Plat[]; detail: (p: Plat) => { detail?: string; bon?: boolean; panier?: boolean; classer?: boolean } }) => <div className={grille}><AnimatePresence mode="popLayout" initial={false}>{l.map(p => <motion.div key={p.id} layout="position" initial={{ opacity: 0, scale: .85 }} animate={{ opacity: 1, scale: 1 }} exit={{ opacity: 0, scale: .85, transition: { duration: .15 } }} transition={{ type: 'spring', stiffness: 380, damping: 34 }}><Carte p={p} {...detail(p)} /></motion.div>)}</AnimatePresence></div>
 /** Tous les aliments : ceux qui donnent une recette d'abord, les autres par la recherche. */
 function Choisir({ base, quoi, actifs, choisir }: { base: Plat[]; quoi: 'principal' | 'ingredients'; actifs: string[]; choisir: (id: string) => void }) {
   const [q, setQ] = useState(''), nq = useDeferredValue(normaliser(q))
@@ -138,7 +138,7 @@ export function Aimes() {
   const perso = e.perso.map(p => platParId(p.id)).filter(p => !!p).reverse(), l = e.aimes.map(id => platParId(id)).filter(p => !!p).reverse(), ok = proposables(l, e)
   const dans = (c: string) => c === 'sans' ? ok.filter(p => !e.rangement[p.id]) : ok.filter(p => e.rangement[p.id] === c)
   const cat = e.categories.find(c => c.id === choix), sans = dans('sans'), actif = cat ? cat.id : choix === 'sans' && e.categories.length && sans.length ? 'sans' : choix === 'faits' && faits.length ? 'faits' : '', montre = chercher(actif === 'faits' ? faits : actif ? dans(actif) : ok, q)
-  const avis = (p: Plat) => { const c = e.carnet[p.id]; return actif === 'faits' ? { panier: true, detail: `${c.note ? '★'.repeat(c.note) + ' ' : ''}Cuisiné ${c.fois} fois` } : { panier: true } }
+  const avis = (p: Plat) => { const c = e.carnet[p.id]; return actif === 'faits' ? { panier: true, classer: true, detail: `${c.note ? '★'.repeat(c.note) + ' ' : ''}Cuisiné ${c.fois} fois` } : { panier: true, classer: true } }
   return <div className="mx-auto max-w-[1500px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
     <Roue /><h1 className="text-[clamp(44px,12vw,96px)]">Vos favoris</h1>
     <button onClick={() => aller('/ajouter')} className="mt-5 flex w-full items-center gap-4 rounded-[24px] bg-heros p-4 pr-5 text-left text-white transition-transform active:scale-[.98] min-[700px]:max-w-xl"><span className="grid size-12 shrink-0 place-items-center rounded-full bg-menthe text-[#12211b]"><Icone nom="plus" t={26} /></span><span><span className="block text-lg font-bold">Ajouter ta recette</span><span className="block text-white/85">La tienne, ou une vidéo que tu veux refaire</span></span></button>
@@ -149,7 +149,7 @@ export function Aimes() {
       {faits.length > 0 && <Puce actif={actif === 'faits'} onClick={() => voir('faits')}><Icone nom="coche" t={18} />Déjà cuisinés ({faits.length})</Puce>}
       <Puce actif={false} onClick={() => setNouvelle(true)}><Icone nom="plus" t={18} />Créer une catégorie</Puce></div>
     {(q || ok.length > 4 || faits.length > 4) && <div className="mt-5 flex max-w-xl"><Chercher valeur={q} changer={chercherLa} texte="Chercher dans vos favoris" /></div>}
-    {!q && !actif && perso.length > 0 && <section className="mt-9"><h2 className="mb-5 text-[30px]">Vos recettes</h2><Grille l={perso} detail={() => ({ panier: true })} /></section>}
+    {!q && !actif && perso.length > 0 && <section className="mt-9"><h2 className="mb-5 text-[30px]">Vos recettes</h2><Grille l={perso} detail={() => ({ panier: true, classer: true })} /></section>}
     {!q && !actif && perso.length > 0 && ok.length > 0 && <h2 className="mt-12 text-[30px]">Avec un cœur</h2>}
     {!q && (!actif || actif === 'faits') && <ToutesLesPhotos />}
     {cat && <div className="mt-8 flex items-center justify-between gap-3"><h2 className="min-w-0 text-[30px] [overflow-wrap:anywhere]">{cat.nom}</h2><button onClick={() => setRegle(cat.id)} className="min-h-11 shrink-0 font-semibold underline underline-offset-4">Modifier</button></div>}
