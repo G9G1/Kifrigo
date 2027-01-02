@@ -2,7 +2,7 @@ import { createContext, useContext, useEffect, useRef, useState, type CSSPropert
 import { AnimatePresence, motion } from 'motion/react'
 import { INGREDIENTS, court, lienPlat, platParId, tempsTotal, tresGrande } from '../lib/donnees'
 import { modifier, useEtat } from '../lib/etat'
-import { ranger } from '../lib/favoris'
+import { ranger, retirerAnnulable } from '../lib/favoris'
 import { demander } from './demande'
 import { copier, texteIngredients } from '../lib/courses'
 import { environ } from '../lib/quantites'
@@ -32,9 +32,10 @@ export function Affiche({ p, className = '', style }: { p: Plat; className?: str
 export const Visuel = ({ p, taille, ...o }: { p: Plat; taille?: 'petite' | 'grande' | 'immense' | 'ecran'; className?: string; charge?: 'lazy' | 'eager'; style?: CSSProperties }) => <Photo r={p} taille={taille} {...o} />
 export const PastilleVideo = ({ className = '' }: { className?: string }) => <span className={`inline-flex items-center gap-1 rounded-full bg-black/60 py-1 pl-1.5 pr-2.5 text-xs font-semibold text-white ${className}`}><Icone nom="lecture" t={13} plein />Vidéo</span>
 
-export function CoeurBouton({ id, nom, className = '' }: { id: string; nom: string; className?: string }) {
-  const aime = useEtat().aimes.includes(id)
-  return <motion.button whileTap={{ scale: .8 }} aria-pressed={aime} aria-haspopup="dialog" aria-label={aime ? `${nom} est en favori : changer de catégorie ou retirer` : `Mettre ${nom} en favori`} onClick={e => { e.stopPropagation(); if (!aime) ranger(id); demander(id) }} className={`grid size-11 place-items-center rounded-full ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/45 text-white'} ${className}`}>
+/** Un cœur plein se retire d'un toucher. Avec `classer` (page Favoris), il ouvre les catégories. */
+export function CoeurBouton({ id, nom, classer, className = '' }: { id: string; nom: string; classer?: boolean; className?: string }) {
+  const aime = useEtat().aimes.includes(id), avis = useAvis(), enlever = aime && !classer
+  return <motion.button whileTap={{ scale: .8 }} aria-pressed={aime} aria-haspopup={enlever ? undefined : 'dialog'} aria-label={enlever ? `Retirer ${nom} des favoris` : aime ? `${nom} est en favori : changer de catégorie ou retirer` : `Mettre ${nom} en favori`} onClick={e => { e.stopPropagation(); if (enlever) return avis('Retiré des favoris', retirerAnnulable(id)); if (!aime) ranger(id); demander(id) }} className={`grid size-11 place-items-center rounded-full ${aime ? 'bg-white text-[#db2b17]' : 'bg-black/45 text-white'} ${className}`}>
     <motion.span key={String(aime)} initial={aime ? { scale: .3, rotate: -25 } : false} animate={{ scale: 1, rotate: 0 }} transition={{ type: 'spring', stiffness: 520, damping: 14 }}><Icone nom="coeur" t={22} plein={aime} /></motion.span></motion.button>
 }
 export const basculerCourse = (id: string) => modifier(s => ({ courses: s.courses.some(c => c.id === id) ? s.courses.filter(c => c.id !== id) : [...s.courses, { id, personnes: pourCombien(s, id) }] }))
@@ -59,7 +60,7 @@ export function Actions({ p }: { p: Plat }) {
     <Feuille titre="Quel soir ?" ouvert={jour} fermer={() => setJour(false)}><ul className="space-y-2">{jours.map(j => { const q = s[j.cle] ? platParId(s[j.cle]) : undefined, ici = q?.id === p.id; return <li key={j.cle}><button aria-pressed={ici} onClick={() => mettre(j.cle, j.nom)} className={`flex min-h-16 w-full items-center gap-3 rounded-[20px] px-5 py-2 text-left ${ici ? 'bg-menthe text-[#12211b]' : 'bg-surface'}`}><span className="flex-1"><strong className="text-lg">{j.nom}</strong><span className="ml-2 text-doux">{j.date}</span><span className="block text-sm text-doux">{ici ? 'Touche pour l’enlever' : q ? `Remplace : ${q.nom}` : 'Rien de prévu'}</span></span><Icone nom={ici ? 'coche' : 'plus'} /></button></li> })}</ul></Feuille>
   </div>
 }
-export function Carte({ p, detail, bon, panier, forme = 'aspect-square' }: { p: Plat; detail?: string; bon?: boolean; panier?: boolean; forme?: string }) {
+export function Carte({ p, detail, bon, panier, classer, forme = 'aspect-square' }: { p: Plat; detail?: string; bon?: boolean; panier?: boolean; classer?: boolean; forme?: string }) {
   const ref = useRef<HTMLDivElement>(null)
   return (
     <div className="relative w-full">
@@ -68,7 +69,7 @@ export function Carte({ p, detail, bon, panier, forme = 'aspect-square' }: { p: 
         <span className="mt-2.5 block font-titre text-[17px] font-bold leading-[1.08] [font-stretch:84%]">{p.nom}</span>
         <span className={`mt-1 block text-sm ${bon ? 'font-semibold text-basilic' : 'text-doux'}`}>{detail ?? (p.recette ? tempsTotal(p.recette) ? environ(tempsTotal(p.recette)) : 'Ta recette' : `par @${p.tiktok!.auteur}`)}</span>
       </a>
-      <CoeurBouton id={p.id} nom={p.nom} className="absolute right-2 top-2" />
+      <CoeurBouton id={p.id} nom={p.nom} classer={classer} className="absolute right-2 top-2" />
       {panier && <PanierBouton p={p} />}
     </div>
   )

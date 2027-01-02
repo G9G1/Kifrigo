@@ -1,7 +1,7 @@
 import { useState, useSyncExternalStore } from 'react'
 import { platParId } from '../lib/donnees'
 import { lireEtat, modifier, useEtat } from '../lib/etat'
-import { creer, ideesPour, ranger, renommer, retirer, supprimer } from '../lib/favoris'
+import { creer, ideesPour, ranger, renommer, retirerAnnulable, supprimer } from '../lib/favoris'
 import { Bouton, Feuille, Visuel, useAvis } from './Commun'
 import { Icone } from './Icones'
 import { demander, ecouter, platDemande } from './demande'
@@ -18,7 +18,7 @@ export function DemandeCategorie() {
   const id = useSyncExternalStore(ecouter, platDemande), e = useEtat(), avis = useAvis(), p = id ? platParId(id) : undefined, ici = id ? e.rangement[id] : undefined
   const fermer = () => demander(undefined)
   const mettre = (c?: string) => { ranger(id!, c); fermer(); avis(c ? `Rangé dans ${lireEtat().categories.find(x => x.id === c)!.nom}` : 'Gardé sans catégorie') }
-  const enlever = () => { const avant = { aimes: e.aimes, rangement: e.rangement }; retirer(id!); fermer(); avis('Retiré des favoris', () => modifier(() => avant)) }
+  const enlever = () => { const annuler = retirerAnnulable(id!); fermer(); avis('Retiré des favoris', annuler) }
   return <Feuille titre="Dans quelle catégorie ?" ouvert={!!p} fermer={fermer}>{p && <>
     <div className="mb-4 flex items-center gap-3"><span className="relative size-14 shrink-0 overflow-hidden rounded-[14px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></span><p><strong className="block leading-tight">{p.nom}</strong><span className="text-doux">Dans tes favoris</span></p></div>
     <div className="space-y-2">
