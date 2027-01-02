@@ -1,6 +1,7 @@
 import { useId, type CSSProperties, type ReactNode } from 'react'
 import { INGREDIENTS } from '../lib/donnees'
 import type { Vignette } from '../lib/types'
+import { techniqueDuDessin, type Technique } from '../lib/techniques'
 import { EmoSvg } from './Emo'
 
 const K = '#12211b', CHOCO = '#6b3a1f', CREME = '#fff1c9', JAUNE = '#ffa91f', EAU = '#7cc8ee', ROUGE = '#db2b17', PATE = '#efc98a'
@@ -87,5 +88,9 @@ export function Scene({ scene, e = [], className = 'h-full w-full' }: { scene: s
   }
   return <svg viewBox="0 0 200 150" className={className} aria-hidden="true" stroke={K} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" fill="none">{(S[scene] ?? S.melanger)()}</svg>
 }
-/** L'enchaînement des gestes d'une étape, dans l'ordre. */
-export const Vignettes = ({ l }: { l: Vignette[] }) => <ol className="flex gap-2.5">{l.map((v, i) => <li key={i} className="min-w-0 flex-1 overflow-hidden rounded-[26px] bg-menthe text-[#12211b]"><div className={l.length === 1 ? 'mx-auto h-[200px] max-w-[400px] p-4 min-[700px]:h-[280px]' : 'h-[118px] p-1.5 min-[700px]:h-[210px] min-[700px]:p-3'}><Scene scene={v.scene} e={v.aliments.map(a => INGREDIENTS[a].emoji)} /></div><p className="px-1.5 pb-3 text-center text-[13.5px] font-bold leading-tight min-[700px]:text-lg">{l.length > 1 && `${i + 1}. `}{v.mot}</p></li>)}</ol>
+/** L'enchaînement des gestes d'une étape, dans l'ordre. Un dessin dont le geste est expliqué se touche, comme les mots soulignés. */
+export const Vignettes = ({ l, texte, ouvrir }: { l: Vignette[]; texte: string; ouvrir: (t: Technique) => void }) => <ol className="flex gap-2.5">{l.map((v, i) => {
+  const t = techniqueDuDessin(v, texte)
+  const dessin = <><div className={l.length === 1 ? 'mx-auto h-[200px] max-w-[400px] p-4 min-[700px]:h-[280px]' : 'h-[118px] p-1.5 min-[700px]:h-[210px] min-[700px]:p-3'}><Scene scene={v.scene} e={v.aliments.map(a => INGREDIENTS[a].emoji)} /></div><p className="px-1.5 pb-3 text-center text-[13.5px] font-bold leading-tight min-[700px]:text-lg">{l.length > 1 && `${i + 1}. `}{v.mot}</p></>
+  return <li key={i} className="relative min-w-0 flex-1 overflow-hidden rounded-[26px] bg-menthe text-[#12211b]">{dessin}{t && <button onClick={() => ouvrir(t)} aria-label={`${v.mot} : voir le geste`} className="absolute inset-0 rounded-[26px] outline-offset-[-5px]"><span aria-hidden="true" className="absolute right-2.5 top-2.5 grid size-6 place-items-center rounded-full bg-[#12211b] text-sm font-bold leading-none text-white">?</span></button>}</li>
+})}</ol>

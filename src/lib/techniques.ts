@@ -29,6 +29,11 @@ export const TECHNIQUES: Technique[] = [
 ]
 export const techniqueParId = (id: string) => TECHNIQUES.find(t => t.id === id)
 export const techniquesDe = (texte: string) => TECHNIQUES.filter(t => t.motif.test(texte)).sort((a, b) => texte.search(a.motif) - texte.search(b.motif))
+/** Le geste expliqué derrière un dessin : celui que nomme sa légende, sinon celui de l'étape si le dessin ne peut pas en montrer un autre. */
+export function techniqueDuDessin(v: { scene: string; mot: string }, texte: string): Technique | undefined {
+  const sur = TECHNIQUES.filter(t => t.scene === v.scene).length === 1 || /^(coupe|coupe tout|découpe|prépare)$/i.test(v.mot)
+  return techniquesDe(v.mot)[0] ?? (sur ? techniquesDe(texte.replace(/\{[^}]+\}/g, ' ')).find(t => t.scene === v.scene) : undefined)
+}
 export type Bout = { texte: string; technique?: Technique }
 /** Coupe une phrase pour rendre touchables les mots de cuisine qu'elle contient. */
 export function annoter(texte: string): Bout[] {
