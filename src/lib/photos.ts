@@ -1,6 +1,6 @@
 import { useSyncExternalStore } from 'react'
 
-/** Les photos de nos plats, rangées dans l'appareil (IndexedDB) : trop lourdes pour la mémoire des favoris, et elles ne sont envoyées nulle part. */
+/** Les photos de nos plats, rangées dans l'appareil (IndexedDB) : trop lourdes pour la mémoire des favoris, et elles n'en sortent que chiffrées, si la synchronisation est activée. */
 export interface Photo { id: string; plat: string; date: string; url: string }
 interface Rangee { id: string; plat: string; date: string; type: string; octets: ArrayBuffer }
 const COTE = 1280
@@ -39,12 +39,24 @@ const ranger = async (r: Rangee) => { await avec('readwrite', s => s.put(r)); po
 export async function ajouterPhoto(plat: string, f: Blob, date: string) {
   try {
     const b = await reduire(f), octets = await b.arrayBuffer()
-    await ranger({ id: `${new Date().toISOString()}-${Math.random().toString(36).slice(2, 6)}`, plat, date, type: b.type, octets })
+    const id = `${new Date().toISOString()}-${Math.random().toString(36).slice(2, 6)}`
+    await ranger({ id, plat, date, type: b.type, octets })
+    suivi?.(id, true)
     navigator.storage?.persist?.().catch(() => false)
     return true
   } catch { return false }
 }
-export async function enleverPhoto(p: Photo) { try { await avec('readwrite', s => s.delete(p.id)); poser(liste.filter(x => x.id !== p.id)); return true } catch { return false } }
+export async function enleverPhoto(p: Photo) { try { await avec('readwrite', s => s.delete(p.id)); poser(liste.filter(x => x.id !== p.id)); suivi?.(p.id, false); return true } catch { return false } }
+
+// — Pour la synchronisation —
+export type InfoPhoto = Pick<Rangee, 'plat' | 'date' | 'type'>
+let suivi: ((id: string, ajoutee: boolean) => void) | undefined
+/** Prévient quand une photo est ajoutée ou supprimée sur cet appareil. */
+export const suivrePhotos = (f: typeof suivi) => { suivi = f }
+export const identifiantsPhotos = async () => { try { return await avec<IDBValidKey[]>('readonly', s => s.getAllKeys()) as string[] } catch { return [] } }
+export const photoBrute = (id: string) => avec<Rangee | undefined>('readonly', s => s.get(id))
+export async function rangerPhoto(id: string, i: InfoPhoto, octets: ArrayBuffer) { try { await ranger({ id, plat: i.plat, date: i.date, type: i.type, octets }); return true } catch { return false } }
+export async function oublierPhoto(id: string) { await avec('readwrite', s => s.delete(id)); poser(liste.filter(x => x.id !== id)) }
 
 /** Pour la sauvegarde : chaque photo en texte. */
 export async function photosEnTexte() {
@@ -58,7 +70,7 @@ export async function reprendrePhotos(l: unknown): Promise<number> {
   for (const p of Array.isArray(l) ? l : []) {
     const m = typeof p?.image === 'string' ? /^data:(image\/(?:jpeg|png|webp));base64,([A-Za-z0-9+/=]+)$/.exec(p.image) : null
     if (!m || typeof p.id !== 'string' || typeof p.plat !== 'string' || typeof p.date !== 'string') { rate++; continue }
-    try { await ranger({ id: p.id, plat: p.plat, date: p.date, type: m[1], octets: Uint8Array.from(atob(m[2]), c => c.charCodeAt(0)).buffer }) } catch { rate++ }
+    try { await ranger({ id: p.id, plat: p.plat, date: p.date, type: m[1], octets: Uint8Array.from(atob(m[2]), c => c.charCodeAt(0)).buffer }); suivi?.(p.id, true) } catch { rate++ }
   }
   return rate
 }

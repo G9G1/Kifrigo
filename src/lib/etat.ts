@@ -1,5 +1,6 @@
 import { useSyncExternalStore } from 'react'
 import { BASIQUES_DEFAUT, FAMILLES, INGREDIENTS, baseDe } from './donnees'
+import { differences } from './fusion'
 import { enregistrerPerso, type RecettePerso } from './perso'
 import type { Echanges } from './remplacer'
 import type { Equipement, LigneIngredient, Unite } from './types'
@@ -29,7 +30,7 @@ export interface Etat {
 export interface Categorie { id: string; nom: string }
 export interface Carnet { note?: number; texte?: string; fois?: number; dernier?: string }
 const CLE = 'kifrigo'
-const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], categories: [], rangement: {}, afaire: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, doubles: {}, echanges: {}, menu: { heure: '19:30' }, astuces: [], perso: [], vus: [] }
+export const DEFAUT: Etat = { version: 1, pret: false, stock: {}, basiques: BASIQUES_DEFAUT, equipement: ['plaques', 'four'], allergies: [], jamais: [], personnes: 2, theme: 'auto', mouvement: true, aimes: [], categories: [], rangement: {}, afaire: [], refus: {}, courses: [], deja: {}, pris: [], ajouts: [], semaine: {}, carnet: {}, doubles: {}, echanges: {}, menu: { heure: '19:30' }, astuces: [], perso: [], vus: [] }
 const objet = (x: unknown) => !!x && typeof x === 'object' && !Array.isArray(x)
 /** Remet d'aplomb un état ancien, abîmé ou venu d'une sauvegarde : un aliment disparu du catalogue ne doit jamais bloquer l'app. */
 export function assainir(x: Partial<Etat>): Etat {
@@ -49,12 +50,22 @@ export function assainir(x: Partial<Etat>): Etat {
   e.personnes = Math.min(12, Math.max(1, Math.round(e.personnes) || 2))
   return e
 }
-function charger(): Etat { try { const b = localStorage.getItem(CLE); return b ? assainir(JSON.parse(b)) : DEFAUT } catch { return DEFAUT } }
+/** Vrai si l'appareil n'avait rien en mémoire au lancement, ou quelque chose d'illisible. */
+export let etatPerdu = false
+function charger(): Etat { try { const b = localStorage.getItem(CLE); if (b) return assainir(JSON.parse(b)) } catch { /* illisible */ } etatPerdu = true; return DEFAUT }
 let etat = charger()
 const abonnes = new Set<() => void>()
 const avertir = () => abonnes.forEach(f => f())
+/** La synchronisation note ici ce qui change sur cet appareil. */
+let local: ((cles: string[]) => void) | undefined
+export const suivreLocal = (f: typeof local) => { local = f }
 /** Rend faux si l'appareil n'a plus de place : le changement n'est alors gardé qu'en mémoire. */
 export function modifier(f: (e: Etat) => Partial<Etat>): boolean {
+  const avant = etat, ok = recevoir(f)
+  local?.(differences(avant, etat)); return ok
+}
+/** Comme modifier, pour ce qui vient d'un autre appareil : rien à renvoyer. */
+export function recevoir(f: (e: Etat) => Partial<Etat>): boolean {
   const avant = etat.perso
   etat = { ...etat, ...f(etat) }
   if (etat.perso !== avant) enregistrerPerso(etat.perso)

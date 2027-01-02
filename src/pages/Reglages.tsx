@@ -3,9 +3,11 @@ import { ALLERGENES, EQUIPEMENTS, FAMILLES, INGREDIENTS, PLATS, platParId } from
 import { photosEnTexte, reprendrePhotos } from '../lib/photos'
 import { bascule, ecartes, modifier, reprendrePlat, restaurer, sauvegarde, useEtat, type Etat } from '../lib/etat'
 import { nomIngredient, proposables } from '../lib/filtres'
+import { SYNCHRO_PRETE } from '../lib/synchro'
 import { normaliser } from '../lib/liste-libre'
 import { ChoixAlarme } from '../ui/Alarme'
 import { Bouton, Chercher, Compteur, Puce, Rond, useAvis } from '../ui/Commun'
+import { BlocSynchro } from '../ui/Synchro'
 import { Icone } from '../ui/Icones'
 import { aller, retour } from '../ui/route'
 import { Decouvrir } from './Aide'
@@ -37,7 +39,8 @@ export function Reglages() {
       <Bloc titre="Animations" aide="Coupe les images qui bougent et le défilement automatique."><div className="flex gap-2"><Puce actif={e.mouvement} onClick={() => modifier(() => ({ mouvement: true }))}>Avec</Puce><Puce actif={!e.mouvement} onClick={() => modifier(() => ({ mouvement: false }))}>Sans</Puce></div></Bloc>
       {ecartes(e).length > 0 && <Bloc titre="Écartés aujourd’hui" aide="Ils reviendront demain. Touche un plat pour le revoir tout de suite."><div className="flex flex-wrap gap-2">{ecartes(e).map(id => { const p = platParId(id); return p && <Puce key={id} actif={false} onClick={() => reprendrePlat(id)}>{p.nom}</Puce> })}</div></Bloc>}
       <Bloc titre="Installer sur le téléphone"><p className="text-doux"><strong className="text-encre">iPhone ou iPad :</strong> dans Safari, touche Partager, puis « Sur l’écran d’accueil ».</p><p className="mt-2 text-doux"><strong className="text-encre">Android ou PC :</strong> dans Chrome, ouvre le menu, puis « Installer l’application ».</p></Bloc>
-      <Bloc titre="Sauvegarde" aide="Tout est enregistré sur cet appareil uniquement. Garde une copie, ou passe tes favoris, tes photos et tes réglages sur un autre téléphone."><div className="flex flex-wrap gap-2.5">
+      {SYNCHRO_PRETE && <Bloc titre="Synchroniser les appareils" aide="Les mêmes favoris, courses, repas, recettes et photos sur le téléphone et la tablette."><BlocSynchro /></Bloc>}
+      <Bloc titre="Sauvegarde" aide="Garde une copie, ou passe tes favoris, tes photos et tes réglages sur un autre téléphone."><div className="flex flex-wrap gap-2.5">
         <Bouton genre="contour" onClick={async () => { const photos = await photosEnTexte(), a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([sauvegarde(photos)], { type: 'application/json' })); a.download = 'kifrigo-sauvegarde.json'; a.click(); setTimeout(() => URL.revokeObjectURL(a.href), 5000) }}>Télécharger ma sauvegarde</Bouton>
         <label className="inline-flex min-h-13 cursor-pointer items-center rounded-full bg-surface px-6 font-semibold focus-within:outline-3 focus-within:outline-tomate">Reprendre une sauvegarde<input type="file" accept="application/json,.json" className="sr-only" onChange={async x => { const f = x.target.files?.[0]; x.target.value = ''; if (!f) return; const t = await f.text(); if (!restaurer(t)) return avis('Ce fichier ne vient pas de Kifrigo'); const rate = await reprendrePhotos(JSON.parse(t).photos); avis(rate ? `Sauvegarde reprise, sauf ${rate} photo${rate > 1 ? 's' : ''}` : 'Sauvegarde reprise') }} /></label></div></Bloc>
     </div>
