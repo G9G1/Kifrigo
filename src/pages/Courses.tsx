@@ -1,7 +1,7 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { EMOJI_RAYON, RECETTES, platParId, lienPlat } from '../lib/donnees'
-import { copier, lignes, parRayon, terminer, texteListe, type LigneCourse } from '../lib/courses'
+import { changerCourses, copier, lignes, parRayon, terminer, texteListe, type LigneCourse } from '../lib/courses'
 import { nettoyer } from '../lib/semaine'
 import { pour } from '../lib/portions'
 import { pourCombien } from '../lib/restes'
@@ -31,14 +31,14 @@ export function Courses() {
         <button onClick={() => aller(lienPlat(p))} aria-label={`Ouvrir ${p.nom}`} className="relative size-16 shrink-0 overflow-hidden rounded-[16px]"><Visuel p={p} className="absolute inset-0 h-full w-full" /></button>
         <span className="min-w-0 flex-1"><span className="block font-titre text-[17px] font-bold leading-[1.08] [font-stretch:84%]">{p.nom}</span>
           {pour(p, 1).ingredients.length ? <span className="mt-1 flex items-center gap-1 text-sm"><button aria-label={`Une personne de moins pour ${p.nom}`} disabled={c.personnes <= 1} onClick={() => modifier(s => ({ courses: s.courses.map(x => x.id === c.id ? { ...x, personnes: x.personnes - 1 } : x) }))} className="grid size-9 place-items-center rounded-full bg-fond disabled:opacity-40"><Icone nom="moins" t={16} /></button><span className="min-w-[84px] text-center">{c.personnes} personne{c.personnes > 1 ? 's' : ''}</span><button aria-label={`Une personne de plus pour ${p.nom}`} disabled={c.personnes >= 12} onClick={() => modifier(s => ({ courses: s.courses.map(x => x.id === c.id ? { ...x, personnes: x.personnes + 1 } : x) }))} className="grid size-9 place-items-center rounded-full bg-fond disabled:opacity-40"><Icone nom="plus" t={16} /></button></span> : <PastilleVideo className="mt-1" />}</span>
-        <Rond nom="croix" label={`Enlever ${p.nom} des courses`} onClick={() => modifier(s => ({ courses: s.courses.filter(x => x.id !== c.id) }))} /></motion.li> })}</AnimatePresence></ul>
+        <Rond nom="croix" label={`Enlever ${p.nom} des courses`} onClick={() => modifier(s => changerCourses(s, s.courses.filter(x => x.id !== c.id)))} /></motion.li> })}</AnimatePresence></ul>
         <Bouton genre="contour" className="mt-2.5 w-full" onClick={() => setChoisir(true)}><Icone nom="plus" t={20} />Ajouter des plats</Bouton></section>
       <div className="sticky top-0 z-20 -mx-[var(--marge)] mt-7 bg-fond px-[var(--marge)] pb-3 pt-[calc(10px+env(safe-area-inset-top))]">
         <div role="group" aria-label="Étape" className="grid grid-cols-2 rounded-full bg-surface p-1.5">{([['maison', 'À la maison'], ['magasin', `Au magasin (${reste.length})`]] as const).map(([k, t]) => <button key={k} aria-pressed={onglet === k} onClick={() => setOnglet(k)} className="relative min-h-12 rounded-full font-semibold">{onglet === k && <motion.span layoutId="etape-courses" className="absolute inset-0 rounded-full bg-menthe" transition={{ type: 'spring', stiffness: 440, damping: 36 }} />}<span className={`relative ${onglet === k ? 'text-[#12211b]' : ''}`}>{t}</span></button>)}</div>
         {onglet === 'magasin' && acheter.length > 0 && <div className="mt-3 h-2 overflow-hidden rounded-full bg-surface" role="progressbar" aria-label="Courses faites" aria-valuemin={0} aria-valuemax={acheter.length} aria-valuenow={pris.length}><motion.div className="h-full origin-left rounded-full bg-basilic" initial={false} animate={{ scaleX: pris.length / acheter.length }} /></div>}
       </div>
       {onglet === 'maison' ? <>
-        <Astuce id="courses" className="mb-4">Les quantités de tous les plats sont déjà additionnées.</Astuce><p className="mb-5 text-lg">Avant de partir, coche ce que vous avez déjà. Le reste ira dans la liste du magasin.</p>
+        <Astuce id="courses" className="mb-4">Les quantités de tous les plats sont déjà additionnées.</Astuce><p className="mb-5 text-lg">Avant de partir, coche ce que vous avez déjà. Seuls les aliments notés dans Cuisine sont cochés d’avance. Le reste ira dans la liste du magasin.</p>
         {parRayon(l.filter(x => x.rayon !== 'Ajouts')).map(([r, x]) => <Rayon key={r} nom={r}>{x.map(i => <Case key={i.id} i={i} coche={i.deja} note={i.deja ? 'on a' : undefined} onClick={() => modifier(s => ({ deja: { ...s.deja, [i.id]: !i.deja } }))} />)}</Rayon>)}
         <Bouton className="w-full !min-h-15 text-lg" onClick={() => setOnglet('magasin')}>{reste.length ? `${reste.length} chose${reste.length > 1 ? 's' : ''} à acheter` : 'Vous avez déjà tout'}</Bouton>
       </> : <>

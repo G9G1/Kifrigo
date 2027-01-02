@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { PLATS, lienPlat, platParId, tempsTotal } from '../lib/donnees'
+import { changerCourses } from '../lib/courses'
 import { ecartes, modifier, useEtat } from '../lib/etat'
 import { chercher } from '../lib/chercher'
 import { proposables } from '../lib/filtres'
@@ -18,7 +19,7 @@ export function Semaine() {
   const poses = jours.filter(j => s[j.cle] && platParId(s[j.cle])), n = poses.length
   const mettre = (cle: string, id?: string) => modifier(x => prevoir(x, cle, id))
   const autre = (j: typeof jours[number]) => { const p = choisirPour(e, j, s, Math.random, s[j.cle] ? [s[j.cle]] : []); if (p) mettre(j.cle, p.id); else avis('Aucun autre plat ne passe vos réglages') }
-  const courses = () => { const avant = e.courses, nv = [...new Set(poses.map(j => s[j.cle]))].filter(id => !avant.some(c => c.id === id)); modifier(x => ({ courses: [...x.courses, ...nv.map(id => ({ id, personnes: pourCombien(x, id) }))] })); avis(nv.length ? `${nv.length} plat${nv.length > 1 ? 's' : ''} dans les courses` : 'Tout y est déjà', nv.length ? () => modifier(() => ({ courses: avant })) : undefined); aller('/courses') }
+  const courses = () => { const avant = e.courses, nv = [...new Set(poses.map(j => s[j.cle]))].filter(id => !avant.some(c => c.id === id)); modifier(x => changerCourses(x, [...x.courses, ...nv.map(id => ({ id, personnes: pourCombien(x, id) }))])); avis(nv.length ? `${nv.length} plat${nv.length > 1 ? 's' : ''} dans les courses` : 'Tout y est déjà', nv.length ? () => modifier(() => ({ courses: avant })) : undefined); aller('/courses') }
   const choix = pour ? chercher(proposables(PLATS, e, ecartes(e)).filter(p => p.type === 'plat'), q) : [], liste = (q ? choix : [...choix].sort((a, b) => Number(e.aimes.includes(b.id)) - Number(e.aimes.includes(a.id)))).slice(0, 40)
   return <div className="mx-auto max-w-[1100px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
     <h1 className="text-[clamp(44px,12vw,96px)]">La semaine</h1>

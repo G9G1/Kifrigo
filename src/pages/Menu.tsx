@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { PLATS, accompagnement, bellePhoto, estType, lienPlat, platParId, sansViande, tempsTotal } from '../lib/donnees'
+import { changerCourses } from '../lib/courses'
 import { chercher } from '../lib/chercher'
 import { aNotreFacon } from '../lib/choisi'
 import { ecartes, modifier, useEtat, type Etat } from '../lib/etat'
@@ -32,7 +33,7 @@ export function Menu() {
   }
   const composer = () => { const m = { ...e.menu }; for (const [r] of ROLES) if (!m[r]) m[r] = tirer(r, m) ?? m[r]; modifier(() => ({ menu: m })) }
   const autre = (r: Role) => { const id = tirer(r, e.menu); if (id) mettre({ [r]: id }); else avis('Aucun autre plat ne passe vos réglages') }
-  const courses = () => { const avant = e.courses, nv = choix.filter(c => !avant.some(x => x.id === c.r.id)); modifier(s => ({ courses: [...s.courses, ...nv.map(c => ({ id: c.r.id, personnes: Math.max(1, Math.ceil(c.personnes)) }))] })); avis(nv.length ? 'Le menu est dans les courses' : 'Tout y est déjà', nv.length ? () => modifier(() => ({ courses: avant })) : undefined) }
+  const courses = () => { const avant = e.courses, nv = choix.filter(c => !avant.some(x => x.id === c.r.id)); modifier(s => changerCourses(s, [...s.courses, ...nv.map(c => ({ id: c.r.id, personnes: Math.max(1, Math.ceil(c.personnes)) }))])); avis(nv.length ? 'Le menu est dans les courses' : 'Tout y est déjà', nv.length ? () => modifier(() => ({ courses: avant })) : undefined) }
   const l = pour ? chercher(bons.filter(VA[pour]), q) : [], rang = (p: Plat) => (e.aimes.includes(p.id) ? 0 : 4) + (p.type === pour ? 0 : 2) + (bellePhoto(p) ? 0 : 1), liste = (q ? l : [...l].sort((a, b) => rang(a) - rang(b))).slice(0, 40)
   const n = choix.length, chaud = aRechauffer(poses), tard = total > 0 && tropTard(e.menu.heure, total), tot = auPlusTot(total)
   return <div className="mx-auto max-w-[1300px] px-[var(--marge)] pt-[calc(26px+env(safe-area-inset-top))] min-[900px]:pt-14">
